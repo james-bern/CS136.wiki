@@ -4,8 +4,8 @@
 int length;
 ```
 
-* To initialize an array, you can use, e.g., ```int[] array = new int[16];```, which creates an array of 16 ints.
-* You can also use, e.g., ```int[] array = { 42, -1, 64 };```, which creates and initializes an array at the same time.
+* ```int[] array = new int[16];``` creates a new array (of 16 ints).
+* ```int[] array = { 42, -1, 64 };``` creates and initializes an array (of three ints to { 42, -1, 64 }).
 * ```array[i] = foo;``` sets the i-th element of array (to foo)
 * ```foo = array[i];``` gets the i-th element of array (and assigns it to foo)
 
