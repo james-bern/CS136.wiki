@@ -1,4 +1,4 @@
-# 🐄.☕ Cow.java
+# ☕ Cow.java
 ## 👩‍🔬👨‍🔬 math
 * inclusive
 * exclusive
