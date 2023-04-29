@@ -35,14 +35,17 @@ Cow.print(array);
 
 ```java
 int[] array = { 1, 2, 3, 4, 5 };
+
 System.out.print("before being reversed: ");
 Cow.print(array);
+
 for (int i = 0; i < array.length / 2; ++i) {
     int j = (array.length - 1) - i;
     int tmp = array[i];
     array[i] = array[j];
     array[j] = tmp;
 }
+
 System.out.print(" after being reversed: ");
 Cow.print(array);
 ```
