@@ -1,7 +1,7 @@
 # 🐄 Cow.java
 ## 👩‍🔬👨‍🔬 math
-*inclusive
-*exclusive
+* inclusive
+* exclusive
 
 ## 🅰️ array
 ```java
