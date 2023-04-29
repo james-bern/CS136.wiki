@@ -10,7 +10,7 @@ Cow.print(array);
 
 ## 🅰️ array
 ```c
-class E[] {
+class T[] {
     int length;
 }
 ```
