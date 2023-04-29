@@ -55,6 +55,7 @@ Cow.print(array);
 class String {
     int length();
     char charAt(int index);
+    String substring(int beginIndexInclusive); // [beginIndexIncluse, this.length())
     String substring(int beginIndexInclusive, int endIndexExclusive);
 }
 ```
