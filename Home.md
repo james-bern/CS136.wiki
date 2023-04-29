@@ -3,6 +3,11 @@
 * inclusive
 * exclusive
 
+## 🐄 Cow
+```java
+Cow.print(array);
+```
+
 ## 🅰️ array
 ```java
 int length;
