@@ -81,7 +81,7 @@ vector.add(3);
 vector.add(3);
 vector.add(9);
 vector.add(81);
-System.out.println(string);
+System.out.println(vector);
 ```
 
 ## 🗺 HashMap (hash table)
