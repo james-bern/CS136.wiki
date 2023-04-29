@@ -59,13 +59,29 @@ class String {
 }
 ```
 
+```c
+String string = "lorem ipsum dolor";
+System.out.println(string);
+```
+
 ## 💪 Vector (stretchy buffer, dynamic array)
 ```c
 class Vector<Element> {
-    void set(int index,  Type value);
-    Element get(index);
     int size();
+    void add(Element element);
+    Element get(int index);
+    boolean removeAt(Element element);
+    void removeElementAt(int index);
 }
+```
+
+```c
+Vector<Integer> vector = new Vector<Integer>();
+vector.add(3);
+vector.add(3);
+vector.add(9);
+vector.add(81);
+System.out.println(string);
 ```
 
 ## 🗺 HashMap (hash table)
