@@ -81,7 +81,7 @@ vector.add(3);
 vector.add(9);
 vector.add(81);
 
-System.out.print("initial contents of vector:          ");
+System.out.print("initial contents of vector: ");
 System.out.println(vector);
 
 vector.removeElement(3);
@@ -91,7 +91,7 @@ System.out.println(vector);
 
 vector.removeElementAt(0);
 
-System.out.print("after removing 0-th element:         ");
+System.out.print("after removing 0-th element: ");
 System.out.println(vector);
 ```
 
