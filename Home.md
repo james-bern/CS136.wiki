@@ -113,9 +113,9 @@ map.put("Arbok", 24);
 map.put("Jigglypuff", -1);
 map.put("Jigglypuff", 39);
 
-System.out.println(map.get("Jigglypuff"));
+System.out.println(map.get("Jigglypuff")); // 39
 
-System.out.println(map.containsKey("Ash Ketchum"));
+System.out.println(map.get("Ash Ketchum")); // null
 
 System.out.print("{ ");
 for (String key : map.keySet()) {
