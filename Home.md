@@ -20,12 +20,12 @@ class E[] {
 * ```array[i] = foo;``` sets the i-th element of an array (to foo)
 * ```foo = array[i];``` gets the i-th element of an array (and assigns it to foo)
 
-```java
+```c
 int[] array = { 3, 3, 9, 81 };
 Cow.print(array);
 ```
 
-```java
+```c
 int[] array = new int[8];
 for (int i = 0; i < array.length; ++i) {
     array[i] = i;
