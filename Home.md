@@ -1,4 +1,8 @@
 # 🐄 Cow.java
+## 👩‍🔬👨‍🔬 math
+*inclusive
+*exclusive
+
 ## 🅰️ array
 ```java
 int length;
