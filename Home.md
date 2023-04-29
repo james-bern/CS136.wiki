@@ -81,18 +81,15 @@ vector.add(3);
 vector.add(9);
 vector.add(81);
 
-System.out.print("initial contents of vector: ");
-System.out.println(vector);
+System.out.println(vector); // [3, 9, 81]
 
 vector.removeElement(3);
 
-System.out.print("after removing element with value 3: ");
-System.out.println(vector);
+System.out.println(vector); // [9, 81]
 
 vector.removeElementAt(0);
 
-System.out.print("after removing 0-th element: ");
-System.out.println(vector);
+System.out.println(vector); // [81]
 ```
 
 ## 🗺 HashMap (hash table)
