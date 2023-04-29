@@ -10,7 +10,9 @@ Cow.print(array);
 
 ## 🅰️ array
 ```java
-int length;
+class E[] {
+    int length;
+}
 ```
 
 * ```int[] array = new int[16];``` creates a new array (of 16 ints).
@@ -47,9 +49,11 @@ for (int i = 0; i < array.length / 2; ++i) {
 
 ## 🧵 String
 ```java
-int length();
-char charAt(int index);
-String substring(int beginIndexInclusive, int endIndexExclusive);
+class String {
+    int length();
+    char charAt(int index);
+    String substring(int beginIndexInclusive, int endIndexExclusive);
+}
 ```
 
 ## 💪 Vector (stretchy buffer, dynamic array)
