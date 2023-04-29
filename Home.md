@@ -15,10 +15,10 @@ class T[] {
 }
 ```
 
-* ```int[] array = new int[16];``` creates a new array (of 16 ints).
-* ```int[] array = { 42, -1, 64 };``` creates and initializes an array (of three ints to ```{ 42, -1, 64 }```).
-* ```array[i] = foo;``` sets the i-th element of an array (to foo)
-* ```foo = array[i];``` gets the i-th element of an array (and assigns it to foo)
+* ```int[] array = new int[16];``` creates a new array (in this case, of 16 ints).
+* ```int[] array = { 42, -1, 64 };``` creates and initializes an array (in this case, of three ints to ```{ 42, -1, 64 }```).
+* ```array[i] = foo;``` sets the i-th element of an array (in this case, to foo)
+* ```foo = array[i];``` gets the i-th element of an array (and, in this case, assigns it to foo)
 
 ```c
 int[] array = { 3, 3, 9, 81 };
