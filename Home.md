@@ -60,5 +60,12 @@ class String {
 ```
 
 ## 💪 Vector (stretchy buffer, dynamic array)
+```c
+class Vector<E> {
+    void set(int index,  E value);
+    E get(index);
+    int size();
+}
+```
 
 ## 🗺 HashMap (hash table)
