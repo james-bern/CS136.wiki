@@ -4,7 +4,7 @@
 int length;
 ```
 
-**Note:** You can use the convenient ```Type[] array = { Element0, Element1, ... };``` syntax for initialization.
+* You can use the convenient ```Type[] array = { Element0, Element1, ... };``` syntax for initialization.
 
 ```c
 int[] array = { 1, 1, 2, 3, 5, 8 };
