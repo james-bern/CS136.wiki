@@ -5,8 +5,7 @@ int length;
 ```
 
 ```c
-// copy values from source  to another
-// given: double[] source;
+// duplicate an array double[] source;
 double[] destination = new double[source.length];
 for (int i = 0; i < source.length; ++i) {
     destination[i] = source[i];
