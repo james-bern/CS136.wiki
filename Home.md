@@ -5,7 +5,7 @@ int length;
 ```
 
 * To initialize an array, you can use, e.g., ```int[] array = new int[16];```, which creates an array of 16 ints.
-* You can use the convenient ```int[] array = { 42, -1, 64 };``` syntax to create and initialize an array at the same time.
+* You can also use, e.g., ```int[] array = { 42, -1, 64 };```, which creates and initializes an array at the same time.
 
 ```c
 // Creates an array with entries { 0, 1, 2, 3, 4, 5, 6, 7 }.
