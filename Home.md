@@ -6,8 +6,8 @@ int length;
 
 * ```int[] array = new int[16];``` creates a new array (of 16 ints).
 * ```int[] array = { 42, -1, 64 };``` creates and initializes an array (of three ints to ```{ 42, -1, 64 }```).
-* ```array[i] = foo;``` sets the i-th element of array (to foo)
-* ```foo = array[i];``` gets the i-th element of array (and assigns it to foo)
+* ```array[i] = foo;``` sets the i-th element of an array (to foo)
+* ```foo = array[i];``` gets the i-th element of an array (and assigns it to foo)
 
 ```c
 // Creates an array with entries { 0, 1, 2, 3, 4, 5, 6, 7 }.
