@@ -1,6 +1,8 @@
 # 🐄 Cow.java
-## array
+## 🅰️ array
 
-## Vector
+## 🧵 String
 
-## HashMap
+## 💪 Vector (stretchy buffer, dynamic array)
+
+## 🗺 HashMap (hash table)
