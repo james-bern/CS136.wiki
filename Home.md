@@ -14,6 +14,14 @@ int length;
 * ```foo = array[i];``` gets the i-th element of an array (and assigns it to foo)
 
 ```c
+// Creates and initializes an array to { 3, 3, 9, 81 } and prints its entries.
+int[] array = { 3, 3, 9, 81 };
+for (int i = 0; i < array.length; ++i) {
+    System.out.println(array[i]);
+}
+```
+
+```c
 // Creates an array and sets its entries to { 0, 1, 2, 3, 4, 5, 6, 7 }.
 int[] array = new int[8];
 for (int i = 0; i < array.length; ++i) {
@@ -22,10 +30,10 @@ for (int i = 0; i < array.length; ++i) {
 ```
 
 ```c
-// Creates and initializes an array to { 3, 3, 9, 81 } and prints its entries.
-int[] array = { 3, 3, 9, 81 };
+// Creates an array and squares its entries.
+int[] array = { 0, 1, 2, 3, 4 };
 for (int i = 0; i < array.length; ++i) {
-    System.out.println(array[i]);
+    array[i] = array[i] * array[i];
 }
 ```
 
