@@ -4,10 +4,20 @@
 int length;
 ```
 
-* You can use the convenient ```Type[] array = { Element0, Element1, ... };``` syntax for initialization.
+* To initialize an array, you can use, e.g., ```int[] array = new int[16];```, which creates an array of 16 ints.
+* You can use the convenient ```int[] array = { 42, -1, 64 };``` syntax to create and initialize an array at the same time.
 
 ```c
-int[] array = { 1, 1, 2, 3, 5, 8 };
+// Creates an array with entries { 0, 1, 2, 3, 4, 5, 6, 7 }.
+int[] array = new int[8];
+for (int i = 0; i < array.length; ++i) {
+    array[i] = i;
+}
+```
+
+```c
+int[] array = { 3, 3, 9, 81 };
+// Prints the entries of an array.
 for (int i = 0; i < array.length; ++i) {
     System.out.println(array[i]);
 }
