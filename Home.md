@@ -81,8 +81,10 @@ vector.add(3);
 vector.add(9);
 vector.add(81);
 System.out.println(vector);
+System.out.println("removing element with value 3...");
 vector.removeElement(3);
 System.out.println(vector);
+System.out.println("removing 0-th element...");
 vector.removeElementAt(0);
 System.out.println(vector);
 ```
