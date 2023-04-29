@@ -4,6 +4,8 @@
 int length;
 ```
 
+You can use the convenient ```Type[] array = { Element0, Element1, ... };``` syntax for initialization.
+
 ```c
 int[] array = { 1, 1, 2, 3, 5, 8 };
 for (int i = 0; i < array.length; ++i) {
