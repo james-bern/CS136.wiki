@@ -4,12 +4,12 @@
 * exclusive
 
 ## 🐄 Cow
-```javascript
+```c
 Cow.print(array);
 ```
 
 ## 🅰️ array
-```javascript
+```c
 class E[] {
     int length;
 }
@@ -20,12 +20,12 @@ class E[] {
 * ```array[i] = foo;``` sets the i-th element of an array (to foo)
 * ```foo = array[i];``` gets the i-th element of an array (and assigns it to foo)
 
-```javascript
+```c
 int[] array = { 3, 3, 9, 81 };
 Cow.print(array);
 ```
 
-```javascript
+```c
 int[] array = new int[8];
 for (int i = 0; i < array.length; ++i) {
     array[i] = i;
@@ -33,7 +33,7 @@ for (int i = 0; i < array.length; ++i) {
 Cow.print(array);
 ```
 
-```javascript
+```c
 int[] array = { 1, 2, 3, 4, 5 };
 
 System.out.print("before being reversed: ");
@@ -51,7 +51,7 @@ Cow.print(array);
 ```
 
 ## 🧵 String
-```javascript
+```c
 class String {
     int length();
     char charAt(int index);
