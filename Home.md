@@ -10,7 +10,7 @@ Cow.print(array);
 
 ## 🅰️ array
 ```c
-class T[] {
+class Element[] {
     int length;
 }
 ```
@@ -61,9 +61,9 @@ class String {
 
 ## 💪 Vector (stretchy buffer, dynamic array)
 ```c
-class Vector<E> {
-    void set(int index,  E value);
-    E get(index);
+class Vector<Element> {
+    void set(int index,  Type value);
+    Element get(index);
     int size();
 }
 ```
