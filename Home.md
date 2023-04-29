@@ -30,10 +30,13 @@ for (int i = 0; i < array.length; ++i) {
 ```
 
 ```c
-// Creates an array and squares its entries.
+// Creates an array and reverses its entries.
 int[] array = { 0, 1, 2, 3, 4 };
-for (int i = 0; i < array.length; ++i) {
-    array[i] = array[i] * array[i];
+for (int i = 0; i < array.length / 2; ++i) {
+    int j = (array.length - 1) - i;
+    int tmp = array[i];
+    array[i] = array[j]
+    array[j] = tmp;
 }
 ```
 
