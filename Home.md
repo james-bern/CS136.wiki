@@ -76,4 +76,5 @@ class HashMap<Key, Value> {
     int size();
 
     Set<Key> keySet(); // for (Key key : hashMap.keySet()) { ... }
+}
 ```
