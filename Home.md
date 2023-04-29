@@ -21,7 +21,7 @@ class Element[] {
 * ```foo = array[i];``` gets the i-th element of an array (and, in this case, assigns it to foo)
 
 ```c
-int[] array = { 3, 3, 9, 81 };
+int[] array = { 3, 9, 81 };
 Cow.print(array);
 ```
 
@@ -78,9 +78,12 @@ class Vector<Element> {
 ```c
 Vector<Integer> vector = new Vector<Integer>();
 vector.add(3);
-vector.add(3);
 vector.add(9);
 vector.add(81);
+System.out.println(vector);
+vector.removeElement(3);
+System.out.println(vector);
+vector.removeElementAt(0);
 System.out.println(vector);
 ```
 
