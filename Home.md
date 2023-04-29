@@ -105,3 +105,21 @@ class HashMap<Key, Value> {
     Set<Key> keySet(); // for (Key key : hashMap.keySet()) { ... }
 }
 ```
+
+```c
+HashMap<String, Integer> map = new HashMap<String, Integer>();
+map.put("Ekans", 23);
+map.put("Arbok", 24);
+map.put("Jigglypuff", -1);
+map.put("Jigglypuff", 39);
+
+System.out.println(map.get("Jigglypuff"));
+
+System.out.println(map.containsKey("Ash Ketchum"));
+
+System.out.print("{ ");
+for (String key : map.keySet()) {
+    System.out.print("(" + key + ", " + map.get(key) + "), ");
+}
+System.out.println("}");
+```
