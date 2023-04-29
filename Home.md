@@ -20,9 +20,6 @@ class E[] {
 * ```array[i] = foo;``` sets the i-th element of an array (to foo)
 * ```foo = array[i];``` gets the i-th element of an array (and assigns it to foo)
 
-<details><summary>✨</summary>
-
-
 ```java
 // Creates and initializes an array to { 3, 3, 9, 81 } and prints its entries.
 int[] array = { 3, 3, 9, 81 };
@@ -49,7 +46,6 @@ for (int i = 0; i < array.length / 2; ++i) {
     array[j] = tmp;
 }
 ```
-</details>
 
 ## 🧵 String
 ```java
