@@ -1,5 +1,5 @@
 # ☕ Cow.java
-## 👩‍🔬👨‍🔬 math
+## 👩‍🔬 math
 * inclusive
 * exclusive
 
