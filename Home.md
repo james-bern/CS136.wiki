@@ -5,10 +5,9 @@ int length;
 ```
 
 ```c
-// duplicate an array double[] source;
-double[] destination = new double[source.length];
-for (int i = 0; i < source.length; ++i) {
-    destination[i] = source[i];
+int[] array = { 1, 1, 2, 3, 5, 8 };
+for (int i = 0; i < array.length; ++i) {
+    System.out.println(array[i]);
 }
 ```
 
