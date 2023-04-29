@@ -22,6 +22,7 @@ class E[] {
 
 <details><summary>✨</summary>
 
+
 ```java
 // Creates and initializes an array to { 3, 3, 9, 81 } and prints its entries.
 int[] array = { 3, 3, 9, 81 };
