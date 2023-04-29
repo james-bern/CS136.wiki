@@ -55,7 +55,6 @@ Cow.print(array);
 class String {
     int length();
     char charAt(int index);
-    String substring(int beginIndexInclusive); // [beginIndexIncluse, this.length())
     String substring(int beginIndexInclusive, int endIndexExclusive);
 }
 ```
@@ -70,3 +69,11 @@ class Vector<E> {
 ```
 
 ## 🗺 HashMap (hash table)
+```c
+class HashMap<Key, Value> {
+    void put(Key key, Value value);
+    Value get(Key key);
+    int size();
+
+    Set<Key> keySet(); // for (Key key : hashMap.keySet()) { ... }
+```
