@@ -16,8 +16,8 @@ for (int i = 0; i < array.length; ++i) {
 ```
 
 ```c
+// Creates an array and prints the entries of an array.
 int[] array = { 3, 3, 9, 81 };
-// Prints the entries of an array.
 for (int i = 0; i < array.length; ++i) {
     System.out.println(array[i]);
 }
