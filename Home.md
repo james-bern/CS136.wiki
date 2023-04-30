@@ -5,7 +5,7 @@ To compile/build a file Main.java, we can call ```javac Main.java``` from the co
 
 To do both in a single command, we can call ```javac Main.java && java Main```.
 
-For your convenience, I ship a tiny cross-platform script that does this and also clears your terminal:
+For your convenience, I ship a tiny cross-platform script that does this and also clears your terminal.
 * **Windows:** call ```BuildAndRun.bat``` from a terminal
 * **Mac:** call ```source BuildAndRun.bat``` from a terminal
    * you can also call ```./BuildAndRun.bat```, provided you have previously called ```chmod +x BuildAndRun.bat```, which makes the script _exectuable_
