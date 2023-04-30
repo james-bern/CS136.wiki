@@ -8,7 +8,7 @@ For convenience, I ship a tiny cross-platform script that does this for you, and
 * **Mac:** call ```source BuildAndRun.bat``` from a terminal
    * you can also call ```./BuildAndRun.bat```, provided you have previously called ```chmod +x BuildAndRun.bat```, which makes the script _exectuable_
 
-**Note:** On both operating systems, please get used to pressing the ```Tab``` key so you don't have to type out the entire command. E.g., on Windows it should be sufficient to type ```b```, press ```Tab```, and then press ```Enter```.
+_**Note:** On both operating systems, please get used to pressing the ```Tab``` key so you don't have to type out the entire command. E.g., on Windows it should be sufficient to type ```b```, press ```Tab```, and then press ```Enter```._
 
 ## 👩‍🔬 math
 * inclusive
