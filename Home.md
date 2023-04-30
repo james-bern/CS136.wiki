@@ -1,12 +1,14 @@
 # ☕ Cow.java
 ## 👋 hello
 
-To build the file Main.java, we could call ```javac Main.java``` from the command line. Then to run the resulting class file we could call ```java Main``` from the command line. To do both in a single command, we could call ```javac Main.java && java Main```.
+To compile/build a file Main.java, we can call ```javac Main.java``` from the command line. To run the resulting class file we can call ```java Main``` from the command line. To do both in a single command, we can call ```javac Main.java && java Main```.
 
-For convenience, I ship a tiny script that does this for you (it also clears your terminal):
-* **Mac** call ```source BuildAndRun.bat``` from a terminal
+For convenience, I ship a tiny script that does this for you, and also clears your terminal:
+* **Windows:** call ```BuildAndRun.bat``` from a terminal
+* **Mac:** call ```source BuildAndRun.bat``` from a terminal
    * you can also call ```./BuildAndRun.bat```, provided you have previously called ```chmod +x BuildAndRun.bat```, which makes the script _exectuable_
-* **Windows** call ```BuildAndRun.bat``` from a terminal
+
+**Note:** On both operating systems, please get used to pressing the ```Tab``` key so you don't have to type out the entire command. E.g., on Windows it should be sufficient to type ```b```, press ```Tab```, and then press ```Enter```.
 
 ## 👩‍🔬 math
 * inclusive
