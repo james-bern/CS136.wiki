@@ -1,7 +1,7 @@
 # ☕ Cow.java
 ## 👋 hello
 
-To compile/build a file Main.java, we can call ```javac Main.java``` from the command line. To run the resulting class file we can call ```java Main``` from the command line. To do both in a single command, we can call ```javac Main.java && java Main```.
+To compile/build a file Main.java, we can call ```javac Main.java``` from the command line. This will create a file Main.class. To run Main.class, we can call ```java Main``` from the command line. To do both in a single command, we can call ```javac Main.java && java Main```.
 
 For convenience, I ship a tiny script that does this for you, and also clears your terminal:
 * **Windows:** call ```BuildAndRun.bat``` from a terminal
