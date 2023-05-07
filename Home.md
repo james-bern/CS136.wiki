@@ -10,7 +10,7 @@ For your convenience, I ship a tiny cross-platform script that does this and als
 * **Mac:** call ```source BuildAndRun.bat``` from a terminal
    * you can also call ```./BuildAndRun.bat```, provided you have previously called ```chmod +x BuildAndRun.bat```, which makes the script _exectuable_
 
-_**Note:** On both operating systems, please get used to pressing the ```Tab``` key so you don't have to type out the entire command. E.g., on Windows it should be sufficient to type ```b```, press ```Tab```, and then press ```Enter```._
+_**Note:** On both operating systems, please get used to pressing the `Tab` key so you don't have to type out the entire command. E.g., on Windows it should be sufficient to type `b`, press `Tab`, and then press `Enter`. Additionally, your terminal has a history, which you can access by pressing the up arrow key. To rerun the command you just ran, you can press the up arrow key and then press `Enter`_
 
 ## 👩‍🔬 math
 * inclusive
