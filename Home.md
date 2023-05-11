@@ -83,7 +83,7 @@ class Vector<Element> {
     int size();
     void add(Element element);
     Element get(int index);
-    boolean removeAt(Element element);
+    boolean removeElement(Element element);
     void removeElementAt(int index);
 }
 ```
