@@ -25,7 +25,7 @@ Cow.print(array);
 ## 🅰️ array
 ```c
 class Element[] {
-    int length;
+    int length; // Note: Read-Only
 }
 ```
 
