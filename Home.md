@@ -1,16 +1,12 @@
 # ☕ Cow.java
 ## 👋 hello
 
-To compile/build a file Main.java, we can call ```javac Main.java``` from the command line. This will create a file Main.class. To run Main.class, we can call ```java Main``` from the command line.
+I ship a tiny cross-platform script that clears your terminal, builds all java files in the current directory, and runs a class of your choice.
+* **Windows:** call ```buildAndRun.bat NameOfClassWhoseMainYouWantToRun``` from a terminal
+* **Mac:** call ```source buildAndRun.bat NameOfClassWhoseMainYouWantToRun``` from a terminal
+   * you can also call ```./buildAndRun.bat NameOfClassWhoseMainYouWantToRun```, provided you have previously called ```chmod +x buildAndRun.bat```, which makes the script _exectuable_
 
-To do both in a single command, we can call ```javac Main.java && java Main```.
-
-For your convenience, I ship a tiny cross-platform script that does this and also clears your terminal.
-* **Windows:** call ```BuildAndRun.bat``` from a terminal
-* **Mac:** call ```source BuildAndRun.bat``` from a terminal
-   * you can also call ```./BuildAndRun.bat```, provided you have previously called ```chmod +x BuildAndRun.bat```, which makes the script _exectuable_
-
-_**Note:** On both operating systems, please get used to pressing the `Tab` key so you don't have to type out the entire command. E.g., on Windows it should be sufficient to type `b`, press `Tab`, and then press `Enter`. Additionally, your terminal has a history, which you can access by pressing the up arrow key. To rerun the command you just ran, you can press the up arrow key once and then press `Enter`._
+_**Note:** On both operating systems, please get used to pressing the `Tab` key so you don't have to type out the entire command. E.g., instead of typing ```buildAndRun.bat```, instead type `b` and then press `Tab`. Additionally, your terminal has a history, which you can access by pressing the up arrow key. To rerun the command you just ran, you can press the up arrow key once and then press `Enter`._
 
 ## 👩‍🔬 math
 * inclusive
@@ -133,3 +129,9 @@ for (String key : map.keySet()) {
 }
 System.out.println("}");
 ```
+
+
+### safe
+To compile/build a file Main.java, we can call ```javac Main.java``` from the command line. This will create a file Main.class. To run Main.class, we can call ```java Main``` from the command line.
+
+To do both in a single command, we can call ```javac Main.java && java Main```.
