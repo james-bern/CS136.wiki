@@ -1,7 +1,7 @@
 # ☕ Cow.java
 ## 👋 hello
 
-I ship a tiny script that clears your terminal, builds all java files in the current directory, and runs a class of your choice.
+I ship a tiny build script that clears your terminal, builds all java files in the current directory, and runs a class of your choice.
 * **Windows:** in cmd, call ```buildAndRun.bat NameOfClassWhoseMainYouWantToRun```
 * **Mac:** in zsh or bash, call ```source buildAndRun.bat NameOfClassWhoseMainYouWantToRun```
    * you can also call ```./buildAndRun.bat NameOfClassWhoseMainYouWantToRun```, provided that you have previously called ```chmod +x buildAndRun.bat```, which makes the build script _exectuable_
