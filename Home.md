@@ -1,7 +1,7 @@
 # ☕ Cow.java
 ## ✨ buildAndRun
 
-I ship a tiny, cross-platform build script that clears your terminal, builds all *.java files in the current directory, runs the main method in a class of your choice, and cleans up once it's done (by deleting all *.class files).
+I ship a tiny, cross-platform build script that clears your terminal, builds all *.java files in the current directory, runs the main method in a class of your choice, and deletes all *.class files when it's done.
 
 Please use this script! It will protect you from all sorts of weirdness, e.g., forgetting to build before you run.
 * **Mac:** in zsh or bash, call `source buildAndRun.bat NameOfClassWhoseMainYouWantToRun`
