@@ -90,7 +90,7 @@ System.out.println("(" + x + ", " + y + ")");
 ```
 
 ## 💪 ArrayList
-#### An automatically-expanding array, aka a stretchy buffer, dynamic array, vector, ... Internally, this is just much just an array.
+#### An automatically-expanding array, aka a stretchy buffer, dynamic array, vector, ... Internally, this is pretty much just an array.
 ```c
 class ArrayList<Element> {
     int size();
