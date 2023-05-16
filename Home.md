@@ -3,7 +3,7 @@
 
 I ship a tiny, cross-platform build script that clears your terminal, builds all *.java files in the current directory, runs the main method in a class of your choice, and then cleans up after itself after the Java program terminates (deletes all *.class files).
 
-Please use this script! It will protect you from, e.g., forgetting to build before you run. :)
+Please use this script! It will protect you from, e.g., forgetting to build before you run.
 * **Windows:** in cmd, call `buildAndRun.bat NameOfClassWhoseMainYouWantToRun`
 * **Mac:** in zsh or bash, call `source buildAndRun.bat NameOfClassWhoseMainYouWantToRun`
    * **alternative (recommended):** call `./buildAndRun.bat NameOfClassWhoseMainYouWantToRun`, provided that you have previously called `chmod +x buildAndRun.bat` to make the build script _exectuable_
