@@ -2,8 +2,8 @@
 ## 👋 hello
 
 I ship a tiny script that clears your terminal, builds all java files in the current directory, and runs a class of your choice.
-* **Windows:** call ```buildAndRun.bat NameOfClassWhoseMainYouWantToRun``` from a terminal
-* **Mac:** call ```source buildAndRun.bat NameOfClassWhoseMainYouWantToRun``` from a terminal
+* **Windows:** in cmd, call ```buildAndRun.bat NameOfClassWhoseMainYouWantToRun```
+* **Mac:** in zsh or bash, call ```source buildAndRun.bat NameOfClassWhoseMainYouWantToRun```
    * you can also call ```./buildAndRun.bat NameOfClassWhoseMainYouWantToRun```, provided you have previously called ```chmod +x buildAndRun.bat```, which makes the script _exectuable_
 
 _**Note:** On both operating systems, please get used to pressing the `Tab` key so you don't have to type out the entire command. E.g., instead of typing ```buildAndRun.bat```, instead type `b` and then press `Tab`. Additionally, your terminal has a history, which you can access by pressing the up arrow key. To rerun the command you just ran, you can press the up arrow key once and then press `Enter`._
