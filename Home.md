@@ -1,5 +1,5 @@
 # ☕ Cow.java
-## 🏗 buildAndRun
+## ✨ buildAndRun
 
 I ship a tiny, cross-platform build script that clears your terminal, builds all *.java files in the current directory, runs the main method in a class of your choice, and cleans up after it (deletes all *.class files).
 
