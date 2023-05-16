@@ -1,7 +1,7 @@
 # ☕ Cow.java
 ## 🏗 buildAndRun
 
-I ship a tiny, cross-platform build script that clears your terminal, builds all *.java files in the current directory, runs the main method in a class of your choice, and then cleans up after itself after the Java program terminates (deletes all *.class files).
+I ship a tiny, cross-platform build script that clears your terminal, builds all *.java files in the current directory, runs the main method in a class of your choice, and then cleans up after the Java program terminates (deletes all *.class files).
 
 Please use this script! It will protect you from, e.g., forgetting to build before you run.
 * **Windows:** in cmd, call `buildAndRun.bat NameOfClassWhoseMainYouWantToRun`
