@@ -10,7 +10,7 @@ Please use this script! It will protect you from, e.g., forgetting to build befo
 
 **Note:** Please get used to pressing the `Tab` key so you don't have to type out an entire filename. E.g., instead of typing `buildAndRun.bat`, instead type `b` and then press `Tab`. Additionally, your terminal has a history, which you can access by pressing the up arrow key. To rerun the command you just ran, you can press the up arrow key once and then press `Enter`.
 
-**Note:** For convenience, the build script considers `buildAndRun.bat Tetris` and `buildAndRun.bat Tetris.java` to be equivalent. The second version is more amenable to tab completion. E.g., I might type `b`, then press `Tab`, then type `Space`, then type `T`, then press `Tab`, and then finally press `Enter`. (That is unless I had recently run this same command, in which case I would press the up arrow key as many times as necessary, followed by `Enter`.)
+**Note:** For convenience, the build script considers `buildAndRun.bat Tetris` and `buildAndRun.bat Tetris.java` to be equivalent. The second version is more amenable to tab completion. E.g., I might type `b`, then press `Tab`, then type `Space`, then type `T`, then press `Tab`, and then finally press `Enter`.
 
 
 ## 👩‍🔬 math
