@@ -75,7 +75,10 @@ class String {
 
 ```c
 String string = "lorem ipsum dolor";
-System.out.println(string);
+```
+
+```c
+System.out.println("Hello World!");
 ```
 
 ```c
