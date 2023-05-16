@@ -78,7 +78,7 @@ String string = "lorem ipsum dolor";
 System.out.println(string);
 ```
 
-## 💪 ArrayList (stretchy buffer, dynamic array)
+## 💪 ArrayList (stretchy buffer, dynamic array, vector, ...)
 ```c
 class ArrayList<Element> {
     int size();
