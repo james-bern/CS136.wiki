@@ -78,7 +78,14 @@ String string = "lorem ipsum dolor";
 System.out.println(string);
 ```
 
-## 💪 ArrayList (stretchy buffer, dynamic array, vector, ...)
+```c
+double x = 1.0;
+double y = 2.0;
+System.out.println("(" + x + ", " + y + ")");
+```
+
+## 💪 ArrayList
+#### An automatically-expanding array, aka a stretchy buffer, dynamic array, vector, ...
 ```c
 class ArrayList<Element> {
     int size();
