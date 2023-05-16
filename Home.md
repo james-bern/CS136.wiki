@@ -23,6 +23,7 @@ Cow.print(array);
 ```
 
 ## 🅰️ array
+#### TODO: A sequence of contiguous elements. For primitive types, they 
 ```c
 class Element[] {
     final int length;
@@ -65,6 +66,7 @@ Cow.print(array);
 ```
 
 ## 🧵 String
+#### Internally, this is pretty much just an array of characters. 
 ```c
 class String {
     int length();
@@ -88,7 +90,7 @@ System.out.println("(" + x + ", " + y + ")");
 ```
 
 ## 💪 ArrayList
-#### An automatically-expanding array, aka a stretchy buffer, dynamic array, vector, ...
+#### An automatically-expanding array, aka a stretchy buffer, dynamic array, vector, ... Internally, this is just much just an array.
 ```c
 class ArrayList<Element> {
     int size();
@@ -117,6 +119,7 @@ System.out.println(arrayList); // [81]
 ```
 
 ## 🗺 HashMap (hash table)
+#### A dictionary (similar to Python or Lua's dictionary). Internally, this is a very fancy array.
 ```c
 class HashMap<Key, Value> {
     void put(Key key, Value value);
