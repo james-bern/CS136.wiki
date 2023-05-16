@@ -78,9 +78,9 @@ String string = "lorem ipsum dolor";
 System.out.println(string);
 ```
 
-## 💪 Vector (stretchy buffer, dynamic array)
+## 💪 ArrayList (stretchy buffer, dynamic array)
 ```c
-class Vector<Element> {
+class ArrayList<Element> {
     int size();
     void add(Element element);
     Element get(int index);
@@ -90,20 +90,20 @@ class Vector<Element> {
 ```
 
 ```c
-Vector<Integer> vector = new Vector<Integer>();
-vector.add(3);
-vector.add(9);
-vector.add(81);
+ArrayList<Integer> arrayList = new ArrayList<Integer>();
+arrayList.add(3);
+arrayList.add(9);
+arrayList.add(81);
 
-System.out.println(vector); // [3, 9, 81]
+System.out.println(arrayList); // [3, 9, 81]
 
-vector.removeElement(3);
+arrayList.removeElement(3);
 
-System.out.println(vector); // [9, 81]
+System.out.println(arrayList); // [9, 81]
 
-vector.removeElementAt(0);
+arrayList.removeElementAt(0);
 
-System.out.println(vector); // [81]
+System.out.println(arrayList); // [81]
 ```
 
 ## 🗺 HashMap (hash table)
