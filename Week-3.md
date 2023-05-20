@@ -1,7 +1,3 @@
----
-monofont: Consolas
----
-
 # notes
 
 ## list
