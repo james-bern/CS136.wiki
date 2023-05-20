@@ -1,12 +1,12 @@
 # Homework 3: ArrayList
 
-## A. Reading
+## Reading
 
 ### list
 
-* A [**list**](https://en.wikipedia.org/wiki/List_(abstract_data_type)) (_aka_ a **sequence**) is an ordered collection of elements.
+* The [**list**](https://en.wikipedia.org/wiki/List_(abstract_data_type)) (_aka_ sequence) abstract data type is an ordered collection of elements.
   * A list being **ordered** means that a list has a 0th ("zeroth") element, a 1st ("first") element etc.
-    * _E.g.,_ imagine a `List<String> list;` that stores `[ "How", "Now", "Brown", "Cow", ]`. `list.get(2)` returns `"Brown"`, which is `list`'s 2nd element.
+    * _E.g.,_ imagine a `List<String> list;` that stores the sequence of elements `"How", "Now", "Brown", "Cow"`. Calling `list.get(2)` returns `"Brown"`, which is `list`'s 2nd element.
     * ☠️ Ordered is NOT the same as sorted.
 
 ### array list
@@ -19,9 +19,12 @@
     * _E.g.,_ imagine an `ArrayList<String> list;` that is currently storing 3 `String`'s in a `String[Array]` of length 8. This array list has length 3 and capacity 8. Its internal array might be `[ "Blango", "Sproot", "Sparket", null, null, null, null, null, ]`.
   * ☠️ Even though "vector" is another name for an array list, it is NOT related to the [vector from math and physics](https://en.wikipedia.org/wiki/Vector_(mathematics_and_physics)).
 
-## B. Implementing the Data Structure
+## Implementing the Data Structure
 
-We will implement an array list that stores Vector2's.
+Let's implement an array list!
+For now, let's not worry about making it "generic," i.e. able to store any type.
+To start, we'll assume it stores `Vector2`'s.
+Once we are confident the `Vector2` version works perfectly, I'll show you how to go back and make it generic. 
 
 ### Write the usage code first.
 
@@ -41,4 +44,4 @@ class CowArrayList<ElementType> {
     }
 }
 ```
-## C. Using the Data Structure
+## Using the Data Structure
