@@ -27,7 +27,7 @@
 
 ## add(ElementType element)
 
-# homework
+# Homework
 
 ## Implementing the Data Structure
 
