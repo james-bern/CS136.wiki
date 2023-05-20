@@ -30,9 +30,7 @@
 ### add(ElementType element)
 
 
-### Implementing the Data Structure
-
-Let's implement an array list!
+## Implementing the Data Structure
 
 _Note:_ For now, our array list will store `String`'s. Once we're confident it works perfectly, we can worry about making it "generic," _i.e.,_ able to store any type.
 
