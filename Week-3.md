@@ -1,3 +1,7 @@
+---
+monofont: Consolas
+---
+
 # notes
 
 ## list
@@ -17,7 +21,7 @@
     * _e.g.,_ imagine an `ArrayList<String> list;` that is currently storing 3 `String`'s in a `String[Array]` of length 8. This array list has length 3 and capacity 8. Its internal array might be `[ "Blango", "Sproot", "Sparket", null, null, null, null, null, ]`
   * ☠️ even though "vector" is another name for an array list, it is NOT related to the [vector from math and physics](https://en.wikipedia.org/wiki/Vector_(mathematics_and_physics)).
 
-## new ArrayList()
+## `ArrayList() { ... }`
 
 * a new array list should have...
   * `this.length` equal to 0
@@ -25,7 +29,10 @@
   * `this.capacity` equal to some starting capacity, _e.g.,_ 16
   * `this.array` equal to a new array with length equal to the starting capacity
 
-## add(ElementType element)
+## `void add(ElementType element) { ... }`
+
+## `void insert(int index, ElementType element) { ... }`
+
 
 # Homework
 
