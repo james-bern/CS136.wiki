@@ -23,7 +23,7 @@
 
 * A new array list has...
   * length equal to 0
-    * ☕️ Instance variables are zero-initialized in Java, so our constructor does NOT need the line `this.length = 0;` (#FollowYour❤️)
+    * ☕️ Instance variables are zero-initialized in Java, so our constructor does NOT need to include the line `this.length = 0;` (however, feel free to #FollowYour❤️)
   * capacity equal to some starting capacity, _e.g.,_ 16
   * a new array of length equal to the starting capacity
 
