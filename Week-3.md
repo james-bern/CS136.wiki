@@ -38,6 +38,8 @@ _Note:_ For now, our array list will store `String`'s. Once we're confident it w
 
 ### Write the usage code first, with expected output in comments.
 
+Here is an example, but please write your own.
+
 ```java
 CowArrayList list = new CowArrayList();
 System.out.println(list);           // [ ]
