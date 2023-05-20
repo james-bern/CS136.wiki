@@ -2,13 +2,13 @@
 
 ## A. Reading
 
-A [**list**](https://en.wikipedia.org/wiki/List_(abstract_data_type)) (aka a sequence) is an ordered collection of elements.
+A [**list**](https://en.wikipedia.org/wiki/List_(abstract_data_type)) (**aka** a **sequence**) is an ordered collection of elements.
 
 * The word **ordered** here means that a list has a 0th ("zeroth") element, a 1st ("first") element etc.
   * **E.g.,** `list.get(5)` should return list's 5th element.
   * ☠️ Ordered is NOT the same as sorted.
 
-The [**array list**](https://en.wikipedia.org/wiki/Dynamic_array) (aka a _dynamic array_, _stretchy buffer_, or _vector_*) data structure implements the list abstract data type using an array.
+The [**array list**](https://en.wikipedia.org/wiki/Dynamic_array) (**aka** a dynamic array, stretchy buffer, or **vector***) data structure implements the list abstract data type using an array.
   * An array list's **length** is the number of elements stored inside it.
   * An array list stores its elements inside of an array.
   * An array list's **capacity** is the length this internal array.
