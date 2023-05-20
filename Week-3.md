@@ -59,8 +59,8 @@ System.out.println(list);           // [ "Hello", "Cruel", "World", "0", "1", "2
 
 ```java
 class CowArrayList<ElementType> {
-    int length; // number elements stored in internal array
-    int capacity; // total number of slots in internal array
+    int length; // number of elements stored in array list
+    int capacity; // length of the internal array
     ElementType[] array;
 
     @SuppressWarnings("unchecked")
