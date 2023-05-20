@@ -2,6 +2,8 @@
 
 ## Get to know your computer
 
+TODO: switch computer to light mode
+
 TODO: what is a terminal?
 
 TODO: what is a folder?
