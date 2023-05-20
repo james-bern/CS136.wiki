@@ -2,7 +2,20 @@
 
 ## A. Reading
 
-An _array list_ (also known as a _dynamic array_, _stretchy buffer_, or _vector_*)
+A [**list**](https://en.wikipedia.org/wiki/List_(abstract_data_type)) (aka a sequence) is an ordered collection of elements.
+
+* The word **ordered** here means that a list has a 0th ("zeroth") element, a 1st ("first") element etc.
+  * **E.g.,** `list.get(5)` should return list's 5th element.
+  * Ordered is NOT the same as sorted.
+
+The [**array list**](https://en.wikipedia.org/wiki/Dynamic_array) (aka a _dynamic array_, _stretchy buffer_, or _vector_*) data structure implements the list abstract data type using an array.
+
+  * An array list has an array inside of it (its "internal array").
+  * An array list's **capacity** is the length of its internal array.
+  * The number of elements actually stored in this internal array (NOT counting empty slots) is the array list's **length**.
+
+
+_***Note:** The array list is NOT related to the a mathematical vector, e.g., a Vector2_
 
 ## B. Implementing the Data Structure
 
