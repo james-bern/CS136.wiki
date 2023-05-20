@@ -1,15 +1,13 @@
-# Homework 3: ArrayList
+# Reading
 
-## Reading
-
-### list
+## list
 
 * The [**list**](https://en.wikipedia.org/wiki/List_(abstract_data_type)) (_aka_ sequence) abstract data type is an ordered collection of elements.
   * The word **ordered** means that a list has a 0th ("zeroth") element, a 1st ("first") element etc.
     * _E.g.,_ imagine a `List<String> list;` that stores the sequence of elements `"How", "Now", "Brown", "Cow"`. Calling `list.get(2)` should return `"Brown"`, which is `list`'s 2nd element.
     * ☠️ Ordered does NOT the same thing as sorted.
 
-### array list
+## array list
 
 * The [**array list**](https://en.wikipedia.org/wiki/Dynamic_array) (_aka_ a dynamic array, stretchy buffer, or **vector**) data structure implements the list abstract data type using an array.
   * An array list's **length** is the number of elements stored inside it.
@@ -19,7 +17,7 @@
     * _E.g.,_ imagine an `ArrayList<String> list;` that is currently storing 3 `String`'s in a `String[Array]` of length 8. This array list has length 3 and capacity 8. Its internal array might be `[ "Blango", "Sproot", "Sparket", null, null, null, null, null, ]`.
   * ☠️ Even though "vector" is another name for an array list, it is NOT related to the [vector from math and physics](https://en.wikipedia.org/wiki/Vector_(mathematics_and_physics)).
 
-### new ArrayList()
+## new ArrayList()
 
 * A new array list should have...
   * `this.length` equal to 0
@@ -27,8 +25,9 @@
   * `this.capacity` equal to some starting capacity, _e.g.,_ 16
   * `this.array` equal to a new array with length equal to the starting capacity
 
-### add(ElementType element)
+## add(ElementType element)
 
+# Homework
 
 ## Implementing the Data Structure
 
