@@ -6,13 +6,14 @@ A [**list**](https://en.wikipedia.org/wiki/List_(abstract_data_type)) (aka a seq
 
 * The word **ordered** here means that a list has a 0th ("zeroth") element, a 1st ("first") element etc.
   * **E.g.,** `list.get(5)` should return list's 5th element.
-  * Ordered is NOT the same as sorted.
+  * ☠️ Ordered is NOT the same as sorted.
 
 The [**array list**](https://en.wikipedia.org/wiki/Dynamic_array) (aka a _dynamic array_, _stretchy buffer_, or _vector_*) data structure implements the list abstract data type using an array.
-
-  * An array list has an array inside of it (its "internal array").
-  * An array list's **capacity** is the length of its internal array.
-  * The number of elements actually stored in this internal array (NOT counting empty slots) is the array list's **length**.
+  * An array list's **length** is the number of elements stored inside it.
+  * An array list stores its elements inside of an array.
+  * An array list's **capacity** is the length this internal array.
+  * ☠️ An array list's length is NOT the same as its capacity.
+    * **E.g.,** imagine an `ArrayList<String>` named `list` currently stores 3 `String`'s in a `String[Array]` of length 8. The array list `list` has length 3 and capacity 8. The array list `list`'s internal array might `[ "Blango", "Sproot", "Sparket", null, null, null, null, null, ]`.
 
 
 _***Note:** The array list is NOT related to the a mathematical vector, e.g., a Vector2_
