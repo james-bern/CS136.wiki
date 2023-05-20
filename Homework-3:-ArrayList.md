@@ -21,7 +21,7 @@
 
 ### new ArrayList()
 
-* A new array list has...
+* A new array list should have...
   * `this.length` equal to 0
     * ☕️ Instance variables are zero-initialized in Java, so our constructor does NOT need to include the line `this.length = 0;`
   * `this.capacity` equal to some starting capacity, _e.g.,_ 16
