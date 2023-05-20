@@ -13,7 +13,7 @@ The [**array list**](https://en.wikipedia.org/wiki/Dynamic_array) (aka a _dynami
   * An array list stores its elements inside of an array.
   * An array list's **capacity** is the length this internal array.
   * ☠️ An array list's length is NOT the same as its capacity.
-    * **E.g.,** imagine an `ArrayList<String>` named `list` currently stores 3 `String`'s in a `String[Array]` of length 8. The array list `list` has length 3 and capacity 8. The array list `list`'s internal array might `[ "Blango", "Sproot", "Sparket", null, null, null, null, null, ]`.
+    * **E.g.,** imagine an `ArrayList<String> list;` that is currently storing 3 `String`'s in a `String[Array]` of length 8. This array list has length 3 and capacity 8. Its internal array might be `[ "Blango", "Sproot", "Sparket", null, null, null, null, null, ]`.
 
 
 _***Note:** The array list is NOT related to the a mathematical vector, e.g., a Vector2_
