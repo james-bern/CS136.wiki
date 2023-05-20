@@ -1,4 +1,4 @@
-# Reading
+# notes
 
 ## list
 
@@ -27,7 +27,7 @@
 
 ## add(ElementType element)
 
-# Homework
+# homework
 
 ## Implementing the Data Structure
 
