@@ -36,24 +36,24 @@
 
 _Note:_ For now, our array list will store `String`'s. Once we're confident it works perfectly, we can worry about making it "generic," _i.e.,_ able to store any type.
 
-### Write some usage code first, with expected output in comments.
+### Write the usage code first, with expected output in comments.
 
 ```java
 CowArrayList list = new CowArrayList();
-System.out.println(list); // [ ]
+System.out.println(list);          // [ ]
 list.add("Hello");
-System.out.println(list); // [ "Hello", ]
+System.out.println(list);          // [ "Hello", ]
 list.add("World");
-System.out.println(list); // [ "Hello", "World", ]
+System.out.println(list);          // [ "Hello", "World", ]
 
 list.insert(1, "Cruel");
-System.out.println(list); // [ "Hello", "Cruel", "World", ]
+System.out.println(list);          // [ "Hello", "Cruel", "World", ]
 System.out.println(list.capacity); // 16
 for (int i = 0; i < 20; ++i) {
     list.add(Integer.toString(i));
 }
-System.out.println(list.length); // 32
-System.out.println(list);  // [ "Hello", "Cruel", "World", "0", "1", "2",  ]
+System.out.println(list.length);   // 32
+System.out.println(list);          // [ "Hello", "Cruel", "World", "0", "1", "2",  ]
 ```
 
 ```java
