@@ -7,7 +7,7 @@
 * The [**list**](https://en.wikipedia.org/wiki/List_(abstract_data_type)) (_aka_ sequence) abstract data type is an ordered collection of elements.
   * The word **ordered** means that a list has a 0th ("zeroth") element, a 1st ("first") element etc.
     * _E.g.,_ imagine a `List<String> list;` that stores the sequence of elements `"How", "Now", "Brown", "Cow"`. Calling `list.get(2)` should return `"Brown"`, which is `list`'s 2nd element.
-    * ☠️ Ordered is NOT the same as sorted.
+    * ☠️ Ordered does NOT the same thing as sorted.
 
 ### array list
 
