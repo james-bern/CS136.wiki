@@ -19,14 +19,32 @@
     * _E.g.,_ imagine an `ArrayList<String> list;` that is currently storing 3 `String`'s in a `String[Array]` of length 8. This array list has length 3 and capacity 8. Its internal array might be `[ "Blango", "Sproot", "Sparket", null, null, null, null, null, ]`.
   * ☠️ Even though "vector" is another name for an array list, it is NOT related to the [vector from math and physics](https://en.wikipedia.org/wiki/Vector_(mathematics_and_physics)).
 
-## Implementing the Data Structure
+### new ArrayList()
+
+* A new array list has...
+  * length equal to 0
+    * ☕️ Instance variables are zero-initialized in Java, so our constructor does NOT need the line `this.length = 0;` (though please, #FollowYourHeart)
+  * capacity equal to some starting capacity, _e.g.,_ 16
+  * a new array of length equal to the starting capacity
+
+### add(ElementType element)
+
+
+### Implementing the Data Structure
 
 Let's implement an array list!
-For now, let's not worry about making it "generic," i.e. able to store any type.
-To start, we'll assume it stores `Vector2`'s.
-Once we are confident the `Vector2` version works perfectly, I'll show you how to go back and make it generic. 
+
+_Note:_ For now, our array list will store `String`'s. Once we're confident it works perfectly, we can worry about making it "generic," _i.e.,_ able to store any type.
 
 ### Write the usage code first.
+
+```java
+CowArrayList list = new CowArrayList();
+list.add("Hello");
+list.add("World");
+list.insert(1, 
+System.out.println(list);
+```
 
 ```java
 class CowArrayList<ElementType> {
