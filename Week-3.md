@@ -115,7 +115,7 @@ Once your implementation of the new method is correct, return to step (1).
 Here is an example, but please write your own.
 
 
-* ☕️ _note:_ instance variables are automatically zero-initialized in Java, so our constructor does NOT need to include the line `this.length = 0;`
+* ☕️ instance variables are automatically zero-initialized in Java, so our constructor does NOT need to include the line `this.length = 0;`
 * this. is optional
 
 
