@@ -32,9 +32,39 @@
 
 # Homework
 
+## Brainstorming the Data Structure
+
+First, we will answer the question: “What methods (functions) should this data structure have?”
+
+We answer this question by writing **usage code**, code that _uses_ the data structure we are going to write. _Note:_ We write usage code _before_ we start **implementing** a data structure, _i.e.,_ before we “code it up.”
+
+TODO: How would you use the perfect array list?
+
 ## Implementing the Data Structure
 
-We will repeat this sequence of steps:
+We now have a list of methods to implement:
+* TODO
+* TODO
+
+Now it’s time to actually implement them. It is ludicrously important that we implement and test them _one at a time._
+
+Unfortunately, our brainstorming usage code can’t really help us here. It uses ALL the functions. So, throw it away and start with a nice empty class:
+
+```java
+class CowArrayList {
+
+    public static void main(String[] args) {
+
+    }
+}
+```
+
+When I sat empty I mean EMPTY. Please note I haven’t even included a constructor. We don’t know if we need one yet!
+
+Before we go any further:
+0. Build and run your data structure’s `main()`. If you made any typos, let’s find and fix them now. The compiler will tell you exactly what line they’re on. 
+
+Great :) Now, we will repeat this sequence of steps:
 1. Decide what method to implement and test next, but do NOT start implementing it yet. 
 2. Write some code that uses the new method in the data structure’s `main()` (this is called **usage code**). Consider including:
     * Print statements (`System.out.println(…)`, `Cow.printArray(…)`, _etc._).
