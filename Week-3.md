@@ -34,9 +34,11 @@
 
 ## Brainstorming the Data Structure
 
-First, we will answer the question: “What methods (functions) should this data structure have?”
+First, we will answer the question: “What methods should this data structure have for its users to call?”
 
-We answer this question by writing **usage code**, code that _uses_ the data structure we are going to write. _Note:_ We write usage code _before_ we start **implementing** a data structure, _i.e.,_ before we “code it up.”
+This is a tough question! 
+
+We answer it by writing **usage code**, code that _uses_ the data structure we are going to write. _Note:_ We write usage code _before_ we start **implementing** a data structure, _i.e.,_ before we “code it up.”
 
 I recommend writing this code on a piece of paper or in the Sticky Notes app. This will make it easier for your to throw away. :)
 
