@@ -36,6 +36,17 @@
 
 _Note:_ For now, our array list will store `String`'s. Once we're confident it works perfectly, we can worry about making it "generic," _i.e.,_ able to store any type.
 
+A data structure often has a bunch of functions. It is very important to implement and test them one at a time.
+
+Our approach is to repeat this sequence of steps:
+1. Pick what function we will implement (and test!) next.
+2. Add code that uses this new function to the data structure’s `main()`. Make sure to include comments with the expected output!
+3. Implement the nee function. 
+4. Run main() and carefully make sure that:
+  * The new function works perfectly. 
+  * Implementing the new function didn’t somehow mess up any old functions. 
+
+
 ### Write some very basic usage code first, with expected output in comments.
 
 Here is an example, but please write your own.
