@@ -38,7 +38,9 @@ _Note:_ For now, our array list will store `String`'s. Once we're confident it w
 
 We will repeat this sequence of steps:
 1. Pick what method we will implement and test next. Do NOT start implementing it yet. 
-2. Write usage code (_i.e.,_ code that uses the new method) to the data structure’s `main()`. Make sure to include comments with the expected output!
+2. Write some code that uses the new method in the data structure’s `main()` (this is called **usage code**). Make sure to include:
+    * print statements (`System.out.println(…)`, `Cow.printArray(…)`)
+    * comments saying what each print statement should print if your implementation is correct
 3. Implement the new method. 
 4. Run `main()` and carefully make sure that:
     * The new function works perfectly. 
