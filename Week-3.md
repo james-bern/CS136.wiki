@@ -51,7 +51,7 @@ _E.g.,_
 
 🥇 _**Write the usage code first. —Casey Muratori**_
 
-## Brainstorming the Data Structure
+## Brainstorm the Data Structure
 
 First, we need to answer the question: “How will users interact with our data structure?”
 
@@ -70,7 +70,7 @@ Remember to _**follow your heart**_.
 * what should a method be named?
 * what order should a method’s arguments be in?
 
-## Implementing the Data Structure
+## Implement and Test the Data Structure
 
 The brainstorming step gave us a list of methods we need to implement:
 * TODO
@@ -155,4 +155,4 @@ class CowArrayList<ElementType> {
     }
 }
 ```
-## Using the Data Structure
+## Use the Data Structure
