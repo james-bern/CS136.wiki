@@ -44,7 +44,8 @@ We will repeat this sequence of steps:
 3. Implement the new method.
 4. Build and run the data structure’s `main()`, and carefully make sure that:
     * The new function works perfectly. 
-    * Implementing the new function didn’t somehow mess up any old functions. 
+    * Implementing the new function didn’t somehow mess up any old functions.
+Once your implementation of the new method is correct, return to step (1). 
 
 
 ### Write some very basic usage code first, with expected output in comments.
