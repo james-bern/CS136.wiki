@@ -34,7 +34,7 @@
 
 ❤️ _**Follow your heart.**_
 
-☝️ _**Implement and test one thing at a time. l**_
+☝️ _**Implement and test one thing at a time.**_
 
 👷 _**Build and run early; build and run often.**_
 
