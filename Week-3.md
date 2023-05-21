@@ -36,6 +36,8 @@ _**Write the usage code first. —Casey Muratori**_
 
 _**Follow your heart.**_
 
+_**implement and test one thing at a time**_
+
 _**Build and run early; build and run often.**_
 
 ## Brainstorming the Data Structure
@@ -50,6 +52,11 @@ I recommend writing this code on a piece of paper or in the Sticky Notes app. Th
 
 TODO: How would you use the perfect array list?
 
+It is important to _**follow your heart**_.
+* what should a method do?
+* what should a method be named?
+* what order should a method’s arguments be in?
+
 ## Implementing the Data Structure
 
 The brainstorming step gave us a list of methods we need to implement:
@@ -58,7 +65,7 @@ The brainstorming step gave us a list of methods we need to implement:
 
 Now it’s time to actually implement them. :)
 
-It is ludicrously important that we implement and test _**one thing at a time**_.
+It is ludicrously important that we _**implement and test one thing at a time**_.
 
 Unfortunately, our brainstorming usage code can’t really help us right now, because it uses ALL the functions. I recommend throwing away the brainstorming code (_**don’t comment it out; delete it**_) and start your implementation with a nice empty class:
 
