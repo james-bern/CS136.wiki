@@ -1,7 +1,9 @@
 # notes
 
-* **Abbreviations** (_aka_ shortened forms) can help us avoid cluttered sentences. _I.e.,_ abbreviations spark joy.
-_E.g.,_
+## abbreviations
+
+* **abbreviations** (_aka_ shortened forms) can help us avoid cluttered sentences; _i.e.,_ abbreviations spark joy.
+_e.g.,_
 
     * _**aka**_ means “also known as”
     * _**i.e.**_ means “in other words”
