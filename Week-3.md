@@ -48,7 +48,7 @@ The brainstorming step gave us a list of methods we need to implement:
 
 Now it’s time to actually implement them. It is ludicrously important that we implement and test them _one at a time._ Build and run early; build and run often. 
 
-Unfortunately, our brainstorming usage code can’t really help us right now, because it uses ALL the functions. I recommend throwing the brainstorming code away and starting over with a nice empty class:
+Unfortunately, our brainstorming usage code can’t really help us right now, because it uses ALL the functions. I recommend throwing the brainstorming code away and starting with a nice empty class:
 
 ```java
 class CowArrayList {
