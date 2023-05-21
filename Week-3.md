@@ -32,6 +32,8 @@
 
 # Homework
 
+_**Write the usage code first. —Casey Muratori**_
+
 _**Build and run early; build and run often.**_
 
 ## Brainstorming the Data Structure
@@ -76,7 +78,7 @@ Before we go any further:
 Next, we will repeat this sequence of steps until we’re done:
 
 1. Decide what method to implement and test next, but do NOT start implementing it yet. 
-2. Write some code that uses the new method in the data structure’s `main()` (this is called **usage code**). Consider including:
+2. Add some code to the data structure’s `main()` that _uses_ the new method (this is called **usage code**). Consider including:
     * Print statements (`System.out.println(…)`, `Cow.printArray(…)`, _etc._).
     * Comments saying what each print statement will print _if your implementation of the new method is correct_. 
 3. Implement the new method.
