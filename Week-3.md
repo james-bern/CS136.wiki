@@ -54,7 +54,7 @@ _E.g.,_
 
 First, we need to answer the question: “How will users interact with our data structure?”
 
-Said another way: “What public-facing methods and variables will our data structure have?”
+Said another way: “What public-facing methods and variables should our data structure have?”
 
 This is a tough question!
 
