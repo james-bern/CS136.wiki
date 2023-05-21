@@ -52,7 +52,7 @@ I recommend writing this code on a piece of paper or in the Sticky Notes app. Th
 
 TODO: How would you use the perfect array list?
 
-It is important to _**follow your heart**_.
+Remember to _**follow your heart**_.
 * what should a method do?
 * what should a method be named?
 * what order should a method’s arguments be in?
