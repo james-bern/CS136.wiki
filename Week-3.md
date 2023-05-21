@@ -72,8 +72,9 @@ Remember to _**follow your heart**_.
 ## Implement and Test the Data Structure
 
 The brainstorming step gave us a list of methods we need to implement:
-* TODO
-* TODO
+* CowArrayList() { … } // constructor, which gets called automatically when we make a new CowArrayList instance, _e.g.,_ `CowArrayList arrayList = new CowArrayList();`
+* public String toString() { … } // lets us print an instance of this class with, _e.g.,_ `System.out.println(arrayList);`
+
 
 Now it’s time to actually implement them. :)
 
