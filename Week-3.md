@@ -62,9 +62,11 @@ class CowArrayList {
 When I sat empty I mean EMPTY. Please note I haven’t even included a constructor. We don’t know if we need one yet!
 
 Before we go any further:
+
 0. Build and run your data structure’s `main()`. If you made any typos, let’s find and fix them now. The compiler will tell you exactly what line they’re on. 
 
 Great :) Now, we will repeat this sequence of steps:
+
 1. Decide what method to implement and test next, but do NOT start implementing it yet. 
 2. Write some code that uses the new method in the data structure’s `main()` (this is called **usage code**). Consider including:
     * Print statements (`System.out.println(…)`, `Cow.printArray(…)`, _etc._).
