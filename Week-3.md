@@ -61,7 +61,7 @@ This is a tough question!
 
 We answer it by writing **usage code**, code that _uses_ the data structure we are going to write. _Note:_ We write usage code _before_ we start **implementing** a data structure, _i.e.,_ before we “code it up.”
 
-I recommend writing this code on a piece of paper or in the Sticky Notes app. This will make it easier for your to throw away. :)
+I recommend writing this particular bit of usage code on a piece of paper or in the Sticky Notes app. This will make it easier for your to throw away. :)
 
 TODO: How would you use the perfect array list?
 
