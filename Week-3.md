@@ -73,7 +73,7 @@ Remember to _**follow your heart**_.
 
 The brainstorming step gave us a list of methods we need to implement:
 * `CowArrayList() { … }`
-    * This is a **constructor.**  It gets called automatically when we create a new CowArrayList instance, _e.g.,_ `CowArrayList arrayList = new CowArrayList();`
+    * `CowArrayList()` is a **constructor.**  It gets called automatically when we create a new CowArrayList instance, _e.g.,_ `CowArrayList arrayList = new CowArrayList();`
 * `public String toString() { … }`
     * **`toString()`** is a special  method in Java that gets called automatically when print an instance of a class, _e.g.,_ `System.out.println(arrayList);`
 
