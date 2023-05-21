@@ -2,9 +2,9 @@
 
 Sometimes **abbreviations** (_aka_ shortened forms) can help us avoid cluttering up a sentence. _I.e.,_ abbreviations spark joy. _E.g.,_
 
-_**aka**_ means “also known as”
-_**i.e.**_ means “in other words”
-_**e.g.**_ means for example
+* _**aka**_ means “also known as”
+* _**i.e.**_ means “in other words”
+* _**e.g.**_ means for example
 
 ## list
 
