@@ -42,9 +42,11 @@
 
 ## Brainstorming the Data Structure
 
-First, we will answer the question: “What methods should this data structure have for its users to call?”
+First, we need to answer the question: “How will users interact with our data structure?”
 
-This is a tough question! 
+Said another way: “What public-facing methods and variables will our data structure have?”
+
+This is a tough question!
 
 We answer it by writing **usage code**, code that _uses_ the data structure we are going to write. _Note:_ We write usage code _before_ we start **implementing** a data structure, _i.e.,_ before we “code it up.”
 
