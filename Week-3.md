@@ -1,5 +1,11 @@
 # notes
 
+Sometimes **abbreviations** (_aka_ shortened forms) can help us avoid cluttering up a sentence, _i.e.,_ abbreviations spark joy. _E.g.,_
+
+_**aka**_ means “also known as”
+_**i.e.**_ means “in other words”
+_**e.g.**_ means for example
+
 ## list
 
 * the [**list**](https://en.wikipedia.org/wiki/List_(abstract_data_type)) (_aka_ sequence) abstract data type is an ordered collection of elements
