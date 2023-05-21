@@ -36,7 +36,7 @@
 
 ☝️ _**Implement and test one thing at a time.**_
 
-👷 _**Build and run early; build and run often.**_
+👷🏃 _**Build and run early; build and run often.**_
 
 🥇 _**Write the usage code first. —Casey Muratori**_
 
