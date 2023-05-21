@@ -2,7 +2,7 @@
 
 ## abbreviations
 
-* **abbreviations** (_aka_ shortened forms) can help us avoid cluttered sentences; _i.e.,_ abbreviations spark joy.
+* **abbreviations** (_aka_ shortened forms) can help us avoid cluttered sentences; _i.e.,_ abbreviations spark joy,
 _e.g.,_
 
     * _**aka**_ means “also known as”
