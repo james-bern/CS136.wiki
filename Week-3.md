@@ -37,7 +37,7 @@
 _Note:_ For now, our array list will store `String`'s. Once we're confident it works perfectly, we can worry about making it "generic," _i.e.,_ able to store any type.
 
 We will repeat this sequence of steps:
-1. Pick what method we will implement and test next, but do NOT start implementing it yet. 
+1. Decide what method to implement and test next, but do NOT start implementing it yet. 
 2. Write some code that uses the new method in the data structure’s `main()` (this is called **usage code**). Consider including:
     * Print statements (`System.out.println(…)`, `Cow.printArray(…)`, _etc._).
     * Comments saying what each print statement should print once your implementation of the new method is correct. 
