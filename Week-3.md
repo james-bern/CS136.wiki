@@ -14,7 +14,7 @@
   * an array list stores its elements inside of an array
   * an array list's **capacity** is the length of this internal array
   * ☠️ an array list's length is NOT the same thing as its capacity
-    * _e.g.,_ imagine an `ArrayList<String> list;` that is currently storing 3 `String`'s in a `String[Array]` of length 8. This array list has length 3 and capacity 8. Its internal array might be `[ "Blango", "Sproot", "Sparket", null, null, null, null, null, ]`, where the `null` “elements” are empty slots in the internal array. There are capacity - length of them, i.e., $$8-3=5$$
+    * _e.g.,_ imagine an `ArrayList<String> list;` that is currently storing 3 `String`'s in a `String[Array]` of length 8. This array list has length 3 and capacity 8. Its internal array might be `[ "Blango", "Sproot", "Sparket", null, null, null, null, null, ]`, where the `null` “elements” are empty slots in the internal array. There are $8-3=5$ empty slots
   * ☠️ even though "vector" is another name for an array list, it is NOT related to the [vector from math and physics](https://en.wikipedia.org/wiki/Vector_(mathematics_and_physics))
 
 ## `ArrayList() { ... }`
