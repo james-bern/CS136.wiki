@@ -8,6 +8,8 @@ _E.g.,_
 * _**i.e.**_ means “in other words”
 * _**e.g.**_ means “for example”
 
+☠️ Abbreviations can also be super confusing, which is why I prefer to `useLongNamesForVariablesAndFunctions()`
+
 ## list
 
 * the [**list**](https://en.wikipedia.org/wiki/List_(abstract_data_type)) (_aka_ sequence) abstract data type is an ordered collection of elements
