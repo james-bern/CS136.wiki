@@ -32,13 +32,13 @@
 
 # Homework
 
-🥇 _**Write the usage code first. —Casey Muratori**_
-
 ❤️ _**Follow your heart.**_
 
-☝️ _**Implement and test one thing at a time**_
+☝️ _**Implement and test one thing at a time. l**_
 
 👷 _**Build and run early; build and run often.**_
+
+🥇 _**Write the usage code first. —Casey Muratori**_
 
 ## Brainstorming the Data Structure
 
