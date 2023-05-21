@@ -20,7 +20,7 @@ _E.g.,_
 
 ## array list
 
-* the [**array list**](https://en.wikipedia.org/wiki/Dynamic_array) (_aka_ a dynamic array, stretchy buffer, or **vector**) data structure implements the list abstract data type using an array
+* the [**array list**](https://en.wikipedia.org/wiki/Dynamic_array) (_aka_ dynamic array, stretchy buffer, or **vector**) data structure implements the list abstract data type using an array
   * an array list's **length** is the number of elements stored inside it
   * an array list stores its elements inside of an array
   * an array list's **capacity** is the length of this internal array
