@@ -34,6 +34,8 @@
 
 _**Write the usage code first. —Casey Muratori**_
 
+_**Follow your heart.**_
+
 _**Build and run early; build and run often.**_
 
 ## Brainstorming the Data Structure
