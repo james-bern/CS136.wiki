@@ -102,7 +102,7 @@ Next, we will repeat this sequence of steps until we’re done:
 1. Decide what method you will implement and test next, but do NOT start implementing it yet. 
 2. Add some code to the data structure’s `main()` that _uses_ the method (this is called **usage code**). Consider including:
     * Print statements (`System.out.println(…)`, `Cow.printArray(…)`, _etc._).
-    * Comments saying what each print statement will print _if your implementation of the new method is correct_. 
+    * Comments saying what each print statement will print _if your implementation of the method is correct_. 
 3. Implement the method.
 4. Build and run the data structure’s `main()`, and carefully make sure that:
     * The method works perfectly. 
