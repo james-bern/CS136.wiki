@@ -67,7 +67,7 @@ class CowArrayList {
 }
 ```
 
-When I sat empty I mean EMPTY. Please note I haven’t even included a constructor. We don’t know if we need one yet!
+When I say empty, I mean EMPTY. Please note I haven’t even included a constructor. We don’t know if we need one yet!
 
 Before we go any further:
 
