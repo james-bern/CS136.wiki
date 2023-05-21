@@ -41,8 +41,8 @@ We will repeat this sequence of steps:
 2. Write usage code (_i.e.,_ code that uses the new method) to the data structure’s `main()`. Make sure to include comments with the expected output!
 3. Implement the new method. 
 4. Run `main()` and carefully make sure that:
-  * The new function works perfectly. 
-  * Implementing the new function didn’t somehow mess up any old functions. 
+    * The new function works perfectly. 
+    * Implementing the new function didn’t somehow mess up any old functions. 
 
 
 ### Write some very basic usage code first, with expected output in comments.
