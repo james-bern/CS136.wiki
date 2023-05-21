@@ -9,7 +9,7 @@ _E.g.,_
     * _**i.e.**_ means “in other words”
     * _**e.g.**_ means “for example”
 
-* ☠️ Abbreviations can also be super confusing, which is why I usually prefer `longDescriptiveVariableNames` and `longDescriptiveMethodNames()`
+* ☠️ Abbreviations can also be super confusing, which is why I typically use `longDescriptiveVariableNames` and `longDescriptiveMethodNames()`
 
 ## list
 
