@@ -54,7 +54,7 @@ The brainstorming step gave us a list of methods we need to implement:
 
 Now it’s time to actually implement them. :)
 
-It is ludicrously important that we implement and test them _one at a time._
+It is ludicrously important that we implement and test things _one at a time._
 
 Unfortunately, our brainstorming usage code can’t really help us right now, because it uses ALL the functions. I recommend throwing away the brainstorming code and starting with a nice empty class:
 
