@@ -50,9 +50,13 @@ The brainstorming step gave us a list of methods we need to implement:
 * TODO
 * TODO
 
-Now it’s time to actually implement them. It is ludicrously important that we implement and test them _one at a time._ Build and run early; build and run often. 
+Now it’s time to actually implement them. :)
 
-Unfortunately, our brainstorming usage code can’t really help us right now, because it uses ALL the functions. I recommend throwing the brainstorming code away and starting with a nice empty class:
+It is ludicrously important that we implement and test them _one at a time._
+
+_**Build and run early; build and run often.**_
+
+Unfortunately, our brainstorming usage code can’t really help us right now, because it uses ALL the functions. I recommend throwing away the brainstorming code and starting with a nice empty class:
 
 ```java
 class CowArrayList {
