@@ -42,7 +42,7 @@ TODO: How would you use the perfect array list?
 
 ## Implementing the Data Structure
 
-We now have a list of methods to implement:
+The brainstorming step gave us a list of methods we need to implement:
 * TODO
 * TODO
 
