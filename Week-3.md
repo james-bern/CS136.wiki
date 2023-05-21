@@ -6,7 +6,7 @@ _E.g.,_
 
 * _**aka**_ means “also known as”
 * _**i.e.**_ means “in other words”
-* _**e.g.**_ means for example
+* _**e.g.**_ means “for example”
 
 ## list
 
