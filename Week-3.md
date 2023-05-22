@@ -200,6 +200,7 @@ class CowArrayList {
 
 ### void add(String element) { ... }
 #### Usage Code
+```java
 class CowArrayList {
     int length;
     int capacity;
@@ -237,8 +238,49 @@ class CowArrayList {
         System.out.println(arrayList.capacity);  // 16
     }
 }
+```
 #### Implementation
+```java
+class CowArrayList {
+    int length;
+    int capacity;
+    String[] internalArray;
+    CowArrayList() {
+        this.length = 0;
+        this.capacity = 4;
+        this.internalArray = new String[this.capacity];
+    }
+
+    void add(String element) {
+        if (this.length == this.capacity) { // internal array is full
+            this.capacity *= 2;
+            String[] newInternalArray = new String[this.capacity];
+            for (int i = 0; i < this.length; ++i) {
+                newInternalArray[i] = this.internalArray[i];
+            }
+            this.internalArray = newInternalArray;
+        }
+        this.internalArray[this.length++] = element;
+    }
+
+    public static void main(String[] args) {
+        CowArrayList arrayList = new CowArrayList();
+        System.out.println(arrayList.length);    // 0
+        System.out.println(arrayList.capacity);  // 4
+        Cow.printArray(arrayList.internalArray); // [ null, null, null, null, null, null, null, null ]
+        for (int i = 0; i < 9; ++i) {
+            arrayList.add(Cow.pokemon[i]);
+            Cow.printArray(arrayList.internalArray);
+        }
+        // [ Bulbasaur, ..., Blastoise, null, ..., null, ]
+        //                              <----- 7 ----->
+        System.out.println(arrayList.length);    // 9
+        System.out.println(arrayList.capacity);  // 16
+    }
+}
+```
 ### public String toString() { ... }
+While printing the internal array has worked for now, a user of our class should be able to just call `System.out.println(arrayList);` and see something reasonable.
 #### Usage Code
 #### Implementation
 
