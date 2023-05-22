@@ -16,13 +16,13 @@ If you are ready to begin the Homework, click the link in the dropdown menu to t
 * **increment* means to increase the value of something by one
     * the **pre-increment** `++i` increments `i` and returns the new value of `i`
 ```java
-// the line "j = ++i;" is equivalent to...
+// the line "j = ++i;" is equivalent to the two lines:
 i += 1;
 j = i;
 ```
     * the **post-increment** `i++` increments `i` and returns the old value of `i`
 ```java
-// the line "j = i++;" is equivalent to...
+// the line "j = i++;" is equivalent to the two lines:
 j = i;
 i += 1;
 ```
