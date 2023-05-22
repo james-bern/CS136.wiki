@@ -42,7 +42,7 @@ _E.g.,_
          * copy the elements of the current internal array over into the new array
          * update the array list’s internal array reference to refer to the new array
          * double the array list’s capacity
-    * write the element to the leftmost empty slot
+    * write the element to the first available empty slot in the internal array
     * increment the array list’s length
 
 ## `void insert(int index, ElementType element) { ... }`
