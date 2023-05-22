@@ -65,6 +65,29 @@ for (int i = 0; i < n; ++i) {
 ```
 
 </td>
+<td>
+
+```java
+for (int j = n - 1, i = 0; i < n; j = i++) {
+    ...
+}
+```
+
+</td>
+<td>
+
+```java
+{
+    int j = n - 1;
+    int i = 0;
+    while (i < n) {
+        ...
+        j = i++;
+    }
+}
+```
+
+</td>
 </tr>
 </table>
 
