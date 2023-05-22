@@ -172,7 +172,59 @@ for (int i = 0; i < array.length; ++i) {
 
 ## continue
 
-* `continue` is especially useful when some iterations of a loop should be skipped entirely
+* `break` breaks out of a loop
+
+<table>
+<tr><td>without break</td><td>with break</td></tr>
+<tr>
+<td>
+
+```java
+while (keepGoing()) {
+    ...
+}
+```
+
+</td>
+<td>
+
+```java
+while (true) {
+    if (!keepGoing()) { break; }
+    ...
+}
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+```java
+String[] array = { "How", "Now", "Brown", "Cow" };
+for (String element : foo) {
+    ...
+}
+```
+
+</td>
+<td>
+    
+```java
+String[] array = { "How", "Now", "Brown", "Cow" };
+for (int i = 0; i < array.length; ++i) {
+    String element = array[i];
+    ...
+}
+```
+
+</td>
+</tr>
+</table>
+
+## continue
+
+* `continue` continues to the next iteration of a loop
     ```java
     
     for (int i = 0; i < n; ++i) {
