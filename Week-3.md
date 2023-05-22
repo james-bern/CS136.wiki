@@ -116,10 +116,10 @@ We will repeat this sequence of steps until we’re done:
     * Comments saying what each print statement will print _if your implementation of the method is correct_. 
 3. Implement the method.
 4. Build and run the data structure’s `main()`, and carefully make sure that:
-    * The method works perfectly. 
+    * The method works correctly.
     * You didn’t mess up any other methods while implementing it.
 
-Once your implementation of the new method is correct, return to step (1). 
+You may not be able to test everything yet; just do the best you can and then return to step (1). 
 
 
 ### TODO list
@@ -153,6 +153,7 @@ Before we go any further:
 ### CowArrayList() { ... }
 #### Usage Code
 Please try writing the constructor's usage code yourself.
+
 Here is mine for reference:
 ```java
 class CowArrayList {
@@ -166,6 +167,7 @@ class CowArrayList {
 ```
 #### Implementation
 Please try writing the constructor's implementation yourself.
+
 Here is mine for reference:
 ```java
 class CowArrayList {
@@ -190,7 +192,8 @@ class CowArrayList {
 * ☕️ The use of `this` is only actually required when there is ambiguity. In the above code there is no ambiguity, so the line `this.capacity = 16;` could also be written as `capacity.16;`
 
 ### void add(String element) { ... }
-
+#### Usage Code
+#### Implementation
 
 
 
