@@ -144,6 +144,7 @@ for (double a = 10.0, a > 1.01; a = Math.sqrt(a)) {
     * 🐍 Java's for-each loop acts the same as Python's for loop
 
 <table>
+<tr><td>for-each loop</td><td>for loop</td></tr>
 <tr>
 <td>
 
