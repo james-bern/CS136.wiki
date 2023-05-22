@@ -1,5 +1,11 @@
 # notes
 
+## increment
+
+## new
+
+** this.*
+
 ## abbreviations
 
 * **abbreviations** (_aka_ shortened forms) can help us avoid cluttered sentences. _I.e.,_ abbreviations spark joy.
