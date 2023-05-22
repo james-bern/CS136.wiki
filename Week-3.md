@@ -36,12 +36,7 @@ If you are ready to begin the Homework, click the link in the dropdown menu to t
 * a **for loop** is sometimes a convenient alternative to a while loop
 <table>
 <tr>
-<td> for loop </td> <td> equivalent* while loop </td>
-</tr>
-<tr>
-<td></td><td>
-_*only difference: treats `continue` differently_
-</td>
+<td> for loop </td> <td> equivalent (ish) while loop </td>
 </tr>
 <tr>
 <td>
