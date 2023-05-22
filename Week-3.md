@@ -36,7 +36,10 @@ If you are ready to begin the Homework, click the link in the dropdown menu to t
 * a **for loop** is sometimes a convenient alternative to a while loop
 <table>
 <tr>
-<td> for loop </td> <td> equivalent (ish) while loop </td>
+<td> for loop </td> <td> equivalent* while loop </td>
+</tr>
+<tr>
+_*for loops and while loops treat `continue` differently_
 </tr>
 <tr>
 <td>
@@ -61,9 +64,6 @@ for (A; B; C) {
 ```
 
 </td>
-</tr>
-<tr>
-<td> for loop </td> <td> equivalent (ish) while loop </td>
 </tr>
 <tr>
 <td>
