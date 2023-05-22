@@ -26,6 +26,7 @@ j = i;
 j = i;
 i += 1;
 ```
+
      * _note:_ in a typical for loop, there is absolutely no difference between pre- and post-increment, _i.e.,_ `for (int i = 0; i < n; ++i) { ... }` is exactly the same as `for (int i = 0; i < n; i++) { ... }`
 
 ## new
