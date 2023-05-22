@@ -144,6 +144,7 @@ We will repeat this sequence of steps until we’re done:
 Once your implementation of the new method is correct, return to step (1). 
 
 ### CowArrayList() { ... }
+Please try yourself first; I give my code below as a reference.
 #### Usage Code
 ```java
 class CowArrayList {
