@@ -52,7 +52,7 @@ _E.g.,_
     * write the element to the first available empty slot in the internal array
     * increment the array list’s length
 
-* 🦔 adding an element to an array list is worst-case $\mathcal{O}(n)$ time and average-case $\mathcal{O}(1)$ time
+* 🦔 adding an element to an array list is worst-case $\mathcal{O}(n)$ time and amortized $\mathcal{O}(1)$ time
 ## `void insert(int index, ElementType element) { ... }`
 
 
