@@ -91,6 +91,30 @@ for (int j = n - 1, i = 0; i < n; j = i++) {
 
 </td>
 </tr>
+<tr>
+<td>
+
+```java
+for (double a = 10.0, a > 1.01; a = Math.sqrt(a)) {
+    ...
+}
+```
+
+</td>
+<td>
+
+```java
+{
+    double a = 10.0;
+    while (a > 1.01) {
+        ...
+        a = Math.sqrt(a);
+    }
+}
+```
+
+</td>
+</tr>
 </table>
 
 ## increment
