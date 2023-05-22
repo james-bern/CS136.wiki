@@ -151,10 +151,9 @@ Before we go any further:
 0. Build and run your data structure’s `main()`. If you made any typos, let’s find and fix them now. The compiler will tell you exactly what line they’re on.
 
 ### CowArrayList() { ... }
-
-Please try implementing the constructor yourself; I give my code below as a reference.
-
 #### Usage Code
+Please try writing the constructor's usage code yourself.
+Here is mine for reference:
 ```java
 class CowArrayList {
 
@@ -166,6 +165,8 @@ class CowArrayList {
 }
 ```
 #### Implementation
+Please try writing the constructor's implementation yourself.
+Here is mine for reference:
 ```java
 class CowArrayList {
     int length;
