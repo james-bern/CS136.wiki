@@ -8,6 +8,10 @@
 
 # notes
 
+These notes summarize the relavent slides from class.
+
+If you are ready to begin the Homework, click the link in the dropdown menu to the right.
+
 ## increment
 
 ## new
@@ -46,7 +50,7 @@ _E.g.,_
 
 * a new array list should have...
   * `length` equal to 0
-  * `capacity` equal to some starting capacity, _e.g.,_ 16
+  * `capacity` equal to some starting capacity, _e.g.,_ 8
   * `internalArray` equal to a new array with length equal to the starting capacity
 
 ## `void add(ElementType element) { ... }`
@@ -121,6 +125,8 @@ We will repeat this sequence of steps until we’re done:
 
 You may not be able to test everything yet; just do the best you can and then return to step (1). 
 
+_Note:_ This sequence of steps is just a rough guide. Don't forget to experiment and to follow your heart.
+
 
 ### TODO list
 
@@ -192,6 +198,30 @@ class CowArrayList {
 * ☕️ The use of `this` is only actually required when there is ambiguity. In the above code there is no ambiguity, so the line `this.capacity = 16;` could also be written as `capacity.16;`
 
 ### void add(String element) { ... }
+#### Usage Code
+class CowArrayList {
+    int length;
+    int capacity;
+    String[] internalArray;
+    CowArrayList() {
+        this.length = 0;
+        this.capacity = 8;
+        this.internalArray = new String[this.capacity];
+    }
+
+    public static void main(String[] args) {
+        CowArrayList arrayList = new CowArrayList();
+        System.out.println(arrayList.length);    // 0
+        System.out.println(arrayList.capacity);  // 8
+        Cow.printArray(arrayList.internalArray); // [ null, null, null, null, null, null, null, null ]
+        for (int i = 0; i < 9; ++i) {
+            arrayList.add(Cow.pokemon[i]);
+            Cow.printArray(arrayList.internalArray);
+        }
+    }
+}
+#### Implementation
+### public String toString() { ... }
 #### Usage Code
 #### Implementation
 
