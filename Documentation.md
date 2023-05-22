@@ -21,7 +21,13 @@ Please use this script! It will protect you from all sorts of weirdness, e.g., f
 
 ## 🐄 Cow
 ```c
-Cow.print(array);
+Cow {
+    // Prints the actual contents of an array.
+    void printArray(ElementType[] array);
+
+    // Names of all 151 Pokemon.
+    String[] pokemon;
+}
 ```
 
 ## 🅰️ array

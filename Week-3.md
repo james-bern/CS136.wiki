@@ -50,7 +50,7 @@ _E.g.,_
 
 * a new array list should have...
   * `length` equal to 0
-  * `capacity` equal to some starting capacity, _e.g.,_ 8
+  * `capacity` equal to some starting capacity, _e.g.,_ 4
   * `internalArray` equal to a new array with length equal to the starting capacity
 
 ## `void add(ElementType element) { ... }`
@@ -167,7 +167,7 @@ class CowArrayList {
     public static void main(String[] args) {
         CowArrayList arrayList = new CowArrayList();
         System.out.println(arrayList.length);   // 0
-        System.out.println(arrayList.capacity); // 8
+        System.out.println(arrayList.capacity); // 4
     }
 }
 ```
@@ -182,20 +182,21 @@ class CowArrayList {
     String[] internalArray;
     CowArrayList() {
         this.length = 0;
-        this.capacity = 8;
+        this.capacity = 4;
         this.internalArray = new String[this.capacity];
     }
 
     public static void main(String[] args) {
         CowArrayList arrayList = new CowArrayList();
         System.out.println(arrayList.length);    // 0
-        System.out.println(arrayList.capacity);  // 8
-        Cow.printArray(arrayList.internalArray); // [ null, null, null, null, null, null, null, null ]
+        System.out.println(arrayList.capacity);  // 4
+        Cow.printArray(arrayList.internalArray); // [ null, null, null, null, ]
     }
 }
 ```
+* ☕️ Java's ArrayList uses 10 as its starting capacity. I am using 4 only so the output is easy to read (short).
 * ☕️ Instance variables are automatically zero-initialized in Java, so our constructor does NOT actually need to include the line `this.length = 0;`.
-* ☕️ The use of `this` is only actually required when there is ambiguity. In the above code there is no ambiguity, so the line `this.capacity = 16;` could also be written as `capacity.16;`
+* ☕️ The use of `this` is only actually required when there is ambiguity. In the above code there is no ambiguity, so the line `this.capacity = 4;` could also be written as `capacity = 4;`
 
 ### void add(String element) { ... }
 #### Usage Code
@@ -205,19 +206,35 @@ class CowArrayList {
     String[] internalArray;
     CowArrayList() {
         this.length = 0;
-        this.capacity = 8;
+        this.capacity = 4;
         this.internalArray = new String[this.capacity];
+    }
+
+    void add(String element) {
+        if (this.length == this.capacity) { // internal array is full
+            this.capacity *= 2;
+            String[] newInternalArray = new String[this.capacity];
+            for (int i = 0; i < this.length; ++i) {
+                newInternalArray[i] = this.internalArray[i];
+            }
+            this.internalArray = newInternalArray;
+        }
+        this.internalArray[this.length++] = element;
     }
 
     public static void main(String[] args) {
         CowArrayList arrayList = new CowArrayList();
         System.out.println(arrayList.length);    // 0
-        System.out.println(arrayList.capacity);  // 8
+        System.out.println(arrayList.capacity);  // 4
         Cow.printArray(arrayList.internalArray); // [ null, null, null, null, null, null, null, null ]
         for (int i = 0; i < 9; ++i) {
             arrayList.add(Cow.pokemon[i]);
             Cow.printArray(arrayList.internalArray);
         }
+        // [ Bulbasaur, ..., Blastoise, null, ..., null, ]
+        //                              <----- 7 ----->
+        System.out.println(arrayList.length);    // 9
+        System.out.println(arrayList.capacity);  // 16
     }
 }
 #### Implementation
@@ -243,28 +260,6 @@ class CowArrayList {
 ```
 @TODO: insert@
 ```
-
-
-
-```java
-CowArrayList list = new CowArrayList();
-System.out.println(list);           // [ ]
-System.out.println(list.length);    // 0
-System.out.println(list.capacity);  // 16
-list.add("Hello");
-System.out.println(list);           // [ "Hello", ]
-list.add("World");
-System.out.println(list);           // [ "Hello", "World", ]
-for (int i = 0; i < 20; ++i) {
-    list.add(Integer.toString(i));
-}
-System.out.println(list.capacity);  // 32
-System.out.println(list);           // [ "Hello", "World", "0", "1", "2",  ]
-```
-
-### Write the usage code first, with expected output in comments.
-
-_Note:_ For now, our array list will store `String`'s. Once we're confident it works perfectly, we can worry about making it "generic," _i.e.,_ able to store any type.
 
 ```java
 class CowArrayList<ElementType> {
