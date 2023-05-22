@@ -171,6 +171,8 @@ class CowArrayList {
     }
 }
 ```
+
+Try compiling! The compile errors are like a mini TODO list :D
 #### Implementation
 Please try writing the constructor's implementation yourself.
 
@@ -227,6 +229,7 @@ class CowArrayList {
     }
 }
 ```
+Try compiling! The compile errors are like a mini TODO list :D
 #### Implementation
 ```java
 class CowArrayList {
