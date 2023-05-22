@@ -34,6 +34,7 @@ If you are ready to begin the Homework, click the link in the dropdown menu to t
 
 ## `for`
 * a **for loop** is sometimes a convenient alternative to a while loop
+    * 🐍 compared to Python's for loop, Java's for loop is quite flexible
 <table>
 <tr>
 <td> for loop </td> <td> equivalent (ish) while loop </td>
@@ -137,11 +138,10 @@ for (double a = 10.0, a > 1.01; a = Math.sqrt(a)) {
 </tr>
 </table>
 
-* 🐍 compared to Python's for loop, Java's for loop is quite flexible
-
 ## for-each
 
 * a **for-each loop** can be convenient for iterating over an array, ArrayList, or other "iterable"
+    * 🐍 Java's for-each loop acts the same as Python's for loop
 
 <table>
 <tr>
@@ -168,9 +168,6 @@ for (int i = 0; i < array.length; ++i) {
 </td>
 </tr>
 </table>
-
-* 🐍 Java's for-each loop is very similar to Python's for loop
-
 
 ## continue
 
