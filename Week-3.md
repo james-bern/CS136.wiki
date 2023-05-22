@@ -170,7 +170,7 @@ for (int i = 0; i < array.length; ++i) {
 </tr>
 </table>
 
-## continue
+## break
 
 * `break` breaks out of a loop
 
