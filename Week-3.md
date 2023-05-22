@@ -13,7 +13,7 @@ These notes summarize the relavent slides from class.
 If you are ready to begin the Homework, click the link in the dropdown menu to the right.
 
 ## increment
-* **increment* means to increase the value of something by one
+* **increment** means to increase the value of something by one
     * the **pre-increment** `++i` increments `i` and returns the new value of `i`
 ```java
 // the line "j = ++i;" is equivalent to the two lines:
