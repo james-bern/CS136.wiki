@@ -98,12 +98,16 @@ I chose TODO
 
 ## Implement and Test the Data Structure
 
+### TODO list
+
 The brainstorming step gives us a list of methods we need to implement. My list of methods is NOT necessarily "correct" or "the best design."
 
 * `CowArrayList() { … }`
     * `CowArrayList()` is a **constructor.**  It gets called automatically when we create a new CowArrayList instance, _e.g.,_ `CowArrayList arrayList = new CowArrayList();`
 * `public String toString() { … }`
     * **`toString()`** is a special  method in Java that gets called automatically when print an instance of a class, _e.g.,_ `System.out.println(arrayList);`
+
+### Getting started
 
 Now it’s time to actually implement them. :)
 
@@ -124,7 +128,9 @@ When I say empty, I mean EMPTY. I haven’t even included a constructor yet.
 
 Before we go any further:
 
-0. Build and run your data structure’s `main()`. If you made any typos, let’s find and fix them now. The compiler will tell you exactly what line they’re on. 
+0. Build and run your data structure’s `main()`. If you made any typos, let’s find and fix them now. The compiler will tell you exactly what line they’re on.
+
+### One thing at a time
 
 Next, we will repeat this sequence of steps until we’re done:
 
@@ -139,6 +145,7 @@ Next, we will repeat this sequence of steps until we’re done:
 
 Once your implementation of the new method is correct, return to step (1). 
 
+### TODO
 
 ### Write some very basic usage code first, with expected output in comments.
 
