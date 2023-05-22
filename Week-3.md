@@ -12,11 +12,31 @@ These notes summarize the relavent slides from class.
 
 If you are ready to begin the Homework, click the link in the dropdown menu to the right.
 
-## for loop
-* the **for** loop is 
+## scope (curly braces)
+
+## increment
+* **increment** means to increase the value of something by one
+    * the **pre-increment** `++i` increments `i` and returns the new value of `i`
+    * the **post-increment** `i++` increments `i` and returns the old value of `i`
+    * _note:_ in a typical for loop, there is absolutely no difference between pre- and post-increment, _i.e.,_ `for (int i = 0; i < n; ++i)` is exactly the same as `for (int i = 0; i < n; i++)`
+
+    ```java
+    // the line "j = ++i;" is equivalent to these two lines:
+    i += 1;
+    j = i;
+
+    // the line "j = i++;" is equivalent to these two lines:
+    j = i;
+    i += 1;
+    ```
+
+## `while`
+
+## `for`
+* a **for loop** is sometimes a convenient alternative to a while loop
 <table>
 <tr>
-<td> for loop </td> <td> while loop </td>
+<td> for loop </td> <td> equivalent (ish) while loop </td>
 </tr>
 <tr>
 <td>
@@ -41,6 +61,9 @@ for (A; B; C) {
 ```
 
 </td>
+</tr>
+<tr>
+<td> for loop </td> <td> equivalent (ish) while loop </td>
 </tr>
 <tr>
 <td>
@@ -117,21 +140,54 @@ for (double a = 10.0, a > 1.01; a = Math.sqrt(a)) {
 </tr>
 </table>
 
-## increment
-* **increment** means to increase the value of something by one
-    * the **pre-increment** `++i` increments `i` and returns the new value of `i`
-    * the **post-increment** `i++` increments `i` and returns the old value of `i`
-    * _note:_ in a typical for loop, there is absolutely no difference between pre- and post-increment, _i.e.,_ `for (int i = 0; i < n; ++i)` is exactly the same as `for (int i = 0; i < n; i++)`
+* 🐍 compared to Python's for loop, Java's for loop is quite flexible
 
+## for-each
+
+* a **for-each loop** can be convenient for iterating over an array, ArrayList, or other "iterable"
+
+<table>
+<tr>
+<td>
+
+```java
+String[] array = { "How", "Now", "Brown", "Cow" };
+for (String element : foo) {
+    ...
+}
+```
+
+</td>
+<td>
+    
+```java
+String[] array = { "How", "Now", "Brown", "Cow" };
+for (int i = 0; i < array.length; ++i) {
+    String element = array[i];
+    ...
+}
+```
+
+</td>
+</tr>
+</table>
+
+* 🐍 Java's for-each loop is very similar to Python's for loop
+
+
+## continue
+
+* `continue` is especially useful when some iterations of a loop should be skipped entirely
     ```java
-    // the line "j = ++i;" is equivalent to these two lines:
-    i += 1;
-    j = i;
-
-    // the line "j = i++;" is equivalent to these two lines:
-    j = i;
-    i += 1;
+    
+    for (int i = 0; i < n; ++i) {
+        if (array[i] == -1) { continue; }
+        ...
+    }
     ```
+* *the for loop and while loop versions are exactly the same except for how they treat `continue`
+
+
 
 ## new
 
