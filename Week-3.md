@@ -145,6 +145,8 @@ Once your implementation of the new method is correct, return to step (1).
 
 ### TODO
 
+---
+
 ### Write some very basic usage code first, with expected output in comments.
 
 Here is an example, but please write your own.
