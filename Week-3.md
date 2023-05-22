@@ -151,8 +151,8 @@ class CowArrayList {
 
     public static void main(String[] args) {
         CowArrayList arrayList = new CowArrayList();
-        System.outprintln(arrayList.length);   // 0
-        System.outprintln(arrayList.capacity); // 16
+        System.out.println(arrayList.length);   // 0
+        System.out.println(arrayList.capacity); // 8
     }
 }
 ```
@@ -164,20 +164,21 @@ class CowArrayList {
     String[] internalArray;
     CowArrayList() {
         this.length = 0;
-        this.capacity = 16;
+        this.capacity = 8;
         this.internalArray = new String[this.capacity];
     }
 
     public static void main(String[] args) {
         CowArrayList arrayList = new CowArrayList();
-        System.outprintln(arrayList.length);        // 0
-        System.outprintln(arrayList.capacity);      // 16
-        System.outprintln(arrayList.internalArray); // ???
+        System.out.println(arrayList.length);    // 0
+        System.out.println(arrayList.capacity);  // 8
+        Cow.printArray(arrayList.internalArray); // [ null, null, null, null, null, null, null, null ]
     }
 }
 ```
 * ☕️ Instance variables are automatically zero-initialized in Java, so our constructor does NOT actually need to include the line `this.length = 0;`.
 * ☕️ The use of `this` is only actually required when there is ambiguity. In the above code there is no ambiguity, so the line `this.capacity = 16;` could also be written as `capacity.16;`
+* ☕️ 
 
 
 
