@@ -170,7 +170,7 @@ class CowArrayList {
 }
 ```
 
-Try compiling! The compile errors are like a mini TODO list :D
+Try compiling!--The compile errors are like a mini TODO list :D
 #### Implementation
 Please try writing the constructor's implementation yourself; here is my code for reference:
 ```java
@@ -225,7 +225,7 @@ class CowArrayList {
     }
 }
 ```
-Try compiling! The compile errors are like a mini TODO list :D
+Try compiling!--The compile errors are like a mini TODO list :D
 #### Implementation
 ```java
 class CowArrayList {
