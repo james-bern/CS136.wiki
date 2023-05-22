@@ -44,7 +44,8 @@ _E.g.,_
 ## `void add(ElementType element) { ... }`
 * to **add** (_aka_ **append**, **push back**) an element to an array list…
     * if the internal array is full…
-         * create a new array that is two times the length of the current internal array; this new array will become the array list’s new internal array
+         * create a new array that is two times the length of the current internal array
+             * this new array will become the array list’s new internal array
          * copy the elements of the current internal array over into the new array
          * update the array list’s internal array reference to refer to the new array
          * double the array list’s capacity
