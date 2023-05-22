@@ -20,7 +20,9 @@ If you are ready to begin the Homework, click the link in the dropdown menu to t
 i += 1;
 j = i;
 ```
+
     * the **post-increment** `i++` increments `i` and returns the old value of `i`
+
 ```java
 // the line "j = i++;" is equivalent to the two lines:
 j = i;
