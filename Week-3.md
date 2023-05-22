@@ -14,10 +14,18 @@ If you are ready to begin the Homework, click the link in the dropdown menu to t
 
 ## increment
 * the **pre-increment** `++i` increments `i` and returns the new value of `i`
-    * equivalent to `(i += 1)`
-    * equivalent to `(i = i + 1)`
+```java
+// The line j = ++i; is equivalent to...
+i += 1;
+j = i;
+```
 * the **post-increment** `i++` increments `i` and returns the old value of `i`
-* _note:_ in a typical for loop, there is absolutely no difference between pre-increment and post-increment, _i.e.,_ `for (int i = 0; i < n; ++i) { ... }` is exactly the same thing as `for (int i = 0; i < n; i++) { ... }`
+```java
+// The line j = i++; is equivalent to...
+j = i;
+i += 1;
+```
+* _note:_ in a typical for loop, there is absolutely no difference between pre- and post-increment, _i.e.,_ `for (int i = 0; i < n; ++i) { ... }` is exactly the same as `for (int i = 0; i < n; i++) { ... }`
 
 ## new
 
