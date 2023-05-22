@@ -109,11 +109,7 @@ The brainstorming step gives us a list of methods we need to implement. My list 
 
 ### Getting started
 
-Now it’s time to actually implement them. :)
-
-It is ludicrously important that we _**implement and test one thing at a time**_.
-
-Unfortunately, our brainstorming usage code can’t really help us right now, because it uses ALL the functions. I recommend you throw away your brainstorming code (_**don’t comment it out; delete it**_) and start your implementation with a nice empty class:
+Let's start our implementation with a nice empty class:
 
 ```java
 class CowArrayList {
@@ -132,7 +128,9 @@ Before we go any further:
 
 ### One thing at a time
 
-Next, we will repeat this sequence of steps until we’re done:
+<!--It is ludicrously important that we _**implement and test one thing at a time**_.-->
+<!--Unfortunately, our brainstorming usage code can’t really help us right now, because it uses ALL the functions. I recommend you throw away your brainstorming code (_**don’t comment it out; delete it**_)-->
+We will repeat this sequence of steps until we’re done:
 
 1. Decide what method you will implement and test next, but do NOT start implementing it yet. 
 2. Add some code to the data structure’s `main()` that _uses_ the method (this is called **usage code**). Consider including:
