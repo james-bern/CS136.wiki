@@ -22,7 +22,7 @@ _E.g.,_
 
 * the [**array list**](https://en.wikipedia.org/wiki/Dynamic_array) (_aka_ dynamic array, stretchy buffer, **vector**) data structure implements the list abstract data type using an array
   * an array list's **length** is the number of elements stored inside it
-  * an array list stores its elements inside of an array
+  * an array list stores its elements inside of an array, which I call its “internal array”
   * an array list's **capacity** is the length of this internal array
   * ☠️ an array list's length is NOT the same thing as its capacity
     * _e.g.,_ imagine an `ArrayList<String> list;` that is currently storing 3 `String`'s in a `String[Array]` of length 8. This array list has length 3 and capacity 8. Its internal array might be `[ "Blango", "Sproot", "Sparket", null, null, null, null, null, ]`, where the `null` “elements” are empty slots in the internal array. There are $8-3=5$ empty slots
@@ -33,9 +33,17 @@ _E.g.,_
 * a new array list should have...
   * `length` equal to 0
   * `capacity` equal to some starting capacity, _e.g.,_ 16
-  * `array` equal to a new array with length equal to the starting capacity
+  * `internalArray` equal to a new array with length equal to the starting capacity
 
 ## `void add(ElementType element) { ... }`
+* to **add** (_aka_ **append**, **push back**) an element to an array list…
+    * if the internal array is full (_i.e.,_ if `length == capacity`)…
+         * double the array list’s capacity
+         * create a new array that is two times the size of the current internal array; this will become the array list’s new internal array
+         * copy the elements of the current internal array over into the new array
+         * make the array list’s internal array reference refer to the new array
+    * write the element to the leftmost empty slot
+    * increment the array list’s length
 
 ## `void insert(int index, ElementType element) { ... }`
 
