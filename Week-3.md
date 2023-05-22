@@ -211,18 +211,6 @@ class CowArrayList {
         this.internalArray = new String[this.capacity];
     }
 
-    void add(String element) {
-        if (this.length == this.capacity) { // internal array is full
-            this.capacity *= 2;
-            String[] newInternalArray = new String[this.capacity];
-            for (int i = 0; i < this.length; ++i) {
-                newInternalArray[i] = this.internalArray[i];
-            }
-            this.internalArray = newInternalArray;
-        }
-        this.internalArray[this.length++] = element;
-    }
-
     public static void main(String[] args) {
         CowArrayList arrayList = new CowArrayList();
         System.out.println(arrayList.length);    // 0
