@@ -158,9 +158,7 @@ Before we go any further:
 
 ### CowArrayList() { ... }
 #### Usage Code
-Please try writing the constructor's usage code yourself.
-
-Here is mine for reference:
+Please try writing the constructor's usage code yourself; here is my code for reference:
 ```java
 class CowArrayList {
 
@@ -174,9 +172,7 @@ class CowArrayList {
 
 Try compiling! The compile errors are like a mini TODO list :D
 #### Implementation
-Please try writing the constructor's implementation yourself.
-
-Here is mine for reference:
+Please try writing the constructor's implementation yourself; here is my code for reference:
 ```java
 class CowArrayList {
     int length;
