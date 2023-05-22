@@ -52,8 +52,6 @@ for (int i = 0; i < n; ++i) {
 ```
 
 </td>
-</tr>
-<tr>
 <td>
     
 ```java
@@ -67,6 +65,8 @@ for (int i = 0; i < n; ++i) {
 ```
 
 </td>
+</tr>
+<tr>
 <td>
 
 ```java
