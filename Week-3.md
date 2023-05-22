@@ -215,10 +215,7 @@ class CowArrayList {
         System.out.println(arrayList.length);    // 0
         System.out.println(arrayList.capacity);  // 4
         Cow.printArray(arrayList.internalArray); // [ null, null, null, null, null, null, null, null ]
-        for (int i = 0; i < 9; ++i) {
-            arrayList.add(Cow.pokemon[i]);
-            Cow.printArray(arrayList.internalArray);
-        }
+
         // [ Bulbasaur, null, null, null, ]
         // [ Bulbasaur, Ivysaur, null, null, ]
         // [ Bulbasaur, Ivysaur, Venusaur, null, ]
@@ -226,6 +223,11 @@ class CowArrayList {
         // [ Bulbasaur, Ivysaur, Venusaur, Charmander, Charmeleon, null, null, null, ]
         // ...
         // [ Bulbasaur, ..., Blastoise, null, ..., null, ]
+        for (int i = 0; i < 9; ++i) {
+            arrayList.add(Cow.pokemon[i]);
+            Cow.printArray(arrayList.internalArray);
+        }
+
         System.out.println(arrayList.length);    // 9
         System.out.println(arrayList.capacity);  // 16
     }
@@ -262,10 +264,7 @@ class CowArrayList {
         System.out.println(arrayList.length);    // 0
         System.out.println(arrayList.capacity);  // 4
         Cow.printArray(arrayList.internalArray); // [ null, null, null, null, ]
-        for (int i = 0; i < 9; ++i) {
-            arrayList.add(Cow.pokemon[i]);
-            Cow.printArray(arrayList.internalArray);
-        }
+
         // [ Bulbasaur, null, null, null, ]
         // [ Bulbasaur, Ivysaur, null, null, ]
         // [ Bulbasaur, Ivysaur, Venusaur, null, ]
@@ -273,6 +272,11 @@ class CowArrayList {
         // [ Bulbasaur, Ivysaur, Venusaur, Charmander, Charmeleon, null, null, null, ]
         // ...
         // [ Bulbasaur, ..., Blastoise, null, ..., null, ]
+        for (int i = 0; i < 9; ++i) {
+            arrayList.add(Cow.pokemon[i]);
+            Cow.printArray(arrayList.internalArray);
+        }
+
         System.out.println(arrayList.length);    // 9
         System.out.println(arrayList.capacity);  // 16
     }
