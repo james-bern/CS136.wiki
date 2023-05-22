@@ -74,25 +74,36 @@ Said another way: “What public-facing methods and variables should our data st
 
 This is a tough question!
 
-We answer it by writing **usage code**, code that _uses_ the data structure we are going to write. _Note:_ We write usage code _before_ we start **implementing** a data structure, _i.e.,_ before we “code it up.”
+We can answer it by writing **usage code**, code that _uses_ the data structure we are going to write.
 
-I recommend writing this particular bit of usage code on a piece of paper or in the Sticky Notes app. This will make it easier for your to throw away. :)
+_Note:_ We write usage code _before_ we start **implementing** a data structure, _i.e.,_ before we “code it up.”
 
-TODO: How would you use the perfect array list?
+I recommend writing this particular bit of usage code on a piece of paper or in a Sticky Notes app. This will make it easier for your to throw away. :)
 
-Remember to _**follow your heart**_.
-* what should a method do?
-* what should a method be named?
-* what order should a method’s arguments be in?
+❤️ As you write the usage code, remember to _**follow your heart**_.
+As Casey Muratori says, "[Imagine] how the [data structure] would work if it had no constraints on it whatsoever. If it was “magical”, as it were."
+
+* What methods do you want to be able to call?
+* What do you want those methods to be named?
+* What arguments should these methods take?
+* What order do you want those arguments to be in?
+
+Here is my usage code:
+
+```java
+TODO
+```
+
+I chose TODO
 
 ## Implement and Test the Data Structure
 
-The brainstorming step gave us a list of methods we need to implement:
+The brainstorming step gives us a list of methods we need to implement. My list of methods is NOT necessarily "correct" or "the best design."
+
 * `CowArrayList() { … }`
     * `CowArrayList()` is a **constructor.**  It gets called automatically when we create a new CowArrayList instance, _e.g.,_ `CowArrayList arrayList = new CowArrayList();`
 * `public String toString() { … }`
     * **`toString()`** is a special  method in Java that gets called automatically when print an instance of a class, _e.g.,_ `System.out.println(arrayList);`
-
 
 Now it’s time to actually implement them. :)
 
