@@ -39,8 +39,8 @@ If you are ready to begin the Homework, click the link in the dropdown menu to t
 <td> for loop </td> <td> equivalent* while loop </td>
 </tr>
 <tr>
-<td>
-_*for loops and while loops treat `continue` differently_
+<td></td><td>
+_*only difference: treats `continue` differently_
 </td>
 </tr>
 <tr>
