@@ -1,3 +1,11 @@
+❤️ _**Follow your heart.**_
+
+☝️ _**Implement and test one thing at a time.**_
+
+🛠️ _**Build and run early; build and run often.**_
+
+🥇 _**Write the usage code first. —Casey Muratori**_
+
 # notes
 
 ## increment
@@ -58,13 +66,8 @@ _E.g.,_
 
 # Homework
 
-❤️ _**Follow your heart.**_
-
-☝️ _**Implement and test one thing at a time.**_
-
-🛠️ _**Build and run early; build and run often.**_
-
-🥇 _**Write the usage code first. —Casey Muratori**_
+We will implement an array list called `CowArrayList` that stores `String`'s.
+After we have it working, I will show you how to make it **generic**.
 
 ## Brainstorm the Data Structure
 
@@ -145,7 +148,9 @@ Before we go any further:
 0. Build and run your data structure’s `main()`. If you made any typos, let’s find and fix them now. The compiler will tell you exactly what line they’re on.
 
 ### CowArrayList() { ... }
-Please try yourself first; I give my code below as a reference.
+
+Please try implementing the constructor yourself; I give my code below as a reference.
+
 #### Usage Code
 ```java
 class CowArrayList {
@@ -179,8 +184,8 @@ class CowArrayList {
 ```
 * ☕️ Instance variables are automatically zero-initialized in Java, so our constructor does NOT actually need to include the line `this.length = 0;`.
 * ☕️ The use of `this` is only actually required when there is ambiguity. In the above code there is no ambiguity, so the line `this.capacity = 16;` could also be written as `capacity.16;`
-* ☕️ 
 
+### void add(String element) { ... }
 
 
 
@@ -196,13 +201,6 @@ class CowArrayList {
 ---
 ---
 ---
-
-### Write some very basic usage code first, with expected output in comments.
-
-Here is an example, but please write your own.
-
-
-* this. is optional
 
 
 ```
