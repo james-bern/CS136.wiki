@@ -143,8 +143,55 @@ We will repeat this sequence of steps until we’re done:
 
 Once your implementation of the new method is correct, return to step (1). 
 
-### TODO
+### CowArrayList() { ... }
+#### Usage Code
+```java
+class CowArrayList {
 
+    public static void main(String[] args) {
+        CowArrayList arrayList = new CowArrayList();
+        System.outprintln(arrayList.length);   // 0
+        System.outprintln(arrayList.capacity); // 16
+    }
+}
+```
+#### Implementation
+```java
+class CowArrayList {
+    int length;
+    int capacity;
+    String[] internalArray;
+    CowArrayList() {
+        this.length = 0;
+        this.capacity = 16;
+        this.internalArray = new String[this.capacity];
+    }
+
+    public static void main(String[] args) {
+        CowArrayList arrayList = new CowArrayList();
+        System.outprintln(arrayList.length);        // 0
+        System.outprintln(arrayList.capacity);      // 16
+        System.outprintln(arrayList.internalArray); // ???
+    }
+}
+```
+* ☕️ Instance variables are automatically zero-initialized in Java, so our constructor does NOT actually need to include the line `this.length = 0;`.
+* ☕️ The use of `this` is only actually required when there is ambiguity. In the above code there is no ambiguity, so the line `this.capacity = 16;` could also be written as `capacity.16;`
+
+
+
+
+
+
+
+---
+---
+---
+---
+---
+---
+---
+---
 ---
 
 ### Write some very basic usage code first, with expected output in comments.
@@ -152,7 +199,6 @@ Once your implementation of the new method is correct, return to step (1).
 Here is an example, but please write your own.
 
 
-* ☕️ instance variables are automatically zero-initialized in Java, so our constructor does NOT need to include the line `this.length = 0;`
 * this. is optional
 
 
