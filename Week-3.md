@@ -197,29 +197,6 @@ while (true) {
 
 </td>
 </tr>
-<tr>
-<td>
-
-```java
-String[] array = { "How", "Now", "Brown", "Cow" };
-for (String element : foo) {
-    ...
-}
-```
-
-</td>
-<td>
-    
-```java
-String[] array = { "How", "Now", "Brown", "Cow" };
-for (int i = 0; i < array.length; ++i) {
-    String element = array[i];
-    ...
-}
-```
-
-</td>
-</tr>
 </table>
 
 ## continue
