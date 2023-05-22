@@ -66,8 +66,9 @@ _E.g.,_
 
 # Homework
 
-We will implement an array list called `CowArrayList` that stores `String`'s.
-After we have it working, I will show you how to make it **generic**.
+* We will implement an array list called `CowArrayList` that stores `String`'s.
+* After we have it working, I will show you how to make it **generic**.
+* We will use a variety of `CowArrayList`'s to write a fun game.
 
 ## Brainstorm the Data Structure
 
