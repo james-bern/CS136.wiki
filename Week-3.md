@@ -194,9 +194,9 @@ class CowArrayList {
     }
 }
 ```
-* ☕️ Java's ArrayList uses 10 as its starting capacity. I am using 4 only so the output is easy to read (short).
+* ☕️ Java's actual ArrayList uses 10 as its starting capacity.
 * ☕️ Instance variables are automatically zero-initialized in Java, so our constructor does NOT actually need to include the line `this.length = 0;`.
-* ☕️ The use of `this` is only actually required when there is ambiguity. In the above code there is no ambiguity, so the line `this.capacity = 4;` could also be written as `capacity = 4;`
+* ☕️ The use of `this` is only actually required when there is ambiguity. In the above code, there is no ambiguity, so the line `this.capacity = 4;` could also be written as `capacity = 4;`
 
 ### void add(String element) { ... }
 #### Usage Code
