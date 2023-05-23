@@ -14,9 +14,10 @@ If you are ready to begin the Homework, click the link in the dropdown menu to t
 
 ## whitespace
 * ☕ Java doesn't care about whitespace
-    * rules of thumb:
-        * matching curly braces should "line up"
-        * be consistent
+    * however, humans do care about whitespace; please...
+        * be consistent throughout your code
+        * make sure matching curly braces should "line up"
+
 
 <table>
 <tr><td>sparks joy</td><td>sparks joy</td><td>does not spark joy</td></tr>
