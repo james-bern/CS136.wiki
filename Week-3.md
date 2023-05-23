@@ -12,7 +12,57 @@ These notes summarize the relavent slides from class.
 
 If you are ready to begin the Homework, click the link in the dropdown menu to the right.
 
+## whitespace
+* ☕ Java doesn't care about whitespace
+    * do your best to be consistent
+
+<table>
+<tr><td>good</td><td>good</td><td>bad (but valid)</td></tr>
+<tr>
+<td>
+
+```java
+for (int i = 0; i < 10; ++i) {
+    if (i % 3 == 0) {
+        System.out.println("fizz");
+    }
+}
+```
+
+</td>
+<td>
+
+```java
+for (int i = 0; i < 10; ++i)
+{
+    if (i % 3 == 0)
+    {
+        System.out.println("fizz");
+    }
+}
+```
+
+</td>
+<td>
+    
+```java
+for(inti = 0; i     <10;
+
+++i)
+         {
+    if (i % 3       == 0)
+        {
+ System.out.println("fizz");}}
+```
+
+</td>
+</tr>
+</table>
+
 ## scope (curly braces)
+* a **scope** is a region of code in which variables live
+    * ☕ in Java, a scope is define by a pair of curly braces `OUTSIDE_SCOPE { INSIDE_SCOPE } OUTSIDE_SCOPE`
+
 
 ## increment
 * **increment** means to increase the value of something by one
