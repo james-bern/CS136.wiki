@@ -49,7 +49,7 @@ while (keepGoing()) {
 <td>
     
 ```C
-// this is C code
+// NOTE: not valid Java
 loop: {
     ...
 }
