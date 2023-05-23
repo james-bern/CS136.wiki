@@ -14,7 +14,7 @@ If you are ready to begin the Homework, click the link in the dropdown menu to t
 
 ## whitespace
 * ☕ Java doesn't care about whitespace
-    * in order to make your code easy for you to read and debug, please...
+    * however, in order to make your code easy for you to read..
         * be consistent throughout your code
         * make sure matching curly braces should "line up"
 
