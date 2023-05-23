@@ -391,6 +391,7 @@ for (int i = 0; i < array.length; ++i) {
 ```java
 while (true) {
     if (!keepGoing()) { break; }
+
     ...
 }
 ```
@@ -449,6 +450,7 @@ after_loop:
 ```java
 for (int i = 0; i < n; ++i) {
     if (skipThisElement(array[i])) { continue; }
+
     ...
 }
 ```
