@@ -144,6 +144,10 @@ for(inti = 0; i
 
 # ||
 
+# ==
+
+# `equals(…)`
+
 ## increment
 * **increment** means to increase the value of something by one
     * the **pre-increment** `++i` increments `i` and returns the new value of `i`
