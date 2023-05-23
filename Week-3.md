@@ -497,7 +497,7 @@ while (true) {
 <td>
 
 ```java
-for (int i = 0; ((i < array.length) && (array[i] != null); ++i) {
+for (int i = 0; ((i < array.length) && (array[i] != null)); ++i) {
     ...
 }
 ```
