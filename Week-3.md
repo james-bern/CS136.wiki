@@ -473,6 +473,26 @@ for (double a = 10.0, a > 1.01; a = Math.sqrt(a)) {
 
 </td>
 </tr>
+<tr>
+<td>
+
+```java
+for (;;) {
+    ...
+}
+```
+
+</td>
+<td>
+
+```java
+while (true) {
+    ...
+}
+```
+
+</td>
+</tr>
 </table>
 
 ## for-each
