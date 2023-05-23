@@ -374,7 +374,7 @@ if (notDone()) { goto loop; }
     * 🐍 compared to Python's for loop, Java's for loop is quite flexible
 <table>
 <tr>
-<td> for loop </td> <td> equivalent (ish) while loop </td>
+<td> for loop </td> <td> equivalent while loop (assuming `continue` isn’t used)</td>
 </tr>
 <tr>
 <td>
