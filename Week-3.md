@@ -14,12 +14,12 @@ If you are ready to begin the Homework, click the link in the dropdown menu to t
 
 ## about these notes
 
-* ☕ Java
-* 🐍 Python
+* ☕ Java fact
+* 🐍 comparison to Python
+* ❤ follow your heart (no one right answer)
 * ☠ danger (common misconception or potential source of bugs)
 * ⏱ runtime
 * 🐘 space
-* ❤ follow your heart (no one right answer)
 
 <table>
 <tr><td>a piece of code</td><td>an equivalent piece of code</td></tr>
