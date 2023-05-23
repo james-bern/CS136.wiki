@@ -231,6 +231,7 @@ while (keepGoing()) {
     
 ```C
 // NOTE: not valid Java
+
 loop: {
     ...
 }
@@ -424,6 +425,8 @@ for (int i = 0; i < n; ++i) {
 <td>
 
 ```java
+// NOTE: not valid Java
+
 bool found = false;
 for (int i = 0; i < n; ++i) {
     if (array[i] == target) {
