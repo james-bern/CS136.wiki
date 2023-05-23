@@ -14,7 +14,7 @@ If you are ready to begin the Homework, click the link in the dropdown menu to t
 
 ## about these notes
 
-* ☕ Java fact
+* ☕ fun Java fact!
 * 🐍 comparison to Python
 * ❤ follow your heart (no one right answer)
 * ☠ danger (common misconception or potential source of bugs)
