@@ -77,7 +77,19 @@ for(inti = 0; i
     * _note:_ in a typical for loop, there is absolutely no difference between pre- and post-increment, _i.e.,_ `for (int i = 0; i < n; ++i)` is exactly the same as `for (int i = 0; i < n; i++)`
 
 <table>
-<tr><td>`++` version</td><td>`+=` version</td><td>`=` version</td></tr>
+<tr><td>
+
+`++` version
+
+</td><td>
+
+`+=` version
+
+</td><td>
+
+`=` version
+
+</td></tr>
 <tr>
 <td>
 
