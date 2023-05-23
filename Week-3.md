@@ -238,10 +238,11 @@ while (keepGoing()) {
 ```C
 // NOTE: not valid Java
 
-loop: {
+loop:
+if (keepGoing()) {
     ...
+    goto loop;
 }
-if (keepGoing()) { goto loop; }
 ```
 
 </td>
