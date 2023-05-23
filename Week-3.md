@@ -453,7 +453,7 @@ for (int j = n - 1, i = 0; i < n; j = i++) {
 <td>
 
 ```java
-for (double a = 10.0, a > 1.01; a = Math.sqrt(a)) {
+for (double a = 10.0; a > 1.01; a = Math.sqrt(a)) {
     ...
 }
 ```
@@ -488,6 +488,29 @@ for (;;) {
 ```java
 while (true) {
     ...
+}
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+```java
+for (int i = 0; ((i < array.length) && (array[i] != null); ++i) {
+    ...
+}
+```
+
+</td>
+<td>
+
+```java
+{
+    int i = 0;
+    while ((i < array.length) && (array[i] != null)) {
+         ...
+    }
 }
 ```
 
