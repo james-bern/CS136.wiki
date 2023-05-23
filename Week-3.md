@@ -177,7 +177,38 @@ a -= b;
 <td>
 
 ```java
-a= a - b;
+a = a - b;
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+```java
+a *= b;
+```
+
+</td>
+<td>
+
+```java
+a = a * b;
+```
+
+</td>
+<tr>
+<td>
+
+```java
+a /= b;
+```
+
+</td>
+<td>
+
+```java
+a = a / b;
 ```
 
 </td>
