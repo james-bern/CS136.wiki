@@ -653,6 +653,32 @@ for (int i = 0; i < n; ++i) {
 * *the for loop and while loop versions are exactly the same except for how they treat `continue`
 
 
+## String
+
+<table>
+<tr><td>with continue</td><td>without continue</td></tr>
+<tr>
+<td>
+
+```java
+String foo() {
+    return “Hello World”;
+}
+```
+
+</td>
+<td>
+
+```java
+String foo() {
+    String ret = “Hello World”;
+    return ret;
+}
+```
+
+</td>
+</tr>
+</table>    
 
 ## new
 
