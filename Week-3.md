@@ -671,8 +671,8 @@ String foo() {
 
 ```java
 String foo() {
-    String ret = “Hello World”;
-    return ret;
+    String result = “Hello World”;
+    return result;
 }
 ```
 
