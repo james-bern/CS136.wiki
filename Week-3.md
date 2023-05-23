@@ -624,7 +624,7 @@ after_loop:
 
 ```java
 for (int i = 0; i < n; ++i) {
-    if (skipThisElement(array[i])) { continue; }
+    if (skipThisIteration(i)) { continue; }
 
     ...
 }
@@ -635,7 +635,7 @@ for (int i = 0; i < n; ++i) {
 
 ```java
 for (int i = 0; i < n; ++i) {
-    if (!skipThisElement(array[i])) {
+    if (!skipThisIteration(i)) {
         ...
     }
 }
