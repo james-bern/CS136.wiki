@@ -12,6 +12,19 @@ These notes summarize the relavent slides from class.
 
 If you are ready to begin the Homework, click the link in the dropdown menu to the right.
 
+## about these notes
+
+* ☕ Java
+* 🐍 Python
+* ☠ danger (common misconception or potential source of bugs)
+* ⏱ runtime
+* 🐘 space
+* ❤ follow your heart (
+
+<table>
+<tr><td>a piece of code</td><td>an equivalent piece of code</td></tr>
+</table>
+
 ## whitespace
 * ☕ Java doesn't care about whitespace
     * however, in order to make your code easy for you to read..
@@ -460,7 +473,7 @@ _E.g.,_
     * write the element to the first available empty slot in the internal array
     * increment the array list’s length
 
-* 🦔 adding an element to an array list has worst-case runtime of $\mathcal{O}(n)$ and amortized worst-case runtime of $\mathcal{O}(1)$
+* ⏱ adding an element to an array list has worst-case runtime of $\mathcal{O}(n)$ and amortized worst-case runtime of $\mathcal{O}(1)$
 ## `void insert(int index, ElementType element) { ... }`
 
 
