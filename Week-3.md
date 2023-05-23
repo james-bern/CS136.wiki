@@ -249,6 +249,48 @@ if (keepGoing()) {
 </tr>
 </table>
 
+## do-while
+* a **do-while loop**  is occasionally useful
+
+<table>
+<tr><td>do-while loop</td><td>while loop</td><td>goto</td></tr>
+<tr>
+<td>
+
+```java
+do {
+    ...
+} while (notDone());
+```
+
+</td>
+<td>
+
+```java
+while (true) {
+    ...
+    
+    if (!notDone()) { break; }
+}
+```
+
+</td>
+<td>
+    
+```C
+// NOTE: not valid Java
+
+loop:
+{
+    ...
+}
+if (notDone()) { goto loop; }
+```
+
+</td>
+</tr>
+</table>
+
 ## `for`
 * a **for loop** is often a convenient alternative to a while loop
     * 🐍 compared to Python's for loop, Java's for loop is quite flexible
