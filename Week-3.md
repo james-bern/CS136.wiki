@@ -136,6 +136,8 @@ for(inti = 0; i
 * a **scope** is a region of code in which variables live
     * ☕ in Java, a scope is define by a pair of curly braces `OUTSIDE_SCOPE { INSIDE_SCOPE } OUTSIDE_SCOPE`
 
+## %
+
 ## !
 * the unary **not** operator flips the value of a boolean
     * 🐍 Python’s equivalent operator is `not`
