@@ -656,7 +656,6 @@ for (int i = 0; i < n; ++i) {
 ## String
 
 <table>
-<tr><td>with continue</td><td>without continue</td></tr>
 <tr>
 <td>
 
