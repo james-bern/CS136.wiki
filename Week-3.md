@@ -360,8 +360,10 @@ bool found = false;
 for (int i = 0; i < n; ++i) {
     if (array[i] == target) {
         found = true;
+        goto after_loop;
     }
 }
+after_loop:
 ```
 
 </td>
