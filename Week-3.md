@@ -140,13 +140,49 @@ for(inti = 0; i
 * the unary **not** operator flips the value of a boolean
     * 🐍 Python’s equivalent operator is `not`
 
-# &&
+## &&
 
-# ||
+## ||
 
-# ==
+## ==
 
-# `equals(…)`
+## `equals(…)`
+
+## +=, -=, *=, /=
+
+<table>
+<tr>
+<td>
+
+```java
+a += b;
+```
+
+</td>
+<td>
+
+```java
+a = a + b;
+```
+
+</td>
+<tr>
+<td>
+
+```java
+a -= b;
+```
+
+</td>
+<td>
+
+```java
+a= a - b;
+```
+
+</td>
+</tr>
+</table>
 
 ## increment
 * **increment** means to increase the value of something by one
