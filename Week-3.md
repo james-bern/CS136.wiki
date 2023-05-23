@@ -715,8 +715,7 @@ _E.g.,_
 
 * a new array list should have...
   * `length` equal to 0
-  * `capacity` equal to some starting capacity, _e.g.,_ 4
-  * `internalArray` equal to a new array with length equal to the starting capacity
+  * `internalArray` equal to a new array with length equal to some starting capacity, _e.g.,_ 4
 
 ## `void add(ElementType element) { ... }`
 * to **add** (_aka_ **append**, **push back**) an element to an array list…
@@ -725,7 +724,6 @@ _E.g.,_
              * this new array will become the array list’s new internal array
          * copy the elements of the current internal array over into the new array
          * update the array list’s internal array reference to refer to the new array
-         * double the array list’s capacity
     * write the element to the first available empty slot in the internal array
     * increment the array list’s length
 
@@ -830,7 +828,6 @@ class CowArrayList {
     public static void main(String[] args) {
         CowArrayList arrayList = new CowArrayList();
         System.out.println(arrayList.length);   // 0
-        System.out.println(arrayList.capacity); // 4
     }
 }
 ```
@@ -845,41 +842,12 @@ class CowArrayList {
     String[] internalArray;
     CowArrayList() {
         this.length = 0;
-        this.capacity = 4;
-        this.internalArray = new String[this.capacity];
+        this.internalArray = new String[4];
     }
 
     public static void main(String[] args) {
         CowArrayList arrayList = new CowArrayList();
-        System.out.println(arrayList.length);    // 0
-        System.out.println(arrayList.capacity);  // 4
-        Cow.printArray(arrayList.internalArray); // [ null, null, null, null, ]
-    }
-}
-```
-* ☕️ Java's actual ArrayList uses 10 as its starting capacity.
-* ☕️ Instance variables are automatically zero-initialized in Java, so our constructor does NOT actually need to include the line `this.length = 0;`.
-* ☕️ The use of `this` is only actually required when there is ambiguity. In the above code, there is no ambiguity, so the line `this.capacity = 4;` could also be written as `capacity = 4;`
-
-### void add(String element) { ... }
-#### Usage Code
-Try writing the usage code yourself!--Here is my code for reference:
-```java
-class CowArrayList {
-    int length;
-    int capacity;
-    String[] internalArray;
-    CowArrayList() {
-        this.length = 0;
-        this.capacity = 4;
-        this.internalArray = new String[this.capacity];
-    }
-
-    public static void main(String[] args) {
-        CowArrayList arrayList = new CowArrayList();
-        System.out.println(arrayList.length);    // 0
-        System.out.println(arrayList.capacity);  // 4
-        Cow.printArray(arrayList.internalArray); // [ null, null, null, null, ]
+        System.out.println(arrayList.length);    // 0      Cow.printArray(arrayList.internalArray); // [ null, null, null, null, ]
 
         // [ Bulbasaur, null, null, null, ]
         // [ Bulbasaur, Ivysaur, null, null, ]
@@ -894,7 +862,6 @@ class CowArrayList {
         }
 
         System.out.println(arrayList.length);    // 9
-        System.out.println(arrayList.capacity);  // 16
     }
 }
 ```
@@ -913,9 +880,8 @@ class CowArrayList {
     }
 
     void add(String element) {
-        if (this.length == this.capacity) { // internal array is full
-            this.capacity *= 2;
-            String[] newInternalArray = new String[this.capacity];
+        if (this.length == this.internalArray.length) { // internal array is full
+            String[] newInternalArray = new String[2 * this.internalArray.length];
             for (int i = 0; i < this.length; ++i) {
                 newInternalArray[i] = this.internalArray[i];
             }
@@ -926,9 +892,7 @@ class CowArrayList {
 
     public static void main(String[] args) {
         CowArrayList arrayList = new CowArrayList();
-        System.out.println(arrayList.length);    // 0
-        System.out.println(arrayList.capacity);  // 4
-        Cow.printArray(arrayList.internalArray); // [ null, null, null, null, ]
+        System.out.println(arrayList.length);    // 0    Cow.printArray(arrayList.internalArray); // [ null, null, null, null, ]
 
         // [ Bulbasaur, null, null, null, ]
         // [ Bulbasaur, Ivysaur, null, null, ]
@@ -943,7 +907,6 @@ class CowArrayList {
         }
 
         System.out.println(arrayList.length);    // 9
-        System.out.println(arrayList.capacity);  // 16
     }
 }
 ```
