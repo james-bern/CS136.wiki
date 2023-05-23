@@ -211,6 +211,12 @@ i = i + 1;
 ## `if`
 * TODO
 
+## `else`
+* TODO
+
+## ☠ `switch-case`
+* TODO
+
 ## `while`
 * a **while loop**  is often a convenient alternative to a `goto`
     * _note:_ Java doesn't actually let you use `goto`'s
