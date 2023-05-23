@@ -175,7 +175,7 @@ for (int i = 0; i < array.length; ++i) {
 * `break` breaks out of a loop
 
 <table>
-<tr><td>without break</td><td>with break</td></tr>
+<tr><td>with break</td><td>without break</td></tr>
 <tr>
 <td>
 
@@ -202,13 +202,39 @@ while (true) {
 ## continue
 
 * `continue` continues to the next iteration of a loop
-    ```java
-    
-    for (int i = 0; i < n; ++i) {
-        if (array[i] == -1) { continue; }
+
+<table>
+<tr><td>with continue</td><td>without continue</td></tr>
+<tr>
+<td>
+
+```java
+for (int i = 0; i < n; ++i) {
+    if (skipThisElement(array[i])) { continue; }
+    ...
+}
+```
+
+</td>
+<td>
+
+```java
+for (int i = 0; i < n; ++i) {
+    if (!skipThisElement(array[i])) {
         ...
     }
-    ```
+}
+```
+
+</td>
+</tr>
+</table>    
+
+
+
+---
+---
+---
 * *the for loop and while loop versions are exactly the same except for how they treat `continue`
 
 
