@@ -76,15 +76,58 @@ for(inti = 0; i
     * the **post-increment** `i++` increments `i` and returns the old value of `i`
     * _note:_ in a typical for loop, there is absolutely no difference between pre- and post-increment, _i.e.,_ `for (int i = 0; i < n; ++i)` is exactly the same as `for (int i = 0; i < n; i++)`
 
-    ```java
-    // the line "j = ++i;" is equivalent to these two lines:
-    i += 1;
-    j = i;
+<table>
+<tr><td>`++` version</td><td>`+=` version<td></td><td>`=` version</td></tr>
+<tr>
+<td>
 
-    // the line "j = i++;" is equivalent to these two lines:
-    j = i;
-    i += 1;
-    ```
+```java
+j = ++i;
+```
+
+</td>
+<td>
+
+```java
+i += 1;
+j = i;
+```
+
+</td>
+<td>
+
+```java
+i = i + 1;
+j = i;
+```
+
+</tr>
+<tr>
+<td>
+
+```java
+j = i++;
+```
+
+</td>
+<td>
+
+```java
+j = i;
+i += 1;
+```
+
+</td>
+<td>
+
+```java
+j = i;
+i = i + 1;
+```
+
+</td>
+</tr>
+</table>
 
 ## `while`
 * a **while loop**  is often a convenient alternative to a `goto`
