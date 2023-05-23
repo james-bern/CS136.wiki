@@ -31,9 +31,37 @@ If you are ready to begin the Homework, click the link in the dropdown menu to t
     ```
 
 ## `while`
+* a **while loop**  is often a convenient alternative to a `goto`
+    * _note:_ Java doesn't actually let you use `goto`'s
+
+<table>
+<tr><td>while loop</td><td>goto</td></tr>
+<tr>
+<td>
+
+```java
+while (keepGoing()) {
+    ...
+}
+```
+
+</td>
+<td>
+    
+```C
+// this is C code
+loop: {
+    ...
+}
+if (keepGoing()) { goto loop; }
+```
+
+</td>
+</tr>
+</table>
 
 ## `for`
-* a **for loop** is sometimes a convenient alternative to a while loop
+* a **for loop** is often a convenient alternative to a while loop
     * 🐍 compared to Python's for loop, Java's for loop is quite flexible
 <table>
 <tr>
@@ -180,7 +208,8 @@ for (int i = 0; i < array.length; ++i) {
 <td>
 
 ```java
-while (keepGoing()) {
+while (true) {
+    if (!keepGoing()) { break; }
     ...
 }
 ```
@@ -189,9 +218,35 @@ while (keepGoing()) {
 <td>
 
 ```java
-while (true) {
-    if (!keepGoing()) { break; }
+while (keepGoing()) {
     ...
+}
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+```java
+bool found = false;
+for (int i = 0; i < n; ++i) {
+    if (array[i] == target) {
+        found = true;
+        break;
+    }
+}
+```
+
+</td>
+<td>
+
+```java
+bool found = false;
+for (int i = 0; i < n; ++i) {
+    if (array[i] == target) {
+        found = true;
+    }
 }
 ```
 
