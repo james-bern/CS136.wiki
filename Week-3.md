@@ -17,7 +17,7 @@ If you are ready to begin the Homework, click the link in the dropdown menu to t
     * do your best to be consistent
 
 <table>
-<tr><td>good</td><td>good</td><td>bad (but valid)</td></tr>
+<tr><td>sparks joy</td><td>sparks joy</td><td>does not spark joy</td></tr>
 <tr>
 <td>
 
@@ -46,13 +46,16 @@ for (int i = 0; i < 10; ++i)
 <td>
     
 ```java
-for(inti = 0; i     <10;
+for(inti = 0; i     
+<10;
 
 ++i)
          {
-    if (i % 3       == 0)
+    if (i   % 3==0)
         {
- System.out.println("fizz");}}
+ System.out.println(
+"fizz"
+);}}
 ```
 
 </td>
