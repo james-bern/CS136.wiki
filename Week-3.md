@@ -81,9 +81,9 @@ if (i % 2 == 0) {
 
 ## whitespace
 * ☕ Java doesn't care about whitespace
-    * however, in order to make your code easy for you to read..
-        * be consistent throughout your code
-        * make sure matching curly braces should "line up"
+    * however, you should!--in order to make your code readable (by you), i recommend...
+        * using whitespace consistently throughout your code
+        * making sure matching curly braces should "line up"
 
 
 <table>
