@@ -22,7 +22,7 @@ If you are ready to begin the Homework, click the link in the dropdown menu to t
 * 🐘 space
 
 <table>
-<tr><td>a piece of code</td><td>an equivalent piece of code</td><td>an equivalent piece of code</td><td>an equivalent piece of code</td></tr>
+<tr><td>a piece of code</td><td>equivalent code</td><td>equivalent code</td><td>equivalent code</td></tr>
 <tr>
 <td>
 
