@@ -22,7 +22,60 @@ If you are ready to begin the Homework, click the link in the dropdown menu to t
 * 🐘 space
 
 <table>
-<tr><td>a piece of code</td><td>an equivalent piece of code</td></tr>
+<tr><td>a piece of code</td><td>an equivalent piece of code</td><td>another equivalent piece of code</td><td>...</td></tr>
+<tr>
+<td>
+
+```java
+boolean isEven;
+if (i % 2 == 0) {
+    isEven = true;
+} else if (i % 2 != 0) {
+    isEven = false;
+}
+
+if (isEven) {
+     ...
+}
+```
+
+</td>
+<td>
+
+```java
+boolean isEven;
+if (i % 2 == 0) {
+    isEven = true;
+} else {
+    isEven = false;
+}
+
+if (isEven) {
+     ...
+}
+```
+
+</td>
+<td>
+
+```java
+boolean isEven = (i % 2 == 0);
+if (isEven) {
+     ...
+}
+```
+
+</td>
+<td>
+
+```java
+if (i % 2 == 0) {
+     ...
+}
+```
+
+</td>
+</tr>
 </table>
 
 ## whitespace
