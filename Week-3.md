@@ -758,12 +758,12 @@ I recommend writing this particular bit of usage code on a piece of paper or in 
 ❤️ As you write the usage code, remember to _**follow your heart**_.
 As Casey Muratori says, "[Imagine] how the [data structure] would work if it had no constraints on it whatsoever. If it was “magical”, as it were."
 
-* What methods do you want to be able to call?
-* What do you want those methods to be named?
-* What arguments should these methods take?
-* What order do you want those arguments to be in?
+* What methods do you wish you could call?
+* What do you wish those methods were named?
+* What arguments do you wish those methods took?
+* What order do you wish those arguments were in?
 
-Here is my usage code:
+Here is my brainstorming usage code, which messes about with an array list of TODO:
 
 ```java
 TODO
