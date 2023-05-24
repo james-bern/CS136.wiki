@@ -757,7 +757,7 @@ _E.g.,_
 
 <!-- _Note:_ This sequence of steps is just a rough guide. Don't forget to experiment and to follow your heart. -->
 
-# Part 1: Implementing an Array List
+# Part 1: CowArrayList
 
 ## Brainstorm the Data Structure
 
