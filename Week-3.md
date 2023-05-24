@@ -136,6 +136,13 @@ for(inti = 0; i
 * a **scope** is a region of code in which variables live
     * ☕ in Java, a scope is define by a pair of curly braces `OUTSIDE_SCOPE { INSIDE_SCOPE } OUTSIDE_SCOPE`
 
+## testing for equality
+* ☕️ testing for equality if tricky in Java
+    1. to test if two primitives (typically `int`’s) have exactly the same value, use `(intA == intB)`
+    2. to test if two `double`’s have approximately the same value, use, _e.g.,_ `(Math.abs(doubleA - doubleB) < 0.0001)`
+    3. to test if two objects (typically `String`’s) have the same contents, use `(stringA.equals(stringB))`
+    * ☠️ the check in (1) will sometimes match check (2) or (3), but is incorrect in those cases
+
 ## %
 
 ## !
