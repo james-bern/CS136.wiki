@@ -51,9 +51,9 @@ System.out.println(arrayList); // [ Hello, Cruel, Hello, ]
 ### The brainstorming code gives us the following todo list:
 
 * `CowArrayList() { ... }`
-    * this is a **constructor**;  it gets called when we create a new instance of a class
+    * this **constructor** gets called automatically when we create a new instance of `CowArrayList`
 * `public String toString() { ... }`
-    * this is a special  method in Java that gets called when we `System.out.print` an instance of a class
+    * **`toString()`** gets called automatically when we `System.out.print` an instance of `CowArrayList`
 * `void add(String element) { ... }`
 * `void insert(int index, String element) { ... }`
 * `void removeElementAt(int index) { ... }`
