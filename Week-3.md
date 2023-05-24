@@ -167,7 +167,7 @@ for(inti = 0; i
 
 ## ==
 
-## `equals(…)`
+## `equals(...)`
 
 ## +=, -=, *=, /=
 
@@ -731,8 +731,8 @@ _E.g.,_
   * `internalArray` equal to a new array with length equal to some starting capacity, _e.g.,_ 4
 
 ## `void add(ElementType element) { ... }`
-* to **add** (_aka_ **append**, **push back**) an element to an array list…
-    * if the internal array is full…
+* to **add** (_aka_ **append**, **push back**) an element to an array list...
+    * if the internal array is full...
          * create a new array that is two times the length of the current internal array
          * copy the elements of the current internal array over into the new array
          * update the array list’s internal array reference to refer to the new array
@@ -761,7 +761,7 @@ We will repeat this sequence of steps until we’re done:
 
 1. Decide what method you will implement and test next, but do NOT start implementing it yet. 
 2. Add some code to the data structure’s `main()` that _uses_ the method (this is called **usage code**). Consider including:
-    * Print statements (`System.out.println(…)`, `Cow.printArray(…)`, _etc._).
+    * Print statements (`System.out.println(...)`, `Cow.printArray(...)`, _etc._).
     * Comments saying what each print statement will print _if your implementation of the method is correct_. 
 3. Implement the method.
 4. Build and run the data structure’s `main()`, and carefully make sure that:
@@ -803,14 +803,14 @@ System.out.println(arrayList); // [ Hello, Cruel, World, Hello, ]
 ## Implement and Test the Data Structure
 
 
-### TODO list
-
 The brainstorming step gives us a list of methods we need to implement. My list of methods is NOT necessarily "correct" or "the best design."
 
-* `CowArrayList() { … }`
+* `CowArrayList() { ... }`
     * `CowArrayList()` is a **constructor.**  It gets called automatically when we create a new CowArrayList instance, _e.g.,_ `CowArrayList arrayList = new CowArrayList();`
-* `public String toString() { … }`
+* `public String toString() { ... }`
     * **`toString()`** is a special  method in Java that gets called automatically when print an instance of a class, _e.g.,_ `System.out.println(arrayList);`
+* `void add(String element) { ... }
+* `void insert(int index, String element) { ... }
 
 ### Getting started
 
