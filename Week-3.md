@@ -145,10 +145,10 @@ for(inti = 0; i
 * typical objects include  **ArrayList**
 
 
-## testing for equality
-* ☕️☠️ testing for equality is tricky in Java
+## equality
+* ☕️ ☠️ testing whether two things "are equal to each other" is tricky in Java
     * to test if two primitives have exactly the same value, use `(intA == intB)`
-    * to test if two `double`’s have approximately the same value, use, _e.g.,_ `(Math.abs(doubleA - doubleB) < 0.0001)`
+    * to test if two `double`’s have _approximately_ the same value, use, _e.g.,_ `(Math.abs(doubleA - doubleB) < 0.0001)`
     * to test if two objects have the same contents, use `(stringA.equals(stringB))`
 
 ## %
