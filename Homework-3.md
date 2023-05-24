@@ -1,4 +1,4 @@
-0. [notes](https://github.com/james-bern/CS136/wiki/Notes#notes-3)
+0. [Notes from class.](https://github.com/james-bern/CS136/wiki/Notes#notes-3)
 1. We will implement an array list called `CowArrayList` that stores `String`'s.
     * First we will brainstorm.
     * Then we will implement it one method at a time.
