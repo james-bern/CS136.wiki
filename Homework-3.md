@@ -157,7 +157,7 @@ class CowArrayList {
 ```java
 class CowArrayList<ElementType> {
     int length; // number of elements stored in array list
-    ElementType[] internalArray; // length of this internal array is array list's capacity
+    ElementType[] internalArray; // capacity is length of this internal array
 
     @SuppressWarnings("unchecked")
     CowArrayList() {
