@@ -745,22 +745,8 @@ _E.g.,_
 
 # Homework
 
-## Implementation Philosophy: One thing at a time
-<!--It is ludicrously important that we _**implement and test one thing at a time**_.-->
-<!--Unfortunately, our brainstorming usage code can’t really help us right now, because it uses ALL the functions. I recommend you throw away your brainstorming code (_**don’t comment it out; delete it**_)-->
-<!-- We will repeat this sequence of steps until we’re done: -->
 
-1. Decide what method you will implement and test next, but do NOT start implementing it yet. 
-2. Add some code to the data structure’s `main()` that _uses_ the method (this is called **usage code**). Consider including:
-    * Print statements (`System.out.println(...)`, `Cow.printArray(...)`, _etc._).
-    * Comments saying what each print statement will print _if your implementation of the method is correct_. 
-3. Implement the method.
-4. Build and run the data structure’s `main()`, and carefully make sure that:
-    * The method works correctly.
-    * You didn’t mess up any other methods while implementing it.
-    * _Note_: You may not be able to test everything yet; just do the best you can and then return to step (1). 
-
-## Overview
+## Homework Overview
 
 * We will implement an array list called `CowArrayList`.
     * First we will brainstorm.
@@ -806,7 +792,22 @@ The brainstorming code gives us the following todo list:
 * `void add(String element) { ... }`
 * `void insert(int index, String element) { ... }`
 
-## Implement the Data Structure
+## Plan: One thing at a time
+<!--It is ludicrously important that we _**implement and test one thing at a time**_.-->
+<!--Unfortunately, our brainstorming usage code can’t really help us right now, because it uses ALL the functions. I recommend you throw away your brainstorming code (_**don’t comment it out; delete it**_)-->
+<!-- We will repeat this sequence of steps until we’re done: -->
+
+1. Decide what method you will implement and test next, but do NOT start implementing it yet. 
+2. Add some code to the data structure’s `main()` that _uses_ the method (this is called **usage code**). Consider including:
+    * Print statements (`System.out.println(...)`, `Cow.printArray(...)`, _etc._).
+    * Comments saying what each print statement will print _if your implementation of the method is correct_. 
+3. Implement the method.
+4. Build and run the data structure’s `main()`, and carefully make sure that:
+    * The method works correctly.
+    * You didn’t mess up any other methods while implementing it.
+    * _Note_: You may not be able to test everything yet; just do the best you can and then return to step (1). 
+
+## Reference Implementation
 
 Try doing this yourself first.
 For reference, I give a rough outline of how I might do it below:
