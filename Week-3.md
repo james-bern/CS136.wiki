@@ -781,7 +781,7 @@ arrayList.add("Hello");
 arrayList.add("World");
 arrayList.insert(1, "Cruel");
 arrayList.add(arrayList.get(0));
-System.out.println(arrayList);
+System.out.println(arrayList); // [ Hello Cruel World Hello ]
 ```
 
 I chose TODO
