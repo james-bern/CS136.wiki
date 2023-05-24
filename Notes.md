@@ -132,6 +132,9 @@ for(inti = 0; i
 
 ## scope (curly braces)
 * a **scope** is a region of code in which variables live
+
+## print
+* TODO
     * ☕ in Java, a scope is define by a pair of curly braces `OUTSIDE_SCOPE { INSIDE_SCOPE } OUTSIDE_SCOPE`
 
 ## primitives

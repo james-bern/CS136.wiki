@@ -53,7 +53,7 @@ System.out.println(arrayList); // [ Hello, Cruel, Hello, ]
 * `CowArrayList() { ... }`
     * this **constructor** gets called automatically when we create a new instance of `CowArrayList`
 * `public String toString() { ... }`
-    * the **`toString()`** method gets called automatically when we `System.out.print` an instance of `CowArrayList`
+    * the **`toString()`** method gets called automatically when we `System.out.println` an instance of `CowArrayList`
 * `void add(String element) { ... }`
 * `void insert(int index, String element) { ... }`
 * `void removeElementAt(int index) { ... }`
