@@ -7,7 +7,7 @@
 
 <!-- _Note:_ This sequence of steps is just a rough guide. Don't forget to experiment and to follow your heart. -->
 
-# <a href="https://github.com/james-bern/CS136/wiki/Notes#notes-3" target="_blank">notes (opens in new tab)</a>
+# [notes (opens in new tab)](https://github.com/james-bern/CS136/wiki/Notes#notes-3){:target="_blank"}
 
 # Part 1: CowArrayList (String version)
 
