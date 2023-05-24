@@ -822,8 +822,6 @@ class CowArrayList {
 }
 ```
 
-When I say empty, I mean EMPTY. I haven’t even included a constructor yet. 
-
 Before we go any further:
 
 0. Build and run your data structure’s `main()`. If you made any typos, let’s find and fix them now. The compiler will tell you exactly what line they’re on.
