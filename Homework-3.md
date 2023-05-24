@@ -159,8 +159,8 @@ class CowArrayList<ElementType> {
     CowArrayList() {
         this.length = 0;
         this.capacity = 16;
-        // NOTE: Java doesn't allow new ElementType[this.capacity]
-        //       so we use this workaround
+        // NOTE: Java doesn't allow new ElementType[this.capacity], so
+        //       we use this workaround (make array of Object's and cast)
         this.array = (ElementType[]) new Object[this.capacity];
     }
 }
