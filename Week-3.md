@@ -811,8 +811,6 @@ System.out.println(arrayList); // [ Hello, Cruel, World, Hello, ]
 
 ### `class CowArrayList { ... }`
 
-Let's start our implementation with a nice empty class:
-
 ```java
 class CowArrayList {
 
@@ -822,7 +820,7 @@ class CowArrayList {
 }
 ```
 
-Build and run your data structure’s `main()`. If you made any typos, let’s find and fix them now. The compiler will tell you exactly what line they’re on.
+Build and run your data structure’s `main()` and correct any typos.
 
 ### `CowArrayList() { ... }`
 #### Usage Code
