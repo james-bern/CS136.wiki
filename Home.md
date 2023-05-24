@@ -8,7 +8,7 @@
 Homework is due at XXX pm on the first XXX after it is released.
 
 | | | | |
-| | --: | :---------- |
+| | | --: | :---------- |
 | [Notes 0](https://github.com/james-bern/CS136/wiki/Notes#Week-0) | [Homework 0](https://github.com/james-bern/CS136/wiki/Week-0) | primitives|
 | [Notes 1](https://github.com/james-bern/CS136/wiki/Notes#Week-1) | [Homework 1](https://github.com/james-bern/CS136/wiki/Week-1) | arrays and control flow |
 | [Notes 2](https://github.com/james-bern/CS136/wiki/Notes#Week-2) | [Homework 2](https://github.com/james-bern/CS136/wiki/Week-2) | objects | 
