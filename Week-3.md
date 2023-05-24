@@ -782,7 +782,7 @@ arrayList.add(arrayList.get(0)); // NOTE: in C++, i would prefer arrayList[0]
 System.out.println(arrayList); // [ Hello, Cruel, World, Hello, ]
 ```
 
-The brainstorming code gives us the following todo list:
+#### The brainstorming code gives us the following todo list:
 
 * `CowArrayList() { ... }`
     * this is a **constructor**;  it gets called when we create a new instance of a class
