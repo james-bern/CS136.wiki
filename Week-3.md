@@ -754,7 +754,7 @@ _E.g.,_
 
 <!-- _Note:_ This sequence of steps is just a rough guide. Don't forget to experiment and to follow your heart. -->
 
-# Part 1: CowArrayList
+# Part 1: CowArrayList (String version)
 
 ## Brainstorm the Data Structure
 
