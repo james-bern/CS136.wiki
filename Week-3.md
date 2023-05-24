@@ -822,9 +822,7 @@ class CowArrayList {
 }
 ```
 
-Before we go any further:
-
-0. Build and run your data structure’s `main()`. If you made any typos, let’s find and fix them now. The compiler will tell you exactly what line they’re on.
+> 0. Build and run your data structure’s `main()`. If you made any typos, let’s find and fix them now. The compiler will tell you exactly what line they’re on.
 
 ### CowArrayList() { ... }
 #### Usage Code
