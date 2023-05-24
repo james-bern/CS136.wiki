@@ -796,7 +796,7 @@ System.out.println(arrayList); // [ Hello, Cruel, World, Hello, ]
 <!--Unfortunately, our brainstorming usage code can’t really help us right now, because it uses ALL the functions. I recommend you throw away your brainstorming code (_**don’t comment it out; delete it**_)-->
 <!-- We will repeat this sequence of steps until we’re done: -->
 
-0. Start with an empty class.
+0. Start with a class that is empty except for a `public static void main(String[] args) { }`.
 1. Decide what method you will implement and test next, but do NOT start implementing it yet. 
 2. Add some code to the data structure’s `main()` that _uses_ the method (this is called **usage code**). Consider including:
     * Print statements (`System.out.println(...)`, `Cow.printArray(...)`, _etc._).
