@@ -8,10 +8,6 @@
 
 # Notes 0
 
-These notes summarize the relavent slides from class.
-
-If you are ready to begin the Homework, click the link in the dropdown menu to the right.
-
 ## about these notes
 
 * ☕ fun Java fact!
