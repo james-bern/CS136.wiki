@@ -803,7 +803,7 @@ System.out.println(arrayList); // [ Hello, Cruel, World, Hello, ]
 ## Implement and Test the Data Structure
 
 
-The brainstorming step gives us a list of methods we need to implement. Here is mine:
+The brainstorming step gives us a list of methods we need to implement, _e.g.:_
 
 * `CowArrayList() { ... }`
     * `CowArrayList()` is a **constructor.**  It gets called automatically when we create a new CowArrayList instance, _e.g.,_ `CowArrayList arrayList = new CowArrayList();`
