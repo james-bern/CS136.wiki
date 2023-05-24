@@ -797,11 +797,11 @@ System.out.println(arrayList); // [ Hello, Cruel, World, Hello, ]
 <!-- We will repeat this sequence of steps until we’re done: -->
 
 0. Start with a class that is empty except for a `public static void main(String[] args) { }`.
-1. Decide what method you will implement and test next, but do NOT start implementing it yet. 
+1. Decide what method you will implement and test next, but do NOT start coding it up yet. 
 2. Add some code to the data structure’s `main()` that _uses_ the method (this is called **usage code**). Consider including:
     * Print statements (`System.out.println(...)`, `Cow.printArray(...)`, _etc._).
     * Comments saying what each print statement will print _if your implementation of the method is correct_. 
-3. Implement the method.
+3. Actually code up the method. This code is called the **implementaion**.
 4. Build and run the data structure’s `main()`, and carefully make sure that:
     * The method works correctly.
     * You didn’t mess up any other methods while implementing it.
