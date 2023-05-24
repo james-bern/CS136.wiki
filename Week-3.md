@@ -809,7 +809,7 @@ The brainstorming code gives us the following todo list:
 ## Implement the Data Structure
 
 Try doing this yourself first.
-I give a rough outline of how I might do it below.
+For reference, I give a rough outline of how I might do it below:
 
 ### `class CowArrayList { ... }`
 
