@@ -6,8 +6,6 @@
 
 🥇 _**Write the usage code first. —Casey Muratori**_
 
-# Notes
-
 # Week 0
 
 These notes summarize the relavent slides from class.
