@@ -820,7 +820,8 @@ class CowArrayList {
 }
 ```
 
-Build and run your data structure’s `main()` and correct any typos.
+Make sure to build and run your data structure’s `main()` and correct any typos.
+The compiler will tell you (roughly) what line any errors are on.
 
 ### `CowArrayList() { ... }`
 #### Usage Code
