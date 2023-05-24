@@ -797,7 +797,7 @@ arrayList.add(arrayList.get(0)); // NOTE: in C++, i would prefer arrayList[0]
 System.out.println(arrayList); // [ Hello, Cruel, World, Hello, ]
 ```
 
-## Implement and Test the Data Structure
+## Implement the Data Structure
 
 
 The brainstorming step gives us a list of methods we need to implement, _e.g.:_
