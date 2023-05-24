@@ -740,7 +740,6 @@ _E.g.,_
 * to **add** (_aka_ **append**, **push back**) an element to an array list…
     * if the internal array is full…
          * create a new array that is two times the length of the current internal array
-             * this new array will become the array list’s new internal array
          * copy the elements of the current internal array over into the new array
          * update the array list’s internal array reference to refer to the new array
     * write the element to the first available empty slot in the internal array
