@@ -8,7 +8,7 @@
 
 # Notes 0
 
-## about these notes
+## emojis
 
 * ☕ fun Java fact!
 * 🐍 comparison to Python
@@ -16,6 +16,8 @@
 * ☠ danger (common misconception or potential source of bugs)
 * ⏱ runtime
 * 🐘 space
+
+## side by side equivalent code
 
 <table>
 <tr><td>a piece of code</td><td>equivalent code</td><td>equivalent code</td><td>equivalent code</td></tr>
