@@ -792,7 +792,7 @@ The brainstorming code gives us the following todo list:
 * `void add(String element) { ... }`
 * `void insert(int index, String element) { ... }`
 
-## Plan: One thing at a time
+## Implement the Data Structure
 <!--It is ludicrously important that we _**implement and test one thing at a time**_.-->
 <!--Unfortunately, our brainstorming usage code can’t really help us right now, because it uses ALL the functions. I recommend you throw away your brainstorming code (_**don’t comment it out; delete it**_)-->
 <!-- We will repeat this sequence of steps until we’re done: -->
