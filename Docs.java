@@ -1,17 +1,27 @@
 class CowArrayList {
     int length;
-    int capacity;
     String[] internalArray;
     CowArrayList() {
         this.length = 0;
-        this.capacity = 4;
-        this.internalArray = new String[this.capacity];
+        this.internalArray = new String[4];
+    }
+
+    public String toString() {
+        String result = "< ";
+        for (int i = 0; i < length; ++i) {
+            result += this.get(i) + ", ";
+        }
+        result += ">";
+        return result;
+    }
+
+    String get(int index) {
+        return this.internalArray[index];
     }
 
     void add(String element) {
-        if (this.length == this.capacity) { // internal array is full
-            this.capacity *= 2;
-            String[] newInternalArray = new String[this.capacity];
+        if (this.length == this.internalArray.length) { // internal array is full
+            String[] newInternalArray = new String[2 * this.internalArray.length];
             for (int i = 0; i < this.length; ++i) {
                 newInternalArray[i] = this.internalArray[i];
             }
@@ -22,13 +32,11 @@ class CowArrayList {
 
     public static void main(String[] args) {
         CowArrayList arrayList = new CowArrayList();
+        arrayList.add("Hello");
+        arrayList.add("World");
+        System.out.println(arrayList); // [ null, null, null, null, ]
         System.out.println(arrayList.length);    // 0
-        System.out.println(arrayList.capacity);  // 4
-        Cow.printArray(arrayList.internalArray); // [ null, null, null, null, ]
-        for (int i = 0; i < 9; ++i) {
-            arrayList.add(Cow.pokemon[i]);
-            Cow.printArray(arrayList.internalArray);
-        }
+
         // [ Bulbasaur, null, null, null, ]
         // [ Bulbasaur, Ivysaur, null, null, ]
         // [ Bulbasaur, Ivysaur, Venusaur, null, ]
@@ -36,7 +44,11 @@ class CowArrayList {
         // [ Bulbasaur, Ivysaur, Venusaur, Charmander, Charmeleon, null, null, null, ]
         // ...
         // [ Bulbasaur, ..., Blastoise, null, ..., null, ]
-        System.out.println(arrayList.length);    // 9
-        System.out.println(arrayList.capacity);  // 16
+        for (int i = 0; i < 9; ++i) {
+            arrayList.add(Cow.pokemon[i]);
+            System.out.println(arrayList);
+        }
+
+        System.out.println(arrayList.length); // 9
     }
 }

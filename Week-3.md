@@ -666,12 +666,6 @@ for (int i = 0; i < n; ++i) {
 
 
 
----
----
----
-* *the for loop and while loop versions are exactly the same except for how they treat `continue`
-
-
 ## String
 
 <table>
@@ -782,7 +776,12 @@ As Casey Muratori says, "[Imagine] how the [data structure] would work if it had
 Here is my brainstorming usage code, which messes about with an array list of TODO:
 
 ```java
-TODO
+CowArrayList arrayList = new CowArrayList();
+arrayList.add("Hello");
+arrayList.add("World");
+arrayList.insert(1, "Cruel");
+arrayList.add(arrayList.get(0));
+System.out.println(arrayList);
 ```
 
 I chose TODO
@@ -840,59 +839,18 @@ Before we go any further:
 ### CowArrayList() { ... }
 #### Usage Code
 Try writing the usage code yourself!--Here is my code for reference:
-```java
-class CowArrayList {
-
-    public static void main(String[] args) {
-        CowArrayList arrayList = new CowArrayList();
-        System.out.println(arrayList.length);   // 0
-    }
-}
-```
-
-Try compiling!--The compile errors are like a mini TODO list :D
-#### Implementation
-
-Try writing the implementation code yourself!--Here is my code for reference.
-
-```java
-class CowArrayList {
-    int length;
-    int capacity;
-    String[] internalArray;
-    CowArrayList() {
-        this.length = 0;
-        this.internalArray = new String[4];
-    }
-
-    public static void main(String[] args) {
-        CowArrayList arrayList = new CowArrayList();
-        System.out.println(arrayList.length);    // 0      Cow.printArray(arrayList.internalArray); // [ null, null, null, null, ]
-
-        // [ Bulbasaur, null, null, null, ]
-        // [ Bulbasaur, Ivysaur, null, null, ]
-        // [ Bulbasaur, Ivysaur, Venusaur, null, ]
-        // [ Bulbasaur, Ivysaur, Venusaur, Charmander, ]
-        // [ Bulbasaur, Ivysaur, Venusaur, Charmander, Charmeleon, null, null, null, ]
-        // ...
-        // [ Bulbasaur, ..., Blastoise, null, ..., null, ]
-        for (int i = 0; i < 9; ++i) {
-            arrayList.add(Cow.pokemon[i]);
-            Cow.printArray(arrayList.internalArray);
-        }
-
-        System.out.println(arrayList.length);    // 9
-    }
-}
-```
-
-Try compiling!--The compile errors are like a mini TODO list :D
+Try compiling!--The compile errors are like a mini TODO list :)
 #### Implementation
 Try writing the implementation yourself!--Here is my code for reference:
+### public String toString() { ... }
+While printing the internal array has worked for now, a user of our class should be able to just call `System.out.println(arrayList);` and see something reasonable.
+#### Usage Code
+#### Implementation
+
+
 ```java
 class CowArrayList {
     int length;
-    int capacity;
     String[] internalArray;
     CowArrayList() {
         this.length = 0;
@@ -931,24 +889,8 @@ class CowArrayList {
     }
 }
 ```
-### public String toString() { ... }
-While printing the internal array has worked for now, a user of our class should be able to just call `System.out.println(arrayList);` and see something reasonable.
-#### Usage Code
-#### Implementation
 
 
-
-
-
----
----
----
----
----
----
----
----
----
 
 
 ```
