@@ -809,7 +809,7 @@ The brainstorming step gives us a list of methods we need to implement, _e.g.:_
 * `void add(String element) { ... }`
 * `void insert(int index, String element) { ... }`
 
-### Getting started
+### class CowArrayList { ... }
 
 Let's start our implementation with a nice empty class:
 
