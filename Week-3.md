@@ -809,8 +809,8 @@ The brainstorming step gives us a list of methods we need to implement. My list 
     * `CowArrayList()` is a **constructor.**  It gets called automatically when we create a new CowArrayList instance, _e.g.,_ `CowArrayList arrayList = new CowArrayList();`
 * `public String toString() { ... }`
     * **`toString()`** is a special  method in Java that gets called automatically when print an instance of a class, _e.g.,_ `System.out.println(arrayList);`
-* `void add(String element) { ... }
-* `void insert(int index, String element) { ... }
+* `void add(String element) { ... }`
+* `void insert(int index, String element) { ... }`
 
 ### Getting started
 
