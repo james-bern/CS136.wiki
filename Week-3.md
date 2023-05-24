@@ -743,16 +743,13 @@ _E.g.,_
 ## `void insert(int index, ElementType element) { ... }`
 
 
-# Homework
+# Homework Overview
 
-
-## Homework Overview
-
-* We will implement an array list called `CowArrayList`.
+1. We will implement an array list called `CowArrayList`.
     * First we will brainstorm.
     * Then we will implement a version that stores `String`'s.
     * Finally, I will show you how to make it **generic**, _i.e.,_ able to store any type. E.g., we can instantiate a `CowArrayList<String>` for storing `String`'s, a `CowArrayList<Vector2>` for storing `Vector2`'s, and so on.
-* We will use a variety of `CowArrayList`'s to write a fun game.
+2. We will use a variety of `CowArrayList`'s to write a fun game.
 
 
 <!-- _Note:_ This sequence of steps is just a rough guide. Don't forget to experiment and to follow your heart. -->
