@@ -87,8 +87,8 @@ class CowArrayList {
 Before going any further, build and run your data structure’s `main()`.
 The compiler will tell you where any errors are.
 
-### `CowArrayList() { ... }`
-### `public String toString() { ... }`
+### `CowArrayList()`
+### `public String toString()`
 ### `String get(int index)`
 ### `void add(String element)`
 ### `void insert(int index, String element)`
