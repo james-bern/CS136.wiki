@@ -811,6 +811,8 @@ The brainstorming code gives us the following todo list:
 Try doing this yourself first.
 For reference, I give a rough outline of how I might do it below:
 
+---
+
 ### `class CowArrayList { ... }`
 
 Let's start our implementation with a nice empty class:
