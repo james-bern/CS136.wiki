@@ -745,16 +745,7 @@ _E.g.,_
 
 # Homework
 
-## Overview
-
-* We will implement an array list called `CowArrayList`.
-    * First we will brainstorm.
-    * Then we will implement a version that stores `String`'s.
-    * Finally, I will show you how to make it **generic**, _i.e.,_ able to store any type. E.g., we can instantiate a `CowArrayList<String>` for storing `String`'s, a `CowArrayList<Vector2>` for storing `Vector2`'s, and so on.
-* We will use a variety of `CowArrayList`'s to write a fun game.
-
-### Implementation Philosophy: One thing at a time
-
+## Implementation Philosophy: One thing at a time
 <!--It is ludicrously important that we _**implement and test one thing at a time**_.-->
 <!--Unfortunately, our brainstorming usage code can’t really help us right now, because it uses ALL the functions. I recommend you throw away your brainstorming code (_**don’t comment it out; delete it**_)-->
 <!-- We will repeat this sequence of steps until we’re done: -->
@@ -768,6 +759,15 @@ _E.g.,_
     * The method works correctly.
     * You didn’t mess up any other methods while implementing it.
     * _Note_: You may not be able to test everything yet; just do the best you can and then return to step (1). 
+
+## Overview
+
+* We will implement an array list called `CowArrayList`.
+    * First we will brainstorm.
+    * Then we will implement a version that stores `String`'s.
+    * Finally, I will show you how to make it **generic**, _i.e.,_ able to store any type. E.g., we can instantiate a `CowArrayList<String>` for storing `String`'s, a `CowArrayList<Vector2>` for storing `Vector2`'s, and so on.
+* We will use a variety of `CowArrayList`'s to write a fun game.
+
 
 <!-- _Note:_ This sequence of steps is just a rough guide. Don't forget to experiment and to follow your heart. -->
 
