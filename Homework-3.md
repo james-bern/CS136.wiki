@@ -18,7 +18,7 @@
 
 <!-- _Note:_ This sequence of steps is just a rough guide. Don't forget to experiment and to follow your heart. -->
 
-# Part 1: class CowArrayList // (String version)
+# Part 1: `class CowArrayList { ... } // (String version)`
 
 ## Brainstorm the Data Structure
 
@@ -147,7 +147,7 @@ class CowArrayList {
 @TODO: insert@
 ```
 
-# class CowArrayList<ElementType> { ... }
+# Part 2: `class CowArrayList<ElementType> { ... }`
 
 ```java
 class CowArrayList<ElementType> {
@@ -165,4 +165,5 @@ class CowArrayList<ElementType> {
     }
 }
 ```
-## Use the Data Structure
+
+# Part 3: `class HelicopterGame extends App { ... }`
