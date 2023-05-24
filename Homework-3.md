@@ -7,7 +7,7 @@
 /__/     \__\ | _| `._____|| _| `._____/__/     \__\  |__|        |_______||__| |_______/       |__|
 ```
 
-# Homework Overview
+# Overview
 0. [Open the notes from class in a new tab (`Command` + click on Mac; `Ctrl` + click on Windows)](https://github.com/james-bern/CS136/wiki/Notes#notes-3)
 1. Implement an array list called `CowArrayList` that stores `String`'s.
     * Brainstorm.
