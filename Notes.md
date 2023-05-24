@@ -6,7 +6,7 @@
 
 🥇 _**Write the usage code first. —Casey Muratori**_
 
-# Week 0
+# Notes 0
 
 These notes summarize the relavent slides from class.
 
@@ -714,7 +714,7 @@ _E.g.,_
     * _e.g.,_ imagine a `List<String> list;` that stores the sequence of elements `"How", "Now", "Brown", "Cow"`. Calling `list.get(2)` should return `"Brown"`, which is `list`'s 2nd element
     * ☠️ ordered does NOT mean the same thing as sorted
 
-# Week 3
+# Notes 3
 
 ## array list
 
