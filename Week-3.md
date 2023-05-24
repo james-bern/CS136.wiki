@@ -821,7 +821,7 @@ class CowArrayList {
 ```
 
 Before going any further, to build and run your data structure’s `main()`.
-The compiler will tell you (roughly) what line any errors are on.
+The compiler will tell you where any errors are.
 
 ### `CowArrayList() { ... }`
 #### Usage Code
