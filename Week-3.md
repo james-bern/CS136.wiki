@@ -757,6 +757,8 @@ _E.g.,_
 
 <!-- _Note:_ This sequence of steps is just a rough guide. Don't forget to experiment and to follow your heart. -->
 
+# Part 1: Implementing an Array List
+
 ## Brainstorm the Data Structure
 
 First, we need to answer the question: _“How will users interact with our data structure?”_ Said another way: _“What public-facing methods and variables should our data structure have?”_
