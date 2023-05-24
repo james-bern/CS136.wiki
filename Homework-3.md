@@ -44,8 +44,8 @@ arrayList.add("World");
 arrayList.insert(1, "Cruel");
 arrayList.add(arrayList.get(0)); // NOTE: in C++, i would prefer arrayList[0]
 System.out.println(arrayList); // [ Hello, Cruel, World, Hello, ]
-arrayList.removeElementAt(1);
-System.out.println(arrayList); // [ Hello, World, Hello, ]
+arrayList.removeElementAt(2);
+System.out.println(arrayList); // [ Hello, Cruel, Hello, ]
 ```
 
 ### The brainstorming code gives us the following todo list:
