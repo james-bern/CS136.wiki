@@ -74,7 +74,7 @@ class CowArrayList {
 }
 ```
 
-Before going any further, to build and run your data structure’s `main()`.
+Before going any further, build and run your data structure’s `main()`.
 The compiler will tell you where any errors are.
 
 ### `CowArrayList() { ... }`
