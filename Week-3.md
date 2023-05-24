@@ -793,9 +793,7 @@ CowArrayList arrayList = new CowArrayList();
 arrayList.add("Hello");
 arrayList.add("World");
 arrayList.insert(1, "Cruel");
-// NOTE in C++, i would prefer arrayList[0] over arrayList.get(0)
-//      however, in Java we cannot overload the square brackets
-arrayList.add(arrayList.get(0));
+arrayList.add(arrayList.get(0)); // NOTE in C++, i would prefer arrayList[0]
 System.out.println(arrayList); // [ Hello, Cruel, World, Hello, ]
 ```
 
