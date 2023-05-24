@@ -7,7 +7,7 @@
 
 <!-- _Note:_ This sequence of steps is just a rough guide. Don't forget to experiment and to follow your heart. -->
 
-# Part 1: CowArrayList (String version)
+# Part 1: class CowArrayList // (String version)
 
 ## Brainstorm the Data Structure
 
@@ -33,6 +33,8 @@ arrayList.add("World");
 arrayList.insert(1, "Cruel");
 arrayList.add(arrayList.get(0)); // NOTE: in C++, i would prefer arrayList[0]
 System.out.println(arrayList); // [ Hello, Cruel, World, Hello, ]
+arrayList.removeElementAt(1);
+System.out.println(arrayList); // [ Hello, World, Hello, ]
 ```
 
 ### The brainstorming code gives us the following todo list:
@@ -43,12 +45,9 @@ System.out.println(arrayList); // [ Hello, Cruel, World, Hello, ]
     * this is a special  method in Java that gets called when we `System.out.print` an instance of a class
 * `void add(String element) { ... }`
 * `void insert(int index, String element) { ... }`
+* `void removeElementAt(int index) { ... }`
 
 ## Implement the Data Structure
-<!--It is ludicrously important that we _**implement and test one thing at a time**_.-->
-<!--Unfortunately, our brainstorming usage code can’t really help us right now, because it uses ALL the functions. I recommend you throw away your brainstorming code (_**don’t comment it out; delete it**_)-->
-<!-- We will repeat this sequence of steps until we’re done: -->
-
 0. Start with a class that is empty except for a `public static void main(String[] args) { }`.
 1. Decide what method you will implement and test next, but do NOT start coding it up yet. 
 2. Add some code to the data structure’s `main()` that _uses_ the method (this is called **usage code**). Consider including:
@@ -136,6 +135,8 @@ class CowArrayList {
 ```
 @TODO: insert@
 ```
+
+# class CowArrayList<ElementType> { ... }
 
 ```java
 class CowArrayList<ElementType> {
