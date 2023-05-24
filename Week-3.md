@@ -807,10 +807,7 @@ System.out.println(arrayList); // [ Hello, Cruel, World, Hello, ]
     * You didn’t mess up any other methods while implementing it.
     * _Note_: You may not be able to test everything yet; just do the best you can and then return to step (1). 
 
-## Reference Implementation
-
-Try doing this yourself first.
-For reference, I give a rough outline of how I might do it below:
+## Reference Implementation (for after you finish or if you get stuck)
 
 ### `class CowArrayList { ... }`
 
