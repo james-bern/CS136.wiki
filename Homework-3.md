@@ -80,6 +80,7 @@ class CowArrayList {
     public static void main(String[] args) {
 
     }
+
 }
 ```
 
@@ -100,13 +101,24 @@ While printing the internal array has worked for now, a user of our class should
 
 ```java
 class CowArrayList {
-    int length;
-    String[] internalArray;
+
+    int length; // number of elements stored in array list
+    String[] internalArray; // length of this internal array is array list's capacity
+
     CowArrayList() {
         this.length = 0;
-        this.capacity = 4;
-        this.internalArray = new String[this.capacity];
+        this.internalArray = new String[4];
     }
+
+    public String toString() {
+        String result = "< ";
+        for (int i = 0; i < length; ++i) {
+            result += this.get(i) + ", ";
+        }
+        result += ">";
+        return result;
+    }
+
 
     void add(String element) {
         if (this.length == this.internalArray.length) { // internal array is full
@@ -137,32 +149,29 @@ class CowArrayList {
 
         System.out.println(arrayList.length);    // 9
     }
+
 }
 ```
-
-
-
-
-```
-@TODO: insert@
-```
-
 # Part 2: `CowArrayList<ElementType>`
 
 ```java
 class CowArrayList<ElementType> {
     int length; // number of elements stored in array list
-    int capacity; // length of the internal array
-    ElementType[] array;
+    ElementType[] internalArray; // length of this internal array is array list's capacity
 
     @SuppressWarnings("unchecked")
     CowArrayList() {
         this.length = 0;
-        this.capacity = 16;
         // NOTE: Java doesn't allow new ElementType[this.capacity], so
         //       we use this workaround (make array of Object's and cast)
         this.array = (ElementType[]) new Object[this.capacity];
     }
+
+    ...
+
+    void add(ElementType element) { ... }
+
+    ...
 }
 ```
 
