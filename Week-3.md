@@ -745,10 +745,10 @@ _E.g.,_
 
 # Homework Overview
 
-1. We will implement an array list called `CowArrayList`.
+1. We will implement an array list called `CowArrayList` that stores `String`'s.
     * First we will brainstorm.
-    * Then we will implement a version that stores `String`'s.
-    * Finally, I will show you how to make it **generic**, _i.e.,_ able to store any type. E.g., we can instantiate a `CowArrayList<String>` for storing `String`'s, a `CowArrayList<Vector2>` for storing `Vector2`'s, and so on.
+    * Then we will implement it one method at a time.
+2.  I will show you how to make `CowArrayList` **generic**, _i.e.,_ able to store any type. E.g., we can instantiate a `CowArrayList<String>` for storing `String`'s, a `CowArrayList<Vector2>` for storing `Vector2`'s, and so on.
 2. We will use a variety of `CowArrayList`'s to write a fun game.
 
 
