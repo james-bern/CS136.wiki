@@ -157,6 +157,10 @@ for(inti = 0; i
 * the unary **not** operator flips the value of a boolean
     * 🐍 Python’s equivalent operator is `not`
 
+## testing inequality
+* 
+    * `(!(intA == intB))` —> ‘(intA != intB)`
+
 ## &&
 
 ## ||
