@@ -1,5 +1,3 @@
-# Homework 3
-
 1. We will implement an array list called `CowArrayList` that stores `String`'s.
     * First we will brainstorm.
     * Then we will implement it one method at a time.
