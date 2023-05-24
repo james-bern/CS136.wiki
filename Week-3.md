@@ -805,7 +805,7 @@ The brainstorming step gives us a list of methods we need to implement, _e.g.:_
 * `CowArrayList() { ... }`
     * this is a **constructor**;  it gets called when we create a new instance of a class
 * `public String toString() { ... }`
-    * this is a special  method in Java that gets called when print an instance of a class
+    * this is a special  method in Java that gets called when we `System.out.print` an instance of a class
 * `void add(String element) { ... }`
 * `void insert(int index, String element) { ... }`
 
