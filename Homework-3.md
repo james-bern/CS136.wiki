@@ -88,15 +88,11 @@ Before going any further, build and run your data structure’s `main()`.
 The compiler will tell you where any errors are.
 
 ### `CowArrayList() { ... }`
-#### Usage Code
-Try writing the usage code yourself!--Here is my code for reference:
-Try compiling!--The compile errors are like a mini TODO list :)
-#### Implementation
-Try writing the implementation yourself!--Here is my code for reference:
 ### `public String toString() { ... }`
-While printing the internal array has worked for now, a user of our class should be able to just call `System.out.println(arrayList);` and see something reasonable.
-#### Usage Code
-#### Implementation
+### `void add(String element)`
+### `void insert(int index, String element)`
+### `void removeElementAt(int index)`
+### `String get(int index)`
 
 
 ```java
