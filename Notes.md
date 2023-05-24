@@ -6,7 +6,7 @@
 
 🥇 _**Write the usage code first. —Casey Muratori**_
 
-# Notes 0
+# notes 0
 
 ## emojis
 
@@ -712,7 +712,7 @@ _E.g.,_
     * _e.g.,_ imagine a `List<String> list;` that stores the sequence of elements `"How", "Now", "Brown", "Cow"`. Calling `list.get(2)` should return `"Brown"`, which is `list`'s 2nd element
     * ☠️ ordered does NOT mean the same thing as sorted
 
-# Notes 3
+# notes 3
 
 ## array list
 
