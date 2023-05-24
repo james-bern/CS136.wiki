@@ -854,6 +854,7 @@ class CowArrayList {
 Try compiling!--The compile errors are like a mini TODO list :D
 #### Implementation
 
+````md
 <details>
 <summary>Try writing the implementation code yourself!--Here is my code for reference.</summary>
 
@@ -889,6 +890,7 @@ class CowArrayList {
 ```
 
 </details>
+````
 
 Try compiling!--The compile errors are like a mini TODO list :D
 #### Implementation
