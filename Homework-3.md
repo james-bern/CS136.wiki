@@ -1,8 +1,19 @@
-1. We will implement an array list called `CowArrayList` that stores `String`'s.
-    * First we will brainstorm.
-    * Then we will implement it one method at a time.
-2.  I will show you how to make `CowArrayList` **generic**, _i.e.,_ able to store any type. E.g., we can instantiate a `CowArrayList<String>` for storing `String`'s, a `CowArrayList<Vector2>` for storing `Vector2`'s, and so on.
-2. We will use a variety of `CowArrayList`'s to write a fun game.
+```
+     ___      .______      .______          ___   ____    ____     __       __       _______.___________.
+    /   \     |   _  \     |   _  \        /   \  \   \  /   /    |  |     |  |     /       |           |
+   /  ^  \    |  |_)  |    |  |_)  |      /  ^  \  \   \/   /     |  |     |  |    |   (----`---|  |----`
+  /  /_\  \   |      /     |      /      /  /_\  \  \_    _/      |  |     |  |     \   \       |  |     
+ /  _____  \  |  |\  \----.|  |\  \----./  _____  \   |  |        |  `----.|  | .----)   |      |  |     
+/__/     \__\ | _| `._____|| _| `._____/__/     \__\  |__|        |_______||__| |_______/       |__|
+```
+
+# Overview
+0. [Open the notes from class in a new tab (`Command` + click on Mac; `Ctrl` + click on Windows)](https://github.com/james-bern/CS136/wiki/Notes#notes-3)
+1. Implement an array list called `CowArrayList` that stores `String`'s.
+    * Brainstorm.
+    * Implement one method at a time.
+2.  Make `CowArrayList` **generic**, _i.e.,_ able to store any type. E.g., we can instantiate a `CowArrayList<String>` for storing `String`'s, a `CowArrayList<Vector2>` for storing `Vector2`'s, and so on.
+3. Use a variety of `CowArrayList`'s to write a fun game.
 
 
 <!-- _Note:_ This sequence of steps is just a rough guide. Don't forget to experiment and to follow your heart. -->
@@ -59,7 +70,7 @@ System.out.println(arrayList); // [ Hello, World, Hello, ]
     * You didn’t mess up any other methods while implementing it.
     * _Note_: You may not be able to test everything yet; just do the best you can and then return to step (1). 
 
-## Reference Implementation (for after you finish or if you get stuck)
+## Spoilers (for after you finish or if you get stuck)
 
 ### `class CowArrayList { ... }`
 
@@ -72,7 +83,7 @@ class CowArrayList {
 }
 ```
 
-Before going any further, to build and run your data structure’s `main()`.
+Before going any further, build and run your data structure’s `main()`.
 The compiler will tell you where any errors are.
 
 ### `CowArrayList() { ... }`
