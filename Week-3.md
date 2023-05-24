@@ -767,8 +767,7 @@ We will repeat this sequence of steps until we’re done:
 > 4. Build and run the data structure’s `main()`, and carefully make sure that:
 >     * The method works correctly.
 >     * You didn’t mess up any other methods while implementing it.
-> 
-> You may not be able to test everything yet; just do the best you can and then return to step (1). 
+>     * _Note_: You may not be able to test everything yet; just do the best you can and then return to step (1). 
 
 _Note:_ This sequence of steps is just a rough guide. Don't forget to experiment and to follow your heart.
 
