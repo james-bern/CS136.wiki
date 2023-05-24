@@ -809,7 +809,7 @@ The brainstorming step gives us a list of methods we need to implement, _e.g.:_
 * `void add(String element) { ... }`
 * `void insert(int index, String element) { ... }`
 
-### class CowArrayList { ... }
+### `class CowArrayList { ... }`
 
 Let's start our implementation with a nice empty class:
 
@@ -824,7 +824,7 @@ class CowArrayList {
 
 > 0. Build and run your data structure’s `main()`. If you made any typos, let’s find and fix them now. The compiler will tell you exactly what line they’re on.
 
-### CowArrayList() { ... }
+### `CowArrayList() { ... }`
 #### Usage Code
 Try writing the usage code yourself!--Here is my code for reference:
 Try compiling!--The compile errors are like a mini TODO list :)
