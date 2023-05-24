@@ -797,10 +797,7 @@ arrayList.add(arrayList.get(0)); // NOTE: in C++, i would prefer arrayList[0]
 System.out.println(arrayList); // [ Hello, Cruel, World, Hello, ]
 ```
 
-## Implement the Data Structure
-
-
-The brainstorming step gives us a list of methods we need to implement, _e.g.:_
+The brainstorming code gives us the following todo list:
 
 * `CowArrayList() { ... }`
     * this is a **constructor**;  it gets called when we create a new instance of a class
@@ -808,6 +805,9 @@ The brainstorming step gives us a list of methods we need to implement, _e.g.:_
     * this is a special  method in Java that gets called when we `System.out.print` an instance of a class
 * `void add(String element) { ... }`
 * `void insert(int index, String element) { ... }`
+
+## Implement the Data Structure
+
 
 ### `class CowArrayList { ... }`
 
