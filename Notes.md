@@ -752,4 +752,5 @@ _E.g.,_
          * update the array list’s internal array reference to refer to the new array
     * write the element to the `index`-th slot in the internal array
     * increment the array list’s length
-    * _note:_ insert is more general than add; add can be implemented by just calling `insert(this.length, element);`
+
+* _note:_ insert is more general than add; add can be implemented by just calling `insert(this.length, element);`
