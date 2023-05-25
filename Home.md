@@ -22,52 +22,48 @@ Homework is due at XXX pm on the first XXX after it is released.
 | [notes 3](https://github.com/james-bern/CS136/wiki/notes#notes-3) | [Homework 3](https://github.com/james-bern/CS136/wiki/Homework-3) | array list |
 | [notes 4](https://github.com/james-bern/CS136/wiki/notes#notes-4) | [Homework 4](https://github.com/james-bern/CS136/wiki/Homework-4) | stacks and queues |
 
-### Syllabus
+---
 
-#### What to Expect
+# Tentative Syllabus
 
-A hands-on intro to data structures.
-
-The **Lectures** will cover key points and technically interesting examples. We will Kahoot weekly. 🦉
-The **Homework** will involve challenging programming in Java. I will be there to help you along the way.
-The **Exams** will test your grasp of the homework and the Kahoot's, as well as challenge you to apply concepts in new ways. 
-
-Your final grade will have three parts.
-
-+ 50% Homework,
-+ 25% Midterm,
-+ 25% Final.
+## What to Expect
+* The **lectures** will cover key points and technically interesting examples. We will Kahoot weekly. 🦉
+* The **homework** will involve challenging programming in Java. I will be there to help you along the way.
+* The **exams** will test your grasp of the Homework and Kahoot's, as well as challenge you to apply concepts from class in new ways. 
 
 
-Homework
+* Your **final grade** will have three parts:
+    + 50% Homework
+    + 25% Midterm
+    + 25% Final
 
-You are highly encouraged to collaborate on homework provided you follow the spirit of the [50 ft rule](http://courses.cms.caltech.edu/cs171/materials/pdfs/50ft_policy.pdf).
+## Homework
 
+* You are highly encouraged to collaborate on homework provided you follow the spirit of the [50 ft rule](http://courses.cms.caltech.edu/cs171/materials/pdfs/50ft_policy.pdf).
+* Homework is graded on two axes:
+    * **Correctness**: Is the output correct?
+    * **Clarity**
+        * Is indentation reasonable?
+        * Are variable names reasonable?
+        * Are tricky bits of code explained with comments?
+        * Is repeated code pulled out into loops or functions?   
+        * Is data that tends to be passed around together pulled out into a class?
 
-Homework is graded on two axes.
+* Homework is graded on a A, B, C, S scale:
+    * A (95):  Homework that is correct and reasonably clear.
+    * B (85):  Homework with some incorrectness or major clarity issues.
+    * C (75):  Homework with major incorrectness or extreme clarity issues.
+    * S (A+):  A-tier homework that goes above and beyond (either by completing a challenging extra credit question or by pushing the regular assignment further than anticipated)
 
-* **Correctness**: Is the output correct?
-* **Clarity**
-    * Is indentation reasonable?
-    * Are variable names reasonable?
-    * Are tricky bits of code explained with comments?
-    * Is repeated code pulled out into loops or functions?   
-    * Is data that tends to be passed around together pulled out into a class?
+## Exams
 
-Grades will be assigned on an A, B, C, S scale.
+* The midterm and final exams will be in-class, paper exams with no notes permitted.
+* You may submit midterm corrections for up to a maximum of 50% of the missed points back.
+    * You must submit midterm corrections at least one week before the final.
+    * You must include an explanation of why the correct answer is correct, and, if appropriate, why your original answer was incorrect.
+    * You must physically hand your midterm corrections to Jim.
 
-A (95):  Homework that is correct and reasonably clear.
-B (85):  Homework with some incorrectness or major clarity issues.
-C (75):  Homework with major incorrectness or extreme clarity issues.
-S (A+):  A-tier homework that goes above and beyond (either by completing a challenging extra credit question or by pushing the regular assignment further than anticipated)
-
-**Exams**
-
-The midterm and final will be in-class, paper exams with no notes permitted.
-
-You may submit midterm corrections (including accompanying explanations) for up to a maximum of 50% of the missed points back.
-
-**Resources**
+## Resources
 * Java Structures Textbook and structure5 Library: http://www.cs.williams.edu/~bailey/JavaStructures/Welcome.html
 
 Inclusivity
