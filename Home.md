@@ -42,7 +42,7 @@ Homework is due at XXX pm on the first XXX after it is released.
 ## Homework
 
 * You are highly encouraged to collaborate on all homework provided you follow the spirit of the [50 ft rule](http://courses.cms.caltech.edu/cs171/materials/pdfs/50ft_policy.pdf). However, note that you cannot collaborate on the exams, and the exams are designed partly to test your understanding of the homework.
-* Homework is graded on two axes:
+* Homework is graded on these **axes**:
     * **Correctness**: Is the output correct?
     * **Clarity**
         * Is indentation reasonable?
@@ -51,7 +51,7 @@ Homework is due at XXX pm on the first XXX after it is released.
         * Is repeated code pulled out into loops or functions?   
         * Is data that tends to be passed around together pulled out into a class?
 
-* Homework is graded on a A, B, C, S scale:
+* Homework is graded on this **scale**:
     * **A** (95):  Homework that is correct and reasonably clear.
     * **B** (85):  Homework with some incorrectness or major clarity issues.
     * **C** (75):  Homework with major incorrectness or extreme clarity issues.
