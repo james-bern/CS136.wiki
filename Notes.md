@@ -14,7 +14,7 @@
 * 🐍 comparison to Python
 * ❤ follow your heart (no one right answer)
 * ☠ danger (common misconception or potential source of bugs)
-👀 spoilers/hints
+* 👀 spoilers/hints
 * ⏱ runtime
 * 🐘 space
 
