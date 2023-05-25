@@ -99,12 +99,12 @@ class CowArrayList {
 #### implementation
 ```diff
 class CowArrayList {
-+   int length;
-+   String[] internalArray;
-+   CowArrayList() {
-+       this.length = 0;
-+       this.internalArray = new String[4];
-+   }
++    int length;
++    String[] internalArray;
++    CowArrayList() {
++        this.length = 0;
++        this.internalArray = new String[4];
++    }
 
     public static void main(String[] args) {
         CowArrayList arrayList = new CowArrayList();
