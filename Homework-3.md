@@ -72,6 +72,10 @@ System.out.println(arrayList); // [ Hello, Cruel, Hello, ]
 
 ## 👀 Spoilers (for after you finish or if you get stuck)
 
+After each step, build and run your data structure’s `main()`.
+* if you just wrote usage code -- the compiler will give you a TODO list :)
+* if you just wrote an implementation -- the compiler will tell you where your typos are :)
+
 ### `class CowArrayList { ... }`
 
 ```diff
@@ -81,9 +85,6 @@ System.out.println(arrayList); // [ Hello, Cruel, Hello, ]
 +     }
 + }
 ```
-
-Before going any further, build and run your data structure’s `main()`.
-The compiler will tell you where any errors are.
 
 ### `CowArrayList() { ... }`
 #### usage code
