@@ -748,8 +748,10 @@ _E.g.,_
 * to **insert** an element to an array list such that it has a given index...
     * if the internal array is full...
          * create a new array that is two times the length of the current internal array
-         * copy the first `index` elements of the current internal array over into the new array
+         * copy the elements of the current internal array over into the new array
          * update the array list’s internal array reference to refer to the new array
+    * move all elements to the right of the `index`-th element, including the `index`-th element, one slot to the right
+        * 👀 you will want to iterate from right to left so you don’t overwrite the contents of the internal array
     * write the element to the `index`-th slot in the internal array
     * increment the array list’s length
 
