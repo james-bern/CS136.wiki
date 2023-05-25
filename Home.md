@@ -1,10 +1,11 @@
 ```
-                                             @@@@@@  
-                           _ _____  __      @@@@@@@@ 
-        (__)     ___ ___  / |___ / / /_    @@@|@@|@@@
-`\------(oo)    / __/ __| | | |_ \| '_ \   @@@\\//@@@
-  ||    (__)   | (__\__ \ | |___) | (_) |    @@||@@  
-  ||w--||       \___|___/ |_|____/ \___/       ||                                   
+                                         .___,      @@@@@@  
+                         _ _____  __  ___('v')___  @@@@@@@@ 
+        (__)   ___ ___  / |___ / / /_ `"-\._./-"' @@@|@@|@@@
+`\------(oo)  / __/ __| | | |_ \| '_ \    ^ ^     @@@\\//@@@
+  ||    (__) | (__\__ \ | |___) | (_) |             @@||@@  
+  ||w--||     \___|___/ |_|____/ \___/                ||    
+                            
 ```
 
 
@@ -74,3 +75,7 @@ Homework is due at XXX pm on the first XXX after it is released.
 ## Health/Accessibility Resources
 
 * Students with disabilities or disabling conditions who experience barriers in this course are encouraged to contact me to discuss options for access and full course participation. The Office of Accessible Education is also available to facilitate the removal of barriers and to ensure access and reasonable accommodations.  Students with documented disabilities or disabling conditions of any kind who may need accommodations for this course or who have questions about appropriate resources are encouraged to contact the Office of Accessible Education at [oaestaff@williams.edu](mailto:oaestaff@williams.edu).
+
+---
+
+* owl by hjm -- https://ascii.co.uk/art/owl
