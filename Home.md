@@ -65,7 +65,7 @@ Homework is due at XXX pm on the first XXX after it is released.
     * You must physically hand your midterm corrections to Jim.
 
 ## Resources
-* Java Structures Textbook and structure5 Library: http://www.cs.williams.edu/~bailey/JavaStructures/Welcome.html
+* Java Structures and structure5: http://www.cs.williams.edu/~bailey/JavaStructures/Welcome.html
 
 ## Inclusivity
 
