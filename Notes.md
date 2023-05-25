@@ -14,6 +14,7 @@
 * 🐍 comparison to Python
 * ❤ follow your heart (no one right answer)
 * ☠ danger (common misconception or potential source of bugs)
+👀 spoilers/hints
 * ⏱ runtime
 * 🐘 space
 
@@ -750,7 +751,7 @@ _E.g.,_
          * create a new array that is two times the length of the current internal array
          * copy the elements of the current internal array over into the new array
          * update the array list’s internal array reference to refer to the new array
-    * move all elements to the right of the `index`-th element, including the `index`-th element, one slot to the right
+    * make room for the element you are inserting by moving all elements to the right of the `index`-th element, including the `index`-th element, one slot to the right
         * 👀 you will want to iterate from right to left so you don’t overwrite the contents of the internal array
     * write the element to the `index`-th slot in the internal array
     * increment the array list’s length
