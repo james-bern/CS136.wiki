@@ -49,7 +49,7 @@ arrayList.removeElementAt(2);
 System.out.println(arrayList); // [ Hello, Cruel, Hello, ]
 ```
 
-### The brainstorming code gives us the following todo list:
+### My brainstorming code gives me the following todo list:
 
 * `CowArrayList() { ... }`
     * this **constructor** gets called automatically when we create a new instance of `CowArrayList`
