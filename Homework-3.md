@@ -72,9 +72,10 @@ System.out.println(arrayList); // [ Hello, Cruel, Hello, ]
 
 ## 👀 Spoilers (for after you finish or if you get stuck)
 
-After each step, build and run your data structure’s `main()`.
-* if you just wrote usage code -- the compiler will give you a TODO list :)
-* if you just wrote an implementation -- the compiler will tell you where your typos are :)
+After each step, I build and run my data structure’s `main()`.
+* If I just wrote usage code -- the compiler tells me what to implement next :)
+* If I just wrote an implementation -- the compiler tells me where my typos are :)
+Go compiler go!
 
 ### `class CowArrayList { ... }`
 
@@ -87,7 +88,6 @@ After each step, build and run your data structure’s `main()`.
 ```
 
 ### `CowArrayList() { ... }`
-#### usage code
 ```diff
 class CowArrayList {
     public static void main(String[] args) {
@@ -97,7 +97,6 @@ class CowArrayList {
     }
 }
 ```
-#### implementation
 ```diff
 class CowArrayList {
 +    int length;
