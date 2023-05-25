@@ -39,7 +39,7 @@ Homework is due at XXX pm on the first XXX after it is released.
 
 ## Homework
 
-* You are highly encouraged to collaborate on homework provided you follow the spirit of the [50 ft rule](http://courses.cms.caltech.edu/cs171/materials/pdfs/50ft_policy.pdf).
+* You are highly encouraged to collaborate on all homework provided you follow the spirit of the [50 ft rule](http://courses.cms.caltech.edu/cs171/materials/pdfs/50ft_policy.pdf). However, note that you cannot collaborate on the exams, and the exams are designed partly to test your understanding of the homework.
 * Homework is graded on two axes:
     * **Correctness**: Is the output correct?
     * **Clarity**
