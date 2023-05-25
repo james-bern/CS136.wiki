@@ -52,10 +52,10 @@ Homework is due at XXX pm on the first XXX after it is released.
         * Is data that tends to be passed around together pulled out into a class?
 
 * Homework is graded on a A, B, C, S scale:
-    * A (95):  Homework that is correct and reasonably clear.
-    * B (85):  Homework with some incorrectness or major clarity issues.
-    * C (75):  Homework with major incorrectness or extreme clarity issues.
-    * S (A+):  A-tier homework that goes above and beyond (either by completing a challenging extra credit question or by pushing the regular assignment further than anticipated)
+    * **A** (95):  Homework that is correct and reasonably clear.
+    * **B** (85):  Homework with some incorrectness or major clarity issues.
+    * **C** (75):  Homework with major incorrectness or extreme clarity issues.
+    * **S** (A+):  A-tier homework that goes above and beyond (either by completing a challenging extra credit question or by pushing the regular assignment further than anticipated)
 
 ## Exams
 
