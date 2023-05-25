@@ -94,7 +94,7 @@ class CowArrayList {
     public static void main(String[] args) {
 +       CowArrayList arrayList = new CowArrayList();
 +       System.out.println(arrayList.length); // 0
-+       System.out.println(arrayList.internalArray); // [ null, null, null, null, ]
++       Cow.printArray(arrayList.internalArray); // [ null, null, null, null, ]
     }
 }
 ```
@@ -110,7 +110,7 @@ class CowArrayList {
     public static void main(String[] args) {
         CowArrayList arrayList = new CowArrayList();
         System.out.println(arrayList.length); // 0
-        System.out.println(arrayList.internalArray); // [ null, null, null, null, ]
+        Cow.printArray(arrayList.internalArray); // [ null, null, null, null, ]
     }
 }
 ```
