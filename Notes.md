@@ -756,4 +756,4 @@ _E.g.,_
     * write the element to the `index`-th slot in the internal array
     * increment the array list’s length
 
-* _note:_ insert is more general than add; add can be implemented by just calling `insert(this.length, element);`
+* 👀 insert is more general than add; add can be implemented by just calling `insert(this.length, element);`
