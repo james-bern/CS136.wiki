@@ -84,7 +84,6 @@ Go compiler go!
 ```diff
 + class CowArrayList {
 +     public static void main(String[] args) {
-+ 
 +     }
 + }
 ```
