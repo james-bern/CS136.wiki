@@ -10,7 +10,7 @@
 
 # Overview
 0. [Open the notes from class in a new tab (`Command` + click on Mac; `Ctrl` + click on Windows)](https://github.com/james-bern/CS136/wiki/Notes#notes-3)
-1. Implement an array list called `CowArrayList` that stores `String`'s.
+1. Implement `CowArrayList`, an array list that stores `String`'s.
     * Brainstorm.
     * Implement one method at a time.
 2.  Make `CowArrayList` **generic**, _i.e.,_ able to store any type. E.g., we can instantiate a `CowArrayList<String>` for storing `String`'s, a `CowArrayList<Vector2>` for storing `Vector2`'s, and so on.
