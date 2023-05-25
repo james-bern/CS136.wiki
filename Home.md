@@ -30,10 +30,10 @@ Homework is due at XXX pm on the first XXX after it is released.
 ## What to Expect
 * The **lectures** will cover key points and thought-provoking examples. We will Kahoot weekly. 🦉
 * The **homework** will involve challenging programming in Java. I will be there to help you along the way.
-* The **exams** will test your grasp of the Homework and Kahoot's, as well as challenge you with new problems.
+* The **exams** will test your grasp of the homework and Kahoot's, as well as challenge you with new problems.
 
 
-* Your **final grade** will have three parts:
+* Your **final grade** will be:
     + 50% Homework
     + 25% Midterm
     + 25% Final
