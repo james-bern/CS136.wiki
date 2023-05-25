@@ -35,7 +35,7 @@ I recommend writing this particular bit of usage code on a piece of paper or in 
 * What arguments do you wish those methods took?
 * What order do you wish those arguments were in?
 
-For reference, here is my brainstorming usage code, which messes about with an array list of strings:
+### For reference, here is my brainstorming usage code:
 
 ```java
 CowArrayList arrayList = new CowArrayList();
