@@ -743,4 +743,13 @@ _E.g.,_
     * increment the array list’s length
 
 * ⏱ adding an element to an array list has worst-case runtime of $\mathcal{O}(n)$ and amortized worst-case runtime of $\mathcal{O}(1)$
+
 ## `void insert(int index, ElementType element) { ... }`
+* to **insert** an element to an array list such that it has a given index...
+    * if the internal array is full...
+         * create a new array that is two times the length of the current internal array
+         * copy the first `index` elements of the current internal array over into the new array
+         * update the array list’s internal array reference to refer to the new array
+    * write the element to the `index`-th slot in the internal array
+    * increment the array list’s length
+    * _note:_ insert is more general than add; add can be implemented by just calling `insert(this.length, element);`
