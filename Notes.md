@@ -15,8 +15,9 @@
 * ❤ follow your heart (no one right answer)
 * ☠ danger (common misconception or potential source of bugs)
 * 👀 spoilers/hints
-* ⏱ runtime
-* 🐘 space
+* ⏱ big O runtime
+* 🐘 big O space
+* 🦉 question for you to think about
 
 ## side by side equivalent code
 
@@ -757,3 +758,4 @@ _E.g.,_
     * increment the array list’s length
 
 * 👀 insert is more general than add; add can be implemented by just calling `insert(this.length, element);`
+* 🦉 the above algorithm could be made more efficient. how?
