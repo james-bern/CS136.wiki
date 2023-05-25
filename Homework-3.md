@@ -74,20 +74,45 @@ System.out.println(arrayList); // [ Hello, Cruel, Hello, ]
 
 ### `class CowArrayList { ... }`
 
-```java
-class CowArrayList {
-
-    public static void main(String[] args) {
-
-    }
-
-}
+```diff
++ class CowArrayList {
++     public static void main(String[] args) {
++ 
++     }
++ }
 ```
 
 Before going any further, build and run your data structure’s `main()`.
 The compiler will tell you where any errors are.
 
 ### `CowArrayList() { ... }`
+#### usage code
+```diff
+class CowArrayList {
+    public static void main(String[] args) {
++       CowArrayList arrayList = new CowArrayList();
++       System.out.println(arrayList.length); // 0
++       System.out.println(arrayList.internalArray); // [ null, null, null, null, ]
+    }
+}
+```
+#### implementation
+```diff
+class CowArrayList {
++   int length;
++   String[] internalArray;
++   CowArrayList() {
++       this.length = 0;
++       this.internalArray = new String[4];
++   }
+
+    public static void main(String[] args) {
+        CowArrayList arrayList = new CowArrayList();
+        System.out.println(arrayList.length); // 0
+        System.out.println(arrayList.internalArray); // [ null, null, null, null, ]
+    }
+}
+```
 ### `public String toString() { ... }`
 ### `String get(int index) { ... }`
 ### `void add(String element) { ... }`
