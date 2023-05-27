@@ -10,7 +10,7 @@
 
 ## reading emojis
 
-* i use emojis as annotations to help you study
+* i use emoji annotations to help you study
     * ☕ fun Java fact!
     * 🐍 comparison to Python
     * ❤ follow your heart (no one right answer)
@@ -83,13 +83,14 @@ if (i % 2 == 0) {
 </table>
 
 ## reading diffs
-* i use diffs to show code growing and changing over time
-    * ☠️ this is NOT the only use case of a diff; _e.g._, one could diff two students’ homework to see how similar they are
+* i will often show the step by step process by which i implement a data structure; to illustrate each step i will use something called a **diff**, which shows us the “difference” between two pieces of code
+    * i will basically always be diffing the code at the current step with the code at the previous step, _i.e._,
 ```diff
 + this line of code was just added
 - this line of code was just deleted
 this line of code was here before and is still here now
 ```
+    * ☠️ however, this is just one particular use case of a diff, which is the more general  idea of comparing two files
 
 ## whitespace
 * ☕ Java doesn't care about whitespace
