@@ -83,7 +83,7 @@ if (i % 2 == 0) {
 </table>
 
 ## reading diffs
-* i will often show the step by step process by which i implement a data structure; to illustrate each step i will use something called a **diff**, which shows us the “difference” between two pieces of code
+* to show you the step by step process by which i write code, i will use something called a **diff**, which shows us the “difference” between two files
     * i will basically always be diffing the code at the current step with the code at the previous step, _i.e._,
 ```diff
 + this line of code was just added
