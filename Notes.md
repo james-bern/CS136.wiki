@@ -83,8 +83,8 @@ if (i % 2 == 0) {
 ## reading a diff
 * i use *diffs* to show code growing and changing over time
 ```diff
-+ this line of code was added
-- this line of code was deleted
++ this line of code was just added
+- this line of code was just deleted
 this line of code was here before and is still here now
 ```
 
