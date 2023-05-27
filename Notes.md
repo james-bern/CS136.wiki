@@ -81,7 +81,8 @@ if (i % 2 == 0) {
 </table>
 
 ## reading a diff
-* i use *diffs* to show code growing and changing over time
+* i use diffs to show code growing and changing over time
+    * ☠️ this is NOT the only use case of a diff; _e.g._, one could diff two students’ homework to see how similar they are
 ```diff
 + this line of code was just added
 - this line of code was just deleted
