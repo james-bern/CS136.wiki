@@ -90,7 +90,7 @@ if (i % 2 == 0) {
 - this line of code was just deleted
 this line of code was already here last step and is still here now
 ```
-<!—* ☠️ however, this is just one particular use case of a diff, which is the more general  idea of comparing two files—>
+<!-- * ☠️ however, this is just one particular use case of a diff, which is the more general  idea of comparing two files -->
 
 ## whitespace
 * ☕ Java doesn't care about whitespace
