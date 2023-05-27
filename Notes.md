@@ -15,6 +15,7 @@
 
 * i use emoji annotations to help you study
     * ☕ fun Java fact! (NOT relevant to C/C++)
+        * “java” is another word for coffee
     * 🐮 info only relevant to our CS136 codebase
     * 🐍 comparison to Python
     * ❤ follow your heart (no one right answer)
@@ -24,7 +25,7 @@
     * 🐘 big O space
     * 🦉 question for you to think about
 
-## reading code rosetta stones
+## 🐮 reading code rosetta stones
 * i often show different pieces of code that do the exact same thing (or at leash roughly the same thing) in order to…
     * relate new concepts to old concepts
     * compare and contrast different implementations
@@ -86,7 +87,7 @@ if (i % 2 == 0) {
 </tr>
 </table>
 
-## reading step by step diffs
+## 🐮 reading step by step diffs
 * to show you the step by step process by which i write code, i will use something called a **diff**, which shows us the “difference” between two files
     * i will basically always be diffing the code at the current step with the code at the previous step, _i.e._,
 ```diff
@@ -151,10 +152,9 @@ for(inti = 0; i
 
 ## scope (curly braces)
 * a **scope** is a region of code in which variables live
+    * in Java, a scope is define by a pair of curly braces `OUTSIDE_SCOPE { INSIDE_SCOPE } OUTSIDE_SCOPE`
 
-## print
-* TODO
-    * ☕ in Java, a scope is define by a pair of curly braces `OUTSIDE_SCOPE { INSIDE_SCOPE } OUTSIDE_SCOPE`
+## ☕️ 🐮 printing stuff
 
 ## primitives
 * in Java, **primitive types** include **boolean**, **char**, **int**, and **double**
