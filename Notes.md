@@ -88,8 +88,9 @@ if (i % 2 == 0) {
 ```diff
 + this line of code was just added
 - this line of code was just deleted
-this line of code was here before and is still here now
+this line of code was already here last step and is still here now
 ```
+
     * ☠️ however, this is just one particular use case of a diff, which is the more general  idea of comparing two files
 
 ## whitespace
