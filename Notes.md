@@ -10,8 +10,8 @@
 
 ## reading emojis
 
-* ☕ fun Java fact!
 * i use emojis to help you study
+    * ☕ fun Java fact!
     * 🐍 comparison to Python
     * ❤ follow your heart (no one right answer)
     * ☠ danger (common misconception or potential source of bugs)
