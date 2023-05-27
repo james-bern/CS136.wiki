@@ -13,7 +13,7 @@
 
 ## reading emojis
 
-* i use emoji annotations to help you rea and study
+* i use emoji annotations to help you read and study
     * 🐮 info only relevant inside the world of CS136
     * ☕ fun Java fact! (NOT relevant to C/C++)
         * “java” is another word for coffee
