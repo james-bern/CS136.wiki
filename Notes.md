@@ -79,6 +79,14 @@ if (i % 2 == 0) {
 </tr>
 </table>
 
+## reading a diff
+
+```diff
++ this line of code was added
+- this line of code was deleted
+this line of code was here before and is still here now
+```
+
 ## whitespace
 * ☕ Java doesn't care about whitespace
     * however, you should!--in order to make your code readable (by you), i recommend...
