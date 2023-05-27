@@ -10,7 +10,7 @@
 
 ## reading emojis
 
-* i use emojis to help you study
+* i use emojis as annotations to help you study
     * ☕ fun Java fact!
     * 🐍 comparison to Python
     * ❤ follow your heart (no one right answer)
@@ -21,7 +21,9 @@
     * 🦉 question for you to think about
 
 ## reading code rosetta stones
-* i often show different pieces of code that do the exact same thing
+* i often show different pieces of code that do the exact same thing (or at leash roughly the same thing) in order to…
+    * relate new concepts to old concepts
+    * compare and contrast different implementations
 <table>
 <tr><td>a piece of code</td><td>equivalent code</td><td>equivalent code</td><td>equivalent code</td></tr>
 <tr>
