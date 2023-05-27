@@ -6,7 +6,7 @@
 
 🥇 _**Write the usage code first. —Casey Muratori**_
 
-# notes 0
+# notes 0: meta-notes
 
 ## reading emojis
 
