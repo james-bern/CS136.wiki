@@ -21,6 +21,12 @@
 
 # Part 1: `CowArrayList /* String version */`
 
+In programming, sometimes we want to store a bunch of things, but we don’t know ahead of time how many things we’ll need to store. Or, perhaps the number of things we need to store changes over time.
+
+We need a list. 
+
+An array list is one way of implementing a list. It is currently the best general-purpose was of doing so. C++’s `std::vector` and Python’s `list` are both array lists. 
+
 ## Brainstorm the Data Structure
 
 First, we need to answer the question: _“How will users interact with our data structure?”_ Said another way: _“What public-facing methods and variables should our data structure have?”_
