@@ -81,7 +81,7 @@ if (i % 2 == 0) {
 </table>
 
 ## reading a diff
-* i use *diffs* to show how my code grows and changes as it is written
+* i use *diffs* to show code growing and changing over time
 ```diff
 + this line of code was added
 - this line of code was deleted
