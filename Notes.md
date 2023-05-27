@@ -11,6 +11,17 @@
 * 🐮 building an running the code
 * scope, ???
 
+## abbreviations
+
+* **abbreviations** (_aka_ shortened forms) can help us avoid cluttered sentences. _I.e.,_ abbreviations spark joy.
+_E.g.,_
+
+    * _**aka**_ means “also known as”
+    * _**i.e.**_ means “in other words”
+    * _**e.g.**_ means “for example”
+
+* ☠️ abbreviations can also be super confusing, which is why I typically use `longDescriptiveVariableNames` and `longDescriptiveMethodNames()`
+
 ## reading emojis
 
 * i use emoji annotations to help you read and study
@@ -28,7 +39,7 @@
 ## 🐮 reading code rosetta stones
 * i often show different pieces of code that do the exact same thing (or at leash roughly the same thing) in order to…
     * relate new concepts to old concepts
-    * compare and contrast different implementations
+    * compare and contrast different implementations, _e.g._
 <table>
 <tr><td>a piece of code</td><td>equivalent code</td><td>equivalent code</td><td>equivalent code</td></tr>
 <tr>
@@ -718,16 +729,7 @@ String foo() {
 
 ## this.*
 
-## abbreviations
 
-* **abbreviations** (_aka_ shortened forms) can help us avoid cluttered sentences. _I.e.,_ abbreviations spark joy.
-_E.g.,_
-
-    * _**aka**_ means “also known as”
-    * _**i.e.**_ means “in other words”
-    * _**e.g.**_ means “for example”
-
-* ☠️ abbreviations can also be super confusing, which is why I typically use `longDescriptiveVariableNames` and `longDescriptiveMethodNames()`
 
 ## list
 
