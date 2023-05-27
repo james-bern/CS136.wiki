@@ -82,7 +82,7 @@ if (i % 2 == 0) {
 </tr>
 </table>
 
-## reading diffs
+## reading step by step diffs
 * to show you the step by step process by which i write code, i will use something called a **diff**, which shows us the “difference” between two files
     * i will basically always be diffing the code at the current step with the code at the previous step, _i.e._,
 ```diff
