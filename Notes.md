@@ -16,7 +16,7 @@
 * i use emoji annotations to help you study
     * ☕ fun Java fact! (NOT relevant to C/C++)
         * “java” is another word for coffee
-    * 🐮 info only relevant to our CS136 codebase
+    * 🐮 info only relevant inside the world of CS136
     * 🐍 comparison to Python
     * ❤ follow your heart (no one right answer)
     * ☠ danger (common misconception or potential source of bugs)
