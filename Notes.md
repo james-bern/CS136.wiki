@@ -8,7 +8,7 @@
 
 # notes 0
 
-## emojis
+## reading emojis
 
 * ☕ fun Java fact!
 * 🐍 comparison to Python
@@ -19,7 +19,7 @@
 * 🐘 big O space
 * 🦉 question for you to think about
 
-## side by side equivalent code
+## reading side-by-side equivalent code
 
 <table>
 <tr><td>a piece of code</td><td>equivalent code</td><td>equivalent code</td><td>equivalent code</td></tr>
