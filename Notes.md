@@ -167,6 +167,10 @@ for(inti = 0; i
 
 ## ☕️ 🐮 printing stuff
 
+## ☕️ hello world
+
+TODO class Main; break is down
+
 ## primitives
 * in Java, **primitive types** include **boolean**, **char**, **int**, and **double**
 
