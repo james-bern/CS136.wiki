@@ -66,6 +66,7 @@ System.out.println(arrayList); // [ Hello, Cruel, Hello, ]
 * `void removeElementAt(int index) { ... }`
 
 ## Implement the Data Structure
+One thing at a time!
 0. Start with a class that is empty except for a `public static void main(String[] args) { }`.
 1. Decide what method you will implement and test next, but do NOT start coding it up yet. 
 2. Add some code to the data structure’s `main()` that _uses_ the method (this is called **usage code**). Consider including:
