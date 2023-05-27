@@ -98,7 +98,7 @@ this line of code was already here last step and is still here now
 <!-- * ☠️ however, this is just one particular use case of a diff, which is the more general  idea of comparing two files -->
 
 ## whitespace
-* ☕ Java doesn't care about whitespace
+* Java doesn't care about whitespace
     * however, you should!--in order to make your code readable (by you), i recommend...
         * using whitespace consistently throughout your code
         * making sure matching curly braces should "line up"
