@@ -14,8 +14,8 @@
 
 * i use emoji annotations to help you study
     * ☕ fun Java fact!
-    * 🐮 fun CS136 fact!
-    * 🐍 fun Python fact!
+    * 🐮 info only relevant to our CS136 codebase
+    * 🐍 comparison to Python
     * ❤ follow your heart (no one right answer)
     * ☠ danger (common misconception or potential source of bugs)
     * 👀 spoilers/hints
