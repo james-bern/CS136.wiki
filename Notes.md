@@ -18,11 +18,11 @@
     * ☕ fun Java fact! (NOT relevant to C/C++)
         * “java” is another word for coffee
     * 🐍 comparison to Python
-    * ❤ follow your heart (no one right answer)
     * ☠ danger (common misconception or potential source of bugs)
     * 👀 spoilers/hints
     * ⏱ big O runtime
     * 🐘 big O space
+    * 🧪 question for you to experiment with
     * 🦉 question for you to think about
 
 ## how to read abbreviations
