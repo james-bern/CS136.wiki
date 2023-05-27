@@ -23,7 +23,7 @@
     * ⏱ big O runtime
     * 🐘 big O space
     * 🧪 question for you to experiment with
-    * 🦉 question for you to think about
+    * 💭 question for you to think about
 
 ## how to read abbreviations
 
