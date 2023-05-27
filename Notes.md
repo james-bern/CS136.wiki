@@ -6,13 +6,16 @@
 
 🥇 _**Write the usage code first. —Casey Muratori**_
 
-# notes 0: meta-notes
+# notes 0
+* notes about the notes
+* building an running the code
 
 ## reading emojis
 
 * i use emoji annotations to help you study
     * ☕ fun Java fact!
-    * 🐍 comparison to Python
+    * 🐮 fun CS136 fact!
+    * 🐍 fun Python fact!
     * ❤ follow your heart (no one right answer)
     * ☠ danger (common misconception or potential source of bugs)
     * 👀 spoilers/hints
