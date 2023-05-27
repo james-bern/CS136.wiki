@@ -11,16 +11,17 @@
 ## reading emojis
 
 * ☕ fun Java fact!
-* 🐍 comparison to Python
-* ❤ follow your heart (no one right answer)
-* ☠ danger (common misconception or potential source of bugs)
-* 👀 spoilers/hints
-* ⏱ big O runtime
-* 🐘 big O space
-* 🦉 question for you to think about
+* i use emojis to help you study
+    * 🐍 comparison to Python
+    * ❤ follow your heart (no one right answer)
+    * ☠ danger (common misconception or potential source of bugs)
+    * 👀 spoilers/hints
+    * ⏱ big O runtime
+    * 🐘 big O space
+    * 🦉 question for you to think about
 
-## reading side-by-side equivalent code
-
+## reading code rosetta stones
+* i often show different pieces of code that does the exact (ish) same thing side by side
 <table>
 <tr><td>a piece of code</td><td>equivalent code</td><td>equivalent code</td><td>equivalent code</td></tr>
 <tr>
@@ -80,7 +81,7 @@ if (i % 2 == 0) {
 </table>
 
 ## reading a diff
-
+* i use *diffs* to show how my code grows and changes as it is written
 ```diff
 + this line of code was added
 - this line of code was deleted
