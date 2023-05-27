@@ -21,7 +21,7 @@
     * 🦉 question for you to think about
 
 ## reading code rosetta stones
-* i often show different pieces of code that does the exact (ish) same thing side by side
+* i often show different pieces of code that do the exact same thing
 <table>
 <tr><td>a piece of code</td><td>equivalent code</td><td>equivalent code</td><td>equivalent code</td></tr>
 <tr>
