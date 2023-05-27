@@ -7,13 +7,14 @@
 🥇 _**Write the usage code first. —Casey Muratori**_
 
 # notes 0
-* notes about the notes
-* building an running the code
+* 🐮 notes about the notes
+* 🐮 building an running the code
+* scope, ???
 
 ## reading emojis
 
 * i use emoji annotations to help you study
-    * ☕ fun Java fact!
+    * ☕ fun Java fact! (NOT relevant to C/C++)
     * 🐮 info only relevant to our CS136 codebase
     * 🐍 comparison to Python
     * ❤ follow your heart (no one right answer)
