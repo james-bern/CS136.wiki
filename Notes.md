@@ -568,6 +568,7 @@ for (int i = 0; ((i < array.length) && (array[i] != null)); ++i) {
     int i = 0;
     while ((i < array.length) && (array[i] != null)) {
          ...
+         ++i;
     }
 }
 ```
