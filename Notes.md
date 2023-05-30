@@ -22,6 +22,7 @@
     * 🧪 question for you to experiment with
     * 💭 question for you to think about
     * 👀 spoilers/hints
+    * ✨ sparks joy
     * ⏱ big O runtime
     * 🐘 big O space
 
