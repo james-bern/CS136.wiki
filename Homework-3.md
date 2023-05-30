@@ -23,7 +23,7 @@
 
 In programming, sometimes we want to store a bunch of things, but we don’t know how many things we’ll need to store ahead if time. Or, perhaps the number of things we need to store changes over time.
 
-We need a list. 
+We need a (variable-size) list. 
 
 An array list is one way of implementing a list. An array list is a fabulous general-purpose was of implementing a list. C++’s `std::vector` and Python’s `list` are both array lists. 
 
