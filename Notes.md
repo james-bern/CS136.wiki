@@ -785,4 +785,4 @@ String foo() {
     * increment the array list’s length
 
 * 👀 insert is more general than add; add can be implemented by just calling `insert(this.length, element);`
-* 🦉 how can the above algorithm be made more efficient? give it a try!
+* 💭 how can the above algorithm be made more efficient? give it a try!
