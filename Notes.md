@@ -11,19 +11,20 @@
 * 🐮 building an running the code
 * scope, ???
 
-## 🐮 how to read emojis
+## 🐮 how to read emojis 🙂👍
 
 * i use emoji annotations to help you read and study
     * 🐮 info only relevant inside the world of CS136
     * ☕ fun Java fact! (NOT relevant to C/C++)
         * “java” is another word for coffee
     * 🐍 comparison to Python
-    * ☠ danger (common misconception or potential source of bugs)
+    * ☠ common misconception or potential source of bugs
+    * 🧪 question for you to experiment with
+    * 💭 question for you to think about
     * 👀 spoilers/hints
     * ⏱ big O runtime
     * 🐘 big O space
-    * 🧪 question for you to experiment with
-    * 💭 question for you to think about
+
 
 ## how to read abbreviations
 
