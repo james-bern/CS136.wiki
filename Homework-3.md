@@ -25,7 +25,8 @@ In programming, sometimes we want to store a bunch of things, but we don’t kno
 
 We need a (variable-size) list. 
 
-An array list is a fabulous general-purpose was of implementing a list. C++’s `std::vector` and Python’s `list` are both array lists. 
+An array list is a fabulous general-purpose was of implementing a list.
+_E.g.,_ C++’s `std::vector` and Python’s `list` are both array lists. 
 
 ## Brainstorm the Data Structure
 
