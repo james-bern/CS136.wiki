@@ -48,7 +48,7 @@ Homework is due at XXX pm on the first XXX after it is released.
         * Are variable names reasonable?
         * Are tricky bits of code explained with comments?
         * Is repeated code pulled out into loops or functions?   
-        * Is data that tends to be passed around together pulled out into a class?
+        * Is data that tends to be passed around together pulled out into classes?
 
 * Homework is graded on this **scale**:
     * **A** (95): Homework that is correct and reasonably clear.
