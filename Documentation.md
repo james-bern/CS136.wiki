@@ -71,7 +71,6 @@ class App {
     // It updates the app state and draws everything.
     // You must implement this method in the child class.
     void loop();
-
 }
 ```
 
@@ -87,19 +86,6 @@ class Paint extends App {
     void loop() {
     }
 }
-    //
-    // e.g.
-    //
-    // class Paint extends App {
-    //     public static void main(String[] arguments) {
-    //         new Paint().run();
-    //     }
-    //     
-    //     void setup() { ... }
-    //     void loop() { ... }
-    //
-    // }
-    //
 ```
 
 
