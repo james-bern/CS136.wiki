@@ -88,7 +88,7 @@ class Paint extends App {
 ```
 
 
-# ☕️ core Java stuff
+# ☕️ Java basics
 
 ## 🅰️ array
 **TODO: A sequence of contiguous elements. For primitive types, they** 
