@@ -122,7 +122,7 @@ One thing at a time!
     * You didn’t mess up any other methods while implementing it.
     * _Note_: You may not be able to test everything yet; just do the best you can and then return to step 1. 
 
-## 👀 Spoilers (for after you finish or if you get stuck)
+## 👀 Walkthrough
 
 After each step, I build and run my data structure’s `main()`. The compiler is (usually) your friend!
 * If I just wrote usage code -- the compiler will tell me what to implement next 🙂👍 
