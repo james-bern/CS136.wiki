@@ -14,15 +14,29 @@ Please use this script! It will protect you from all sorts of weirdness, e.g., f
 **Note:** For convenience, the build script does NOT care whether you add the `.java` extension, _e.g._, `buildAndRun.bat Tetris` and `buildAndRun.bat Tetris.java` are equivalent. The second version is more amenable to tab completion; e.g., I might type `b`, then press `Tab`, then type `Space`, then type `T`, then press `Tab`, and then finally press `Enter`.
 
 ## 🐄 Cow
+The Cow class adds some basic methods we'll find useful in this class.
 ```java
 class Cow {
+    // Crash the program is `b` is `false`.
+    void ASSERT(boolean b);
+
     // Prints the actual contents of an array.
     // ☠️ If the array is generic and part of another class, this will crash.
     static void printArray(ElementType[] array);
 
+    // Returns a random double.
+    // Always starts with the same random seed.
+    static double randomDouble();
+
+    // TODO static Scanner fileScanner
+
     // Names of all 151 Pokemon.
     static String[] pokemon;
 }
+```
+
+```java
+Cow.ASSERT(2 + 2 == 5);
 ```
 
 ## 🎨 App
