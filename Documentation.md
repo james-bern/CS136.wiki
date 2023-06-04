@@ -23,6 +23,7 @@ Please use this script! It will protect you from all sorts of weirdness, e.g., f
 ```c
 class Cow {
     // Prints the actual contents of an array.
+    // ☠️ If the array is generic and part of another class, this will crash.
     static void printArray(ElementType[] array);
 
     // Names of all 151 Pokemon.
