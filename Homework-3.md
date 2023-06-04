@@ -101,8 +101,8 @@ One thing at a time!
 ## 👀 Spoilers (for after you finish or if you get stuck)
 
 After each step, I build and run my data structure’s `main()`.
-* If I just wrote usage code -- the compiler tells me what to implement next :)
-* If I just wrote an implementation -- the compiler tells me where my typos are :)
+* If I just wrote usage code -- the compiler tells me what to implement next 🙂👍 
+* If I just wrote an implementation -- the compiler tells me where my typos are 🙂👍
 
 Go compiler go!
 
