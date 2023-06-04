@@ -25,11 +25,11 @@ DURING AND AFTER LAB
 
 Let's write a generic array list together.
 
-Our goals are to
-1. get more comfortable coding something up from scratch, and
-1. deeply understand array lists.
+Our goals are to:
+1. Get more comfortable coding something up from scratch
+1. Deeply understand array lists
 
-Here is an accompanying [Video](#) version of the tutorial.
+Here is an accompanying [Video](#) version of this tutorial.
 
 _Note: The first time through, I recommend you code along with me, and do exactly what I do._
 _After that, try implementing an array list from scratch on your own. You may need to do it multiple times until you can do it comfortably on your own. This is okay; just keep trying! :)_
