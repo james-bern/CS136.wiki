@@ -15,7 +15,10 @@
     1. Complete the Warmup: ???
     1. Complete the Tutorial: `ToyArrayList<ElementType>`
 * DURING AND AFTER LAB
-    1. Example: `Paint`
+    1. Complete the Project: `Paint`
+
+# Rubric
+
 
 
 <!-- _Note:_ This sequence of steps is just a rough guide. Don't forget to experiment and to follow your heart. -->
