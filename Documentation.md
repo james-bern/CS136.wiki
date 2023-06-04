@@ -19,7 +19,7 @@ Please use this script! It will protect you from all sorts of weirdness, e.g., f
 class Cow {
     // Crashes the program if b is false.
     // Super duper useful! Use this!
-    void ASSERT(boolean b);
+    static void ASSERT(boolean b);
 
     // Prints the actual contents of an array.
     // ☠️ If array is generic AND member of another class, crashes in horrifying fashion.
