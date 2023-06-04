@@ -10,13 +10,12 @@
 
 # Overview
 
-BEFORE LAB
--1. [Open the notes from class in a new tab (`Command` + click on Mac; `Ctrl` + click on Windows)](https://github.com/james-bern/CS136/wiki/Notes#notes-3)
-0. Warmup Problems: ???
-1. Tutorial: `ToyArrayList<ElementType>`
----
-DURING AND AFTER LAB
-2. Example: `Paint`
+* BEFORE LAB
+    1. [Review the notes from class in a new tab (`Command` + click on Mac; `Ctrl` + click on Windows)](https://github.com/james-bern/CS136/wiki/Notes#notes-3)
+    1. Warmup Problems: ???
+    1. Tutorial: `ToyArrayList<ElementType>`
+* DURING AND AFTER LAB
+    1. Example: `Paint`
 
 
 <!-- _Note:_ This sequence of steps is just a rough guide. Don't forget to experiment and to follow your heart. -->
@@ -29,7 +28,7 @@ Our goals are to:
 1. Get more comfortable coding something up from scratch
 1. Deeply understand array lists
 
-Here is an accompanying [Video](#) version of this tutorial. I imagine most students will prefer watching this video to reading the writeup below.
+Here is an accompanying [Video](#) version of this tutorial. I imagine most students will prefer watching this video to reading the writeup below. I recommend you do both :)
 
 _Note: The first time through, I recommend you code along with me, and do exactly what I do._
 _After that, try implementing an array list from scratch on your own. You may need to do it multiple times until you can do it comfortably on your own. This is okay; just keep trying! :)_
