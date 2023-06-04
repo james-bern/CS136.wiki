@@ -49,7 +49,7 @@ for (int i = 0; i < Cow.pokemon.length; ++i) {
 ```
 
 ## 🎨 App
-** The App class makes it easy to write games and other interactive applications. **
+**The App class makes it easy to write games and other interactive applications.**
 
 ```java
 class App {
