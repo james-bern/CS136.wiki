@@ -25,9 +25,9 @@ DURING AND AFTER LAB
 
 Let's write a generic array list together.
 
-Our goals are
-1. Get more comfortable coding something up from scratch.
-1. Understand array lists.
+Our goals are to
+1. get more comfortable coding something up from scratch, and
+1. deeply understand array lists.
 
 Here is an accompanying [Video](#) version of the tutorial.
 
