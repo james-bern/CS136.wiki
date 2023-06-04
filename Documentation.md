@@ -58,6 +58,8 @@ class App {
     App(...);
 
     // To run an App, create a new instance of it and call its run.
+    // This method calls setup() and starts looping.
+    //
     // e.g.
     //
     // class Paint extends App {
@@ -69,6 +71,7 @@ class App {
     //     void loop() { ... }
     //
     // }
+    //
     void run();
 
     // This method is called once before the app starts looping, and whenever the user presses 'R'.
