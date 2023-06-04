@@ -31,8 +31,8 @@ Our goals are
 
 Here is an accompanying [Video](#) version of the tutorial.
 
-The first time through, please code along with me, and do exactly what I do.
-Then, try it again on your own. You may need to repeat multiple times until it's comfortable.
+_Note: The first time through, I recommend you code along with me, and do exactly what I do._
+_After that, try implementing an array list from scratch on your own. You may need to do it multiple times until you can do it comfortably on your own. This is okay; just keep trying! :)_
 
 ## Motivation
 
