@@ -42,7 +42,7 @@ We need a (variable-size) list.
 
 An array list is a fabulous, general-purpose way of implementing a list.
 
-_E.g.,_ C++’s `std::vector` and Python’s `list` are both array lists. 
+<!-- _E.g.,_ C++’s `std::vector` and Python’s `list` are both array lists. -->
 
 Let's implement our own array list in Java. 🙂👍
 
