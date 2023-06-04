@@ -17,7 +17,7 @@
     1. Complete the [Tutorial](https://github.com/james-bern/CS136/wiki/Homework-3#tutorial)
 
 
-* Before Monday...
+* Before the HW is due...
     1. Complete the [Project](https://github.com/james-bern/CS136/wiki/Homework-3#project)
 
 # Rubric
@@ -47,7 +47,7 @@
 
 # Tutorial
 
-Let's write a generic array list together.
+Let's implement a generic array list together.
 
 Our goals are to:
 1. Get more comfortable coding something up from scratch
