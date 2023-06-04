@@ -23,9 +23,12 @@ DURING AND AFTER LAB
 
 # Tutorial: `ToyArrayList<ElementType>`
 
-**Please code along with me, and do exactly what I do.**
+* Let's code some Java together :)
+    * Here is a [Video Tutorial](#); a corresponding writeup is below.
+    * The first time through, please code along with me, and do exactly what I do.
+    * Then, try it again on your own. You may need to repeat multiple times until it's comfortable.
 
-[Video Tutorial](#)
+## Motivation
 
 In programming, sometimes we want to store a bunch of things, but we don’t know how many things we’ll need to store ahead if time. Or, perhaps the number of things we need to store changes over time.
 
