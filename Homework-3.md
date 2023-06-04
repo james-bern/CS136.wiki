@@ -23,10 +23,16 @@ DURING AND AFTER LAB
 
 # Tutorial: `ToyArrayList<ElementType>`
 
-* Let's code some Java together :)
-    * Here is a [Video Tutorial](#); a corresponding writeup is below.
-    * The first time through, please code along with me, and do exactly what I do.
-    * Then, try it again on your own. You may need to repeat multiple times until it's comfortable.
+Let's write a generic array list together.
+
+Our goals are
+1. Get more comfortable coding something up from scratch.
+1. Understand array lists.
+
+Here is an accompanying [Video](#) version of the tutorial.
+
+The first time through, please code along with me, and do exactly what I do.
+Then, try it again on your own. You may need to repeat multiple times until it's comfortable.
 
 ## Motivation
 
