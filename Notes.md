@@ -786,5 +786,5 @@ String foo() {
     * write the element to the `index`-th slot in the internal array
     * increment the array list’s length
 
-* 👀 insert is more general than add; add can be implemented by just calling `insert(this.length, element);`
-* 💭 how can the above algorithm be made more efficient? give it a try!
+* 👀 `insert` is more general than `add`; `add` can be implemented by just calling `this.insert(this.length, element);`
+* 💭🧪 how can the above algorithm be made more efficient? give it a try!
