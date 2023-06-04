@@ -53,7 +53,6 @@ for (int i = 0; i < Cow.pokemon.length; ++i) {
 
 ```java
 class App {
-
     // TODO
     App(...);
 
