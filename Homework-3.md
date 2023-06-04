@@ -102,7 +102,7 @@ One thing at a time!
 4. Build and run the data structure’s `main()`, and carefully make sure that:
     * The method works correctly.
     * You didn’t mess up any other methods while implementing it.
-    * _Note_: You may not be able to test everything yet; just do the best you can and then return to step (1). 
+    * _Note_: You may not be able to test everything yet; just do the best you can and then return to step 1. 
 
 ## 👀 Spoilers (for after you finish or if you get stuck)
 
