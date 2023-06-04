@@ -189,7 +189,7 @@ System.out.println(arrayList); // [81]
 ```
 
 ## 🗺️ Hashtable
-**A map/dictionary (similar to Python or Lua's dictionary). Internally, this is a very fancy array.**
+**A map/dictionary (similar to Python or Lua's dictionary). Internally, this is an array.**
 ```c
 class Hashtable<Key, Value> {
     void put(Key key, Value value);
