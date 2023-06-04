@@ -18,8 +18,10 @@
     1. Complete the Project: `Paint`
 
 # Rubric
-
-
+* C (75) - Warmup and Tutorial completed
+* B (85) - Paint can draw a multiple strokes
+* A (95) - Press 'X' to mirror drawing in X; Each stroke is a different, random color
+* S (100) - Frame by frame animation (flip book) -- press space to save keyframe, press P to playback animation
 
 <!-- _Note:_ This sequence of steps is just a rough guide. Don't forget to experiment and to follow your heart. -->
 
