@@ -25,6 +25,8 @@
     * Each stroke is a different, random color (e.g., the first stroke is green, the second stroke is red, ...)
 * **S** (100) - Project - Frame by frame animation (flip book) -- press space to save keyframe, press P to playback animation. I also implemented basic [onion skinning](https://en.wikipedia.org/wiki/Onion_skinning) (just one previous frame) to help me animate.
 
+![Alt Text](https://media.giphy.com/media/vFKqnCdLPNOKc/giphy.gif)
+
 # Submission Instructions
 * TODO upload to glow...
     * Record a video of your project using [OBS Studio](#).
