@@ -11,7 +11,7 @@
 # Overview
 
 * Before Lab...
-    1. [Review this week's Notes (to open in a new tab use `Command` + click on Mac; `Ctrl` + click on Windows)](https://github.com/james-bern/CS136/wiki/Notes#notes-3)
+    1. [Review this week's Notes (to open in a new tab -- `Command` + click on Mac; `Ctrl` + click on Windows)](https://github.com/james-bern/CS136/wiki/Notes#notes-3)
     1. Complete the Warmup: ???
     1. Complete the Tutorial: `ToyArrayList<ElementType>`
 * Before Monday...
