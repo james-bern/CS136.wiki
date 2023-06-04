@@ -36,6 +36,8 @@ class Cow {
 }
 ```
 
+### examples
+
 ```java
 Cow.ASSERT(2 + 2 == 5);
 ```
