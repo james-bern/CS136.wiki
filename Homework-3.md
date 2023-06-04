@@ -41,6 +41,10 @@
 
 # Warmup
 
+## array copy
+
+## 
+
 # Tutorial
 
 Let's write a generic array list together.
