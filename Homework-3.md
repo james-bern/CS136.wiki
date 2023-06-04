@@ -34,6 +34,8 @@
 * TODO upload to glow...
     * Record a video of your project using [OBS Studio](#).
         * Here is a [OBS Tutorial](#).
+* hours spent;
+* expected grade;
 
 <!-- _Note:_ This sequence of steps is just a rough guide. Don't forget to experiment and to follow your heart. -->
 
