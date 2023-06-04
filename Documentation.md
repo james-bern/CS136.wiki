@@ -32,7 +32,7 @@ class App {
 }
 ```
 
-# ☕️ Java stuff
+# ☕️ core Java stuff
 
 ## 🅰️ array
 **TODO: A sequence of contiguous elements. For primitive types, they** 
@@ -101,7 +101,9 @@ double y = 2.0;
 System.out.println("(" + x + ", " + y + ")");
 ```
 
-### 💪 ArrayList
+# 🔨 java.util.*
+
+## 💪 ArrayList
 **An automatically-expanding array, aka a stretchy buffer, dynamic array, vector, ... Internally, this is pretty much just an array.**
 ```c
 class ArrayList<Element> {
