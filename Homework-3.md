@@ -17,7 +17,7 @@
 
 <!-- _Note:_ This sequence of steps is just a rough guide. Don't forget to experiment and to follow your heart. -->
 
-# Tutorial: `CowArrayList /* String version */`
+# Tutorial: `TowArrayList`
 
 **Please code along with me, and do exactly what I do.**
 
