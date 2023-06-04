@@ -9,10 +9,14 @@
 ```
 
 # Overview
-0. [Open the notes from class in a new tab (`Command` + click on Mac; `Ctrl` + click on Windows)](https://github.com/james-bern/CS136/wiki/Notes#notes-3)
-1. Tutorial: `ToyArrayList<ElementType>`
 
-3. Use a variety of `CowArrayList`'s to write a fun game.
+BEFORE LAB
+-1. [Open the notes from class in a new tab (`Command` + click on Mac; `Ctrl` + click on Windows)](https://github.com/james-bern/CS136/wiki/Notes#notes-3)
+0. Warmup Problems: ???
+1. Tutorial: `ToyArrayList<ElementType>`
+---
+DURING AND AFTER LAB
+2. Example: `Paint`
 
 
 <!-- _Note:_ This sequence of steps is just a rough guide. Don't forget to experiment and to follow your heart. -->
