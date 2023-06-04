@@ -20,7 +20,7 @@
 # Rubric
 * C (75) - Warmup and Tutorial completed
 * B (85) - Project - Can draw multiple strokes
-* A (95) - Project
+* A (95) - Project - ...
     * Can press 'X' to mirror drawing in X
     * Each stroke is a different, random color (e.g., the first stroke is green, the second stroke is red, ...)
 * S (100) - Project - Frame by frame animation (flip book) -- press space to save keyframe, press P to playback animation
