@@ -26,7 +26,7 @@ class Cow {
     static void printArray(ElementType[] array);
 
     // Returns a random double.
-    // Always starts with the same random seed.
+    // FORNOW: Always starts with the same random seed.
     static double randomDouble();
 
     // TODO static Scanner fileScanner
