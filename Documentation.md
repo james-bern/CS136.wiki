@@ -59,6 +59,34 @@ class App {
 
     // To run an App, create a new instance of it and call its run.
     // This method calls setup() and starts looping.
+    void run();
+    void run(...); // TODO
+
+    // This method is called once before the app starts looping, and whenever the user presses 'R'.
+    // It sets up (or resets) the app state.
+    // You may optionally implement this method in the child class.
+    void setup();
+
+    // This method is called once per frame until the user presses 'Q'.
+    // It updates the app state and draws everything.
+    // You must implement this method in the child class.
+    void loop();
+
+}
+```
+
+### examples
+
+```java
+class Paint extends App {
+    public static void main(String[] arguments) {
+        new Paint().run();
+    }
+    void setup() {
+    }
+    void loop() {
+    }
+}
     //
     // e.g.
     //
@@ -72,22 +100,8 @@ class App {
     //
     // }
     //
-    void run();
-
-    // This method is called once before the app starts looping, and whenever the user presses 'R'.
-    // It sets up (or resets) the app state.
-    // You may optionally implement this method in the child class.
-    void setup();
-
-    // This method is called once per frame until the user presses 'Q'.
-    // It updates the app state and draws everything.
-    // You must implement this method in the child class.
-    void loop();
-
-    
-
-}
 ```
+
 
 # ☕️ core Java stuff
 
