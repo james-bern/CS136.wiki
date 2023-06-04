@@ -12,10 +12,10 @@
 
 * Before Lab...
     1. [Review this week's Notes (to open in a new tab -- `Command` + click on Mac; `Ctrl` + click on Windows)](https://github.com/james-bern/CS136/wiki/Notes#notes-3)
-    1. Complete the Warmup: ???
-    1. Complete the Tutorial: `ToyArrayList<ElementType>`
+    1. Complete the [Warmup](https://github.com/james-bern/CS136/wiki/Homework-3#warmup)
+    1. Complete the [Tutorial](https://github.com/james-bern/CS136/wiki/Homework-3#tutorial)
 * Before Monday...
-    1. Complete the Project: `Paint`
+    1. Complete the [Project](https://github.com/james-bern/CS136/wiki/Homework-3#project)
 
 # Rubric
 * **C** (75) - Warmup and Tutorial completed
@@ -34,7 +34,9 @@
 
 <!-- _Note:_ This sequence of steps is just a rough guide. Don't forget to experiment and to follow your heart. -->
 
-# Tutorial: `ToyArrayList<ElementType>`
+# Warmup
+
+# Tutorial
 
 Let's write a generic array list together.
 
@@ -239,4 +241,4 @@ class CowArrayList<ElementType> {
 }
 ```
 
-# Part 3: `HelicopterGame`
+# Project
