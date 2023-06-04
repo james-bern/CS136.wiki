@@ -15,7 +15,7 @@ Please use this script! It will protect you from all sorts of weirdness, e.g., f
 **Note:** For convenience, the build script does NOT care whether you add the `.java` extension, _e.g._, `buildAndRun.bat Tetris` and `buildAndRun.bat Tetris.java` are equivalent. The second version is more amenable to tab completion; e.g., I might type `b`, then press `Tab`, then type `Space`, then type `T`, then press `Tab`, and then finally press `Enter`.
 
 ## 🐄 Cow
-```c
+```java
 class Cow {
     // Prints the actual contents of an array.
     // ☠️ If the array is generic and part of another class, this will crash.
@@ -28,7 +28,12 @@ class Cow {
 
 ## 🌸 App
 
+```java
+class App {
+}
+```
 
+## ☕️ built-in Java classes
 
 ### 🅰️ array
 **TODO: A sequence of contiguous elements. For primitive types, they** 
