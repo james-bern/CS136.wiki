@@ -22,7 +22,7 @@ class Cow {
     void ASSERT(boolean b);
 
     // Prints the actual contents of an array.
-    // ☠️ If the array is generic and part of another class, this will crash.
+    // ☠️ If array is generic AND member of another class, crashes in horrifying fashion.
     static void printArray(ElementType[] array);
 
     // Returns a random double.
