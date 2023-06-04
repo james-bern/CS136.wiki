@@ -15,6 +15,8 @@
         * to open in a new tab -- `Command` + click on Mac; `Ctrl` + click on Windows
     1. Complete the [Warmup](https://github.com/james-bern/CS136/wiki/Homework-3#warmup)
     1. Complete the [Tutorial](https://github.com/james-bern/CS136/wiki/Homework-3#tutorial)
+
+
 * Before Monday...
     1. Complete the [Project](https://github.com/james-bern/CS136/wiki/Homework-3#project)
 
