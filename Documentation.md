@@ -1,6 +1,6 @@
 
 # 🐮 CS136 Stuff
-## ✨ buildAndRun
+## 🦇 buildAndRun.bat
 
 A tiny, cross-platform build script that clears your terminal, builds all *.java files in the current directory, runs the main method in a class of your choice, and deletes all *.class files when it's done.
 
