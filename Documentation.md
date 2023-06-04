@@ -1,6 +1,5 @@
 
-
-# ☕ Cow.java
+# 🐮 CS136 Stuff
 ## ✨ buildAndRun
 
 A tiny, cross-platform build script that clears your terminal, builds all *.java files in the current directory, runs the main method in a class of your choice, and deletes all *.class files when it's done.
@@ -26,16 +25,16 @@ class Cow {
 }
 ```
 
-## 🌸 App
+## 🎨 App
 
 ```java
 class App {
 }
 ```
 
-## ☕️ built-in Java classes
+# ☕️ Java stuff
 
-### 🅰️ array
+## 🅰️ array
 **TODO: A sequence of contiguous elements. For primitive types, they** 
 ```c
 class Element[] {
@@ -78,7 +77,7 @@ System.out.print(" after being reversed: ");
 Cow.print(array);
 ```
 
-### 🧵 String
+## 🧵 String
 **Internally, this is pretty much just an array of characters.**
 ```c
 class String {
@@ -131,7 +130,7 @@ arrayList.removeElementAt(0);
 System.out.println(arrayList); // [81]
 ```
 
-### 🗺️ Hashtable
+## 🗺️ Hashtable
 **A dictionary (similar to Python or Lua's dictionary). Internally, this is a very fancy array.**
 ```c
 class Hashtable<Key, Value> {
