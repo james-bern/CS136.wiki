@@ -19,7 +19,11 @@
 
 <!-- _Note:_ This sequence of steps is just a rough guide. Don't forget to experiment and to follow your heart. -->
 
-# Part 1: `CowArrayList /* String version */`
+# Tutorial: `CowArrayList /* String version */`
+
+**Please code along with this, and do what I do. :)**
+
+[Video Tutorial](#)
 
 In programming, sometimes we want to store a bunch of things, but we don’t know how many things we’ll need to store ahead if time. Or, perhaps the number of things we need to store changes over time.
 
