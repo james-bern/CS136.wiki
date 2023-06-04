@@ -14,11 +14,6 @@ Please use this script! It will protect you from all sorts of weirdness, e.g., f
 
 **Note:** For convenience, the build script does NOT care whether you add the `.java` extension, _e.g._, `buildAndRun.bat Tetris` and `buildAndRun.bat Tetris.java` are equivalent. The second version is more amenable to tab completion; e.g., I might type `b`, then press `Tab`, then type `Space`, then type `T`, then press `Tab`, and then finally press `Enter`.
 
-
-## 👩‍🔬 math
-* inclusive
-* exclusive
-
 ## 🐄 Cow
 ```c
 class Cow {
@@ -31,7 +26,11 @@ class Cow {
 }
 ```
 
-## 🅰️ array
+## 🌸 App
+
+
+
+### 🅰️ array
 **TODO: A sequence of contiguous elements. For primitive types, they** 
 ```c
 class Element[] {
@@ -74,7 +73,7 @@ System.out.print(" after being reversed: ");
 Cow.print(array);
 ```
 
-## 🧵 String
+### 🧵 String
 **Internally, this is pretty much just an array of characters.**
 ```c
 class String {
@@ -98,7 +97,7 @@ double y = 2.0;
 System.out.println("(" + x + ", " + y + ")");
 ```
 
-## 💪 ArrayList
+### 💪 ArrayList
 **An automatically-expanding array, aka a stretchy buffer, dynamic array, vector, ... Internally, this is pretty much just an array.**
 ```c
 class ArrayList<Element> {
@@ -127,10 +126,10 @@ arrayList.removeElementAt(0);
 System.out.println(arrayList); // [81]
 ```
 
-## 🗺 HashMap (hash table)
+### 🗺️ Hashtable
 **A dictionary (similar to Python or Lua's dictionary). Internally, this is a very fancy array.**
 ```c
-class HashMap<Key, Value> {
+class Hashtable<Key, Value> {
     void put(Key key, Value value);
     Value get(Key key);
     int size();
@@ -140,18 +139,18 @@ class HashMap<Key, Value> {
 ```
 
 ```c
-HashMap<String, Integer> map = new HashMap<String, Integer>();
-map.put("Ekans", 23);
-map.put("Arbok", 24);
-map.put("Jigglypuff", -1);
-map.put("Jigglypuff", 39);
+Hashtable<String, Integer> table = new Hashtable<String, Integer>();
+table.put("Ekans", 23);
+table.put("Arbok", 24);
+table.put("Jigglypuff", -1);
+table.put("Jigglypuff", 39);
 
-System.out.println(map.get("Jigglypuff")); // 39
+System.out.println(table.get("Jigglypuff")); // 39
 
-System.out.println(map.get("Ash Ketchum")); // null
+System.out.println(table.get("Ash Ketchum")); // null
 
 System.out.print("{ ");
-for (String key : map.keySet()) {
+for (String key : table.keySet()) {
     System.out.print("(" + key + ", " + map.get(key) + "), ");
 }
 System.out.println("}");
