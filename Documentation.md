@@ -14,7 +14,7 @@ Please use this script! It will protect you from all sorts of weirdness, e.g., f
 **Note:** For convenience, the build script does NOT care whether you add the `.java` extension, _e.g._, `buildAndRun.bat Tetris` and `buildAndRun.bat Tetris.java` are equivalent. The second version is more amenable to tab completion; e.g., I might type `b`, then press `Tab`, then type `Space`, then type `T`, then press `Tab`, and then finally press `Enter`.
 
 ## 🐄 Cow
-The Cow class provides some useful static methods and cute static variables.
+**The Cow class provides some useful static methods and cute static variables.**
 ```java
 class Cow {
     // Crashes the program if b is false.
@@ -49,8 +49,7 @@ for (int i = 0; i < Cow.pokemon.length; ++i) {
 ```
 
 ## 🎨 App
-
-The App class makes it easy to write games and other interactive applications.
+** The App class makes it easy to write games and other interactive applications. **
 
 ```java
 class App {
