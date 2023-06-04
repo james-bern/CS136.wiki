@@ -11,7 +11,7 @@
 * 🐮 building an running the code
 * scope, ???
 
-## 🐮 how to read emojis
+# 🐮 how to read emojis
 
 * i use emoji annotations to help you read and study
     * 🐮 info only relevant inside the world of CS136
