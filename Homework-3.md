@@ -253,7 +253,7 @@ class CowArrayList<ElementType> {
 # Project
 
 * For the project, you are welcome to use either...
-    * our `ToyArrayList<ElementType>`
+    * `ToyArrayList<ElementType>`
         * more fun (we wrote it ourselves!)
     * Java's [`ArrayList<ElementType>`](https://github.com/james-bern/CS136/wiki/Documentation#-arraylist)
         * more features (for-each loop, extra functions)
