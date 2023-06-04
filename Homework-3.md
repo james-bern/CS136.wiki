@@ -10,10 +10,8 @@
 
 # Overview
 0. [Open the notes from class in a new tab (`Command` + click on Mac; `Ctrl` + click on Windows)](https://github.com/james-bern/CS136/wiki/Notes#notes-3)
-1. Tutorial: `ToyArrayList`
-    * Brainstorm.
-    * Implement one method at a time.
-    * Make `CowArrayList` **generic**, _i.e.,_ able to store any type. E.g., we can instantiate a `CowArrayList<String>` for storing `String`'s, a `CowArrayList<Vector2>` for storing `Vector2`'s, and so on.
+1. Tutorial: `ToyArrayList<ElementType>`
+
 3. Use a variety of `CowArrayList`'s to write a fun game.
 
 
@@ -21,7 +19,7 @@
 
 # Tutorial: `CowArrayList /* String version */`
 
-**Please code along with this, and do what I do. :)**
+**Please code along with me, and do exactly what I do.**
 
 [Video Tutorial](#)
 
@@ -191,6 +189,8 @@ class CowArrayList {
 }
 ```
 # Part 2: `CowArrayList<ElementType>`
+
+    * Make `CowArrayList` **generic**, _i.e.,_ able to store any type. E.g., we can instantiate a `CowArrayList<String>` for storing `String`'s, a `CowArrayList<Vector2>` for storing `Vector2`'s, and so on.
 
 ```java
 class CowArrayList<ElementType> {
