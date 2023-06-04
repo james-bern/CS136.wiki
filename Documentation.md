@@ -17,7 +17,7 @@ Please use this script! It will protect you from all sorts of weirdness, e.g., f
 The Cow class adds some basic methods we'll find useful in this class.
 ```java
 class Cow {
-    // Crash the program is `b` is `false`.
+    // Crashes the program is `b` is `false`.
     void ASSERT(boolean b);
 
     // Prints the actual contents of an array.
