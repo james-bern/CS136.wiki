@@ -23,7 +23,7 @@
 * A (95) - Project - ...
     * Can press 'X' to mirror drawing in X
     * Each stroke is a different, random color (e.g., the first stroke is green, the second stroke is red, ...)
-* S (100) - Project - Frame by frame animation (flip book) -- press space to save keyframe, press P to playback animation
+* S (100) - Project - Frame by frame animation (flip book) -- press space to save keyframe, press P to playback animation. I also implemented basic [onion skinning](https://en.wikipedia.org/wiki/Onion_skinning) (just one previous frame) to help me animate.
 
 <!-- _Note:_ This sequence of steps is just a rough guide. Don't forget to experiment and to follow your heart. -->
 
