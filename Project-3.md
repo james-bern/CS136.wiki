@@ -53,7 +53,7 @@ class Paint extends App {
 }
 ```
 
-# Optional TODO List
+# TODO List
 **You can copy this into your file and delete TODO's as you go :)**
 ```java
 // TODO: Build and run the starter code.
