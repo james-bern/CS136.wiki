@@ -11,14 +11,14 @@
 # Overview
 
 * Before Lab...
-    1. Read the [Notes](https://github.com/james-bern/CS136/wiki/Notes#notes-3)
-    1. Do the [Warmup](https://github.com/james-bern/CS136/wiki/Homework-3#warmup)
-    1. Do the [Tutorial](https://github.com/james-bern/CS136/wiki/Homework-3#tutorial)
+    * Read the [Notes](https://github.com/james-bern/CS136/wiki/Notes#notes-3)
+    * Do the [Warmup](https://github.com/james-bern/CS136/wiki/Homework-3#warmup)
+    * Do the [Tutorial](https://github.com/james-bern/CS136/wiki/Homework-3#tutorial)
 
 
 * Before the HW is due...
-    1. Do the [Project](https://github.com/james-bern/CS136/wiki/Homework-3#project)
-    1. Submit the HW
+    * Do the [Project](https://github.com/james-bern/CS136/wiki/Homework-3#project)
+    * [Submit](#)
 
 # Rubric
 * **C** (75) - Warmup and Tutorial completed
