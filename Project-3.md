@@ -13,12 +13,12 @@ _________   _...._              .--.   _..._
 ```
 
 # Rubric
-* **B** (85) - Project - Can draw multiple strokes; each is a different, random color
+* **B** (85) -- Can draw multiple strokes; each is a different, random color
 
 [[/images/test.gif|ALT TEXT]]
 
-* **A** (95) - Project - Can press `X` to mirror drawing in X
-* **S** (100) - Project - Frame by frame animation (flip book) -- press `S` to save keyframe, press `P` to playback animation. I also implemented basic [onion skinning](https://en.wikipedia.org/wiki/Onion_skinning) (just one previous frame) to help me animate.
+* **A** (95) -- Can press `X` to mirror drawing in X
+* **S** (100) -- Can do frame by frame animation (flip book) -- press `S` to save keyframe, press `P` to playback animation. I also implemented basic [onion skinning](https://en.wikipedia.org/wiki/Onion_skinning) (just one previous frame) to help me animate.
 
 <!-- _Note:_ This sequence of steps is just a rough guide. Don't forget to experiment and to follow your heart. -->
 
