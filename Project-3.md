@@ -9,7 +9,6 @@
 ```
 
 # Rubric
-* **C** (75) - Warmup and Tutorial completed
 * **B** (85) - Project - Can draw multiple strokes; each is a different, random color
 
 [[/images/test.gif|ALT TEXT]]
