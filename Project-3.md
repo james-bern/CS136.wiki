@@ -12,6 +12,10 @@ _________   _...._              .--.   _..._
                         `--'  `"    '--'   '--'   `'-'   
 ```
 
+# Overview
+
+Let's use array lists to give MS Paint a run for its money :)
+
 # Rubric
 * **B** (85) -- Can draw multiple strokes; each is a different, random color
 
