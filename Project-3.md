@@ -29,9 +29,9 @@ _________   _...._              .--.   _..._
     * ✨ `ToyArrayList<ElementType>`
     * Java's [`ArrayList<ElementType>`](https://github.com/james-bern/CS136/wiki/Documentation#-arraylist)
         * _Note:_ You will need to `import java.util.ArrayList;`
+* ☠️ Build and run the starter code before you start coding!
 
 # Starter Code
-* ☠️ Build and run this code and make sure you understand every line before you start!
 ```java
 class Paint extends App {
     public static void main(String[] arguments) { new Paint().run(); }
