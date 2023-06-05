@@ -18,8 +18,8 @@ Let's use array lists to give MS Paint a run for its money :D
 
 # Rubric
 * **A** (95)
-    * Can draw multiple strokes
-    * Can press `X` to flip the drawing horizontally
+    * Click and drag to draw a stroke
+    * Press `X` to flip the drawing horizontally
 
 [[/images/test.gif|ALT TEXT]]
 
