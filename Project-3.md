@@ -34,7 +34,12 @@ Let's use array lists to give MS Paint a run for its money :D
     * ✨ `ToyArrayList<ElementType>`
     * Java's [`ArrayList<ElementType>`](https://github.com/james-bern/CS136/wiki/Documentation#-arraylist)
         * _Note:_ You will need to `import java.util.ArrayList;`
-* ☠️ Build and run the starter code before you start coding!
+
+# Optional TODO List
+```java
+// TODO: Build and run the starter code.
+//
+```
 
 # Starter Code
 ```java
