@@ -259,6 +259,26 @@ class CowArrayList<ElementType> {
 
 # Project
 
+## Starter Code
+**☠️ Build and run this code before you make any changes!**
+```java
+class Paint extends App {
+    public static void main(String[] arguments) { new Paint().run(); }
+
+    void setup() {
+        System.out.println("Press Q to quit.");
+        System.out.println("Press R to run setup() again.");
+    }
+
+    void loop() {
+        if (mousePressed) { System.out.println("Mouse Pressed"); }
+        if (mouseHeld) { System.out.println("Mouse Held"); }
+        drawLine(new Vector2(0.0, 0.0), mousePosition, new Vector3(1.0, 1.0, 1.0));
+    }
+}
+```
+
+
 * For the project, you are welcome to use either...
     * `ToyArrayList<ElementType>`
         * more fun (we wrote it ourselves!)
