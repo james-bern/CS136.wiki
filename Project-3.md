@@ -55,8 +55,12 @@ class Paint extends App {
     }
 
     void loop() {
-        if (mousePressed) { System.out.println("Mouse Pressed"); }
-        if (mouseHeld) { System.out.println("Mouse Held"); }
+        if (mousePressed) {
+            System.out.println("Mouse Pressed");
+        }
+        if (mouseHeld) {
+            System.out.println("Mouse Held");
+        }
         drawLine(new Vector2(0.0, 0.0), mousePosition, new Vector3(1.0, 1.0, 1.0));
     }
 }
