@@ -14,7 +14,7 @@ _________   _...._              .--.   _..._
 
 # Overview
 
-Let's use array lists to give MS Paint a run for its money :)
+Let's use array lists to give MS Paint a run for its money :D
 
 # Rubric
 * **A** (95)
