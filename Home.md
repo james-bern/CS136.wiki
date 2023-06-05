@@ -14,7 +14,7 @@
 
 ### Calendar
 
-* Tutorials must be completed before Lab.
+* Tutorials must be completed before the start of your Lab.
 * Projects must be submitted by **XXX pm on Monday**.
 
 
