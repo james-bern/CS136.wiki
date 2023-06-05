@@ -28,7 +28,7 @@ _________   _...._              .--.   _..._
 * Use whatever array list implementation you like.
     * ✨ `ToyArrayList<ElementType>`
     * Java's [`ArrayList<ElementType>`](https://github.com/james-bern/CS136/wiki/Documentation#-arraylist)
-        * you will need to `import java.util.ArrayList;`
+        * _Note:_ You will need to `import java.util.ArrayList;`
 
 # Starter Code
 * ☠️ Build and run this code and make sure you understand every line before you start!
