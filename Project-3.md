@@ -30,6 +30,13 @@ Let's use array lists to give MS Paint a run for its money :D
 
 <!-- _Note:_ This sequence of steps is just a rough guide. Don't forget to experiment and to follow your heart. -->
 
+# TODO's
+**You can copy this into your file and delete TODO's as you go :)**
+```java
+// TODO: Build and run the starter code.
+//
+```
+
 # Guidelines
 
 * Use `drawLine(...)` to draw.
@@ -54,13 +61,6 @@ class Paint extends App {
         drawLine(new Vector2(0.0, 0.0), mousePosition, new Vector3(1.0, 1.0, 1.0));
     }
 }
-```
-
-# TODO's
-**You can copy this into your file and delete TODO's as you go :)**
-```java
-// TODO: Build and run the starter code.
-//
 ```
 
 <!-- video; hours spent; expected grade -->
