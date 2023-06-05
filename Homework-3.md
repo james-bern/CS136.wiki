@@ -271,7 +271,7 @@ class CowArrayList<ElementType> {
 ## [Documentation](https://github.com/james-bern/CS136/wiki/Documentation)
 
 ## Starter Code
-* ☠️ Build and run this code before you make any changes!
+* ☠️ Build and run this code and make sure you understand every line before you start!
 ```java
 class Paint extends App {
     public static void main(String[] arguments) { new Paint().run(); }
