@@ -53,8 +53,6 @@ class Paint extends App {
 }
 ```
 
-# [Documentation](https://github.com/james-bern/CS136/wiki/Documentation)
-
 # Optional TODO List
 **You can copy this into your file and delete TODO's as you go :)**
 ```java
@@ -62,5 +60,4 @@ class Paint extends App {
 //
 ```
 
-# [Submit](#)
 <!-- video; hours spent; expected grade -->
