@@ -23,7 +23,10 @@ Let's use array lists to give MS Paint a run for its money :D
 
 [[/images/test.gif|ALT TEXT]]
 
-* **S** (100) -- Can do frame by frame animation (flip book) -- press `S` to save keyframe, press `P` to playback animation. I also implemented basic [onion skinning](https://en.wikipedia.org/wiki/Onion_skinning) (just one previous frame) to help me animate.
+* **S** (100) -- Frame by frame animation (flip book)
+    * Press `S` to save keyframe
+    * Press `P` to playback animation
+    * (optional) I implemented basic [onion skinning](https://en.wikipedia.org/wiki/Onion_skinning) (just one previous frame) to help me animate.
 
 <!-- _Note:_ This sequence of steps is just a rough guide. Don't forget to experiment and to follow your heart. -->
 
