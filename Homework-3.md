@@ -259,6 +259,15 @@ class CowArrayList<ElementType> {
 
 # Project
 
+## Guidelines
+* Use whatever array list implementation you like.
+    * `ToyArrayList<ElementType>`
+        * more fun (we wrote it ourselves!)
+    * Java's [`ArrayList<ElementType>`](https://github.com/james-bern/CS136/wiki/Documentation#-arraylist)
+        * more features (for-each loop, extra functions)
+        * you will need to `import java.util.ArrayList;`
+    * ☠️ Pick one and use it for everything; don't mix and match.
+
 ## Starter Code
 **☠️ Build and run this code before you make any changes!**
 ```java
@@ -279,10 +288,3 @@ class Paint extends App {
 ```
 
 
-* For the project, you are welcome to use either...
-    * `ToyArrayList<ElementType>`
-        * more fun (we wrote it ourselves!)
-    * Java's [`ArrayList<ElementType>`](https://github.com/james-bern/CS136/wiki/Documentation#-arraylist)
-        * more features (for-each loop, extra functions)
-        * you will need to `import java.util.ArrayList;`
-* ☠️ Pick one and use it for everything; don't mix and match.
