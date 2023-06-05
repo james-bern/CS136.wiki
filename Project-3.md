@@ -24,14 +24,11 @@ _________   _...._              .--.   _..._
 
 # Guidelines
 
-* You must use `drawLine(...)` to draw.
-* You may use whatever array list implementation you want.
+* Use `drawLine(...)` to draw.
+* Use whatever array list implementation you like.
     * `ToyArrayList<ElementType>`
-        * more fun (we wrote it ourselves!)
     * Java's [`ArrayList<ElementType>`](https://github.com/james-bern/CS136/wiki/Documentation#-arraylist)
-        * more features (for-each loop, extra functions)
         * you will need to `import java.util.ArrayList;`
-    * ☠️ Pick one and use it for everything; don't mix and match.
 
 # Starter Code
 * ☠️ Build and run this code and make sure you understand every line before you start!
