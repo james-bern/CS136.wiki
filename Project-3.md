@@ -8,18 +8,6 @@
                                `---'                                  
 ```
 
-# Overview
-
-* Before Lab...
-    * Read the [Notes](https://github.com/james-bern/CS136/wiki/Notes#notes-3)
-    * Do the [Warmup](https://github.com/james-bern/CS136/wiki/Homework-3#warmup)
-    * Do the [Tutorial](https://github.com/james-bern/CS136/wiki/Homework-3#tutorial)
-
-
-* Before the HW is due...
-    * Do the [Project](https://github.com/james-bern/CS136/wiki/Homework-3#project)
-    * Submit on [???](#)
-
 # Rubric
 * **C** (75) - Warmup and Tutorial completed
 * **B** (85) - Project - Can draw multiple strokes; each is a different, random color
