@@ -56,6 +56,9 @@ class Paint extends App {
 
 # [Documentation](https://github.com/james-bern/CS136/wiki/Documentation)
 
+# Hints
+* 
+
 # How to Submit
 * TODO upload to glow...
     * Record a video of your project using [OBS Studio](#).
