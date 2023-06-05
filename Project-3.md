@@ -17,11 +17,13 @@ _________   _...._              .--.   _..._
 Let's use array lists to give MS Paint a run for its money :)
 
 # Rubric
-* **B** (85) -- Can draw multiple strokes; each is a different, random color
+* **A** (95)
+    * Can draw multiple strokes
+    * Each stroke is a different, random color
+    * Can press `X` to flip the drawing horizontally
 
 [[/images/test.gif|ALT TEXT]]
 
-* **A** (95) -- Can press `X` to mirror drawing in X
 * **S** (100) -- Can do frame by frame animation (flip book) -- press `S` to save keyframe, press `P` to playback animation. I also implemented basic [onion skinning](https://en.wikipedia.org/wiki/Onion_skinning) (just one previous frame) to help me animate.
 
 <!-- _Note:_ This sequence of steps is just a rough guide. Don't forget to experiment and to follow your heart. -->
