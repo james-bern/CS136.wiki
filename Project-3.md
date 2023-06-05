@@ -21,7 +21,7 @@ Use array lists to give MS Paint a run for its money :D
 
 [[/images/test.gif|ALT TEXT]]
 
-* **S** (100) -- Frame by frame animation (flip book)
+* **S** (100) -- Bonus: Frame by frame animation (flip book)
     * Press `S` to save keyframe
     * Press `P` to playback animation
     * (optional) I implemented basic [onion skinning](https://en.wikipedia.org/wiki/Onion_skinning) (just one previous frame) to help me animate.
@@ -40,8 +40,11 @@ Use array lists to give MS Paint a run for its money :D
 ```java
 // TODO: Build and run the starter code.
 // TODO: Experiment with the starter code until you understand every line.
-// TODO: Create and draw a single stroke.
-// TODO: Extend code to multiple strokes.
+// TODO: Create (and print) a single stroke.
+// TODO: Draw a single stroke.
+// TODO: Extend code to create and draw multiple strokes.
+// TODO: Add ability to flip the drawing.
+// TODO: Bonus. 
 
 class Paint extends App {
     public static void main(String[] arguments) { new Paint().run(); }
