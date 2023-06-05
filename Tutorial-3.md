@@ -19,7 +19,7 @@ Our goals are to:
 _Note: The first time through, I recommend you code along with me, and do exactly what I do._
 _After that, try redoing the implementation from scratch on your own. You may need to do it multiple times until you can do it comfortably. This is okay; just keep trying!_ 🙂👍
 
-# Video
+# Video (click to watch)
 
 <div align="left">
       <a  href="https://www.youtube.com/embed/QO9M2AoJ4SU?rel=0">
