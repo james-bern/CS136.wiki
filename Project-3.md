@@ -38,15 +38,9 @@ Let's use array lists to give MS Paint a run for its money :D
     * Java's [`ArrayList<ElementType>`](https://github.com/james-bern/CS136/wiki/Documentation#-arraylist)
         * _Note:_ You will need to `import java.util.ArrayList;`
 
-# (Optional) Development Trajectory
-**You can copy this into your file and delete TODO's as you go :)**
-```java
-// TODO: Build and run the starter code.
-//
-```
-
 # Starter Code
 ```java
+// TODO: Build and run the starter code.
 class Paint extends App {
     public static void main(String[] arguments) { new Paint().run(); }
 
