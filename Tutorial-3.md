@@ -19,13 +19,7 @@ Our goals are to:
 _Note: The first time through, I recommend you code along with me, and do exactly what I do._
 _After that, try redoing the implementation from scratch on your own. You may need to do it multiple times until you can do it comfortably. This is okay; just keep trying!_ 🙂👍
 
-# Video (click to watch)
-
-<div align="left">
-      <a  href="https://www.youtube.com/embed/QO9M2AoJ4SU?rel=0">
-         <img src="https://img.youtube.com/vi/QO9M2AoJ4SU/0.jpg" style="width:100%;">
-      </a>
-</div>
+# [Video](#)
 
 # Writeup
 
