@@ -41,6 +41,10 @@ Let's use array lists to give MS Paint a run for its money :D
 # Starter Code
 ```java
 // TODO: Build and run the starter code.
+// TODO:
+// TODO:
+// TODO:
+
 class Paint extends App {
     public static void main(String[] arguments) { new Paint().run(); }
 
