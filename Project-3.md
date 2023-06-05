@@ -10,11 +10,9 @@ _________   _...._              .--.   _..._
   .'     '.            / /   | |_   |  |   |  |   |  '.' 
 '-----------'          \ \._,\ '/   |  |   |  |   |   /  
                         `--'  `"    '--'   '--'   `'-'   
+
+Use array lists to give MS Paint a run for its money :D
 ```
-
-# Overview
-
-Let's use array lists to give MS Paint a run for its money :D
 
 # Rubric
 * **A** (95)
@@ -41,9 +39,9 @@ Let's use array lists to give MS Paint a run for its money :D
 # Starter Code
 ```java
 // TODO: Build and run the starter code.
-// TODO:
-// TODO:
-// TODO:
+// TODO: Experiment with the starter code until you understand every line.
+// TODO: Create and draw a single stroke.
+// TODO: Extend code to multiple strokes.
 
 class Paint extends App {
     public static void main(String[] arguments) { new Paint().run(); }
