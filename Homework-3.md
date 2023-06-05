@@ -268,6 +268,8 @@ class CowArrayList<ElementType> {
         * you will need to `import java.util.ArrayList;`
     * ☠️ Pick one and use it for everything; don't mix and match.
 
+## [Documentation](https://github.com/james-bern/CS136/wiki/Documentation)
+
 ## Starter Code
 * ☠️ Build and run this code before you make any changes!
 ```java
