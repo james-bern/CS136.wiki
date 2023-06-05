@@ -17,7 +17,7 @@ _________   _...._              .--.   _..._
 Let's use array lists to give MS Paint a run for its money :D
 
 # Rubric
-* **A** (95)
+* **A** (95) -- Some basic functionality.
     * Click and drag to draw a stroke
     * Press `X` to flip the drawing horizontally
 
