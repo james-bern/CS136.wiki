@@ -12,8 +12,6 @@ _________   _...._              .--.   _..._
                         `--'  `"    '--'   '--'   `'-'   
 ```
 
-Use array lists to give Microsoft Paint a run for its money in this thrilling CS136 Project :)
-
 # Rubric
 * **B** (85) - Project - Can draw multiple strokes; each is a different, random color
 
