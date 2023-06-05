@@ -62,9 +62,6 @@ class Paint extends App {
 //
 ```
 
-# Hints
-* 
-
 # How to Submit
 * TODO upload to glow...
     * Record a video of your project using [OBS Studio](#).
