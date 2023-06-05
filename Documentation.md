@@ -49,7 +49,7 @@ for (int i = 0; i < Cow.pokemon.length; ++i) {
 ```
 
 ## 🏹 Vector2, Vector3
-**Simple 2D and 3D mathematical vectors.##
+**Simple 2D and 3D mathematical vectors.**
 ```java
 class Vector2 {
 }
