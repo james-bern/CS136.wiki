@@ -11,7 +11,7 @@ _________   _...._              .--.   _..._
 '-----------'          \ \._,\ '/   |  |   |  |   |   /  
                         `--'  `"    '--'   '--'   `'-'   
 
-Use array lists to give MS Paint a run for its money :D
+Use array lists to give Microsoft Paint a run for its money :D
 ```
 
 # Rubric
