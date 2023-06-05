@@ -15,19 +15,9 @@
     * Can press `X` to mirror drawing in X
 * **S** (100) - Project - Frame by frame animation (flip book) -- press `S` to save keyframe, press `P` to playback animation. I also implemented basic [onion skinning](https://en.wikipedia.org/wiki/Onion_skinning) (just one previous frame) to help me animate.
 
-
-# Submission Instructions
-* TODO upload to glow...
-    * Record a video of your project using [OBS Studio](#).
-        * Here is a [OBS Tutorial](#).
-* hours spent;
-* expected grade;
-
 <!-- _Note:_ This sequence of steps is just a rough guide. Don't forget to experiment and to follow your heart. -->
 
-# Project
-
-## Guidelines
+# Guidelines
 
 * You must use `drawLine(...)` to draw.
 * You may use whatever array list implementation you want.
@@ -38,9 +28,7 @@
         * you will need to `import java.util.ArrayList;`
     * ☠️ Pick one and use it for everything; don't mix and match.
 
-## [Documentation](https://github.com/james-bern/CS136/wiki/Documentation)
-
-## Starter Code
+# Starter Code
 * ☠️ Build and run this code and make sure you understand every line before you start!
 ```java
 class Paint extends App {
@@ -59,4 +47,11 @@ class Paint extends App {
 }
 ```
 
+# [Documentation](https://github.com/james-bern/CS136/wiki/Documentation)
 
+# How to Submit
+* TODO upload to glow...
+    * Record a video of your project using [OBS Studio](#).
+        * Here is a [OBS Tutorial](#).
+* hours spent;
+* expected grade;
