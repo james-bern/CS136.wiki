@@ -16,13 +16,14 @@ Our goals are to:
 1. Get more comfortable coding something up from scratch
 1. Deeply understand array lists
 
+Recommendation:
+1. Code along to the video, doing exactly what I do.
+1. Read through the writeup.
+1. Starting from a blank file, try implementing the data structure on your own.
+
 # [Video](#)
 
-_Note: I recommend you code along with me, and do exactly what I do._
-
 # Writeup
-
-_Note: After you've coded along to the video, I recommend you try redoing the implementation from scratch on your own, consulting this writeup as needed._ 🙂👍
 
 ## Motivation
 
