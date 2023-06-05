@@ -10,8 +10,6 @@
 
 # Overview
 
-Let's implement a generic array list together.
-
 Goals:
 1. Get more comfortable coding something up from scratch
 1. Deeply understand array lists
