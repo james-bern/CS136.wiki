@@ -262,7 +262,7 @@ class CowArrayList<ElementType> {
 ## Guidelines
 
 * You must use `drawLine(...)` to draw.
-* You can use whatever array list implementation you want.
+* You may use whatever array list implementation you want.
     * `ToyArrayList<ElementType>`
         * more fun (we wrote it ourselves!)
     * Java's [`ArrayList<ElementType>`](https://github.com/james-bern/CS136/wiki/Documentation#-arraylist)
