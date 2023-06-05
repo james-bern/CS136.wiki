@@ -30,13 +30,6 @@ Let's use array lists to give MS Paint a run for its money :D
 
 <!-- _Note:_ This sequence of steps is just a rough guide. Don't forget to experiment and to follow your heart. -->
 
-# TODO's
-**You can copy this into your file and delete TODO's as you go :)**
-```java
-// TODO: Build and run the starter code.
-//
-```
-
 # Guidelines
 
 * Use `drawLine(...)` to draw.
@@ -44,6 +37,13 @@ Let's use array lists to give MS Paint a run for its money :D
     * ✨ `ToyArrayList<ElementType>`
     * Java's [`ArrayList<ElementType>`](https://github.com/james-bern/CS136/wiki/Documentation#-arraylist)
         * _Note:_ You will need to `import java.util.ArrayList;`
+
+# (Optional) Development Trajectory
+**You can copy this into your file and delete TODO's as you go :)**
+```java
+// TODO: Build and run the starter code.
+//
+```
 
 # Starter Code
 ```java
