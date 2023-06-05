@@ -11,7 +11,7 @@
 # Overview
 
 * Before Lab...
-    1. Review this week's [Notes](https://github.com/james-bern/CS136/wiki/Notes#notes-3)
+    1. Review the [Notes](https://github.com/james-bern/CS136/wiki/Notes#notes-3)
     1. Complete the [Warmup](https://github.com/james-bern/CS136/wiki/Homework-3#warmup)
     1. Complete the [Tutorial](https://github.com/james-bern/CS136/wiki/Homework-3#tutorial)
 
