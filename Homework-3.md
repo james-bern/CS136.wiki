@@ -269,7 +269,7 @@ class CowArrayList<ElementType> {
     * ☠️ Pick one and use it for everything; don't mix and match.
 
 ## Starter Code
-**☠️ Build and run this code before you make any changes!**
+* ☠️ Build and run this code before you make any changes!
 ```java
 class Paint extends App {
     public static void main(String[] arguments) { new Paint().run(); }
