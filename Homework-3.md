@@ -280,7 +280,7 @@ class Paint extends App {
 
     void setup() {
         System.out.println("Press Q to quit.");
-        System.out.println("Press R to run setup() again.");
+        System.out.println("Press R to rerun setup().");
     }
 
     void loop() {
