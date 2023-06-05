@@ -11,8 +11,8 @@
 # Overview
 
 Goals:
-1. Get more comfortable coding something up from scratch
-1. Deeply understand array lists
+* Get more comfortable coding something up from scratch
+* Deeply understand array lists
 
 Recommendation:
 1. Code along to the video, doing exactly what I do.
