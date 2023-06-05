@@ -19,7 +19,6 @@ Let's use array lists to give MS Paint a run for its money :D
 # Rubric
 * **A** (95)
     * Can draw multiple strokes
-    * Each stroke is a random color
     * Can press `X` to flip the drawing horizontally
 
 [[/images/test.gif|ALT TEXT]]
