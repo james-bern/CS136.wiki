@@ -35,12 +35,6 @@ Let's use array lists to give MS Paint a run for its money :D
     * Java's [`ArrayList<ElementType>`](https://github.com/james-bern/CS136/wiki/Documentation#-arraylist)
         * _Note:_ You will need to `import java.util.ArrayList;`
 
-# Optional TODO List
-```java
-// TODO: Build and run the starter code.
-//
-```
-
 # Starter Code
 ```java
 class Paint extends App {
@@ -60,6 +54,12 @@ class Paint extends App {
 ```
 
 # [Documentation](https://github.com/james-bern/CS136/wiki/Documentation)
+
+# Optional TODO List
+```java
+// TODO: Build and run the starter code.
+//
+```
 
 # Hints
 * 
