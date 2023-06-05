@@ -55,6 +55,12 @@ Our goals are to:
 
 Here is an accompanying [Video](#) version of this tutorial. I imagine most students will prefer watching this video to reading the writeup below. I recommend you do both :)
 
+<div align="left">
+      <a  href="https://www.youtube.com/embed/5yLzZikS15k?rel=0">
+         <img src="https://img.youtube.com/vi/5yLzZikS15k/0.jpg" style="width:100%;">
+      </a>
+</div>
+
 _Note: The first time through, I recommend you code along with me, and do exactly what I do._
 _After that, try implementing an array list from scratch on your own. You may need to do it multiple times until you can do it comfortably on your own. This is okay; just keep trying! :)_
 
