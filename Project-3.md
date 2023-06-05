@@ -26,7 +26,7 @@ _________   _...._              .--.   _..._
 
 * Use `drawLine(...)` to draw.
 * Use whatever array list implementation you like.
-    * `ToyArrayList<ElementType>`
+    * ✨ `ToyArrayList<ElementType>`
     * Java's [`ArrayList<ElementType>`](https://github.com/james-bern/CS136/wiki/Documentation#-arraylist)
         * you will need to `import java.util.ArrayList;`
 
