@@ -18,10 +18,10 @@
 * Projects must be submitted by the following **XXXday at XXX pm**.
 
 
-| | | | | |
-| -- | -- | -- | -- | -- |
-| | Topic | Tutorial | Project | Sample Exam Questions |
-| Week 3  | array lists | [`ToyArrayList`](https://github.com/james-bern/CS136/wiki/Tutorial-3) | [`Paint`](https://github.com/james-bern/CS136/wiki/Project-3) | |
+| | | | |
+| -- | -- | -- | -- |
+| | Topic | Tutorial | Project |
+| Week 3  | array lists | [`ToyArrayList`](https://github.com/james-bern/CS136/wiki/Tutorial-3) | [`Paint`](https://github.com/james-bern/CS136/wiki/Project-3) |
 
 ---
 
