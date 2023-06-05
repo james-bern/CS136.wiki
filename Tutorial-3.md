@@ -16,12 +16,13 @@ Our goals are to:
 1. Get more comfortable coding something up from scratch
 1. Deeply understand array lists
 
-_Note: The first time through, I recommend you code along with me, and do exactly what I do._
-_After that, try redoing the implementation from scratch on your own. You may need to do it multiple times until you can do it comfortably. This is okay; just keep trying!_ 🙂👍
-
 # [Video](#)
 
+_Note: I recommend you code along with me, and do exactly what I do._
+
 # Writeup
+
+_Note: After you've coded along to the video, I recommend you try redoing the implementation from scratch on your own, consulting this writeup as needed._ 🙂👍
 
 ## Motivation
 
