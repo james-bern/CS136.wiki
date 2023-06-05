@@ -62,9 +62,5 @@ class Paint extends App {
 //
 ```
 
-# How to Submit
-* TODO upload to glow...
-    * Record a video of your project using [OBS Studio](#).
-        * Here is a [OBS Tutorial](#).
-* hours spent;
-* expected grade;
+# [Submit](#)
+<!-- video; hours spent; expected grade -->
