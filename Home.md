@@ -14,10 +14,13 @@
 
 ### Calendar
 
+Tutorials must be completed before Lab. Projects must be submitted by XXX pm on the first Monday after they are released.
+
+
 | | | | | |
 | -- | -- | -- | -- | -- |
-| |  | do before Lab | due Monday at XXX pm | |
-| Week 3  | array lists | [Tutorial 3](https://github.com/james-bern/CS136/wiki/Tutorial-3) | [Project 3](https://github.com/james-bern/CS136/wiki/Project-3) |
+| | Topic | Tutorial | Project | |
+| Week 3  | array lists | [`ToyArrayList`](https://github.com/james-bern/CS136/wiki/Tutorial-3) | [`Paint`](https://github.com/james-bern/CS136/wiki/Project-3) |
 
 ---
 
