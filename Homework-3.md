@@ -18,7 +18,7 @@
 
 * Before the HW is due...
     * Do the [Project](https://github.com/james-bern/CS136/wiki/Homework-3#project)
-    * [Submit the HW](#)
+    * Submit on [???](#)
 
 # Rubric
 * **C** (75) - Warmup and Tutorial completed
