@@ -17,6 +17,7 @@ Use array lists to give Microsoft Paint a run for its money :D
 # Rubric
 * **A** (95)
     * Click and drag to draw a stroke
+    * Each stroke is a random color
     * Press `X` to flip the drawing horizontally
 
 [[/images/test.gif|ALT TEXT]]
@@ -42,7 +43,8 @@ Use array lists to give Microsoft Paint a run for its money :D
 // TODO: Experiment with the starter code until you (mostly) understand every single line.
 // TODO: Create (and System.out.println(...)) a single stroke.
 // TODO: Draw a single stroke.
-// TODO: Extend code to create and draw multiple strokes.
+// TODO: Create and draw multiple strokes.
+// TODO: Different colored strokes. 
 // TODO: Add ability to flip the drawing.
 // TODO: ???
 
