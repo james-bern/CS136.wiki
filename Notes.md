@@ -1,16 +1,20 @@
-❤️ _**Follow your heart.**_
-
-☝️ _**Implement and test one thing at a time.**_
-
-🛠️ _**Build and run early; build and run often.**_
-
-🥇 _**Write the usage code first. —Casey Muratori**_
-
+---
+mono-font:Consolas
+---
+## asdf
+## asdf
 # notes 0
 * 🐮 notes about the notes
 * 🐮 building an running the code
 * scope, ???
 
+## how it works
+❤️ _**Follow your heart.**_
+☝️ _**Implement and test one thing at a time.**_
+🛠️ _**Build and run early; build and run often.**_
+🥇 _**Write the usage code first. —Casey Muratori**_
+
+## NOTES
 ## 🐮 how to read emojis
 
 * i use emoji annotations to help you read and study
