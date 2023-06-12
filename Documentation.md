@@ -48,6 +48,15 @@ for (int i = 0; i < Cow.pokemon.length; ++i) {
 } 
 ```
 
+## 🏹 Vector2, Vector3
+**Simple 2D and 3D mathematical vectors.**
+```java
+class Vector2 {
+}
+```
+
+## 
+
 ## 🎨 App
 **The App class makes it easy to write games and other interactive applications.**
 
@@ -70,6 +79,11 @@ class App {
     // It updates the app state and draws everything.
     // You must implement this method in the child class.
     void loop();
+
+    Vector2 mousePosition;
+    boolean mousePressed;
+    boolean mouseHeld;
+    boolean mouseReleased;
 }
 ```
 

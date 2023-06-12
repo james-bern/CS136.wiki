@@ -1,3 +1,5 @@
+SETUP
+
 ## Get to know your computer
 
 TODO: switch computer to light mode

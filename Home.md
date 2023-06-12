@@ -10,18 +10,18 @@
 
 ### Links
 
-[Documentation](https://github.com/james-bern/CS136/wiki/Documentation) | [Gradescope](https://www.gradescope.com/) | [Help Hours](https://docs.google.com/spreadsheets/d/1RMnAX-a_dZqIZU0KUKtYfLQkDUp_5aErHFWLoeoXJ4Y/edit?usp=sharing) | [Kahoots](#) | [Lecture Videos](https://glow.williams.edu/)
+[Notes](https://github.com/james-bern/CS136/wiki/notes) | [Documentation](https://github.com/james-bern/CS136/wiki/Documentation) | [Gradescope](https://www.gradescope.com/) | [Help Hours](https://docs.google.com/spreadsheets/d/1RMnAX-a_dZqIZU0KUKtYfLQkDUp_5aErHFWLoeoXJ4Y/edit?usp=sharing) | [Kahoots](#) | [Lecture Videos](https://glow.williams.edu/)
 
-### Notes + Homework
-Homework is due at XXX pm on the first XXX after it is released.
+### Calendar
 
-| | | |
-| -- | --: | :---------- |
-| [notes 0](https://github.com/james-bern/CS136/wiki/notes#notes-0) | [HW 0](https://github.com/james-bern/CS136/wiki/Homework-0) | primitives|
-| [notes 1](https://github.com/james-bern/CS136/wiki/notes#notes-1) | [HW 1](https://github.com/james-bern/CS136/wiki/Homework-1) | arrays and control flow |
-| [notes 2](https://github.com/james-bern/CS136/wiki/notes#notes-2) | [HW 2](https://github.com/james-bern/CS136/wiki/Homework-2) | objects | 
-| [notes 3](https://github.com/james-bern/CS136/wiki/notes#notes-3) | [HW 3](https://github.com/james-bern/CS136/wiki/Homework-3) | array list |
-| [notes 4](https://github.com/james-bern/CS136/wiki/notes#notes-4) | [HW 4](https://github.com/james-bern/CS136/wiki/Homework-4) | stacks and queues |
+* Tutorials must be completed before the start of your Lab.
+* Projects must be submitted by the following **XXXday at XXX pm**.
+
+
+| | | | |
+| -- | -- | -- | -- |
+| Notes | Topic | Tutorial | Project |
+| [Week 3](https://github.com/james-bern/CS136/wiki/notes#notes-3)  | array lists | [`ToyArrayList`](https://github.com/james-bern/CS136/wiki/Tutorial-3) | [`Paint`](https://github.com/james-bern/CS136/wiki/Project-3) |
 
 ---
 

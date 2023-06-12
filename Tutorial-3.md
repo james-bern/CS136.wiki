@@ -1,70 +1,27 @@
-```
-                                                                      
-  ,---.                                     ,--.   ,--.        ,--.   
- /  O  \ ,--.--.,--.--. ,--,--.,--. ,--.    |  |   `--' ,---.,-'  '-. 
-|  .-.  ||  .--'|  .--'' ,-.  | \  '  /     |  |   ,--.(  .-''-.  .-' 
-|  | |  ||  |   |  |   \ '-'  |  \   '      |  '--.|  |.-'  `) |  |   
-`--' `--'`--'   `--'    `--`--'.-'  /       `-----'`--'`----'  `--'   
-                               `---'                                  
+```java
+
+,--------.               ,---.                                 ,--.   ,--.        ,--.   
+'--.  .--',---.,--. ,--./  O  \ ,--.--.,--.--. ,--,--.,--. ,--.|  |   `--' ,---.,-'  '-. 
+   |  |  | .-. |\  '  /|  .-.  ||  .--'|  .--'' ,-.  | \  '  / |  |   ,--.(  .-''-.  .-' 
+   |  |  ' '-' ' \   ' |  | |  ||  |   |  |   \ '-'  |  \   '  |  '--.|  |.-'  `) |  |   
+   `--'   `---'.-'  /  `--' `--'`--'   `--'    `--`--'.-'  /   `-----'`--'`----'  `--'   
+               `---'                                  `---'                              
 ```
 
 # Overview
 
-* Before Lab...
-    1. Review this week's [Notes](https://github.com/james-bern/CS136/wiki/Notes#notes-3)
-        * to open in a new tab -- `Command` + click on Mac; `Ctrl` + click on Windows
-    1. Complete the [Warmup](https://github.com/james-bern/CS136/wiki/Homework-3#warmup)
-    1. Complete the [Tutorial](https://github.com/james-bern/CS136/wiki/Homework-3#tutorial)
+Goals:
+* Get more comfortable coding something up from scratch
+* Deeply understand array lists
 
+Recommendation:
+1. Code along to the video, doing exactly what I do.
+1. Read through the writeup.
+1. Starting from a blank file, try implementing the data structure on your own. It's okay if it takes more than one try!--Don't give up; ask questions 🙂👍
 
-* Before the HW is due...
-    1. Complete the [Project](https://github.com/james-bern/CS136/wiki/Homework-3#project)
+# [Video](#)
 
-# Rubric
-* **C** (75) - Warmup and Tutorial completed
-* **B** (85) - Project - Can draw multiple strokes
-
-[[/images/test.gif|ALT TEXT]]
-
-* **A** (95) - Project - ...
-    * Can press `X` to mirror drawing in X
-    * Each stroke is a different, random color (e.g., the first stroke is green, the second stroke is red, ...)
-* **S** (100) - Project - Frame by frame animation (flip book) -- press `S` to save keyframe, press `P` to playback animation. I also implemented basic [onion skinning](https://en.wikipedia.org/wiki/Onion_skinning) (just one previous frame) to help me animate.
-
-
-# Submission Instructions
-* TODO upload to glow...
-    * Record a video of your project using [OBS Studio](#).
-        * Here is a [OBS Tutorial](#).
-* hours spent;
-* expected grade;
-
-<!-- _Note:_ This sequence of steps is just a rough guide. Don't forget to experiment and to follow your heart. -->
-
-# Warmup
-
-## array copy
-
-## 
-
-# Tutorial
-
-Let's implement a generic array list together.
-
-Our goals are to:
-1. Get more comfortable coding something up from scratch
-1. Deeply understand array lists
-
-Here is an accompanying video version of this tutorial (click image). I imagine most students will prefer watching this video to reading the writeup below. I recommend you do both :)
-
-_Note: The first time through, I recommend you code along with me, and do exactly what I do._
-_After that, try redoing the implementation from scratch on your own. You may need to do it multiple times until you can do it comfortably. This is okay; just keep trying! :)_
-
-<div align="left">
-      <a  href="https://www.youtube.com/embed/QO9M2AoJ4SU?rel=0">
-         <img src="https://img.youtube.com/vi/QO9M2AoJ4SU/0.jpg" style="width:100%;">
-      </a>
-</div>
+# Writeup
 
 ## Motivation
 
@@ -130,7 +87,7 @@ One thing at a time!
     * You didn’t mess up any other methods while implementing it.
     * _Note_: You may not be able to test everything yet; just do the best you can and then return to step 1. 
 
-## 👀 Walkthrough
+## Walkthrough
 
 After each step, I build and run my data structure’s `main()`. The compiler is (usually) your friend!
 * If I just wrote usage code -- the compiler will tell me what to implement next 🙂👍 
@@ -257,13 +214,3 @@ class CowArrayList<ElementType> {
     ...
 }
 ```
-
-# Project
-
-* For the project, you are welcome to use either...
-    * `ToyArrayList<ElementType>`
-        * more fun (we wrote it ourselves!)
-    * Java's [`ArrayList<ElementType>`](https://github.com/james-bern/CS136/wiki/Documentation#-arraylist)
-        * more features (for-each loop, extra functions)
-        * you will need to `import java.util.ArrayList;`
-* ☠️ Pick one and use it for everything; don't mix and match.
