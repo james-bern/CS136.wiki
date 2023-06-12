@@ -1,3 +1,62 @@
+/*
+```diff
++ class CowArrayList {
++     public static void main(String[] args) {
++ 
++     }
++ }
+```
+*/
+
+
+/*
+```diff
+class CowArrayList {
+    public static void main(String[] args) {
++       CowArrayList arrayList = new CowArrayList();
++       System.out.println(arrayList.length); // 0
++       Cow.printArray(arrayList.internalArray); // [ null, null, null, null, ]
+    }
+}
+```
+*/
+
+/*
+class CowArrayList {
++     int length;
++     String[] internalArray;
++     CowArrayList() {
++         this.length = 0;
++         this.internalArray = new String[4];
++     }
+
+    public static void main(String[] args) {
+        CowArrayList arrayList = new CowArrayList();
+        System.out.println(arrayList.length); // 0
+        Cow.printArray(arrayList.internalArray); // [ null, null, null, null, ]
+    }
+}
+*/
+
+
+class CowArrayList {
+    int length;
+    String[] internalArray;
+    CowArrayList() {
+        this.length = 0;
+        this.internalArray = new String[4];
+    }
+
+    public static void main(String[] args) {
+        CowArrayList arrayList = new CowArrayList();
+        System.out.println(arrayList.length); // 0
+-         Cow.printArray(arrayList.internalArray); // [ null, null, null, null, ]
++         System.out
+    }
+}
+
+
+/*
 class CowArrayList {
     int length;
     String[] internalArray;
@@ -32,8 +91,6 @@ class CowArrayList {
 
     public static void main(String[] args) {
         CowArrayList arrayList = new CowArrayList();
-        arrayList.add("Hello");
-        arrayList.add("World");
         System.out.println(arrayList); // [ null, null, null, null, ]
         System.out.println(arrayList.length);    // 0
 
@@ -52,3 +109,4 @@ class CowArrayList {
         System.out.println(arrayList.length); // 9
     }
 }
+*/
