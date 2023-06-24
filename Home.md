@@ -15,7 +15,7 @@
 ### Calendar
 
 * Tutorials must be completed before the start of your Lab.
-* Projects are due the following week on **monday at 8 pm**.
+* Projects are due the following week on **Monday, at 8 pm**.
 
 
 | Week | Mon | Wed | Fri | Topics | Tutorial | Project |
