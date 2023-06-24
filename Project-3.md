@@ -20,7 +20,7 @@ Use array lists to give Microsoft Paint a run for its money :D
     * Each stroke is a random color
     * Press `X` to flip the drawing horizontally
 
-[[/images/test.gif|ALT TEXT]]
+[[/images/test.gif]]
 
 * **S** (100) -- Frame by frame animation (flip book)
     * Press `S` to save keyframe

@@ -10,7 +10,7 @@
 
 ### Links
 
-[Notes](https://github.com/james-bern/CS136/wiki/notes) | [Documentation](https://github.com/james-bern/CS136/wiki/Documentation) | [Gradescope](https://www.gradescope.com/) | [Help Hours](https://docs.google.com/spreadsheets/d/1RMnAX-a_dZqIZU0KUKtYfLQkDUp_5aErHFWLoeoXJ4Y/edit?usp=sharing) | [Kahoots](#) | [Lecture Videos](https://glow.williams.edu/)
+[Documentation](https://github.com/james-bern/CS136/wiki/Documentation) | [Gradescope](https://www.gradescope.com/) | [Help Hours](https://docs.google.com/spreadsheets/d/1RMnAX-a_dZqIZU0KUKtYfLQkDUp_5aErHFWLoeoXJ4Y/edit?usp=sharing) | [Kahoots](#) | [Lecture Videos](https://glow.williams.edu/)
 
 ### Calendar
 
@@ -20,8 +20,8 @@
 
 | | | | |
 | -- | -- | -- | -- |
-| Notes | Topic | Tutorial | Project |
-| [week 3](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/files/11857804/notes.pdf)  | array lists | [`ToyArrayList`](https://github.com/james-bern/CS136/wiki/Tutorial-3) | [`Paint`](https://github.com/james-bern/CS136/wiki/Project-3) |
+| Slides | Topic | Tutorial | Project |
+| [week 3](/slides/week3.pdf) | array lists | [`ToyArrayList`](https://github.com/james-bern/CS136/wiki/Tutorial-3) | [`Paint`](https://github.com/james-bern/CS136/wiki/Project-3) |
 
 ---
 
