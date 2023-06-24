@@ -14,16 +14,17 @@
 
 ### Calendar
 
-* Tutorials must be completed before the start of your Lab.
-* Projects are due the following week on **Monday, at 8 pm**.
+* Tutorials should be completed before the start of your Lab.
+* Homework is due the following week on **Monday, at 8 pm**.
 
-
-| Week | Mon | Wed | Fri | Topics | Tutorial | Project |
+| Week | Mon | Wed | Fri | Slides | Tutorial | Homework |
 | :--: | :--: | :--: | :--: | :--: | :--: | :--: |
-| 0 | | | sep 08 | [XXX](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week0.pdf) | [`XXX`](https://github.com/james-bern/CS136/wiki/Tutorial-0) | [`XXX`](https://github.com/james-bern/CS136/wiki/Project-0) |
+| 0 | | | sep 08 | [XXX](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week0.pdf) | [`HelloJava`](https://github.com/james-bern/CS136/wiki/Tutorial-0) | [`XXX`](https://github.com/james-bern/CS136/wiki/Project-0) |
 | 1 | **sep 11** | sep 13 | sep 15 | [primitives, operators, and scope](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week1.pdf) | [`XXX`](https://github.com/james-bern/CS136/wiki/Tutorial-1) | [`XXX`](https://github.com/james-bern/CS136/wiki/Project-1) |
-| 2 | | | | [XXX](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week0.pdf) | [`XXX`](https://github.com/james-bern/CS136/wiki/Tutorial-0) | [`XXX`](https://github.com/james-bern/CS136/wiki/Project-0) |
+| 2 | | | | [arrays](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week0.pdf) | [`XXX`](https://github.com/james-bern/CS136/wiki/Tutorial-0) | [`XXX`](https://github.com/james-bern/CS136/wiki/Project-0) |
 | 3 | | | | [array list](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week3.pdf) | [`ToyArrayList`](https://github.com/james-bern/CS136/wiki/Tutorial-3) | [`Paint`](https://github.com/james-bern/CS136/wiki/Project-3) |
+| 4 | | | | [functions and objects](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week4.pdf) | [`ToyArrayList`](https://github.com/james-bern/CS136/wiki/Tutorial-4) | [`Paint`](https://github.com/james-bern/CS136/wiki/Project-4) |
+
 ---
 
 # Tentative Syllabus
