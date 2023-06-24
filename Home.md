@@ -18,9 +18,8 @@
 * Projects must be submitted by the following **XXXday at XXX pm**.
 
 
-| | | | |
-| -- | -- | -- | -- |
 | Slides | Topic | Tutorial | Project |
+| -- | -- | -- | -- |
 | [week 3](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week3.pdf) | array lists | [`ToyArrayList`](https://github.com/james-bern/CS136/wiki/Tutorial-3) | [`Paint`](https://github.com/james-bern/CS136/wiki/Project-3) |
 
 ---
