@@ -15,15 +15,15 @@
 ### Calendar
 
 * Tutorials must be completed before the start of your Lab.
-* Projects must be submitted by the following **XXXday at XXX pm**.
+* Projects are due the following week on **monday at 8 pm**.
 
 
-| Week | Topics | Tutorial | Project |
-| :--: | :--: | :--: | :--: |
-| 0 | [primitives, operators, and scope](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week0.pdf) | [`XXX`](https://github.com/james-bern/CS136/wiki/Tutorial-0) | [`XXX`](https://github.com/james-bern/CS136/wiki/Project-0) |
-| 1 | [XXX](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week1.pdf) | [`XXX`](https://github.com/james-bern/CS136/wiki/Tutorial-1) | [`XXX`](https://github.com/james-bern/CS136/wiki/Project-1) |
-| 2 | [XXX](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week0.pdf) | [`XXX`](https://github.com/james-bern/CS136/wiki/Tutorial-0) | [`XXX`](https://github.com/james-bern/CS136/wiki/Project-0) |
-| 3 | [array list](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week3.pdf) | [`ToyArrayList`](https://github.com/james-bern/CS136/wiki/Tutorial-3) | [`Paint`](https://github.com/james-bern/CS136/wiki/Project-3) |
+| Week | Mon | Wed | Fri | Topics | Tutorial | Project |
+| :--: | :--: | :--: | :--: | :--: | :--: | :--: |
+| 0 | | | sep 08 | [XXX](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week0.pdf) | [`XXX`](https://github.com/james-bern/CS136/wiki/Tutorial-0) | [`XXX`](https://github.com/james-bern/CS136/wiki/Project-0) |
+| 1 | **sep 11** | sep 13 | sep 15 | [primitives, operators, and scope](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week1.pdf) | [`XXX`](https://github.com/james-bern/CS136/wiki/Tutorial-1) | [`XXX`](https://github.com/james-bern/CS136/wiki/Project-1) |
+| 2 | | | | [XXX](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week0.pdf) | [`XXX`](https://github.com/james-bern/CS136/wiki/Tutorial-0) | [`XXX`](https://github.com/james-bern/CS136/wiki/Project-0) |
+| 3 | | | | [array list](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week3.pdf) | [`ToyArrayList`](https://github.com/james-bern/CS136/wiki/Tutorial-3) | [`Paint`](https://github.com/james-bern/CS136/wiki/Project-3) |
 ---
 
 # Tentative Syllabus
