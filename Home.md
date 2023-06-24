@@ -24,6 +24,8 @@
 | 2 | | | | [arrays](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week0.pdf) | [`XXX`](https://github.com/james-bern/CS136/wiki/Tutorial-0) | [`XXX`](https://github.com/james-bern/CS136/wiki/Project-0) |
 | 3 | | | | [functions and objects](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week3.pdf) | [`ToyArrayList`](https://github.com/james-bern/CS136/wiki/Tutorial-3) | [`Paint`](https://github.com/james-bern/CS136/wiki/Project-3) |
 | 4 | | | | [array list](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week4.pdf) | [`ToyArrayList`](https://github.com/james-bern/CS136/wiki/Tutorial-4) | [`Paint`](https://github.com/james-bern/CS136/wiki/Project-4) |
+| 5 | | | | [XXX](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week5.pdf) | [`XXX`](https://github.com/james-bern/CS136/wiki/Tutorial-5) | [`XXX`](https://github.com/james-bern/CS136/wiki/Project-5) |
+
 
 ---
 
