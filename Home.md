@@ -27,7 +27,7 @@
 
 ---
 
-# Tentative Syllabus
+# Syllabus
 
 ## What to Expect
 * The **lectures** will cover key points and thought-provoking examples. We will Kahoot weekly. 🦉
