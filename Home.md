@@ -21,7 +21,7 @@
 | | | | |
 | -- | -- | -- | -- |
 | Notes | Topic | Tutorial | Project |
-| [Week 3](https://github.com/james-bern/CS136/wiki/notes#notes-3)  | array lists | [`ToyArrayList`](https://github.com/james-bern/CS136/wiki/Tutorial-3) | [`Paint`](https://github.com/james-bern/CS136/wiki/Project-3) |
+| [week 3](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/files/11857804/notes.pdf)  | array lists | [`ToyArrayList`](https://github.com/james-bern/CS136/wiki/Tutorial-3) | [`Paint`](https://github.com/james-bern/CS136/wiki/Project-3) |
 
 ---
 
