@@ -40,7 +40,7 @@ Use array lists to give Microsoft Paint a run for its money :D
 # Starter Code
 ```java
 // // Implement and test one thing at a time!
-// TODO: Build and run the starter code.
+// TODO: Build and run this starter code.
 // TODO: Experiment with the starter code until you (mostly) understand every single line.
 // TODO: Create (and System.out.println(...)) a single stroke.
 // TODO: Draw a single stroke.
