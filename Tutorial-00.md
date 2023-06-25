@@ -17,7 +17,8 @@ I find it easier to read Github in light mode (black text on white background).
 If you are already in light mode, or are happy with dark mode, continue to the next step.
 
 To switch to light mode:
-* **Option A:** Log into Github (make an account if necessary) and click the circular icon in the top right -> `Settings` -> `Appearance`; set `Theme mode` to `Single theme` and select `Light default`.
+* **Option A:** Change theme in Github.
+    * Log into Github (make an account if you don't already have one) and click the circular icon in the top right -> `Settings` -> `Appearance`; set `Theme mode` to `Single theme` and select `Light default`.
 * **Option B:** Set you system theme to a light mode
    * **Windows:** Press `⊞ Win` and type `Turn on light mode systemwide`
     * **Mac:** Press `⌘ + Space` type `Appearance` and press `Enter`; select a light theme.
