@@ -5,7 +5,7 @@ Goals:
 * Get comfortable experimenting with Java.
 
 Notes:
-* Take your time! These early homeworks will set up you up for success later.
+* Take your time! The early tutorials and homeworks will set up you for future success.
 * Please raise your hand if you get stuck 🙂👍
 
 # [Video](#)
