@@ -66,19 +66,20 @@ To switch to light mode:
     * **Option B:** Go to this repo's [home](https://github.com/james-bern/CS136), click `<> Code v` and select Download Zip. Save the zipped file to your computer and extract (unzip) it. On Windows, you will need to press, e.g., `Extract All` and then `Extract`.
 
 _**Note:** You should now have an (unzipped) folder named ```CS136``` filled with starter code._
+* Move the folder somewhere that's easy to find, e.g., your Desktop.
 
 * Rename this folder hw00.
-    * **Option A:** Use the terminal.
+    * **Option A:** Right click the folder in a File Explorer / Finder and select `Rename`.
+    * **Option B:** Use the terminal.
         * **Windows:** `rename CS136 hw00`
         * **Mac:** `mv CS136 hw00`
-    * **Option B:** Right click the folder in a File Explorer / Finder and select `Rename`.
 
-## Set up your development environment
+## Set up your Development Environment
 
 **Note:** Expect to have three programs open at any given time.
-1) A web browser (e.g. Chrome).
-2) A terminal to build and run the code.
-3) A text editor (e.g., Sublime Text) to edit the code.
+1. A text editor (e.g., Sublime Text) to write code.
+1. A web browser (e.g. Chrome) to read our documentation and Google.
+1. A terminal to build and run.
 
 ---
 
@@ -103,6 +104,6 @@ _**Note:** You should now have an (unzipped) folder named ```CS136``` filled wit
             * **Note:** If you would prefer not to add a custom keybinding, here is the long way to reindent:
                 * **Windows:** `Control + Shift + P`; type `Reindent`; press `Enter`
                 * **Mac:** `⌘ + Shift + P`; type `Reindent`; press `Enter`
-* Open a terminal.
 * Open a web browser with our [documentation](https://github.com/james-bern/CS136/wiki/Documentation).
+* Open a terminal.
     * Build and run Main.java by running `BuildAndRun.bat Main` as described in the documentation.
