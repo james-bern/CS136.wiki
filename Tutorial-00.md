@@ -76,7 +76,7 @@ _**Note:** You should now have an (unzipped) folder named ```CS136``` filled wit
 
 ## Set up your Development Environment
 
-**Note:** Expect to have three programs open at any given time.
+_**Note:** Expect to have three programs open at any given time._
 1. A text editor (e.g., Sublime Text) to write code.
 1. A web browser (e.g. Chrome) to read our documentation and Google.
 1. A terminal to build and run.
