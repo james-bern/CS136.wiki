@@ -1,4 +1,6 @@
-SETUP
+```
+【﻿ｈｅｌｌｏ　ｗｏｒｌｄ】
+```
 
 ## Get to know your computer
 
