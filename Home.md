@@ -17,8 +17,8 @@
 * Tutorials should be completed before the start of your Lab.
 * Homework is due the following week on **Monday, at 8 pm**.
 
-| Week | Mon        | Wed    | Fri    | Slides                                                                                                                           | Tutorial                                                              | Homework                                                        |
-| :--: | :--:       | :--:   | :--:   | --                                                                                                                               | :--:                                                                  | :--:                                                            |
+| Week | Mon        | Wed    | Fri    | Slides                                                                                                                            | Tutorial                                                               | Homework                                                        |
+| :--: | :--:       | :--:   | :--:   | --                                                                                                                                | :--:                                                                   | :--:                                                            |
 |  0   |            |        | sep  8 | [hello                           ](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week00.pdf) | [`HelloJava`   ](https://github.com/james-bern/CS136/wiki/Tutorial-00) | [`XXX`  ](https://github.com/james-bern/CS136/wiki/Homework-00) |
 |  1   | **sep 11** | sep 13 | sep 15 | [primitives, operators, and scope](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week01.pdf) | [`XXX`         ](https://github.com/james-bern/CS136/wiki/Tutorial-01) | [`XXX`  ](https://github.com/james-bern/CS136/wiki/Homework-01) |
 |  2   | **sep 18** | sep 20 | sep 22 | [arrays                          ](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week02.pdf) | [`XXX`         ](https://github.com/james-bern/CS136/wiki/Tutorial-02) | [`XXX`  ](https://github.com/james-bern/CS136/wiki/Homework-02) |
@@ -32,7 +32,7 @@
 | 10   | **nov 13** | nov 15 | nov 17 | [XXX                             ](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week10.pdf) | [`XXX`         ](https://github.com/james-bern/CS136/wiki/Tutorial-10) | [`XXX`  ](https://github.com/james-bern/CS136/wiki/Homework-10) |
 | 11   | **nov 20** |        |        | [XXX                             ](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week11.pdf) | [`XXX`         ](https://github.com/james-bern/CS136/wiki/Tutorial-11) | [`XXX`  ](https://github.com/james-bern/CS136/wiki/Homework-11) |
 | 12   | **nov 27** | nov 29 | dec 01 | [XXX                             ](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week12.pdf) | [`XXX`         ](https://github.com/james-bern/CS136/wiki/Tutorial-12) | [`XXX`  ](https://github.com/james-bern/CS136/wiki/Homework-12) |
-| 13   | **dec 04** | dec 06 | dec 08 | [XXX                             ](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week13.pdf) | [`XXX`         ](https://github.com/james-bern/CS136/wiki/Tutorial-13) | [`XXX`  ](https://github.com/james-bern/CS136/wiki/Homework-13) |
+| 13   | **dec 04** | dec 06 | dec 08 | [XXX                             ](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week13.pdf) | [              ](https://github.com/james-bern/CS136/wiki/Tutorial-13) | [       ](https://github.com/james-bern/CS136/wiki/Homework-13) |
 
 
 ---
