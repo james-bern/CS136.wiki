@@ -59,7 +59,7 @@ To switch to light mode:
 ### Sublime Text
 * Download and install [Sublime Text](https://www.sublimetext.com/). If you enjoy using it during this course, consider purchasing a license.
 
-## Get Our Codebase
+## Get a copy of the Codebase
 
 * Clone (or download a zip of) this repo.
     * **Option A:** Open a terminal and run ```git clone https://github.com/james-bern/CS136.git```
