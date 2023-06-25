@@ -11,7 +11,7 @@ Notes:
 
 # Writeup
 
-## (optional) Light Mode for Github
+## Set Github to Light Mode
 
 I find it easier to read Github in light mode (black text on white background).
 If you are already in light mode, or are happy with dark mode, continue to the next step.
