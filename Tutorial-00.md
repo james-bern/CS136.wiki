@@ -57,7 +57,7 @@ To switch to light mode:
         * **If you're on a Mac:** Please raise your hand.
 
 ### Sublime Text
-* Download and install [Sublime Text](https://www.sublimetext.com/). If you enjoy using it during this course, please consider purchasing a license.
+* Download and install [Sublime Text](https://www.sublimetext.com/). If you enjoy using it during this course, consider purchasing a license.
 
 ## Get Our Codebase
 
