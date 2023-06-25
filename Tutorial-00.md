@@ -107,3 +107,10 @@ _**Note:** Expect to have three programs open at any given time._
 * Open a web browser with our [documentation](https://github.com/james-bern/CS136/wiki/Documentation).
 * Open a terminal.
     * Build and run Main.java by running `buildAndRun.bat Main` as described in the documentation.
+
+## Experiment
+* Make your computer print `Goodbye, World.` instead.
+* Change `class Main` to `class HelloWorld`. How do you build and run now?
+* Put all your code on one line. Does it still work?
+* Try adding the line `int i = 4 / 0;`. What happens?
+* Try adding the line `System.out.println("|-|" + "3" + "|_" + "|_" + "0" + " " + "world.");`. Does it work?
