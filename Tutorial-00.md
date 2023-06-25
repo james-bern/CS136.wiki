@@ -106,4 +106,4 @@ _**Note:** Expect to have three programs open at any given time._
                 * **Mac:** `⌘ + Shift + P`; type `Reindent`; press `Enter`
 * Open a web browser with our [documentation](https://github.com/james-bern/CS136/wiki/Documentation).
 * Open a terminal.
-    * Build and run Main.java by running `BuildAndRun.bat Main` as described in the documentation.
+    * Build and run Main.java by running `buildAndRun.bat Main` as described in the documentation.
