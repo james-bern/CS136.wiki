@@ -27,7 +27,7 @@ To switch to light mode:
    * **Windows:** Press `⊞ Win` and type `Turn on light mode systemwide`
     * **Mac:** Press `⌘ + Space` type `Appearance` and press `Enter`; select a light theme.
 
-## Practice Opening Terminals and File Explorers / Finders
+## Practice opening Terminals and File Explorers / Finders
 ### Open a Terminal from the Desktop
 * **Windows:** press `⊞ Win`; type `cmd`; press `Enter`
 * **Mac:** type `⌘ + Space`; type `terminal`; press `Enter`
