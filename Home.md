@@ -10,7 +10,7 @@
 
 ### Links
 
-[Documentation](https://github.com/james-bern/CS136/wiki/Documentation) |  [Lecture Videos](https://glow.williams.edu/) | [Help Hours](https://docs.google.com/spreadsheets/d/1RMnAX-a_dZqIZU0KUKtYfLQkDUp_5aErHFWLoeoXJ4Y/edit?usp=sharing) | [Kahoots](#) | [Practice Exam Questions](https://github.com/james-bern/CS136/wiki/Practice-Exam-Questions)
+[Documentation](https://github.com/james-bern/CS136/wiki/Documentation) |  [Lecture Videos](https://glow.williams.edu/) | [Help Hours](https://docs.google.com/spreadsheets/d/1RMnAX-a_dZqIZU0KUKtYfLQkDUp_5aErHFWLoeoXJ4Y/edit?usp=sharing) | [Kahoots](#) | [Practice Exam Questions](https://github.com/james-bern/CS136/wiki/Practice-Exam)
 
 ### Calendar
 
