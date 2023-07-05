@@ -16,7 +16,7 @@
 
 * Homework is due the following week on **Monday, at 8 pm**.
 
-| Week | 👨‍🏫 Mon    | 🧙 Wed    | 👨‍🔬 Thu     | ✨🦉 Fri     | Slides                                                                                                                            | Tutorial                                                               | Homework                                                        |
+| Week | 👨‍🏫 Mon    | 🧙 Wed    | 👨‍🔬 Thu     | 🦉✨ Fri     | Slides                                                                                                                            | Tutorial                                                               | Homework                                                        |
 | :--: |  --:   |  --:   |  --:    |  --:    | --                                                                                                                                | :--:                                                                   | :--:                                                            |
 |  0   |        |        |         | Sep 08 | [hello                             ](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week00.pdf) | [`HelloWorld`  ](https://github.com/james-bern/CS136/wiki/Tutorial-00) | [          ](https://github.com/james-bern/CS136/wiki/Homework-00) |
 |  1   |     11 |     13 |    _14_ |     15 | [primitives, operators, and scope  ](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week01.pdf) | [              ](https://github.com/james-bern/CS136/wiki/Tutorial-01) | [          ](https://github.com/james-bern/CS136/wiki/Homework-01) |
@@ -36,7 +36,7 @@
 * 👨‍🏫 Lecture (I'll introduce the major facts for the week)
 * 🧙 Tutorial (Bring your laptop; we'll code together in groups)
 * 👨‍🔬 Lab (Work on the homework)
-* ✨🦉 Advanced Topics and Kahoot!
+* 🦉✨ Kahoot! and Advanced Topics
 * 📝 Exam
 * 🏔 Mountain Day?
 ---
