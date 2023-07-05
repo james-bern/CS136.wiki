@@ -6,7 +6,4 @@ Week 00
 Week 01
 -------
 
-1. Implement this function, which returns the sum of the elements in `array`.
-```java
-double sum(double[] array);
-```
+1. Implement a function `double sum(double[] array);` that returns the sum of the elements in `array`.
