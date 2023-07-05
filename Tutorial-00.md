@@ -11,8 +11,6 @@ Notes:
 * Take your time! The early tutorials and homeworks will set up you for future success.
 * Please raise your hand if you get stuck 🙂👍
 
-# [Video](#)
-
 # Writeup
 
 ## Set Github to Light Mode
