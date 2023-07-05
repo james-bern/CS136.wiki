@@ -19,8 +19,6 @@ Recommendation:
 1. Read through the writeup.
 1. Starting from a blank file, try implementing the data structure on your own. It's okay if it takes more than one try!--Don't give up; ask questions 🙂👍
 
-# [Video](#)
-
 # Writeup
 
 ## Motivation
