@@ -8,17 +8,6 @@
                `---'                                  `---'                              
 ```
 
-# Overview
-
-Goals:
-* Get more comfortable coding something up from scratch
-* Deeply understand array lists
-
-Recommendation:
-1. Code along to the video, doing exactly what I do.
-1. Read through the writeup.
-1. Starting from a blank file, try implementing the data structure on your own. It's okay if it takes more than one try!--Don't give up; ask questions 🙂👍
-
 # Writeup
 
 ## Motivation
