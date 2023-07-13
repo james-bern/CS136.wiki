@@ -1,6 +1,6 @@
 ![](https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExeTFiOGw1cmhhMHljOTV2bGJsZW0xdjcwMTJud2FycGVtcGhwbXI5OSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/QIZUWJiKqSE8QWDUll/giphy.gif)
 
-* https://stackoverflow.com/questions/51780530/how-do-i-uninstall-the-java-jdk-in-macos
+* https://stackoverflow.com/a/51782079
 * https://docs.aws.amazon.com/corretto/latest/corretto-8-ug/downloads-list.html
 * http://www.drjava.org/
 
