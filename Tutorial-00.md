@@ -1,7 +1,7 @@
 ![](https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExeTFiOGw1cmhhMHljOTV2bGJsZW0xdjcwMTJud2FycGVtcGhwbXI5OSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/QIZUWJiKqSE8QWDUll/giphy.gif)
 
-https://docs.aws.amazon.com/corretto/latest/corretto-8-ug/downloads-list.html
-http://www.drjava.org/
+* https://docs.aws.amazon.com/corretto/latest/corretto-8-ug/downloads-list.html
+* http://www.drjava.org/
 
 # Overview
 
