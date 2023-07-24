@@ -55,7 +55,7 @@
 * Press `Save`.
 * Highlight the following code by clicking and dragging.
 ```java
- class Tut00 {
+ class Main {
               public static void main(String[] arguments) {
     System.out.println("Hello World");
       }
