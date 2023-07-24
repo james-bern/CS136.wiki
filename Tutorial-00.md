@@ -6,7 +6,7 @@
 
 # Writeup
 
-## Install Software on Your Laptop (Lab Machines Already Set Up)
+## Install Software on Your Laptop (Lab Machines Are Already Set Up)
 ### Java Development Kit (JDK)
 * Download the Amazon Corretto 8 JDK. 
     * **Windows:** https://corretto.aws/downloads/latest/amazon-corretto-8-x64-windows-jdk.msi
@@ -46,3 +46,5 @@
         * Close DrJava.
         * Reopen DrJava.
         * If `Compiler` is now `JDK 8.0_372`, please continue to the next step. Otherwise, please raise your hand.
+
+## Write Your First Java Program
