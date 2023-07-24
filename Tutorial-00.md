@@ -22,7 +22,7 @@ It will probably be easier to read this page in "light mode" (black text on whit
 ### Java Development Kit
 * Download the Amazon Corretto 8 JDK. 
     * **Windows:** https://corretto.aws/downloads/latest/amazon-corretto-8-x64-windows-jdk.msi
-    * **Mac:** click the Apple icon at the top left of your screen -> select ```About This Mac```
+    * **Mac:** click the Apple icon at the top left of your screen -> ```About This Mac```
         * **M1 or M2 Chip:** https://corretto.aws/downloads/latest/amazon-corretto-8-aarch64-macos-jdk.pkg
         * **Intel Chip**: https://corretto.aws/downloads/latest/amazon-corretto-8-x64-macos-jdk.pkg
 
