@@ -19,7 +19,7 @@ Notes:
 
 * Run the installer you just downloaded.
 
-* Open a terminal and run ```java -version```.
+* Open a Terminal and run ```java -version```.
     * **If Java prints out its version...**
         * **...and it includes the word "Corretto":** Continue onto next step.
         * **...and it does NOT include the word "Corretto"** We need to tell your computer to default to using the version of Java we just installed. This is going to be an adventure. [Here is a starting point for Mac.](https://stackoverflow.com/questions/21964709/how-to-set-or-change-the-default-java-jdk-version-on-macos) Please raise your hand.
