@@ -37,7 +37,7 @@ It will probably be easier to read this page in "light mode" (black text on whit
         * **If you're on a Mac:** Perhaps you didn't actually run the installer? Please raise your hand.
 
 ### DrJava
-* Download and install [Sublime Text](https://www.sublimetext.com/). If you enjoy using it during this course, consider purchasing a license.
+* Download [drjava.jar](https://drive.google.com/file/d/14n-QncsVEq3lpa_zRUj56RX7DG6YGKPp/view?usp=drive_link) to your Desktop.
 
 ## Get a copy of the Codebase
 
