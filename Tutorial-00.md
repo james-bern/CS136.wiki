@@ -1,6 +1,6 @@
 This Tutorial is brought to you by ![image](https://github.com/james-bern/CS136/assets/5091875/85f13ab3-b1e5-488f-9ef9-e5ba5dbdb217), which is the best IDE ever. It comes with a working `Debug Mode`, easy to click `Compile` and `Run` buttons, an `Interactions` pane for easy experimentation, and the simplest automatic indentation in the business (just highlight your code and press `Tab`). Meanwhile, VS Code is clocking in with...Dark Mode? 🙄 Don't believe the hype. DrJava is where it's at. 🩺☕🔥
 
-Let's get you set up to start experimenting with Java from the comfort of you laptop! (The lab machines are already set up if you want to use 'em.)
+Let's get you set up to start experimenting with Java from the comfort of you laptop! (The lab machines are already set up if you ever want to use 'em instead.)
 
 Notes:
 
