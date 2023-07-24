@@ -51,11 +51,11 @@
 * Open DrJava
 * `File` -> `Save As...`
 * Navigate to the Desktop (pressing the 🏠 button should work)
-* In the box next to `File Name:` type `Main.java`
+* In the box next to `File Name:` type `Tutorial00.java`
 * Press `Save`.
 * Highlight the following code by clicking and dragging.
 ```java
- class Main {
+ class Tutorial00 {
               public static void main(String[] arguments) {
     System.out.println("Hello World");
       }
