@@ -30,93 +30,6 @@
     * `Resume`, `Step Into`, `Step Over`, `Step Out`
     * In `Watches`, double-click white box under `Name`, type variable name, press `Enter`
 
-## 🐄 Cow
-**The Cow class provides some useful static methods and cute static variables.**
-```java
-class Cow {
-    // Crashes the program if b is false.
-    // Super duper useful! Use this!
-    static void ASSERT(boolean b);
-
-    // Prints the actual contents of an array.
-    // ☠️ If array is generic AND member of another class, crashes in horrifying fashion.
-    static void printArray(ElementType[] array);
-
-    // Returns a random double.
-    // FORNOW: Always starts with the same random seed.
-    static double randomDouble();
-
-    // TODO static Scanner fileScanner
-
-    // Names of all 151 Pokemon.
-    static String[] pokemon;
-}
-```
-
-### examples
-
-```java
-Cow.ASSERT(2 + 2 == 5);
-```
-
-```java
-for (int i = 0; i < Cow.pokemon.length; ++i) {
-    System.out.println(i + ": " + Cow.pokemon[i]); 
-} 
-```
-
-## 🏹 Vector2, Vector3
-**Simple 2D and 3D mathematical vectors.**
-```java
-class Vector2 {
-}
-```
-
-## 
-
-## 🎨 App
-**The App class makes it easy to write games and other interactive applications.**
-
-```java
-class App {
-    // TODO
-    App(...);
-
-    // To run an App, create a new instance of it and call its run.
-    // This method calls setup() and starts looping.
-    void run();
-    void run(...); // TODO
-
-    // This method is called once before the app starts looping, and whenever the user presses 'R'.
-    // It sets up (or resets) the app state.
-    // You may optionally implement this method in the child class.
-    void setup();
-
-    // This method is called once per frame until the user presses 'Q'.
-    // It updates the app state and draws everything.
-    // You must implement this method in the child class.
-    void loop();
-
-    Vector2 mousePosition;
-    boolean mousePressed;
-    boolean mouseHeld;
-    boolean mouseReleased;
-}
-```
-
-### examples
-
-```java
-class Paint extends App {
-    public static void main(String[] arguments) {
-        new Paint().run();
-    }
-    void setup() {
-    }
-    void loop() {
-    }
-}
-```
 
 
 # ☕️ Java basics
@@ -247,4 +160,92 @@ for (String key : table.keySet()) {
     System.out.print("(" + key + ", " + map.get(key) + "), ");
 }
 System.out.println("}");
+```
+
+## 🐄 Cow
+**The Cow class provides some useful static methods and cute static variables.**
+```java
+class Cow {
+    // Crashes the program if b is false.
+    // Super duper useful! Use this!
+    static void ASSERT(boolean b);
+
+    // Prints the actual contents of an array.
+    // ☠️ If array is generic AND member of another class, crashes in horrifying fashion.
+    static void printArray(ElementType[] array);
+
+    // Returns a random double.
+    // FORNOW: Always starts with the same random seed.
+    static double randomDouble();
+
+    // TODO static Scanner fileScanner
+
+    // Names of all 151 Pokemon.
+    static String[] pokemon;
+}
+```
+
+### examples
+
+```java
+Cow.ASSERT(2 + 2 == 5);
+```
+
+```java
+for (int i = 0; i < Cow.pokemon.length; ++i) {
+    System.out.println(i + ": " + Cow.pokemon[i]); 
+} 
+```
+
+## 🏹 Vector2, Vector3
+**Simple 2D and 3D mathematical vectors.**
+```java
+class Vector2 {
+}
+```
+
+## 
+
+## 🎨 App
+**The App class makes it easy to write games and other interactive applications.**
+
+```java
+class App {
+    // TODO
+    App(...);
+
+    // To run an App, create a new instance of it and call its run.
+    // This method calls setup() and starts looping.
+    void run();
+    void run(...); // TODO
+
+    // This method is called once before the app starts looping, and whenever the user presses 'R'.
+    // It sets up (or resets) the app state.
+    // You may optionally implement this method in the child class.
+    void setup();
+
+    // This method is called once per frame until the user presses 'Q'.
+    // It updates the app state and draws everything.
+    // You must implement this method in the child class.
+    void loop();
+
+    Vector2 mousePosition;
+    boolean mousePressed;
+    boolean mouseHeld;
+    boolean mouseReleased;
+}
+```
+
+### examples
+
+```java
+class Paint extends App {
+    public static void main(String[] arguments) {
+        new Paint().run();
+    }
+    void setup() {
+    }
+    void loop() {
+    }
+}
 ```
