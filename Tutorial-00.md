@@ -38,7 +38,7 @@ It will probably be easier to read this page in "light mode" (black text on whit
 
 ### DrJava
 * Download [drjava.jar](https://drive.google.com/file/d/14n-QncsVEq3lpa_zRUj56RX7DG6YGKPp/view?usp=drive_link) to your Desktop.
-* Open DrJava
+* Open DrJava.
     * **Windows:** double-click `drjava.jar`
     * **Mac:**
         * Download [cs136.command](https://drive.google.com/file/d/19A7H5JyzOlsc4ypg5MScmCxAXbUaWjF8/view?usp=drive_link) to your Desktop.
@@ -48,9 +48,14 @@ It will probably be easier to read this page in "light mode" (black text on whit
             * Run `chmod +x cs136.command` in the Terminal.
             * Close the Terminal.
         * double-click `cs136.command`
-* Help DrJava find the JDK we downloaded
+* Help DrJava find the JDK we downloaded.
     * **If `Compiler` is `JDK 8.0_372`:** The JDK was found automatically. Please continue to the next step.
     * **If `Compiler` is `JDK 8.0_222`:** We're going to need to tell DrJava where to look.
+        * `Edit` -> `Preferences...`
+        * `Resource Locations` -> `Tools.jar Location` -> `...`
+            * **Windows:** Something like `C:\Program Files\Amazon Corretto\jdk1.8.0_372\lib\tools.jar`
+            * **Mac:** Something like `/Library/Java/JavaVirtualMachines/amazon-corretto-8.jdk/Contents/Home/lib/tools.jar`
+
 
 
 ## Get a copy of the Codebase
