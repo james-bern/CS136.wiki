@@ -2,10 +2,10 @@
 
 # Overview
 * Let's get setup and start experimenting with Java!
-* Take your time! The early tutorials and homeworks will set up you for future success. Please raise your hand if you get stuck 🙂👍
+* Please follow the instructions _exactly_. Otherwise it's not gon' work. 😬
+* Take your time! Ask for help! Everything is going to be okay! 🙂👍
 
 # Writeup
-
 ## Install Software on Your Laptop (Lab Machines Are Already Set Up)
 ### Java Development Kit (JDK)
 * Download the Amazon Corretto 8 JDK. 
@@ -48,4 +48,32 @@
         * If `Compiler` is now `JDK 8.0_372`, please continue to the next step. Otherwise, please raise your hand.
 
 ## Write Your First Java Program
-* Open DrJava 
+* Open DrJava
+* `File` -> `Save As...`
+* Navigate to the Desktop (pressing the 🏠 button should work)
+* In the box next to `File Name:` type `Main.java`
+* Press `Save`.
+* Highlight the following code by clicking and dragging.
+```java
+ class Main {
+              public static void main(String[] arguments) {
+    System.out.println("Hello World");
+      }
+                     }
+```
+* Copy the code.
+    * **Windows:** `Ctrl + C`
+    * **Mac:** `⌘ + C`
+* Click into DrJava's document (click on the giant white box on the right hand side).
+* Paste the code.
+    * **Windows:** `Ctrl + V`
+    * **Mac:** `⌘ + V`
+* Automatically indent the code.
+    * Highlight all the code.
+        * **Windows:** `Ctrl + A`
+        * **Mac:** `⌘ + A`
+    * Press `Tab`
+* Press `Compile`
+* Press `Run`
+    * **If you see a green `Hello World` in `Interactions`:** You did it! 😃
+    * **You get an error:** Please raise your hand. Don't give up we can do this. 🙂
