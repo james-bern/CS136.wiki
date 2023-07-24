@@ -2,11 +2,11 @@ This Tutorial is brought to you by ![image](https://github.com/james-bern/CS136/
 
 Goals:
 
-* Let's get you set up to start experimenting with Java from the comfort of you laptop!
+* Let's get you set up to start experimenting with Java from the comfort of you laptop! (The lab machines are already set up if you want to use 'em, but it's nice to be able to work on your own computer.)
 * Please follow the instructions _exactly_. Otherwise it's not gon' work. 😬
 * Take your time! Ask for help! Everything is going to be okay! 🙂👍
 
-# Install Software on Your Laptop (Lab Machines Are Already Set Up)
+# Install Software on Your Laptop
 ## Java Development Kit (JDK)
 * Download the Amazon Corretto 8 JDK. 
     * **Windows:** https://corretto.aws/downloads/latest/amazon-corretto-8-x64-windows-jdk.msi
