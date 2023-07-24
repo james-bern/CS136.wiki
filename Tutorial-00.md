@@ -54,40 +54,6 @@ _**Note:** You should now have an (unzipped) folder named ```CS136``` filled wit
         * **Windows:** `rename CS136 hw00`
         * **Mac:** `mv CS136 hw00`
 
-## Set up your Development Environment
-
-_**Note:** Expect to have three programs open at any given time._
-1. A text editor (e.g., Sublime Text) to write code.
-1. A web browser (e.g. Chrome) to read our documentation and Google.
-1. A terminal to build and run.
-
----
-
-* Open Sublime Text (similar to opening a terminal, only type `Sublime Text` instead of `cmd` or `Terminal`)
-    * Open the hw00 folder (File -> Open Folder...)
-    * Create a new file
-    * Copy and paste this code inside
-      ```java
-      class Main {
-          public static void main(String[] args) {
-              System.out.println("Hello, World!"); 
-          }
-      }
-      ```
-    * Save the file with the name `Main.java`
-    * Configure Sublime Text
-        * View -> Hide Minimap
-        * Preferences -> Set Colorscheme -> ??? (Celeste is a nice light theme)
-        * Preferences -> Font -> Larger/Smaller (on Windows, you can hold `Control` and scroll with your mouse)
-        * Bind `Alt + Shift + F` to reindent the current file (Sublime Text will now indent your file for you when you press this key combination.)
-            * Preferences -> Key Bindings -> Copy and paste `{"keys": ["alt+shift+f"], "command": "reindent", "args": {"single_line": false}}` between `[` and `]`
-            * **Note:** If you would prefer not to add a custom keybinding, here is the long way to reindent:
-                * **Windows:** `Control + Shift + P`; type `Reindent`; press `Enter`
-                * **Mac:** `⌘ + Shift + P`; type `Reindent`; press `Enter`
-* Open a web browser with our [documentation](https://github.com/james-bern/CS136/wiki/Documentation).
-* Open a terminal.
-    * Build and run Main.java by running `buildAndRun.bat Main` as described in the documentation.
-
 ## Experiment
 * Make your computer print `Goodbye, World.` instead.
 * Change `class Main` to `class HelloWorld`. How do you build and run now?
