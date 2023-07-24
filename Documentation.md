@@ -1,8 +1,8 @@
 
-# 🐮 CS136 Stuff
+# 🎉 CS136
 ## 🩺 DrJava
 
-DrJava is the best IDE ever.
+**DrJava is the best IDE ever.**
 
 ### Compile and Run
 1. press `Compile`
