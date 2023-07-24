@@ -1,17 +1,22 @@
 
 # 🐮 CS136 Stuff
-## 🦇 buildAndRun.bat
+## 🩺 DrJava
 
-A tiny, cross-platform build script that clears your terminal, builds all *.java files in the current directory, runs the main method in a class of your choice, and deletes all *.class files when it's done.
+DrJava is the best IDE ever.
 
-Please use this script! It will protect you from all sorts of weirdness, e.g., forgetting to build before you run.
-* **Mac:** in zsh or bash, call `source buildAndRun.bat NameOfClassWhoseMainYouWantToRun`
-   * **alternative (recommended):** call `./buildAndRun.bat NameOfClassWhoseMainYouWantToRun`, provided that you have previously called `chmod +x buildAndRun.bat` to make the build script _exectuable_
-* **Windows:** in cmd, call `buildAndRun.bat NameOfClassWhoseMainYouWantToRun`
+### Compile and Run
+1. press `Compile`
+1. press `Run`
 
-**Note:** Please get used to pressing the `Tab` key so you don't have to type out an entire filename. E.g., instead of typing `buildAndRun.bat`, instead type `b` and then press `Tab`. Additionally, your terminal has a history, which you can access by pressing the up arrow key. To rerun the command you just ran, you can press the up arrow key once and then press `Enter`.
-
-**Note:** For convenience, the build script does NOT care whether you add the `.java` extension, _e.g._, `buildAndRun.bat Tetris` and `buildAndRun.bat Tetris.java` are equivalent. The second version is more amenable to tab completion; e.g., I might type `b`, then press `Tab`, then type `Space`, then type `T`, then press `Tab`, and then finally press `Enter`.
+### Debug
+1. press `Compile`
+1. `Debugger` -> `Debug Mode`
+1. Click and drag the vertical separator to the right so you can see your `Watches`
+1. Right-click on a line (Control-click on Mac) -> `Toggle Breakpoint`
+1. press `Run`
+1. Debug
+    * `Resume`, `Step Into`, `Step Over`, `Step Out`
+    * In `Watches`, double-click white box under `Name`, type variable name, press `Enter`
 
 ## 🐄 Cow
 **The Cow class provides some useful static methods and cute static variables.**
