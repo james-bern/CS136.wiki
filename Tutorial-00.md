@@ -15,7 +15,7 @@ It will probably be easier to read this page in "light mode" (black text on whit
     * **Option A:** Change theme in Github.
         * Log in to Github (make an account if you don't already have one) and click the circular icon in the top right -> `Settings` -> `Appearance`; set `Theme mode` to `Single theme` and select `Light default`.
     * **Option B:** Set you system theme to a light mode
-        * **Windows:** Press `⊞ Win` and type `Turn on light mode systemwide`
+        * **Windows:** Press `⊞ Win`, type `Turn on light mode systemwide`, and press `Enter; select `Light`
         * **Mac:** Press `⌘ + Space` type `Appearance` and press `Enter`; select a light theme.
 
 ## Install Software on Your Laptop (Lab Machines Already Set Up)
