@@ -11,7 +11,7 @@
 
 ### Open... (always works)
 1. `File` -> `Open...`
-1. Click on files
+1. Select files
     * You can multi-select a range of files by clicking on the first file in the range and then clicking on the last file in the range while holding `Shift`
     * You can multi-select individual files by clicking on each file while holding `Control`
 1. `Open`
