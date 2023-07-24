@@ -15,7 +15,7 @@ Notes:
         * **M1 or M2 Chip:** https://corretto.aws/downloads/latest/amazon-corretto-8-aarch64-macos-jdk.pkg
         * **Intel Chip**: https://corretto.aws/downloads/latest/amazon-corretto-8-x64-macos-jdk.pkg
 
-* Run the installer you downloaded.
+* Run the installer you just downloaded.
 
 * Open a terminal and run ```java -version```.
     * **If Java prints out its version...**
