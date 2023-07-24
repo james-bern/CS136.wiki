@@ -12,6 +12,7 @@
 ## Compile and Run
 1. press `Compile`
 1. press `Run`
+1. if you get caught in an infinite loop, press `Reset`
 
 ## Debug
 1. press `Compile`
