@@ -29,15 +29,20 @@ It will probably be easier to read this page in "light mode" (black text on whit
 * Run the installer you downloaded.
 
 * Open a terminal and run ```java -version```.
-    * **If Java prints out its version...AND it includes the word Corretto:** Continue onto next step.
+    * **If Java prints out its version...**
         * **...and it includes the word "Corretto":** Continue onto next step.
         * **...and it does NOT include the word "Corretto"** We need to tell your computer to use the version of Java we just installed. Please raise your hand.
-    * **If you get an error:**
-        * **If you're on Windows:** We may need to add Java to your path. Please raise your hand.
-        * **If you're on a Mac:** Perhaps you didn't actually run the installer? Please raise your hand.
+    * **If you get an error...**
+        * **...and you're on Windows:** We may need to add Java to your path. Please raise your hand.
+        * **...and you're on Mac:** Perhaps you didn't actually run the installer? Please raise your hand.
 
 ### DrJava
-* Download [drjava.jar](https://drive.google.com/file/d/14n-QncsVEq3lpa_zRUj56RX7DG6YGKPp/view?usp=drive_link) to your Desktop.
+* Download and open DrJava
+    * Download [drjava.jar](https://drive.google.com/file/d/14n-QncsVEq3lpa_zRUj56RX7DG6YGKPp/view?usp=drive_link) to your Desktop.
+    * **Windows:** double-click `drjava.jar`
+    * **Mac:**
+        * Download [cs136.command](https://drive.google.com/file/d/19A7H5JyzOlsc4ypg5MScmCxAXbUaWjF8/view?usp=drive_link) to your Desktop.
+        * double-click `cs136.command`
 
 ## Get a copy of the Codebase
 
