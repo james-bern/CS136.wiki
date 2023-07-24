@@ -48,3 +48,4 @@
         * If `Compiler` is now `JDK 8.0_372`, please continue to the next step. Otherwise, please raise your hand.
 
 ## Write Your First Java Program
+* Open DrJava 
