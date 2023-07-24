@@ -77,3 +77,8 @@
 * Press `Run`
     * **If you see a green `Hello World` in `Interactions`:** You did it! 😃
     * **You get an error:** Please raise your hand. Don't give up we can do this. 🙂
+
+## Try Out the ✨Interactions Pane✨
+    * Click on `Interactions`
+    * Type `1 + "Foo"`
+    * Press `Enter`
