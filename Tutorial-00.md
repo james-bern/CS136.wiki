@@ -78,7 +78,7 @@
     * **If you see a green `Hello World` in `Interactions`:** You did it! 😃
     * **You get an error:** Please raise your hand. Don't give up we can do this. 🙂
 
-## Try Out the ✨Interactions Pane✨
+## Experiment in the ✨Interactions Pane✨
 * Click on `Interactions`
 * Type `2 + 2` and press `Enter`
 * Type `"Foo" + "Bar"` and press `Enter`
