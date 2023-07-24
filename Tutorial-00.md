@@ -6,18 +6,6 @@
 
 # Writeup
 
-## Switch Github to Light Mode
-
-It will probably be easier to read this page in "light mode" (black text on white background).
-
-* **If you are already in light mode (or you're happy with dark mode):** Continue to the next step.
-* **To switch to light mode:**
-    * **Option A:** Change theme in Github.
-        * Log in to Github (make an account if you don't already have one) and click the circular icon in the top right -> `Settings` -> `Appearance`; set `Theme mode` to `Single theme` and select `Light default`.
-    * **Option B:** Set you system theme to a light mode
-        * **Windows:** Press `⊞ Win`, type `Turn on light mode systemwide`, and press `Enter; select `Light`
-        * **Mac:** Press `⌘ + Space` type `Appearance` and press `Enter`; select a light theme.
-
 ## Install Software on Your Laptop (Lab Machines Already Set Up)
 ### Java Development Kit (JDK)
 * Download the Amazon Corretto 8 JDK. 
@@ -75,6 +63,18 @@ _**Note:** You should now have an (unzipped) folder named ```CS136``` filled wit
     * **Option B:** Use the terminal.
         * **Windows:** `rename CS136 hw00`
         * **Mac:** `mv CS136 hw00`
+
+## Switch Github to Light Mode
+
+It will probably be easier to read this page in "light mode" (black text on white background).
+
+* **If you are already in light mode (or you're happy with dark mode):** Continue to the next step.
+* **To switch to light mode:**
+    * **Option A:** Set you system theme to a light mode
+        * **Windows:** Press `⊞ Win`, type `Turn on light mode systemwide`, and press `Enter; select `Light`
+        * **Mac:** Press `⌘ + Space` type `Appearance` and press `Enter`; select a light theme.
+    * **Option B:** Change theme in Github.
+        * Log in to Github (make an account if you don't already have one) and click the circular icon in the top right -> `Settings` -> `Appearance`; set `Theme mode` to `Single theme` and select `Light default`.
 
 ## Experiment
 * Make your computer print `Goodbye, World.` instead.
