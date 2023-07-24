@@ -31,7 +31,7 @@ It will probably be easier to read this page in "light mode" (black text on whit
 * Open a terminal and run ```java -version```.
     * **If Java prints out its version...**
         * **...and it includes the word "Corretto":** Continue onto next step.
-        * **...and it does NOT include the word "Corretto"** We need to tell your computer to use the version of Java we just installed. Please raise your hand.
+        * **...and it does NOT include the word "Corretto"** We need to tell your computer to use the version of Java we just installed. This is going to be an adventure. [Here is a starting point for Mac.](https://stackoverflow.com/questions/21964709/how-to-set-or-change-the-default-java-jdk-version-on-macos) Please raise your hand.
     * **If you get an error...**
         * **...and you're on Windows:** We may need to add Java to your path. Please raise your hand.
         * **...and you're on Mac:** Perhaps you didn't actually run the installer? Please raise your hand.
