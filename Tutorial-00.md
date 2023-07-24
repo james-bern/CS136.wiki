@@ -77,7 +77,7 @@ Notes:
 * Press `Compile`
 * Press `Run`
     * **If you see a green `Hello World` in `Interactions`:** You did it! 😃
-    * **You get an error:** Please raise your hand. Don't give up we can do this. 🙂
+    * **You get an error:** Please raise your hand. Don't give up we can do this. 🙂👍
 
 # Experiment in the ✨Interactions Pane✨
 * Click on `Interactions`
