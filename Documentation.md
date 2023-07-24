@@ -4,6 +4,18 @@
 
 **DrJava is the best IDE ever.**
 
+### Open Folder... (kind of glitchy)
+1. `File` -> `Open Folder...`
+1. Navigate to folder and click on it
+1. `Select`
+
+### Open... (always works)
+1. `File` -> `Open...`
+1. Click on files
+    * You can multi-select a range of files by clicking on the first file in the range and then clicking on the last file in the range while holding `Shift`
+    * You can multi-select individual files by clicking on each file while holding `Control`
+1. `Open`
+
 ### Compile and Run
 1. press `Compile`
 1. press `Run`
@@ -236,9 +248,3 @@ for (String key : table.keySet()) {
 }
 System.out.println("}");
 ```
-
-
-### safe
-To compile/build a file Main.java, we can call ```javac Main.java``` from the command line. This will create a file Main.class. To run Main.class, we can call ```java Main``` from the command line.
-
-To do both in a single command, we can call ```javac Main.java && java Main```.
