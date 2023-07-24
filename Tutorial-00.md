@@ -81,6 +81,7 @@
 ## Try Out the ✨Interactions Pane✨
 * Click on `Interactions`
 * Type `2 + 2` and press `Enter`
+* Type `"Foo" + "Bar"` and press `Enter`
 * Type `1 + "Foo"` and press `Enter`
 * Type `2 / 3` and press `Enter`
 * Type `42 / 0` and press `Enter`
