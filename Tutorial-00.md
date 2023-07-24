@@ -80,11 +80,7 @@
 
 ## Try Out the ✨Interactions Pane✨
 * Click on `Interactions`
-* Type `2 + 2`
-* Press `Enter`
-* Type `1 + "Foo"`
-* Press `Enter`
-* Type `2 / 3`
-* Press `Enter`
-* Type `42 / 0`
-* Press `Enter`
+* Type `2 + 2` and press `Enter`
+* Type `1 + "Foo"` and press `Enter`
+* Type `2 / 3` and press `Enter`
+* Type `42 / 0` and press `Enter`
