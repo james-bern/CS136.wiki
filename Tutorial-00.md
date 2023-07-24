@@ -1,7 +1,7 @@
-![](https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExeTFiOGw1cmhhMHljOTV2bGJsZW0xdjcwMTJud2FycGVtcGhwbXI5OSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/QIZUWJiKqSE8QWDUll/giphy.gif)
+![image](https://github.com/james-bern/CS136/assets/5091875/85f13ab3-b1e5-488f-9ef9-e5ba5dbdb217)
 
 # Overview
-* Let's get setup and start experimenting with Java!
+* Let's get you set up to start experimenting with Java from the comfort of you laptop!
 * Please follow the instructions _exactly_. Otherwise it's not gon' work. 😬
 * Take your time! Ask for help! Everything is going to be okay! 🙂👍
 
