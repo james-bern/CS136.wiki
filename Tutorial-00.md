@@ -1,13 +1,11 @@
 This Tutorial is brought to you by ![image](https://github.com/james-bern/CS136/assets/5091875/85f13ab3-b1e5-488f-9ef9-e5ba5dbdb217), which is the best IDE ever. It comes with a working `Debug Mode`, easy to click `Compile` and `Run` buttons, an `Interactions` pane for easy experimentation, and the simplest automatic indentation in the business (just highlight your code and press `Tab`). Meanwhile, VS Code is clocking in with...Dark Mode? 🙄 Don't believe the hype. DrJava is where it's at. 🩺☕🔥
 
-# Overview
 * Let's get you set up to start experimenting with Java from the comfort of you laptop!
 * Please follow the instructions _exactly_. Otherwise it's not gon' work. 😬
 * Take your time! Ask for help! Everything is going to be okay! 🙂👍
 
-# Writeup
-## Install Software on Your Laptop (Lab Machines Are Already Set Up)
-### Java Development Kit (JDK)
+# Install Software on Your Laptop (Lab Machines Are Already Set Up)
+## Java Development Kit (JDK)
 * Download the Amazon Corretto 8 JDK. 
     * **Windows:** https://corretto.aws/downloads/latest/amazon-corretto-8-x64-windows-jdk.msi
     * **Mac:** click the Apple icon at the top left of your screen -> ```About This Mac```
@@ -24,7 +22,7 @@ This Tutorial is brought to you by ![image](https://github.com/james-bern/CS136/
         * **...and you're on Windows:** We may need to add Java to your path. Please raise your hand.
         * **...and you're on Mac:** Perhaps you didn't actually run the installer? Please raise your hand.
 
-### DrJava
+## DrJava
 * Download [drjava.jar](https://drive.google.com/file/d/14n-QncsVEq3lpa_zRUj56RX7DG6YGKPp/view?usp=drive_link) to your Desktop.
 * Open DrJava.
     * **Windows:** double-click `drjava.jar`
@@ -47,7 +45,7 @@ This Tutorial is brought to you by ![image](https://github.com/james-bern/CS136/
         * Reopen DrJava.
         * If `Compiler` is now `JDK 8.0_372`, please continue to the next step. Otherwise, please raise your hand.
 
-## Write Your First Java Program
+# Write Your First Java Program
 * Open DrJava
 * `File` -> `Save As...`
 * Navigate to the Desktop (pressing the 🏠 button should work)
@@ -78,7 +76,7 @@ This Tutorial is brought to you by ![image](https://github.com/james-bern/CS136/
     * **If you see a green `Hello World` in `Interactions`:** You did it! 😃
     * **You get an error:** Please raise your hand. Don't give up we can do this. 🙂
 
-## Experiment in the ✨Interactions Pane✨
+# Experiment in the ✨Interactions Pane✨
 * Click on `Interactions`
 * Type `2 + 2` and press `Enter`
 * Type `"Foo" + "Bar"` and press `Enter`
