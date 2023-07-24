@@ -1,26 +1,19 @@
-
-# 🎉 CS136
-## 🩺 DrJava
+# 🩺 DrJava
 
 **DrJava is the best IDE ever.**
 
-### Open Folder... (kind of glitchy)
-1. `File` -> `Open Folder...`
-1. Navigate to folder and click on it
-1. `Select`
-
-### Open... (always works)
+## Open...
 1. `File` -> `Open...`
 1. Select files
     * You can multi-select a range of files by clicking on the first file in the range and then clicking on the last file in the range while holding `Shift`
     * You can multi-select individual files by clicking on each file while holding `Control`
-1. `Open`
+1. press `Open`
 
-### Compile and Run
+## Compile and Run
 1. press `Compile`
 1. press `Run`
 
-### Debug
+## Debug
 1. press `Compile`
 1. `Debugger` -> `Debug Mode`
 1. Click and drag the vertical separator to the right so you can see your `Watches`
