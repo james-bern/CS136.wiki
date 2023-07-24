@@ -19,7 +19,7 @@ It will probably be easier to read this page in "light mode" (black text on whit
         * **Mac:** Press `⌘ + Space` type `Appearance` and press `Enter`; select a light theme.
 
 ## Install Software
-### Java Development Kit
+### Java Development Kit (JDK)
 * Download the Amazon Corretto 8 JDK. 
     * **Windows:** https://corretto.aws/downloads/latest/amazon-corretto-8-x64-windows-jdk.msi
     * **Mac:** click the Apple icon at the top left of your screen -> ```About This Mac```
@@ -42,7 +42,16 @@ It will probably be easier to read this page in "light mode" (black text on whit
     * **Windows:** double-click `drjava.jar`
     * **Mac:**
         * Download [cs136.command](https://drive.google.com/file/d/19A7H5JyzOlsc4ypg5MScmCxAXbUaWjF8/view?usp=drive_link) to your Desktop.
+        * Make `cs136.command` executable.
+            * Open a Terminal (type `⌘ + Space`; type `terminal`; press `Enter`).
+            * Run `cd ~/Desktop` in the Terminal.
+            * Run `chmod +x cs136.command` in the Terminal.
+            * Close the Terminal.
         * double-click `cs136.command`
+* Help DrJava find the JDK we downloaded
+    * **If `Compiler` is `JDK 8.0_372`:** The JDK was found automatically. Please continue to the next step.
+    * **If `Compiler` is `JDK 8.0_222`:** We're going to need to tell DrJava where to look.
+
 
 ## Get a copy of the Codebase
 
