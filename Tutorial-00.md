@@ -37,8 +37,8 @@ It will probably be easier to read this page in "light mode" (black text on whit
         * **...and you're on Mac:** Perhaps you didn't actually run the installer? Please raise your hand.
 
 ### DrJava
-* Download and open DrJava
-    * Download [drjava.jar](https://drive.google.com/file/d/14n-QncsVEq3lpa_zRUj56RX7DG6YGKPp/view?usp=drive_link) to your Desktop.
+* Download [drjava.jar](https://drive.google.com/file/d/14n-QncsVEq3lpa_zRUj56RX7DG6YGKPp/view?usp=drive_link) to your Desktop.
+* Open DrJava
     * **Windows:** double-click `drjava.jar`
     * **Mac:**
         * Download [cs136.command](https://drive.google.com/file/d/19A7H5JyzOlsc4ypg5MScmCxAXbUaWjF8/view?usp=drive_link) to your Desktop.
