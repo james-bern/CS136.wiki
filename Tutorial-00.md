@@ -18,7 +18,7 @@ It will probably be easier to read this page in "light mode" (black text on whit
         * **Windows:** Press `⊞ Win` and type `Turn on light mode systemwide`
         * **Mac:** Press `⌘ + Space` type `Appearance` and press `Enter`; select a light theme.
 
-## Install Software
+## Install Software on Your Laptop (Lab Machines Already Set Up)
 ### Java Development Kit (JDK)
 * Download the Amazon Corretto 8 JDK. 
     * **Windows:** https://corretto.aws/downloads/latest/amazon-corretto-8-x64-windows-jdk.msi
