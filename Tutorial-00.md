@@ -23,7 +23,7 @@ Notes:
 * **Mac:** `open .`
 
 ## Java Development Kit (JDK)
-* Uninstall any versions of Java already on your computer.
+1. Uninstall any versions of Java already on your computer.
     * Open a Terminal and run `java -version`
     * **If you get an error:** You have no Java! Please move on to the next step. 🙂👍
     * **If you don't get an error (Terminal tells you that, e.g., Java 19 is installed):** We need to uninstall Java!
@@ -36,41 +36,44 @@ Notes:
             sudo rm -rf /Library/Application\ Support/Oracle/Java/
             sudo rm -rf /Library/Java/JavaVirtualMachines
             ```
-* Download the Amazon Corretto 8 JDK. 
-    * **Windows:** https://corretto.aws/downloads/latest/amazon-corretto-8-x64-windows-jdk.msi
-    * **Mac:** click the Apple icon at the top left of your screen -> ```About This Mac```
-        * **M1 or M2 Chip:** https://corretto.aws/downloads/latest/amazon-corretto-8-aarch64-macos-jdk.pkg
-        * **Intel Chip**: https://corretto.aws/downloads/latest/amazon-corretto-8-x64-macos-jdk.pkg
+1. Download and Install the Amazon Corretto 8 JDK.
+    * Download the Installer.
+        * **Windows:** https://corretto.aws/downloads/latest/amazon-corretto-8-x64-windows-jdk.msi
+        * **Mac:** click the Apple icon at the top left of your screen -> ```About This Mac```
+            * **M1 or M2 Chip:** https://corretto.aws/downloads/latest/amazon-corretto-8-aarch64-macos-jdk.pkg
+            * **Intel Chip**: https://corretto.aws/downloads/latest/amazon-corretto-8-x64-macos-jdk.pkg
+    * Run the Installer.
+        * Click the file that you just downloaded (on Mac, it will be in your Downloads) and then click all the way through the Installer.
 
-* 🚨 **Run the installer you just downloaded.**
-    * Click the file that you just downloaded and go through the 
-
-* Open a Terminal and run ```java -version```.
+1. Check whether we were successful by opening a Terminal and running `java -version`
     * **If Java prints out its version...**
         * **...and it includes the word "Corretto":** Continue onto next step.
-        * **...and it does NOT include the word "Corretto":** Raise your hand.
+        * **...and it does NOT include the word "Corretto":** You may have failed to install existing versions of Java? Please raise your hand.
     * **If you get an error...**
         * **...and you're on Windows:** We may need to add Java to your path? Please raise your hand.
         * **...and you're on Mac:** Perhaps you didn't actually run the installer? Please raise your hand.
 
 ## DrJava
-* Download [drjava.jar](https://drive.google.com/file/d/14n-QncsVEq3lpa_zRUj56RX7DG6YGKPp/view?usp=drive_link) **to your Desktop.**
-* Open DrJava.
+1. Download [drjava.jar](https://drive.google.com/file/d/14n-QncsVEq3lpa_zRUj56RX7DG6YGKPp/view?usp=drive_link) **to your Desktop.**
+1. Run DrJava.
     * **Windows:** double-click `drjava.jar`
     * **Mac:**
+        * Configure your Terminal to not pop up weird windows.
+            * Open a Terminal.
+            * `Terminal` -> `Preferences` -> `Profiles` -> `Shell` -> `When the shell exits`; Select `Close if the shell exited cleanly`
+            * Close the Terminal.
         * Download [cs136.command](https://drive.google.com/file/d/19A7H5JyzOlsc4ypg5MScmCxAXbUaWjF8/view?usp=drive_link) to your Desktop.
-        * We will now create a file called `cs136.command` that you can use to open DrJava.
+        * Create a file called `runDrJava.command` that you can use to run DrJava.
             * Open a Terminal.
             * Run the following commands (you can copy and paste them all in at once.)
                 ```
                 cd ~/Desktop
-                echo 'cd \"`dirname \"$0\"`\" && java -jar drjava.jar &' > cs136.command
-                chmod +x cs136.command
+                echo 'cd \"`dirname \"$0\"`\" && java -jar drjava.jar &' > runDrJava.command
+                chmod +x runDrJava.command
                 ```
-            * `Terminal` -> `Preferences` -> `Profiles` -> `Shell` -> `When the shell exits`; Select `Close if the shell exited cleanly`
             * Close the Terminal.
-            * double-click `cs136.command`
-* Help DrJava find the JDK we downloaded.
+        * Double-click `runDrJava.command`
+1. Help DrJava find the JDK we downloaded.
     * **If `Compiler` is `JDK 8.0_372` or `JDK 8.0_382`:** The JDK was found automatically. Please continue to the next step.
     * **If `Compiler` is `JDK 8.0_222`:** We're going to need to tell DrJava where to look.
         * `Edit` -> `Preferences...`
