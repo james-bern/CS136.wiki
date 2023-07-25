@@ -85,35 +85,37 @@ Notes:
         * If `Compiler` is now `JDK 8.0_372` or `JDK 8.0_382`, please continue to the next step. Otherwise, please raise your hand.
 
 # Write Your First Java Program
-* Open DrJava
-* `File` -> `Save As...`
-* Navigate to the Desktop (on Windows, pressing the 🏠 button should work; if you have trouble on Mac, please raise your hand)
-* In the box next to `File Name:` type `Tut00.java`
-* Press `Save`.
-* Highlight the following code by clicking and dragging.
-```java
- class Main {
-              public static void main(String[] arguments) {
-    System.out.println("Hello World");
-      }
-                     }
-```
-* Copy the code.
-    * **Windows:** `Ctrl + C`
-    * **Mac:** `⌘ + C`
-* Click into DrJava's document (click on the giant white box on the right hand side).
-* Paste the code.
-    * **Windows:** `Ctrl + V`
-    * **Mac:** `⌘ + V`
-* Automatically indent the code.
-    * Highlight all your code.
-        * **Windows:** `Ctrl + A`
-        * **Mac:** `⌘ + A`
-    * Press `Tab`
-* Press `Compile`
-* Press `Run`
-    * **If you see a green `Hello World` in `Interactions`:** You did it! 😃
-    * **You get an error:** Please raise your hand. Don't give up we can do this. 🙂👍
+1. Open DrJava.
+1. Create a file and paste code into it.
+    * `File` -> `Save As...`
+    * Navigate to the Desktop (on Windows, pressing the 🏠 button should work; if you have trouble on Mac, please raise your hand)
+    * In the box next to `File Name:` type `Tut00.java`
+    * Press `Save`.
+    * Highlight the following code by clicking and dragging.
+        ```java
+         class Main {
+                      public static void main(String[] arguments) {
+            System.out.println("Hello World");
+              }
+                             }
+        ```
+    * Copy the code.
+        * **Windows:** `Ctrl + C`
+        * **Mac:** `⌘ + C`
+    * Click into DrJava's document (click on the giant white box on the right hand side).
+    * Paste the code.
+        * **Windows:** `Ctrl + V`
+        * **Mac:** `⌘ + V`
+    * Automatically indent the code.
+        * Highlight all your code.
+            * **Windows:** `Ctrl + A`
+            * **Mac:** `⌘ + A`
+        * Press `Tab`
+1. Compile and Run
+    * Press `Compile`
+    * Press `Run`
+        * **If you see a green `Hello World` in `Interactions`:** You did it! 😃
+        * **You get an error:** Please raise your hand. Don't give up we can do this. 🙂👍
 
 # Experiment in the ✨Interactions Pane✨
 * Click on `Interactions`
