@@ -34,7 +34,6 @@ Notes:
             sudo rm -rf /Library/Application\ Support/Oracle/Java/
             sudo rm -rf /Library/Java/JavaVirtualMachines
             ```
-
 * Download the Amazon Corretto 8 JDK. 
     * **Windows:** https://corretto.aws/downloads/latest/amazon-corretto-8-x64-windows-jdk.msi
     * **Mac:** click the Apple icon at the top left of your screen -> ```About This Mac```
