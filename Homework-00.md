@@ -1,7 +1,7 @@
 ![image](https://github.com/james-bern/CS136/assets/5091875/73f90b26-2990-46b1-a3a5-41c557eb652a)
 
 # Rubric
-* **A** (95) -- Extend the starter code into a simple text-base choice game that tells us something unique about you (_e.g._, that you like to cook; that you don't like the number three; or that your favorite color is clear) 🙂👍
+* **A** (95) -- Extend the starter code into a simple text-based choice game that tells us something unique about you (_e.g._, that you like to cook; that you don't like the number three; or that your favorite color is clear) 🙂👍
 * **S** (100) -- Make something awesome (that is still, somehow, a text-based choice game)! 👽
 
 # Submission Instructions
