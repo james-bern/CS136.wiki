@@ -13,15 +13,16 @@ Notes:
 ## Java Development Kit (JDK)
 * Uninstall any versions of Java already on your computer.
     * Open a Terminal and run `java -version`
-    * **If you get an error...**
-        *  may need to add Java to your path? Please raise your hand.
-
-```
-sudo rm -rf /Library/Internet\ Plug-Ins/JavaAppletPlugin.plugin
-sudo rm -rf /Library/PreferencePanes/JavaControlPanel.prefPane
-sudo rm -rf /Library/Application\ Support/Oracle/Java/
-sudo rm -rf /Library/Java/JavaVirtualMachines
-```
+    * **If you get an error:** You have no Java! Please move on to the next step. 🙂👍
+    * **If you don't get an error (it tells you, e.g., Java 19 is installed): We need to uninstall Java!
+        * **Windows:** Press `⊞ Win`, type `add or remove programs`, and press `Enter; Uninstall Java.
+        * **Mac:** Open a Terminal and run the following commands (you can copy and paste them all in at once.)
+        ```
+        sudo rm -rf /Library/Internet\ Plug-Ins/JavaAppletPlugin.plugin
+        sudo rm -rf /Library/PreferencePanes/JavaControlPanel.prefPane
+        sudo rm -rf /Library/Application\ Support/Oracle/Java/
+        sudo rm -rf /Library/Java/JavaVirtualMachines
+        ```
 
 * Download the Amazon Corretto 8 JDK. 
     * **Windows:** https://corretto.aws/downloads/latest/amazon-corretto-8-x64-windows-jdk.msi
