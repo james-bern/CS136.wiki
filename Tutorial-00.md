@@ -6,7 +6,7 @@ Let's get you set up to work from the comfort of you laptop!
 
 Notes:
 
-* **Please follow the instructions _exactly_. Otherwise it's not gon' work. 😬**
+* **⚠⚠⚠ Please follow the instructions _exactly_. Otherwise it's not gon' work. 😬**
 * Take your time! Ask for help! Everything is going to be okay! 🙂👍
 
 # Install Software on Your Laptop
@@ -17,12 +17,13 @@ Notes:
         * **M1 or M2 Chip:** https://corretto.aws/downloads/latest/amazon-corretto-8-aarch64-macos-jdk.pkg
         * **Intel Chip**: https://corretto.aws/downloads/latest/amazon-corretto-8-x64-macos-jdk.pkg
 
-* Run the installer you just downloaded.
+* ⚠⚠⚠ **Run the installer you just downloaded.**
+    * On 
 
 * Open a Terminal and run ```java -version```.
     * **If Java prints out its version...**
         * **...and it includes the word "Corretto":** Continue onto next step.
-        * **...and it does NOT include the word "Corretto"** You already had a (likely much newer) Java installed, which is currently set as the default Java. Let us try to delete it. Please rasie your hand.
+        * **...and it does NOT include the word "Corretto"** You already had a (likely much newer) Java installed, which is currently set as the default Java. Let us try to delete it. Please raise your hand.
             * **Windows:** https://www.java.com/en/download/help/uninstall_java.html
             * **Mac:** https://www.java.com/en/download/help/mac_uninstall_java.html
     * **If you get an error...**
