@@ -22,8 +22,9 @@ Notes:
 * Open a Terminal and run ```java -version```.
     * **If Java prints out its version...**
         * **...and it includes the word "Corretto":** Continue onto next step.
-        * **...and it does NOT include the word "Corretto"** Oh no you already had a (much newer) Java on your computer, which is set as the default Java. Let us try to delete it.
-            * TODO: HOW TO
+        * **...and it does NOT include the word "Corretto"** You already had a (likely much newer) Java installed, which is currently set as the default Java. Let us try to delete it. Please rasie your hand.
+            * **Windows:** https://www.java.com/en/download/help/uninstall_java.html
+            * **Mac:** https://www.java.com/en/download/help/mac_uninstall_java.html
     * **If you get an error...**
         * **...and you're on Windows:** We may need to add Java to your path. Please raise your hand.
         * **...and you're on Mac:** Perhaps you didn't actually run the installer? Please raise your hand.
