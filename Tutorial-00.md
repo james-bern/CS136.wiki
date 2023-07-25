@@ -63,16 +63,16 @@ Notes:
             * `Terminal` -> `Preferences` -> `Profiles` -> `Shell` -> `When the shell exits`; Select `Close if the shell exited cleanly`
             * Close the Terminal.
         * Download [cs136.command](https://drive.google.com/file/d/19A7H5JyzOlsc4ypg5MScmCxAXbUaWjF8/view?usp=drive_link) to your Desktop.
-        * Create a file called `runDrJava.command` that you can use to run DrJava.
+        * Create a file called `runDrJava` that you can use to run DrJava.
             * Open a Terminal.
             * Run the following commands (you can copy and paste them all in at once.)
                 ```
                 cd ~/Desktop
-                echo 'cd \"`dirname \"$0\"`\" && java -jar drjava.jar &' > runDrJava.command
-                chmod +x runDrJava.command
+                echo 'cd \"`dirname \"$0\"`\" && java -jar drjava.jar &' > runDrJava
+                chmod +x runDrJava
                 ```
             * Close the Terminal.
-        * Double-click `runDrJava.command`
+        * Double-click `runDrJava`
 1. Help DrJava find the JDK we downloaded.
     * **If `Compiler` is `JDK 8.0_372` or `JDK 8.0_382`:** The JDK was found automatically. Please continue to the next step.
     * **If `Compiler` is `JDK 8.0_222`:** We're going to need to tell DrJava where to look.
