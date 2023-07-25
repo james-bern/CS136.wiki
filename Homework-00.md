@@ -5,10 +5,10 @@
 * **S** (100) -- Make something awesome (that is still, somehow, a text-based choice game)! 👽
 
 # Submission Instructions
-Submission is by live demo (i.e., you do not actually submit code). Just show us what you got.
-* You can demo to Jim after class or during his help hours.
-* You can demo to a Grading TA during their help hours.
-* You can demo as many times as you want, until you get the grade you want.
+Submission is by **live demo** (i.e., you do not actually submit code). Just let us play your game and we will mark down your grade in a Google Sheet.
+* You can demo to **Jim** after class or during his help hours.
+* You can demo to a **Grading TA** during their help hours.
+* You can demo as many times as you want, until you get the grade that you want.
 
 # Starter Code
 
