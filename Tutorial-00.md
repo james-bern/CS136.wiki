@@ -9,14 +9,25 @@ Notes:
 * **🚨 Please follow the instructions _exactly_. Otherwise it's not gon' work. 😬**
 * Take your time! Ask for help! Everything is going to be okay! 🙂👍
 
+
 # Install Software on Your Laptop
+
+## Practice Opening Terminals and File Explorers / Finders
+### Open a Terminal from the Desktop
+* **Windows:** press `⊞ Win`; type `cmd`; press `Enter`
+* **Mac:** type `⌘ + Space`; type `terminal`; press `Enter`
+### Open a File Explorer / Finder _from_ a Terminal
+* **Windows:** `start .`
+* **Mac:** `open .`
+
 ## Java Development Kit (JDK)
 * Uninstall any versions of Java already on your computer.
     * Open a Terminal and run `java -version`
     * **If you get an error:** You have no Java! Please move on to the next step. 🙂👍
     * **If you don't get an error (Terminal tells you that, e.g., Java 19 is installed):** We need to uninstall Java!
         * **Windows:** Press `⊞ Win`, type `add or remove programs`, and press `Enter; Uninstall Java.
-        * **Mac:** Open a Terminal and run the following commands (you can copy and paste them all in at once.)
+        * **Mac:**
+            * Open a Terminal and run the following commands (you can copy and paste them all in at once.)
             ```
             sudo rm -rf /Library/Internet\ Plug-Ins/JavaAppletPlugin.plugin
             sudo rm -rf /Library/PreferencePanes/JavaControlPanel.prefPane
@@ -48,7 +59,7 @@ Notes:
     * **Mac:**
         * Download [cs136.command](https://drive.google.com/file/d/19A7H5JyzOlsc4ypg5MScmCxAXbUaWjF8/view?usp=drive_link) to your Desktop.
         * We will now create a file called `cs136.command` that you can use to open DrJava.
-            * Open a Terminal (type `⌘ + Space`; type `terminal`; press `Enter`).
+            * Open a Terminal.
             * Run the following commands (you can copy and paste them all in at once.)
                 ```
                 cd ~/Desktop
