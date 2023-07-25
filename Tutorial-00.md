@@ -67,7 +67,7 @@ sudo rm -rf /Library/Java/JavaVirtualMachines
 # Write Your First Java Program
 * Open DrJava
 * `File` -> `Save As...`
-* Navigate to the Desktop (pressing the 🏠 button should work)
+* Navigate to the Desktop (on Windows, pressing the 🏠 button should work; if you have trouble on Mac, please raise your hand)
 * In the box next to `File Name:` type `Tut00.java`
 * Press `Save`.
 * Highlight the following code by clicking and dragging.
