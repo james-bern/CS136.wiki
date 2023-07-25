@@ -59,7 +59,7 @@ Notes:
             * Close the Terminal.
             * double-click `cs136.command`
 * Help DrJava find the JDK we downloaded.
-    * **If `Compiler` is `JDK 8.0_372`:** The JDK was found automatically. Please continue to the next step.
+    * **If `Compiler` is `JDK 8.0_372` or `JDK 8.0_382`:** The JDK was found automatically. Please continue to the next step.
     * **If `Compiler` is `JDK 8.0_222`:** We're going to need to tell DrJava where to look.
         * `Edit` -> `Preferences...`
         * `Resource Locations` -> `Tools.jar Location` -> `...`
