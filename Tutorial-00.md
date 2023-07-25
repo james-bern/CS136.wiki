@@ -75,8 +75,8 @@ Notes:
     * **If `Compiler` is `JDK 8.0_222`:** We're going to need to tell DrJava where to look.
         * `Edit` -> `Preferences...`
         * `Resource Locations` -> `Tools.jar Location` -> `...`
-            * **Windows:** Something like `C:\Program Files\Amazon Corretto\jdk1.8.0_372\lib\tools.jar`
-            * **Mac:** Something like `/Library/Java/JavaVirtualMachines/amazon-corretto-8.jdk/Contents/Home/lib/tools.jar`
+            * **Windows:** Copy and paste this in -> `C:\Program Files\Amazon Corretto\jdk1.8.0_372\lib\tools.jar`
+            * **Mac:** Copy and paste this in -> `/Library/Java/JavaVirtualMachines/amazon-corretto-8.jdk/Contents/Home/lib/tools.jar`
         * Close DrJava.
         * Open DrJava.
         * If `Compiler` is now `JDK 8.0_372` or `JDK 8.0_382`, please continue to the next step. Otherwise, please raise your hand.
