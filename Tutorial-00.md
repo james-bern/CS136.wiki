@@ -49,11 +49,15 @@ Notes:
         * Download [cs136.command](https://drive.google.com/file/d/19A7H5JyzOlsc4ypg5MScmCxAXbUaWjF8/view?usp=drive_link) to your Desktop.
         * We will now create a file called `cs136.command` that you can use to open DrJava.
             * Open a Terminal (type `⌘ + Space`; type `terminal`; press `Enter`).
-            * Run `cd ~/Desktop` in the Terminal.
-            * Run ``echo 'cd \"`dirname \"$0\"`\" && java -jar drjava.jar &' > cs136.command``
-            * Run `chmod +x cs136.command` in the Terminal.
+            * Run the following commands (you can copy and paste them all in at once.)
+            ```
+            cd ~/Desktop
+            echo 'cd \"`dirname \"$0\"`\" && java -jar drjava.jar &' > cs136.command
+            chmod +x cs136.command
+            ```
+            * `Terminal` -> `Preferences` -> `Profiles` -> `Shell` -> `When the shell exits`; Select `Close if the shell exited cleanly`
             * Close the Terminal.
-        * double-click `cs136.command`
+            * double-click `cs136.command`
 * Help DrJava find the JDK we downloaded.
     * **If `Compiler` is `JDK 8.0_372`:** The JDK was found automatically. Please continue to the next step.
     * **If `Compiler` is `JDK 8.0_222`:** We're going to need to tell DrJava where to look.
