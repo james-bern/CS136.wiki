@@ -67,7 +67,7 @@ Notes:
             * **Mac:** Something like `/Library/Java/JavaVirtualMachines/amazon-corretto-8.jdk/Contents/Home/lib/tools.jar`
         * Close DrJava.
         * Open DrJava.
-        * If `Compiler` is now `JDK 8.0_372`, please continue to the next step. Otherwise, please raise your hand.
+        * If `Compiler` is now `JDK 8.0_372` or `JDK 8.0_382`, please continue to the next step. Otherwise, please raise your hand.
 
 # Write Your First Java Program
 * Open DrJava
