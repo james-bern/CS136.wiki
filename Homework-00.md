@@ -1,3 +1,5 @@
+![image](https://github.com/james-bern/CS136/assets/5091875/cc9cd948-3a77-4ab6-ac0c-f1f3a22057df)
+
 ```java
 import java.util.*;
 
