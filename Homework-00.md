@@ -13,7 +13,7 @@ Just let us play your game and we will let you know your grade.
 * You can demo to a **Grading TA** during their help hours.
 * You can demo as many times as you want, until you get the grade that you want.
 
-# `HW00.java`
+# Starter Code (`HW00.java`)
 
 ```java
 import java.util.*;
