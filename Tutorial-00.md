@@ -6,7 +6,7 @@ Let's get you set up to work from the comfort of you laptop!
 
 Notes:
 
-* Please follow the instructions _exactly_. Otherwise it's not gon' work. 😬
+* **Please follow the instructions _exactly_. Otherwise it's not gon' work. 😬**
 * Take your time! Ask for help! Everything is going to be okay! 🙂👍
 
 # Install Software on Your Laptop
