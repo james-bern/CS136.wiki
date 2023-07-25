@@ -15,6 +15,7 @@ Notes:
     * Open a Terminal and run `java -version`
     * **If you get an error...**
         *  may need to add Java to your path? Please raise your hand.
+
 ```
 sudo rm -rf /Library/Internet\ Plug-Ins/JavaAppletPlugin.plugin
 sudo rm -rf /Library/PreferencePanes/JavaControlPanel.prefPane
