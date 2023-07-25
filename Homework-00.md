@@ -1,5 +1,17 @@
 ![image](https://github.com/james-bern/CS136/assets/5091875/55191a96-5620-45c6-b16e-8c7a4d90b40e)
 
+# Rubric
+* **A** (95) -- Extend the starter code into a simple text-base choice game that tells us something unique about you (_e.g._, you like to cook; you hate the number three; your favorite color is clear) 🙂👍
+* **S** (100) -- Make something awesome (that is still, somehow, a text-based choice game)! 👽
+
+# Submission Instructions
+Submission is by live demo (i.e., you do not actually submit code). Just show us what you got.
+* You can demo to Jim after class or during his help hours.
+* You can demo to a Grading TA during their help hours.
+* You can demo as many times as you want, until you get the grade you want.
+
+# Starter Code
+
 ```java
 import java.util.*;
 
