@@ -68,7 +68,7 @@ Notes:
             * Run the following commands (you can copy and paste them all in at once.)
                 ```
                 cd ~/Desktop
-                echo 'cd \"`dirname \"$0\"`\" && java -jar drjava.jar &' > runDrJava
+                echo 'cd "`dirname "$0"`" && java -jar drjava.jar &' > runDrJava
                 chmod +x runDrJava
                 ```
             * Close the Terminal.
