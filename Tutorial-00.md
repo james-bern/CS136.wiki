@@ -49,7 +49,7 @@ sudo rm -rf /Library/Java/JavaVirtualMachines
         * We will now create a file called `cs136.command` that you can use to open DrJava.
             * Open a Terminal (type `⌘ + Space`; type `terminal`; press `Enter`).
             * Run `cd ~/Desktop` in the Terminal.
-            * Run `echo \"cd \"`dirname \"$0\"`" && java -jar drjava.jar &" > cs136.command
+            * Run ``echo \"cd \"`dirname \"$0\"`" && java -jar drjava.jar &" > cs136.command``
             * Run `chmod +x cs136.command` in the Terminal.
             * Close the Terminal.
         * double-click `cs136.command`
