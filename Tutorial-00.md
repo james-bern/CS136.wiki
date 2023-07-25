@@ -45,9 +45,10 @@ sudo rm -rf /Library/Java/JavaVirtualMachines
     * **Windows:** double-click `drjava.jar`
     * **Mac:**
         * Download [cs136.command](https://drive.google.com/file/d/19A7H5JyzOlsc4ypg5MScmCxAXbUaWjF8/view?usp=drive_link) to your Desktop.
-        * Make `cs136.command` executable.
+        * We will now create a file called `cs136.command` that you can use to open DrJava.
             * Open a Terminal (type `⌘ + Space`; type `terminal`; press `Enter`).
             * Run `cd ~/Desktop` in the Terminal.
+            * Run `echo \"cd \"`dirname \"$0\"`" && java -jar drjava.jar &" > cs136.command
             * Run `chmod +x cs136.command` in the Terminal.
             * Close the Terminal.
         * double-click `cs136.command`
