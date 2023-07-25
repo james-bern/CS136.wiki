@@ -6,32 +6,41 @@ Let's get you set up to work from the comfort of you laptop!
 
 Notes:
 
-* **⚠⚠⚠ Please follow the instructions _exactly_. Otherwise it's not gon' work. 😬**
+* **🚨 Please follow the instructions _exactly_. Otherwise it's not gon' work. 😬**
 * Take your time! Ask for help! Everything is going to be okay! 🙂👍
 
 # Install Software on Your Laptop
 ## Java Development Kit (JDK)
+* Uninstall any versions of Java already on your computer.
+    * Open a Terminal and run `java -version`
+    * **If you get an error...**
+        *  may need to add Java to your path? Please raise your hand.
+        
+sudo rm -rf /Library/Internet\ Plug-Ins/JavaAppletPlugin.plugin
+sudo rm -rf /Library/PreferencePanes/JavaControlPanel.prefPane
+sudo rm -rf /Library/Application\ Support/Oracle/Java/
+sudo rm -rf /Library/Java/JavaVirtualMachines
+```
+
 * Download the Amazon Corretto 8 JDK. 
     * **Windows:** https://corretto.aws/downloads/latest/amazon-corretto-8-x64-windows-jdk.msi
     * **Mac:** click the Apple icon at the top left of your screen -> ```About This Mac```
         * **M1 or M2 Chip:** https://corretto.aws/downloads/latest/amazon-corretto-8-aarch64-macos-jdk.pkg
         * **Intel Chip**: https://corretto.aws/downloads/latest/amazon-corretto-8-x64-macos-jdk.pkg
 
-* ⚠⚠⚠ **Run the installer you just downloaded.**
-    * On 
+* 🚨 **Run the installer you just downloaded.**
+    * Click the file that you just downloaded and go through the 
 
 * Open a Terminal and run ```java -version```.
     * **If Java prints out its version...**
         * **...and it includes the word "Corretto":** Continue onto next step.
-        * **...and it does NOT include the word "Corretto"** You already had a (likely much newer) Java installed, which is currently set as the default Java. Let us try to delete it. Please raise your hand.
-            * **Windows:** https://www.java.com/en/download/help/uninstall_java.html
-            * **Mac:** https://www.java.com/en/download/help/mac_uninstall_java.html
+        * **...and it does NOT include the word "Corretto":** Raise your hand.
     * **If you get an error...**
-        * **...and you're on Windows:** We may need to add Java to your path. Please raise your hand.
+        * **...and you're on Windows:** We may need to add Java to your path? Please raise your hand.
         * **...and you're on Mac:** Perhaps you didn't actually run the installer? Please raise your hand.
 
 ## DrJava
-* Download [drjava.jar](https://drive.google.com/file/d/14n-QncsVEq3lpa_zRUj56RX7DG6YGKPp/view?usp=drive_link) to your Desktop.
+* Download [drjava.jar](https://drive.google.com/file/d/14n-QncsVEq3lpa_zRUj56RX7DG6YGKPp/view?usp=drive_link) **to your Desktop.**
 * Open DrJava.
     * **Windows:** double-click `drjava.jar`
     * **Mac:**
