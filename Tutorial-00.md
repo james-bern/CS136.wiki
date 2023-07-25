@@ -17,12 +17,12 @@ Notes:
     * **If you don't get an error (Terminal tells you that, e.g., Java 19 is installed):** We need to uninstall Java!
         * **Windows:** Press `⊞ Win`, type `add or remove programs`, and press `Enter; Uninstall Java.
         * **Mac:** Open a Terminal and run the following commands (you can copy and paste them all in at once.)
-        ```
-        sudo rm -rf /Library/Internet\ Plug-Ins/JavaAppletPlugin.plugin
-        sudo rm -rf /Library/PreferencePanes/JavaControlPanel.prefPane
-        sudo rm -rf /Library/Application\ Support/Oracle/Java/
-        sudo rm -rf /Library/Java/JavaVirtualMachines
-        ```
+            ```
+            sudo rm -rf /Library/Internet\ Plug-Ins/JavaAppletPlugin.plugin
+            sudo rm -rf /Library/PreferencePanes/JavaControlPanel.prefPane
+            sudo rm -rf /Library/Application\ Support/Oracle/Java/
+            sudo rm -rf /Library/Java/JavaVirtualMachines
+            ```
 
 * Download the Amazon Corretto 8 JDK. 
     * **Windows:** https://corretto.aws/downloads/latest/amazon-corretto-8-x64-windows-jdk.msi
@@ -50,11 +50,11 @@ Notes:
         * We will now create a file called `cs136.command` that you can use to open DrJava.
             * Open a Terminal (type `⌘ + Space`; type `terminal`; press `Enter`).
             * Run the following commands (you can copy and paste them all in at once.)
-            ```
-            cd ~/Desktop
-            echo 'cd \"`dirname \"$0\"`\" && java -jar drjava.jar &' > cs136.command
-            chmod +x cs136.command
-            ```
+                ```
+                cd ~/Desktop
+                echo 'cd \"`dirname \"$0\"`\" && java -jar drjava.jar &' > cs136.command
+                chmod +x cs136.command
+                ```
             * `Terminal` -> `Preferences` -> `Profiles` -> `Shell` -> `When the shell exits`; Select `Close if the shell exited cleanly`
             * Close the Terminal.
             * double-click `cs136.command`
