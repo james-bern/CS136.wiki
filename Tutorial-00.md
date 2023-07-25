@@ -1,5 +1,7 @@
 ![image](https://github.com/james-bern/CS136/assets/5091875/ff2809c4-f057-4d65-a845-28a6e62ea3ca)
 
+# TODO recommended settings (line numbers, bigger fonts, etc.)
+
 This Tutorial is brought to you by DrJava, which is the best IDE ever. It comes with a working `Debug Mode`, easy to click `Compile` and `Run` buttons, an `Interactions` pane for easy experimentation, and the simplest automatic indentation in the business (just highlight your code and press `Tab`). Meanwhile, VS Code is clocking in with...Dark Mode? Pffff... 🙄 Don't believe the hype. DrJava is where it's at. 🩺☕🔥
 
 Let's get you set up to work from the comfort of you laptop!
