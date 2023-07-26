@@ -27,7 +27,7 @@ Notes:
 ## Java Development Kit (JDK)
 1. Uninstall any versions of Java already on your computer.
     * Open a Terminal and run `java -version`
-    * **If you get an error:** You have no Java! Please move on to the next step. 🙂👍
+    * **If you get an error:** You have no Java! Please continue to the next step. 🙂👍
     * **If you don't get an error (Terminal tells you that, e.g., Java 19 is installed):** We need to uninstall Java!
         * **Windows:** Press `⊞ Win`, type `add or remove programs`, and press `Enter; Uninstall Java.
         * **Mac:**
