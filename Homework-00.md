@@ -56,7 +56,16 @@ class Main {
         }
     }
     
-    // Helper Functions
-    static int scannerNextInt() { return new Scanner(System.in).nextInt(); }
+    // Waits for the user to type and integer and press Enter.
+    // Returns the (first) integer the user typed.
+    // If the user typed something other than an integer, e.g, false, prints an error and returns Integer.MIN_VALUE.
+    static int scannerNextInt() {
+        Scanner scanner = new Scanner(System.in);
+        if (scanner.hasNextInt()) {
+            return scanner.nextInt();
+        }
+        System.out.println("[scannerNextInt] ERROR: user did not type an integer; returning Integer.MIN_VALUE.");
+        return Integer.MIN_VALUE; 
+    }
 }
 ```
