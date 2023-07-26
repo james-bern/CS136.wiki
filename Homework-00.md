@@ -1,4 +1,4 @@
-![image](https://github.com/james-bern/CS136/assets/5091875/73f90b26-2990-46b1-a3a5-41c557eb652a)
+1. ![image](https://github.com/james-bern/CS136/assets/5091875/73f90b26-2990-46b1-a3a5-41c557eb652a)
 
 # Rubric
 * **A** (95)
@@ -12,8 +12,10 @@
                 System.out.println(“This line gets executed only once.”);
             
                 while (true) {
+
                     // loop
                     System.out.println(“This line gets executed over and over.”);
+                
                 }
 
             } 
