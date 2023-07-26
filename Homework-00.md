@@ -4,7 +4,7 @@
 * **A** (95)
     * Extend the starter code so that it tells the player how many days they have been in the room when they wake up. Each time they go to sleep, this number should be increased by one.
         * Note: Please write all your code inside of the `main` function.
-        * Hint: The structure of our program is a classic setup-loop structure.
+        * Hint: The starter code follows a classic setup-loop structure.
             ```
             public static void main(String[] arguments) {
 
