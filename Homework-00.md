@@ -41,7 +41,6 @@ class Main {
         System.out.println("Welcome to CS136!");
         while (true) {
              System.out.println("You awaken in a dark room...");
-
              System.out.println("- Type 1 and press Enter to go back to sleep.");
              System.out.println("- Type 2 and press Enter to turn on the lights.");
             
