@@ -6,10 +6,15 @@
         * Hint: The structure of our program is a classic setup-loop structure.
         ```
         public static void main(String[] arguments) {
+
+            // setup
             System.out.println(“This line gets executed only once.”);
+            
             while (true) {
+                // loop
                 System.out.println(“This line gets executed over and over.”);
             }
+
         } 
     * Extend the starter code to make the game a bit more fun and tell us something unique about you (_e.g._, that you like to cook; that you don't like the number three; or that your favorite color is clear) 🙂👍
 * **S** (100) -- Make something awesome (that is still, somehow, a text-based choice game)! 👽
