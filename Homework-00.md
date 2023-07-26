@@ -40,7 +40,6 @@ class Main {
     public static void main(String[] arguments) {
         System.out.println("Welcome to CS136!");
         while (true) {
-             System.out.println("----------------------------");
              System.out.println("You awaken in a dark room...");
 
              System.out.println("- Type 1 and press Enter to go back to sleep.");
