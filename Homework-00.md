@@ -1,4 +1,4 @@
-1. ![image](https://github.com/james-bern/CS136/assets/5091875/73f90b26-2990-46b1-a3a5-41c557eb652a)
+![image](https://github.com/james-bern/CS136/assets/5091875/73f90b26-2990-46b1-a3a5-41c557eb652a)
 
 # Rubric
 * **A** (95)
