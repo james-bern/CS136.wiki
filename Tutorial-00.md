@@ -2,7 +2,7 @@
 
 # TODO recommended settings (line numbers, bigger fonts, etc.)
 
-DrJava is the best IDE ever. It comes with a working `Debug Mode`, easy to click `Compile` and `Run` buttons, an `Interactions` pane for easy experimentation, and the simplest automatic indentation in the business (just highlight your code and press `Tab`). Meanwhile, VS Code is clocking in with...Dark Mode? Pffff... 🙄 Don't believe the hype. DrJava is where it's at. 🩺☕🔥
+DrJava is the best IDE ever. It comes with a working `Debug Mode`, easy to click `Compile` and `Run` buttons, an `Interactions` pane for easy experimentation, and the simplest automatic indentation in the business (just highlight your code and press `Tab`). Meanwhile, VS Code is clocking in with...Dark Mode and the ability to read your mind? Pffff... 🙄 Don't believe the hype. DrJava is where it's at. 🩺☕🔥
 
 Let's get you set up to work from the comfort of you laptop!
 
