@@ -117,6 +117,7 @@ Notes:
 
 # Configure Your Settings
 ## DrJava
+* Click and drag the bottom pane up a bit so you can see more lines inside `Interactions`, `Console`, and `Compiler Output`
 * `Edit` -> `Preferences`
 * `Display Options`
     * `Show All Line Numbers` -> Check box.
