@@ -48,3 +48,4 @@ It will probably be easier to read this page in "light mode" (black text on whit
 ## Show Hidden Files
 * **Mac:** (in Finder) `⌘ + Shift + .`
 * **Windows:** press `⊞ Win`; type `Show hidden files`; check all boxes and click `Apply`
+
