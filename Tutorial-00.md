@@ -105,16 +105,7 @@ Notes:
     * Press `Compile`
     * Press `Run`
         * **If you see a green `Hello World` in `Interactions`:** You did it! 😃
-        * **You get an error:** Please raise your hand. Don't give up we can do this. 🙂👍
-# Configure Settings
-* `Edit` -> `Preferences`
-* `Display Options`
-    * `Show All Line Numbers` -> Check box.
-    * **Mac:** `Look and Feel` -> Select `Nimbus`.
-* `Fonts`
-    * Set all font sizes to `14`.
-    * **Mac:** Set bottom three fonts to `Helvetica`.
-        
+        * **You get an error:** Please raise your hand. Don't give up we can do this. 🙂👍     
 # Experiment in the ✨Interactions Pane✨
 * Click on `Interactions`
 * Type `2 + 2` and press `Enter`
@@ -123,3 +114,20 @@ Notes:
 * Type `2 / 3` and press `Enter`
 * Type `42 / 0` and press `Enter`
 * Type `-(-1)` and press `Enter`
+
+# Configure DrJavaSettings
+* `Edit` -> `Preferences`
+* `Display Options`
+    * `Show All Line Numbers` -> Check box.
+    * **Mac:** `Look and Feel` -> Select `Nimbus`.
+* `Fonts`
+    * Set all font sizes to `14`.
+    * **Mac:** Set bottom three fonts to `Helvetica`.
+
+# (Optional) Switch Github to Light Mode
+It will probably be easier to read the webpages for this course in "light mode" (black text on white background).
+* **Option A (easier):** Set you system theme to a light mode
+    * **Windows:** Press `⊞ Win`, type `Turn on light mode systemwide`, and press `Enter; select `Light`
+    * **Mac:** Press `⌘ + Space` type `Appearance` and press `Enter`; select a light theme.
+* **Option B:** Change theme of Github only.
+    * Log in to Github (make an account if you don't already have one) and click the circular icon in the top right -> `Settings` -> `Appearance`; set `Theme mode` to `Single theme` and select `Light default`.
