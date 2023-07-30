@@ -58,7 +58,7 @@ class Main {
 }
 
 class Helpers {
-    // Waits for the user to type and integer and press Enter.
+    // Waits for the user to type an integer and press Enter.
     // Returns the (first) integer the user typed.
     // If the user typed something other than an integer, e.g, false, prints an error and returns Integer.MIN_VALUE.
     static int scannerNextInt() {
