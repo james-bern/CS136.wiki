@@ -115,13 +115,13 @@ Notes:
         * **If you see a green `Hello World` in `Interactions`:** You did it! 😃
         * **You get an error:** Please raise your hand. Don't give up we can do this. 🙂👍
 # Configure Settings
-    * `Edit` -> `Preferences`
-    * `Display Options`
-        * `Show All Line Numbers` -> Check box.
-        * **Mac:** `Look and Feel` -> Select `Nimbus`.
-    * `Fonts`
-        * Set all font sizes to `14`.
-        * **Mac:** Set bottom three fonts to `Helvetica`.
+* `Edit` -> `Preferences`
+* `Display Options`
+    * `Show All Line Numbers` -> Check box.
+    * **Mac:** `Look and Feel` -> Select `Nimbus`.
+* `Fonts`
+    * Set all font sizes to `14`.
+    * **Mac:** Set bottom three fonts to `Helvetica`.
         
 # Experiment in the ✨Interactions Pane✨
 * Click on `Interactions`
