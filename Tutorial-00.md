@@ -1,8 +1,6 @@
-![image](https://github.com/james-bern/CS136/assets/5091875/ff2809c4-f057-4d65-a845-28a6e62ea3ca)
-
-# TODO recommended settings (line numbers, bigger fonts, etc.)
-
 DrJava is the best IDE ever. It comes with a working `Debug Mode`, easy to click `Compile` and `Run` buttons, an `Interactions` pane for easy experimentation, and the simplest automatic indentation in the business (just highlight your code and press `Tab`). Meanwhile, VS Code is clocking in with...Dark Mode and the ability to read your mind? Pffff... 🙄 Don't believe the hype. DrJava is where it's at. 🩺☕🔥
+
+# Install Software on Your Laptop
 
 Let's get you set up to work from the comfort of you laptop!
 
@@ -12,9 +10,6 @@ Notes:
 
 * **🚨 Please follow the instructions _exactly_. Otherwise it's not gon' work. 😬**
 * Take your time! Ask for help! Everything is going to be okay! 🙂👍
-
-
-# Install Software on Your Laptop
 
 ## Practice Opening Terminals and File Explorers / Finders
 ### Open a Terminal from the Desktop
@@ -118,6 +113,7 @@ Notes:
     * Press `Run`
         * **If you see a green `Hello World` in `Interactions`:** You did it! 😃
         * **You get an error:** Please raise your hand. Don't give up we can do this. 🙂👍
+1. Configure Settings
 
 # Experiment in the ✨Interactions Pane✨
 * Click on `Interactions`
