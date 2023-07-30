@@ -114,7 +114,7 @@ Notes:
     * Press `Run`
         * **If you see a green `Hello World` in `Interactions`:** You did it! 😃
         * **You get an error:** Please raise your hand. Don't give up we can do this. 🙂👍
-1. Configure Settings
+# Configure Settings
     * `Edit` -> `Preferences`
     * `Display Options`
         * `Show All Line Numbers` -> Check box.
