@@ -70,6 +70,7 @@ Notes:
                 ```
             * Close the Terminal.
         * Double-click `runDrJava`
+1. In `Check for New Versions of DrJava`, select `Check for:` -> `none (disabled)`; press `Close`.
 1. Help DrJava find the JDK we downloaded.
     * **If `Compiler` is `JDK 8.0_372` or `JDK 8.0_382`:** The JDK was found automatically. Please continue to the next step.
     * **If `Compiler` is `JDK 8.0_222`:** We're going to need to tell DrJava where to look.
@@ -114,7 +115,14 @@ Notes:
         * **If you see a green `Hello World` in `Interactions`:** You did it! 😃
         * **You get an error:** Please raise your hand. Don't give up we can do this. 🙂👍
 1. Configure Settings
-
+    * `Edit` -> `Preferences`
+    * `Display Options`
+        * `Show All Line Numbers` -> Check box.
+        * **Mac:** `Look and Feel` -> Select `Nimbus`.
+    * `Fonts`
+        * Set all font sizes to `14`.
+        * **Mac:** Set bottom three fonts to `Helvetica`.
+        
 # Experiment in the ✨Interactions Pane✨
 * Click on `Interactions`
 * Type `2 + 2` and press `Enter`
