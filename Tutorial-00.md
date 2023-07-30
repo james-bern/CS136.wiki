@@ -53,23 +53,14 @@ Notes:
 ## DrJava
 1. Download [drjava.jar](https://drive.google.com/file/d/14n-QncsVEq3lpa_zRUj56RX7DG6YGKPp/view?usp=drive_link) **to your Desktop.**
 1. Run DrJava.
-    * **Windows:** double-click `drjava.jar`
-    * **Mac:**
-        * Configure your Terminal to not pop up weird windows.
-            * Open a Terminal.
-            * `Terminal` -> `Preferences` -> `Profiles` -> `Shell` -> `When the shell exits`; Select `Close if the shell exited cleanly`
-            * Close the Terminal.
-        * Download [cs136.command](https://drive.google.com/file/d/19A7H5JyzOlsc4ypg5MScmCxAXbUaWjF8/view?usp=drive_link) to your Desktop.
-        * Create a file called `runDrJava` that you can use to run DrJava.
-            * Open a Terminal.
-            * Run the following commands (you can copy and paste them all in at once.)
-                ```
-                cd ~/Desktop
-                echo 'cd "`dirname "$0"`" && java -jar drjava.jar &' > runDrJava
-                chmod +x runDrJava
-                ```
-            * Close the Terminal.
-        * Double-click `runDrJava`
+    * **Windows:** Double-click `drjava.jar`
+    * **Mac:** (the first steps will only be necessary the first time you run DrJava)
+        * Double-click `drjava.jar` (it will refuse to open)
+        * Type `⌘ + Space`; type `system settings`; press `Enter`
+        * In the search bar, type `privacy & security`
+        * Click `Open Anyway`
+        * Press `⌘ + Q` to close DrJava
+        * Double-click `drjava.jar`
 1. In `Check for New Versions of DrJava`, select `Check for:` -> `none (disabled)`; press `Close`.
 1. Help DrJava find the JDK we downloaded.
     * **If `Compiler` is `JDK 8.0_372` or `JDK 8.0_382`:** The JDK was found automatically. Please continue to the next step.
