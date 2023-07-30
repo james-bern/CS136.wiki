@@ -49,3 +49,21 @@ It will probably be easier to read this page in "light mode" (black text on whit
 * **Mac:** (in Finder) `⌘ + Shift + .`
 * **Windows:** press `⊞ Win`; type `Show hidden files`; check all boxes and click `Apply`
 
+
+# Run DrJava -- Alternate Mac Instructions
+    * **Mac:**
+        * Configure your Terminal to not pop up weird windows.
+            * Open a Terminal.
+            * `Terminal` -> `Preferences` -> `Profiles` -> `Shell` -> `When the shell exits`; Select `Close if the shell exited cleanly`
+            * Close the Terminal.
+        * Download [cs136.command](https://drive.google.com/file/d/19A7H5JyzOlsc4ypg5MScmCxAXbUaWjF8/view?usp=drive_link) to your Desktop.
+        * Create a file called `runDrJava` that you can use to run DrJava.
+            * Open a Terminal.
+            * Run the following commands (you can copy and paste them all in at once.)
+                ```
+                cd ~/Desktop
+                echo 'cd "`dirname "$0"`" && java -jar drjava.jar &' > runDrJava
+                chmod +x runDrJava
+                ```
+            * Close the Terminal.
+        * Double-click `runDrJava`
