@@ -116,7 +116,7 @@ Notes:
 * Type `-(-1)` and press `Enter`
 
 # Configure Your Settings
-# DrJava
+## DrJava
 * `Edit` -> `Preferences`
 * `Display Options`
     * `Show All Line Numbers` -> Check box.
