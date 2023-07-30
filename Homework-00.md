@@ -46,7 +46,7 @@ class Main {
              System.out.println("- Type 1 and press Enter to go back to sleep.");
              System.out.println("- Type 2 and press Enter to turn on the lights.");
             
-            int choice = Helpers.scannerNextInt();
+            int choice = Helpers.getIntFromUser();
             if (choice == 1) {
                 System.out.println("You go to sleep. It is awesome.");
             } else if (choice == 2) {
@@ -61,7 +61,7 @@ class Helpers {
     // Waits for the user to type an integer and press Enter.
     // Returns the (first) integer the user typed.
     // If the user typed something other than an integer, e.g, false, prints an error and returns Integer.MIN_VALUE.
-    static int scannerNextInt() {
+    static int getIntFromUser() {
         Scanner scanner = new Scanner(System.in);
         if (scanner.hasNextInt()) {
             return scanner.nextInt();
