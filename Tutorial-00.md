@@ -115,7 +115,8 @@ Notes:
 * Type `42 / 0` and press `Enter`
 * Type `-(-1)` and press `Enter`
 
-# Configure DrJavaSettings
+# Configure Your Settings
+# DrJava
 * `Edit` -> `Preferences`
 * `Display Options`
     * `Show All Line Numbers` -> Check box.
@@ -124,8 +125,8 @@ Notes:
     * Set all font sizes to `14`.
     * **Mac:** Set bottom three fonts to `Helvetica`.
 
-# (Optional) Switch Github to Light Mode
-It will probably be easier to read the webpages for this course in "light mode" (black text on white background).
+## Github
+It will probably be easier for you to read the webpages for this course in "light mode" (black text on white background).
 * **Option A (easier):** Set you system theme to a light mode
     * **Windows:** Press `⊞ Win`, type `Turn on light mode systemwide`, and press `Enter; select `Light`
     * **Mac:** Press `⌘ + Space` type `Appearance` and press `Enter`; select a light theme.
