@@ -6,6 +6,7 @@
     * Extend the starter code to make the game a bit more fun and tell us something unique about you (_e.g._, that you like to cook; that you don't like the number three; or that your favorite color is clear) 🙂👍
     * **Note:** Please write all your code inside of the `main` function.
     * **Hint:** You can use the `Interactions` pane to quickly test things out.
+    * **Hint:** We have [Documentation](https://github.com/james-bern/CS136/wiki/Documentation). It's like Geeks for Geeks but with more emojis.
     * **Hint:** The starter code follows a classic setup-loop structure.
         ```java
         public static void main(String[] arguments) {
