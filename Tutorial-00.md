@@ -125,14 +125,14 @@ Notes:
 ## DrJava
 * Click and drag the bottom pane up a bit so you can see more lines inside `Interactions`, etc.
 * `Edit` -> `Preferences`
-* `Display Options`
-    * `Show All Line Numbers` -> Check box.
-    * **Mac:** `Look and Feel` -> Select `Nimbus`.
-* `Miscellaneous`
-    * `Indent Level` -> `4`
-* `Fonts`
-    * Set all font sizes to `14`.
-    * **Mac:** Set bottom three fonts to `Helvetica`.
+    * `Miscellaneous`
+        * 🚨 `Indent Level` -> `4`
+    * `Display Options`
+        * `Show All Line Numbers` -> Check box.
+        * **Mac:** (Optional) `Look and Feel` -> Select `Nimbus`.
+    * `Fonts`
+        * Set all font sizes to `14`.
+        * **Mac:** Set bottom three fonts to `Helvetica`.
 
 ## Github
 It will probably be easier for you to read the webpages for this course in "light mode" (black text on white background).
