@@ -5,14 +5,14 @@
     * Implement all functions.
 
 # Submission Instructions
-* **Run the Grader** on your code (you can do this as many times as you want while doing the homework), and paste the result at the top in a comment.
+* **Run `Helpers.grade()`** (you can do this whenever you want, as many times as you want), and paste the result at the top of your code file in a comment.
     * 🚨 **You must do this in order to receive points.**
 * **Upload** your code file to GradeScope by the due date.
 
 # Starter Code
 
 ```java
-// Grader Output: TODO
+// Helpers.grade() Output: TODO
 
 import java.util.*;
 
@@ -24,11 +24,9 @@ class Main {
 
 class Helpers {
 
-}
 
-class Grader {
     // Runs some basic tests and gives you a best guess of the grade you will get on this homework.
-    void grade() {
+    static void grade() {
     }
 
 }
