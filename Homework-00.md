@@ -16,7 +16,6 @@
             while (true) {
                 // loop
                 System.out.println(“This line gets executed over and over.”);
-                
             }
         }
 * **S** (100) -- Make something awesome (that is still, somehow, a text-based choice game)! 👽
