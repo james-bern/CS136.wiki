@@ -5,10 +5,10 @@
     * Implement all functions
 
 # Submission Instructions
+* **Run the Grader** on your code (you can do this as many times as you want while doing the homework), and paste the result at the top in a comment. 🚨 **You must do this in order to receive points.**
 * **Upload** your code file to GradeScope by the due date.
-    * 🚨 **You must run the (unmodified) grader on your code and add its output to the top of in order to receive points.**
 
-# Starter Code (`HW00.java`)
+# Starter Code
 
 ```java
 // Grader Output: TODO
