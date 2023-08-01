@@ -30,7 +30,7 @@
     * Demo Checklist
         * Indentation is 4 spaces (OR student strongly prefers, e.g., 3 spaces, and uses it consistently)
         * Everything is on the `Desktop` (OR student strongly prefers files kept elsewhere)
-        * Student understands the 50 ft. rule (OR student will understand it by HW01)
+        * Student understood and followed the 50 ft. rule (OR it is so now)
 
 # Starter Code
 
