@@ -11,6 +11,8 @@
 # Starter Code (`HW00.java`)
 
 ```java
+// Grader Output: TODO
+
 import java.util.*;
 
 class Main {
