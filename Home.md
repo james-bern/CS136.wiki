@@ -91,9 +91,6 @@
     * You must include an explanation of why the correct answer is correct, and, if appropriate, why your original answer was incorrect.
     * You must physically hand your midterm corrections to Jim.
 
-## Resources
-* Java Structures and structure5: http://www.cs.williams.edu/~bailey/JavaStructures/Welcome.html
-
 ## Inclusivity
 
 * Williams College values an inclusive environment, and so do I. In this class, we welcome anyone regardless of age, background, beliefs, ethnicity, gender, gender identity, gender expression, national origin, religious affiliation, sexual orientation, and other visible and non visible categories. I am available to address any questions or concerns in person or over email.
@@ -101,3 +98,6 @@
 ## Health and Accessibility Resources
 
 * Students with disabilities or disabling conditions who experience barriers in this course are encouraged to contact me to discuss options for access and full course participation. The Office of Accessible Education is also available to facilitate the removal of barriers and to ensure access and reasonable accommodations.  Students with documented disabilities or disabling conditions of any kind who may need accommodations for this course or who have questions about appropriate resources are encouraged to contact the Office of Accessible Education at [oaestaff@williams.edu](mailto:oaestaff@williams.edu).
+
+## Resources
+* Java Structures and structure5: http://www.cs.williams.edu/~bailey/JavaStructures/Welcome.html
