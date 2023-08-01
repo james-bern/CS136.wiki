@@ -23,7 +23,7 @@
 # Submission Instructions
 * **Upload** your code file to GradeScope by the due date.
 * **Live demo** your code to Jim, Lida, or a Grading TA in Lab.
-    * 🚨 **You must demo your code to receive points.**
+    * 🚨 **You must do this in order to receive points.**
 
 # Starter Code
 
