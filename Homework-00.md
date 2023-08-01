@@ -27,6 +27,8 @@
 * **Upload** your code file to GradeScope by the due date.
 * **Live demo** your code to Jim, Lida, or a Grading TA in Lab.
     * 🚨 **You must do this in order to receive points.**
+    * We will check...
+        * Indentation is 4 spaces (not because 4 spaces is _better_ than, e.g., 2 spaces, but so that you're set up to match the starter code and slides (if you don't want to use 4 spaces, that is A OK too))
 
 # Starter Code
 
