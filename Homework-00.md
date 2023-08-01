@@ -27,11 +27,13 @@
 # Submission Instructions
 Submission is by **live demo** (i.e., you do not actually submit code).
 
-Just let us play your game and we will let you know your grade.
+Just let us play your game and we will let you know where your code falls on the above rubric.
 * You can demo to **Jim** after class or during his help hours.
 * ? Lida
 * You can demo to a **Grading TA** during their help hours.
 * You can demo as many times as you want, until you get the grade that you want.
+
+TODO: SEPARATE DEMO AND HELP HOURS
 
 # Starter Code (`HW00.java`)
 
