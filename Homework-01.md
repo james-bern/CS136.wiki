@@ -1,8 +1,8 @@
 # Rubric
 * **To get an A:**
-    * Implement all functions except those marked with `CHALLENGE`
+    * Implement all functions except those marked with `CHALLENGE`.
 * **To get an S (A+):**
-    * Implement all functions
+    * Implement all functions.
 
 # Submission Instructions
 * **Run the Grader** on your code (you can do this as many times as you want while doing the homework), and paste the result at the top in a comment.
@@ -27,6 +27,9 @@ class Helpers {
 }
 
 class Grader {
+    // Runs some basic tests and gives you a rough approximation of your grade on this homework.
+    void grade() {
+    }
 
 }
 ```
