@@ -128,6 +128,8 @@ Notes:
 * `Display Options`
     * `Show All Line Numbers` -> Check box.
     * **Mac:** `Look and Feel` -> Select `Nimbus`.
+* `Miscellaneous`
+    * `Indent Level` -> `4`
 * `Fonts`
     * Set all font sizes to `14`.
     * **Mac:** Set bottom three fonts to `Helvetica`.
