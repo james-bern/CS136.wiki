@@ -13,6 +13,11 @@
 1. press `Compile`
 1. press `Run`
 1. if you get caught in an infinite loop, press `Reset`
+ 
+## Find / Replace
+1. `Edit` -> `Find / Replace` (`Control + F` on Windows, `⌘ + F` on Mac)
+1. Fill in `Find Next` and `Replace Next`
+1. `Replace` one at a time to be careful; `Replace All` to yolo it.
 
 ## Debug
 1. press `Compile`
