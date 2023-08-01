@@ -16,11 +16,11 @@
 
 ### Calendar
 
-* **Homework** is due the week after it is released on **Monday, at 9 pm** in Gradescope.
-* **Lectures** are Monday, Wednesday, Friday in ???
+* **Homework** is due the week after it is released on **Monday, at 9 pm** in **Gradescope**
+* **Lectures** are **Monday, Wednesday, Friday** in **???**
     * Lecture Section 01: 9 - 9:50 am
     * Lecture Section 02: 10 - 10:50 am
-* **Labs** are in TCL 217
+* **Labs** are in **TCL 217**
     * Lab Section 03: Wednesday, from 1 - 2:30 pm
     * Lab Section 04: Wednesday, from 2:30 - 4 pm 
     * Lab Section 05: Thursday, from 1 - 2:30 pm
