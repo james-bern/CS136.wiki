@@ -25,7 +25,7 @@ class Main {
 class Helpers {
 
 
-    // Runs some basic tests and gives you a best guess of the grade you will get on this homework.
+    // Runs some basic tests and estimates your grade.
     static void grade() {
     }
 
