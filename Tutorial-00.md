@@ -42,7 +42,7 @@ Notes:
     * Run the Installer.
         * Click the file that you just downloaded (on Mac, it will be in your Downloads) and then click all the way through the Installer.
 
-1. Check whether we were successful by opening a Terminal and running `java -version` (On Windows, you will need to open a brand new Terminal.)
+1. (Optional) Check whether we were successful by opening a Terminal and running `java -version` (On Windows, you will need to open a brand new Terminal.)
     * **If Java prints out its version...**
         * **...and it includes the word "Corretto":** Continue onto next step.
         * **...and it does NOT include the word "Corretto":** You may have failed to install existing versions of Java? Please raise your hand.
