@@ -34,6 +34,7 @@ Just let us play your game and we will let you know where your code falls on the
 * You can demo as many times as you want, until you get the grade that you want.
 
 TODO: SEPARATE DEMO AND HELP HOURS
+TODO: MUST HAVE SUBMITTED BEFOREHAND (DEMO HOURS IN LAB)
 
 # Starter Code (`HW00.java`)
 
