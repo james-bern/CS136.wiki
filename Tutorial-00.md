@@ -58,7 +58,7 @@ Notes:
     * **Mac:** (the first steps will only be necessary the first time you run DrJava)
         * Double-click `drjava.jar` (it will refuse to open)
         * Type `⌘ + Space`; type `system settings`; press `Enter`
-        * In the search bar, type `privacy & security`
+        * In the search bar, type `security settings`; press `Enter`
         * Click `Open Anyway`
         * Press `⌘ + Q` to close DrJava
         * Double-click `drjava.jar`
