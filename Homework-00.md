@@ -25,19 +25,9 @@
 * **S** (100) -- Make something awesome (that is still, somehow, a text-based choice game)! 👽
 
 # Submission Instructions
-Submission is by **live demo** (i.e., you do not actually submit code).
-
-Just let us play your game and we will let you know where your code falls on the above rubric.
-* You can demo to **Jim** after class or during his help hours.
-* ? Lida
-* You can demo to a **Grading TA** during their help hours.
-* You can demo as many times as you want, until you get the grade that you want.
-
-TODO: ?? SEPARATE DEMO AND HELP HOURS
-
-TODO: MUST HAVE SUBMITTED BEFOREHAND
-
-TODO: (DEMO HOURS IN LAB)
+* **Upload** your code file to GradeScope by the due date.
+* **Live demo** your code to Jim, Lida, or a Grading TA in Lab.
+    * You must demo your code (or have made alternate arrangements ahead of time) to receive points.
 
 # Starter Code (`HW00.java`)
 
