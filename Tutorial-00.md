@@ -27,9 +27,9 @@ Notes:
         * **Windows:** Press `⊞ Win`, type `add or remove programs`, and press `Enter`; Uninstall Java.
         * **Mac:**
             * Open a Terminal and run the following commands (you can copy and paste them all in at once.)
-            ```
-            sudo rm -rf /Library/Internet\ Plug-Ins/JavaAppletPlugin.plugin
-            sudo rm -rf /Library/PreferencePanes/JavaControlPanel.prefPane
+                ```
+                sudo rm -rf /Library/Internet\ Plug-Ins/JavaAppletPlugin.plugin
+                sudo rm -rf /Library/PreferencePanes/JavaControlPanel.prefPane
             sudo rm -rf /Library/Application\ Support/Oracle/Java/
             sudo rm -rf /Library/Java/JavaVirtualMachines
             ```
@@ -55,13 +55,13 @@ Notes:
     * **If that link doesn't work (give it a couple minutes before giving up):** Click `Download Jar File` on this website: https://drjava.sourceforge.net
 1. Run DrJava.
     * **Windows:** Double-click `drjava.jar`
-    * **Mac:** (the first steps will only be necessary the first time you run DrJava)
-        * Double-click `drjava.jar` (it will refuse to open)
-        * Type `⌘ + Space`; type `system settings`; press `Enter`
-        * In the search bar, type `security settings`; press `Enter`
-        * Click `Open Anyway`
-        * Press `⌘ + Q` to close DrJava
-        * Double-click `drjava.jar`
+    * **Mac:** TODO FIXME
+        * Open a Terminal and run the following commands (you can copy and paste them all in at once.)
+            ```
+            cd ~/Desktop
+            echo 'cd "`dirname "$0"`" && java -jar drjava.jar &' > runDrJava
+            chmod +x runDrJava
+            ```
 1. In `Check for New Versions of DrJava`, select `Check for:` -> `none (disabled)`; press `Close`.
 1. Help DrJava find the JDK we downloaded.
     * **If `Compiler` is `JDK 8.0_372` or `JDK 8.0_382`:** The JDK was found automatically. Please continue to the next step.
