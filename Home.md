@@ -14,7 +14,7 @@
 
 ### Calendar
 
-* Homework is due the following week on **Monday, at 8 pm**.
+* Homework is due the following week on **Monday, at 9 pm**.
 
 | Week | 👨‍🏫 Mon    | 🧙👩‍🔬 Wed    | 👨‍🔬 Thu     | 🦉✨ Fri     | Slides                                                                                                                            | Tutorial                                                               | Homework                                                        |
 | :--: |  --:   |  --:   |  --:    |  --:    | --                                                                                                                                | :--:                                                                   | :--:                                                            |
