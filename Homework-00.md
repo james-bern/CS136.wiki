@@ -32,6 +32,7 @@
         * Everything is on the `Desktop` (OR student strongly prefers keeping files elsewhere)
         * Student understood and followed the 50 ft. rule (OR it is so now) 
         * Student is using DrJava (OR student strongly prefers, e.g., Vim)
+        * Student is not terrified of 136 (OR student has been referred to Jim) 🙂👍
 
 # Starter Code
 
