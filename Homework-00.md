@@ -1,7 +1,7 @@
 ![image](https://github.com/james-bern/CS136/assets/5091875/73f90b26-2990-46b1-a3a5-41c557eb652a)
 
 # README
-* [50 ft rule](http://courses.cms.caltech.edu/cs171/materials/pdfs/50ft_policy.pdf).
+* [the 50 ft rule](http://courses.cms.caltech.edu/cs171/materials/pdfs/50ft_policy.pdf)
 
 # Rubric
 * **To get an A:**
