@@ -10,17 +10,14 @@
     * **Hint:** The starter code follows a classic setup-loop structure.
         ```java
         public static void main(String[] arguments) {
-
             // setup
             System.out.println(“This line gets executed only once.”);
         
             while (true) {
-
                 // loop
                 System.out.println(“This line gets executed over and over.”);
                 
             }
-
         }
 * **S** (100) -- Make something awesome (that is still, somehow, a text-based choice game)! 👽
 
