@@ -18,7 +18,7 @@
                 System.out.println(“This line gets executed over and over.”);
             }
         }
-* To get an **S (A+)** -- Make something awesome (that is still, somehow, a text-based choice game)! 👽
+* To get an **S** (A+) -- Make something awesome (that is still, somehow, a text-based choice game)! 👽
 
 # Submission Instructions
 * **Upload** your code file to GradeScope by the due date.
