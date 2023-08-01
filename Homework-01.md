@@ -6,8 +6,7 @@
 
 # Submission Instructions
 * **Upload** your code file to GradeScope by the due date.
-* **Live demo** your code to Jim, Lida, or a Grading TA in Lab.
-    * 🚨 **You must demo your code to receive points.**
+    * 🚨 **You must run the (unmodified) grader on your code and add its output to the top of in order to receive points.**
 
 # Starter Code (`HW00.java`)
 
@@ -16,7 +15,7 @@ import java.util.*;
 
 class Main {
     public static void main(String[] arguments) {
-
+        // Grader.grade();
     }
 }
 
@@ -24,7 +23,7 @@ class Helpers {
 
 }
 
-class Grade {
+class Grader {
 
 }
 ```
