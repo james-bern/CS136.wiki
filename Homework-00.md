@@ -25,7 +25,9 @@
 * **Live demo** your code to Jim, Lida, or a Grading TA in Lab.
     * 🚨 **You must demo your code to receive points.**
 
-# Starter Code (`HW00.java`)
+# Starter Code
+
+_I recommend you paste this code into a file named `HW00.java`._
 
 ```java
 import java.util.*;
