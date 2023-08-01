@@ -5,7 +5,8 @@
     * Implement all functions
 
 # Submission Instructions
-* **Run the Grader** on your code (you can do this as many times as you want while doing the homework), and paste the result at the top in a comment. 🚨 **You must do this in order to receive points.**
+* **Run the Grader** on your code (you can do this as many times as you want while doing the homework), and paste the result at the top in a comment.
+    * 🚨 **You must do this in order to receive points.**
 * **Upload** your code file to GradeScope by the due date.
 
 # Starter Code
