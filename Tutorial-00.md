@@ -30,9 +30,9 @@ Notes:
                 ```
                 sudo rm -rf /Library/Internet\ Plug-Ins/JavaAppletPlugin.plugin
                 sudo rm -rf /Library/PreferencePanes/JavaControlPanel.prefPane
-            sudo rm -rf /Library/Application\ Support/Oracle/Java/
-            sudo rm -rf /Library/Java/JavaVirtualMachines
-            ```
+                sudo rm -rf /Library/Application\ Support/Oracle/Java/
+                sudo rm -rf /Library/Java/JavaVirtualMachines
+                ```
 1. Download and Install the Amazon Corretto 8 JDK.
     * Download the Installer.
         * **Windows:** https://corretto.aws/downloads/latest/amazon-corretto-8-x64-windows-jdk.msi
@@ -55,13 +55,19 @@ Notes:
     * **If that link doesn't work (give it a couple minutes before giving up):** Click `Download Jar File` on this website: https://drjava.sourceforge.net
 1. Run DrJava.
     * **Windows:** Double-click `drjava.jar`
-    * **Mac:** TODO FIXME
-        * Open a Terminal and run the following commands (you can copy and paste them all in at once.)
-            ```
-            cd ~/Desktop
-            echo 'cd "`dirname "$0"`" && java -jar drjava.jar &' > runDrJava
-            chmod +x runDrJava
-            ```
+    * **Mac:**
+        * Do the following setup (you only have to do it the first time).
+            * Configure your Terminal to not pop up weird windows.
+                * Open a Terminal.
+                * `Terminal` -> `Preferences` -> `Profiles` -> `Shell` -> `When the shell exits`; Select `Close if the shell exited cleanly`
+                * Close the Terminal.
+            * **Make a Desktop shortcut:** Open a Terminal and run the following commands (you can copy and paste them all in at once.)
+                ```
+                cd ~/Desktop
+                echo 'cd "`dirname "$0"`" && java -jar drjava.jar &' > runDrJava
+                chmod +x runDrJava
+               ```
+        * Double-click `runDrJava`
 1. In `Check for New Versions of DrJava`, select `Check for:` -> `none (disabled)`; press `Close`.
 1. Help DrJava find the JDK we downloaded.
     * **If `Compiler` is `JDK 8.0_372` or `JDK 8.0_382`:** The JDK was found automatically. Please continue to the next step.
