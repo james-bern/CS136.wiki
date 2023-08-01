@@ -27,7 +27,7 @@ class Helpers {
 }
 
 class Grader {
-    // Runs some basic tests and gives you a rough approximation of your grade on this homework.
+    // Runs some basic tests and gives you a best guess of the grade you will get on this homework.
     void grade() {
     }
 
