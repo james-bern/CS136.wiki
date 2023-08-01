@@ -16,7 +16,7 @@
 
 ### Calendar
 
-* **Homework** is due the week after it is released on **Monday, at 9 pm**.
+* **Homework** is due the week after it is released on **Monday, at 9 pm** in Gradescope.
 * **Lectures** are Monday, Wednesday, Friday in ???
     * Lecture Section 01: 9 - 9:50 am
     * Lecture Section 02: 10 - 10:50 am
