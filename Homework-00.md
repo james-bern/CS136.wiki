@@ -33,7 +33,7 @@ Just let us play your game and we will let you know where your code falls on the
 * You can demo to a **Grading TA** during their help hours.
 * You can demo as many times as you want, until you get the grade that you want.
 
-TODO: SEPARATE DEMO AND HELP HOURS
+TODO: ?? SEPARATE DEMO AND HELP HOURS
 
 TODO: MUST HAVE SUBMITTED BEFOREHAND
 
