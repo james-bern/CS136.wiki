@@ -28,11 +28,11 @@
 * **Live demo** your code to Jim, Lida, or a Grading TA in Lab.
     * 🚨 **You must do this in order to receive points.**
     * Demo Checklist
-        * Indentation is 4 spaces (OR student strongly prefers, e.g., 3 spaces, and uses it consistently)
-        * Everything is on the `Desktop` (OR student strongly prefers keeping files elsewhere)
-        * Student understood and followed the 50 ft. rule (OR it is so now) 
-        * Student is using DrJava (OR student strongly prefers, e.g., Vim)
-        * Student is not terrified of 136 (OR student has been referred to Jim) 🙂👍
+        * Student understood and followed the 50 ft. rule (OR does now and will do so moving forward) 
+        * DrJava is on the student's `Desktop` (OR student very strongly prefers keeping it elsewhere)
+        * Student is actually using DrJava (OR student strongly prefers, e.g., Vim)
+        * Student is consistently indenting with 4 spaces (OR student strongly prefers, e.g., 3 spaces, AND is is indenting consistently)
+        * Student is not currently terrified of CSCI 136 (OR student has been referred to Jim) 🙂👍
 
 # Starter Code
 
