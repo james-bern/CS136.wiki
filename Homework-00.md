@@ -27,7 +27,7 @@
 # Submission Instructions
 * **Upload** your code file to GradeScope by the due date.
 * **Live demo** your code to Jim, Lida, or a Grading TA in Lab.
-    * You must demo your code (or have made alternate arrangements ahead of time) to receive points.
+    * You must demo your code to receive points.
 
 # Starter Code (`HW00.java`)
 
