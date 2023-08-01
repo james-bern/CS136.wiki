@@ -1,7 +1,7 @@
 ![image](https://github.com/james-bern/CS136/assets/5091875/73f90b26-2990-46b1-a3a5-41c557eb652a)
 
 # Rubric
-* Requirements for an **A**
+* To get an **A**
     * Extend the starter code so that it tells the player how many days they have been in the room when they wake up. Each time they go to sleep, this number should increase by one.
     * Extend the starter code to make the game a bit more fun and tell us something unique about you (_e.g._, that you like to cook; that you don't like the number three; or that your favorite color is clear) 🙂👍
     * **Note:** Please write all your code inside of the `main` function.
@@ -18,7 +18,7 @@
                 System.out.println(“This line gets executed over and over.”);
             }
         }
-* Requirements for an **S (A+)** -- Make something awesome (that is still, somehow, a text-based choice game)! 👽
+* To get an **S (A+)** -- Make something awesome (that is still, somehow, a text-based choice game)! 👽
 
 # Submission Instructions
 * **Upload** your code file to GradeScope by the due date.
