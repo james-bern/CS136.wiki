@@ -45,7 +45,7 @@ Notes:
 1. (Optional) Check whether we were successful by opening a Terminal and running `java -version` (On Windows, you will need to open a brand new Terminal.)
     * **If Java prints out its version...**
         * **...and it includes the word "Corretto":** Continue onto next step.
-        * **...and it does NOT include the word "Corretto":** You may have failed to install existing versions of Java? Please raise your hand.
+        * **...and it does NOT include the word "Corretto":** You may have failed to uninstall existing versions of Java? Please raise your hand.
     * **If you get an error...**
         * **...and you're on Windows:** We may need to add Java to your path? Please raise your hand.
         * **...and you're on Mac:** Perhaps you didn't actually run the installer? Please raise your hand.
