@@ -32,7 +32,7 @@
         * Student is working on their laptop (OR student strongly prefers using the lab machines)
         * DrJava is on the student's `Desktop` (OR student very strongly prefers keeping it elsewhere)
         * Student is actually using DrJava (OR student strongly prefers, e.g., Vim)
-        * Student is consistently indenting with 4 spaces (OR student strongly prefers, e.g., 3 spaces, AND is is indenting consistently)
+        * Student is consistently indenting with 4 spaces (OR student strongly prefers, e.g., 3 spaces, AND is indenting consistently)
         * Student is not currently terrified of CSCI 136 (OR student has been referred to Jim) 🙂👍
 
 # Starter Code
