@@ -137,7 +137,7 @@ Notes:
 ## Github
 It will probably be easier for you to read the webpages for this course in "light mode" (black text on white background).
 * **Option A (easier):** Set you system theme to a light mode
-    * **Windows:** Press `⊞ Win`, type `Turn on light mode systemwide`, and press `Enter; select `Light`
+    * **Windows:** Press `⊞ Win`, type `Turn on light mode systemwide`, and press `Enter`; select `Light`
     * **Mac:** Press `⌘ + Space` type `Appearance` and press `Enter`; select a light theme.
 * **Option B:** Change theme of Github only.
     * Log in to Github (make an account if you don't already have one) and click the circular icon in the top right -> `Settings` -> `Appearance`; set `Theme mode` to `Single theme` and select `Light default`.
