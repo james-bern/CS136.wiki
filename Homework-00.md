@@ -28,7 +28,8 @@
 * **Live demo** your code to Jim, Lida, or a Grading TA in Lab.
     * 🚨 **You must do this in order to receive points.**
     * Demo Checklist
-        * Student understood and followed the 50 ft. rule (OR does now and will do so moving forward) 
+        * Student understood and followed the 50 ft. rule (OR does now and will do so moving forward)
+        * Student is working on their laptop (OR student strongly prefers using the lab machines)
         * DrJava is on the student's `Desktop` (OR student very strongly prefers keeping it elsewhere)
         * Student is actually using DrJava (OR student strongly prefers, e.g., Vim)
         * Student is consistently indenting with 4 spaces (OR student strongly prefers, e.g., 3 spaces, AND is is indenting consistently)
