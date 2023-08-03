@@ -123,6 +123,7 @@ class Helpers {
     static private String gradeCurrentProblemName;
     static private ArrayList<String> graderPassedProblemNames;
     static private ArrayList<String> graderFailedProblemNames;
+
     static private void _GRADER_END_PROBLEM() {
         System.out.println();
         if (graderProblemCurrentlyPassing) {
@@ -178,7 +179,7 @@ class Helpers {
                 grade = 'A';
             } else if (numProblemsIncorrect == 1) {
                 grade = 'B';
-            }
+            } 
         }
         
         System.out.println(" * ");
