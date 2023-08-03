@@ -13,10 +13,13 @@ _https://mathworld.wolfram.com/ElementaryCellularAutomaton.html_
     * You aren't allowed to modify `Helpers.grade()` of the comment that it generates, but you can (and should!) write your own tests directly in `Main.main`.
 * **Upload** your code file to GradeScope by the due date.
 
-# Roadmap
-
+# Hints
+Here is the order in which I implemented things.
+Feel free to follow your heart.
+However, if you have literally no idea where to start, read on 🙂
+## Create an Array
 ## Implement Rule 22
-### Example
+### Example Output
 ```
                                        X                                       
                                       XXX                                      
