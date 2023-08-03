@@ -13,6 +13,46 @@ _https://mathworld.wolfram.com/ElementaryCellularAutomaton.html_
     * You aren't allowed to modify `Helpers.grade()` of the comment that it generates, but you can (and should!) write your own tests directly in `Main.main`.
 * **Upload** your code file to GradeScope by the due date.
 
+# Roadmap
+
+## Implement Rule 22
+### Example
+```
+                                       X                                       
+                                      XXX                                      
+                                     X   X                                     
+                                    XXX XXX                                    
+                                   X       X                                   
+                                  XXX     XXX                                  
+                                 X   X   X   X                                 
+                                XXX XXX XXX XXX                                
+                               X               X                               
+                              XXX             XXX                              
+                             X   X           X   X                             
+                            XXX XXX         XXX XXX                            
+                           X       X       X       X                           
+                          XXX     XXX     XXX     XXX                          
+                         X   X   X   X   X   X   X   X                         
+                        XXX XXX XXX XXX XXX XXX XXX XXX                        
+                       X                               X                       
+                      XXX                             XXX                      
+                     X   X                           X   X                     
+                    XXX XXX                         XXX XXX                    
+                   X       X                       X       X                   
+                  XXX     XXX                     XXX     XXX                  
+                 X   X   X   X                   X   X   X   X                 
+                XXX XXX XXX XXX                 XXX XXX XXX XXX                
+               X               X               X               X               
+              XXX             XXX             XXX             XXX              
+             X   X           X   X           X   X           X   X             
+            XXX XXX         XXX XXX         XXX XXX         XXX XXX            
+           X       X       X       X       X       X       X       X           
+          XXX     XXX     XXX     XXX     XXX     XXX     XXX     XXX          
+         X   X   X   X   X   X   X   X   X   X   X   X   X   X   X   X         
+        XXX XXX XXX XXX XXX XXX XXX XXX XXX XXX XXX XXX XXX XXX XXX XXX        
+```
+
+
 # Starter Code
 
 _If you hover your mouse over the code box below, a little button will appear in the upper-right corner that you can click to copy the code. Wow!_
