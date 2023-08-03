@@ -173,13 +173,11 @@ class Helpers {
         int numProblems = graderProblemIndex;
         int numProblemsIncorrect = numProblems - gradeNumProblemsPassed;
         
-        char grade; {
+        char grade = 'C'; {
             if (numProblemsIncorrect == 0) {
                 grade = 'A';
             } else if (numProblemsIncorrect == 1) {
                 grade = 'B';
-            } else {
-                grade = 'C';
             }
         }
         
