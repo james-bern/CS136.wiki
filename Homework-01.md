@@ -13,6 +13,8 @@
 
 # Starter Code
 
+_If you hover your mouse over the upper-left of the below code box, a little button shows up you can click to copy the code. So convenient!_
+
 ```java
 import java.util.*;
 
