@@ -26,7 +26,7 @@
     * Lab Section 05: Thursday, from 1 - 2:30 pm
     * Lab Section 06: Thursday, from 2:30 - 4 pm
 
-| Week | 👨‍🏫 Mon    | 👨‍🏫+👩‍🔬 Wed    | 👨‍🔬 Thu     | 🧙🦉✨ Fri     | Slides                                                                                                                            | Tutorial                                                               | Homework                                                        |
+| Week | 👨‍🏫 Mon    | 👨‍🏫🧙+👩‍🔬 Wed    | 👨‍🔬 Thu     | 🦉✨ Fri     | Slides                                                                                                                            | Tutorial                                                               | Homework                                                        |
 | :--: |  --:   |  --:   |  --:    |  --:    | --                                                                                                                                | :--:                                                                   | :--:                                                            |
 |  0   |        |        |         | Sep 08 | [hellO                             ](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week00.pdf) | [Paging Dr. Java](https://github.com/james-bern/CS136/wiki/Tutorial-00) | [Text Adventures   ](https://github.com/james-bern/CS136/wiki/Homework-00) |
 |  1   |     11 |     13 |    14 |     15 | [primitives, operators, and scope  ](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week01.pdf) | [               ](https://github.com/james-bern/CS136/wiki/Tutorial-01) | [Colors of the Wind](https://github.com/james-bern/CS136/wiki/Homework-01) |
