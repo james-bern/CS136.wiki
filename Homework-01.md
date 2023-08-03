@@ -1,5 +1,4 @@
 ![image](https://github.com/james-bern/CS136/assets/5091875/943c509d-00ae-4006-aed9-986157e4a30b)
-
 # Rubric
 * **To get an A:**
     * Implement all functions except those marked with `CHALLENGE`.
