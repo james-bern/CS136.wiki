@@ -15,6 +15,12 @@
 
 _If you hover your mouse over the code box below, a little button will appear in the upper-right corner that you can click to copy the code. Wow!_
 
+
+
+
+
+
+
 ```java
 import java.util.*;
 
@@ -117,10 +123,10 @@ class Helpers {
     // Feel free to ignore everything below this comment. //////////////////////
 
     static private boolean graderReset = true;
-    static private int graderProblemIndex;
+    static private int graderCurrentProblemIndex;
+    static private String gradeCurrentProblemName;
     static private boolean graderProblemCurrentlyPassing;
     static private int gradeNumProblemsPassed;
-    static private String gradeCurrentProblemName;
     static private ArrayList<String> graderPassedProblemNames;
     static private ArrayList<String> graderFailedProblemNames;
 
@@ -137,7 +143,7 @@ class Helpers {
     static private void GRADER_BEGIN_PROBLEM(String questionName) {
         if (graderReset) {
             graderReset = false;
-            graderProblemIndex = 0;
+            graderCurrentProblemIndex = 0;
             graderProblemCurrentlyPassing = false;
             gradeNumProblemsPassed = 0;
             gradeCurrentProblemName = null;
@@ -153,7 +159,7 @@ class Helpers {
             _GRADER_END_PROBLEM();
         }
         gradeCurrentProblemName = questionName;
-        ++graderProblemIndex;
+        ++graderCurrentProblemIndex;
         graderProblemCurrentlyPassing = true;
         System.out.print(" * " + questionName + " ");
     }
@@ -169,9 +175,9 @@ class Helpers {
     }
     
     static private void GRADER_FINISH_GRADING() {
-        if (graderProblemIndex != 0) { _GRADER_END_PROBLEM(); }
+        if (graderCurrentProblemIndex != 0) { _GRADER_END_PROBLEM(); }
         
-        int numProblems = graderProblemIndex;
+        int numProblems = graderCurrentProblemIndex;
         int numProblemsIncorrect = numProblems - gradeNumProblemsPassed;
         
         char grade = 'C'; {
@@ -192,6 +198,7 @@ class Helpers {
         graderReset = true;
     }
 }
+
 ```
 
 
