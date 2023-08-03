@@ -13,7 +13,7 @@
 
 # Starter Code
 
-_If you hover your mouse over the upper-right corner of the code box below, a little button will appear that you can click to copy the code. Wow!_
+_If you hover your mouse over the code box below, a little button will appear in the upper-right corner that you can click to copy the code. Wow!_
 
 ```java
 import java.util.*;
