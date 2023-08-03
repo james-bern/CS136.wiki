@@ -1,10 +1,8 @@
 ![image](https://github.com/james-bern/CS136/assets/5091875/71a98171-8808-4cca-a677-7f56df8d25f1)
 # Rubric
 * **To get an A:**
-    * Implement all functions except those marked with `CHALLENGE`.
-    * **Hint:** There are example programs in the `Examples` class!
-* **To get an S (A+):**
     * Implement all functions.
+    * **Hint:** There are example programs in the `Examples` class!
 
 # Submission Instructions
 * **Run `Helpers.grade()`** (you can do this whenever you want, as many times as you want), copy the comment it generates, and paste the comment at the top of your code file.
