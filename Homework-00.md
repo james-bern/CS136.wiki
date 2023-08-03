@@ -37,7 +37,7 @@
 
 # Starter Code
 
-_I recommend you paste this code into a file named `HW00.java`._
+_Please paste this code into a file named `HW00.java`._
 
 ```java
 import java.util.*;
