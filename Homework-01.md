@@ -5,7 +5,7 @@
     * Implement all functions.
 
 # Submission Instructions
-* **Run `Helpers.grade()`** (you can do this whenever you want, as many times as you want), and paste the result at the top of your code file in a comment.
+* **Run `Helpers.grade()`** (you can do this whenever you want, as many times as you want), and paste the result at the top of your code file.
     * 🚨 **You must do this in order to receive points.**
 * **Upload** your code file to GradeScope by the due date.
 
