@@ -37,22 +37,6 @@ However, if you have literally no idea where to start, read on 🙂
                           XXX     XXX     XXX     XXX                          
                          X   X   X   X   X   X   X   X                         
                         XXX XXX XXX XXX XXX XXX XXX XXX                        
-                       X                               X                       
-                      XXX                             XXX                      
-                     X   X                           X   X                     
-                    XXX XXX                         XXX XXX                    
-                   X       X                       X       X                   
-                  XXX     XXX                     XXX     XXX                  
-                 X   X   X   X                   X   X   X   X                 
-                XXX XXX XXX XXX                 XXX XXX XXX XXX                
-               X               X               X               X               
-              XXX             XXX             XXX             XXX              
-             X   X           X   X           X   X           X   X             
-            XXX XXX         XXX XXX         XXX XXX         XXX XXX            
-           X       X       X       X       X       X       X       X           
-          XXX     XXX     XXX     XXX     XXX     XXX     XXX     XXX          
-         X   X   X   X   X   X   X   X   X   X   X   X   X   X   X   X         
-        XXX XXX XXX XXX XXX XXX XXX XXX XXX XXX XXX XXX XXX XXX XXX XXX        
 ```
 
 
