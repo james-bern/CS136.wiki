@@ -128,6 +128,14 @@ class Helpers {
         try { GRADER_ASSERT(Main.hexDigitSum("F1") == 17); } catch (Exception exception) { GRADER_HANDLE_EXCEPTION(); }
         try { GRADER_ASSERT(Main.hexDigitSum("AB23") == 26); } catch (Exception exception) { GRADER_HANDLE_EXCEPTION(); }
         
+        GRADER_BEGIN_PROBLEM("getInBinary");
+        try { GRADER_ASSERT(Main.getInBinary(0).equals(  "0")); } catch (Exception exception) { GRADER_HANDLE_EXCEPTION(); }
+        try { GRADER_ASSERT(Main.getInBinary(1).equals(  "1")); } catch (Exception exception) { GRADER_HANDLE_EXCEPTION(); }
+        try { GRADER_ASSERT(Main.getInBinary(2).equals( "10")); } catch (Exception exception) { GRADER_HANDLE_EXCEPTION(); }
+        try { GRADER_ASSERT(Main.getInBinary(3).equals( "11")); } catch (Exception exception) { GRADER_HANDLE_EXCEPTION(); }
+        try { GRADER_ASSERT(Main.getInBinary(4).equals("100")); } catch (Exception exception) { GRADER_HANDLE_EXCEPTION(); }
+        try { GRADER_ASSERT(Main.getInBinary(25743).equals("110010010001111")); } catch (Exception exception) { GRADER_HANDLE_EXCEPTION(); }
+
         GRADER_FINISH_GRADING();
     }
 
