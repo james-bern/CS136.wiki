@@ -81,7 +81,7 @@ int[] array = { 3, 0, 1, 2 };
 
 # Rubric
 * **To get an B:**
-    * Simulate `Rule 22` as described below.
+    * Simulate just `Rule 22`.
         * Initialize an automaton as an array of 79`int`'s.
             * The middlemost int should be '1'; all others should be '0'.
             * **Hint:** You can prototype this part in the `Interactions` pane.
