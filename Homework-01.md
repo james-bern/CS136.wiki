@@ -67,6 +67,7 @@ class Main {
     // 3 ->  "11"
     // 4 -> "100"
     // ...
+    // HINT: This could be a good opportunity for a do-while.
     static String getInBinary(int n) {
         return ""
     }
