@@ -70,7 +70,8 @@ int[] array = { 3, 0, 1, 2 };
        array[i] = tmp[i];
     }
     // array stores { 2, 3, 0, 1 }
-    // tmp is garbage collected
+
+    // tmp gets garbage collected
 }
 ```
 
