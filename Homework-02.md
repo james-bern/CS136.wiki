@@ -86,6 +86,7 @@ int[] array = { 3, 0, 1, 2 };
             * **Hint:** You can prototype this part in the `Interactions` pane.
         * For 31 generations...
             * Print the automaton using exactly one call to `System.out.println`
+                * **Hint:** Print as I do below, where live cells are marked with an `'X'` and dead cells are marked with a `' '`.
                 * **Hint:** You will need to build up a `String`
             * Update the automaton according to Rule 22
     * **Note:** All your code must be in the body of the function `simulate1DAutomaton`.
