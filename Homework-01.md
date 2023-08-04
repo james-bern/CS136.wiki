@@ -7,7 +7,7 @@
 * **To get an A:**
     * Implement all functions.
     * **Hint:** There are example programs in the `Examples` class!
-    * 🚨 **Note:** All problems should be solved using techniques like the ones we talked about in the class and on the homework. I.e., magical Java one-liners like `Integer.toBinaryString(int decimal)` will not score points. When in doubt, ask!
+    * 🚨 **Note:** All problems should be solved using techniques like the ones we talked about in the class and on the homework. I.e., magical Java one-liners like `Integer.toBinaryString(int decimal)` will typically not score points (even if the autograder is happy). If in any doubt, ask!
 
 # Submission Instructions
 * **Run `Helpers.grade()`** (you can do this whenever you want, as many times as you want), copy the comment it generates, and paste the comment at the top of your code file.
