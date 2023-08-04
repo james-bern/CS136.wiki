@@ -27,7 +27,7 @@ A related situation is when you want to update elements of array _based on other
 
 Here is a concrete example (permuting an array according to itself):
 * Consider an array called `array` containing the integers $0, 1, 2, ..., (n - 1)$ all scrambled up.
-* Replace `array[i]` with `array[array[i]]` for all $i$.
+* We want to (simultaneously) replace `array[i]` with `array[array[i]]` for all $i$.
     * _E.g.,_ $(3, 0, 1, 2) \to (2, 3, 0, 1)$, since for the original array
         * the $3^{rd}$ element is $2$
         * the $0^{th}$ element is $3$
