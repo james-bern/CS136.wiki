@@ -122,15 +122,6 @@ int[] array = { 3, 0, 1, 2 };
     * You aren't allowed to modify `Helpers.grade()` of the comment that it generates, but you can (and should!) write your own tests directly in `Main.main`.
 * **Upload** your code file to GradeScope by the due date.
 
-# Hints
-This is just the order in which I implemented things; feel free to follow your heart.
-
-However, if you have literally no idea where to start, read on 🙂
-## Implement Rule 22
-### Initializing your auatomaton
-It 
-### Overall idea
-
 
 
 
