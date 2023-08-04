@@ -1,7 +1,20 @@
 ![image](https://github.com/james-bern/CS136/assets/5091875/73f90b26-2990-46b1-a3a5-41c557eb652a)
 
 # README
-* [the 50 ft rule](http://courses.cms.caltech.edu/cs171/materials/pdfs/50ft_policy.pdf)
+## [the 50 ft rule](http://courses.cms.caltech.edu/cs171/materials/pdfs/50ft_policy.pdf)
+## setup-loop pattern
+In games and Arduino programs, a common setup for a program is to first do some stuff once ("setup"), and then enter into a loop that executes over and over forever (or at least until the user presses the quit button or disconnects power).
+```java
+public static void main(String[] arguments) {
+    // setup
+    System.out.println(“This line gets executed only once.”);
+
+    while (true) {
+        // loop
+        System.out.println(“This line gets executed over and over.”);
+    }
+}
+```
 
 # Rubric
 * **To get an A:**
@@ -10,17 +23,6 @@
     * **Note:** Please write all your code inside of the `main` function.
     * **Hint:** You can use the `Interactions` pane to quickly test things out.
     * **Hint:** We have [Documentation](https://github.com/james-bern/CS136/wiki/Documentation). It's like Geeks for Geeks but with more emojis.
-    * **Hint:** The starter code follows a classic setup-loop structure.
-        ```java
-        public static void main(String[] arguments) {
-            // setup
-            System.out.println(“This line gets executed only once.”);
-        
-            while (true) {
-                // loop
-                System.out.println(“This line gets executed over and over.”);
-            }
-        }
 * **To get an S (A+):** Make something awesome (that is still, somehow, a text-based choice game)! 👽
 
 # Submission Instructions
