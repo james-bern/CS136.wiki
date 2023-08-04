@@ -29,7 +29,8 @@
     * `Resume`, `Step Into`, `Step Over`, `Step Out`
     * In `Watches`, double-click white box under `Name`, type variable name, press `Enter`
 
-
+# © javac, java
+**This is how to compile and run Java programs without DrJava 😔 Sometimes very helpful and necessary!**
 
 # ☕️ Java basics
 
