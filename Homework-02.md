@@ -74,6 +74,7 @@ int[] array = { 3, 0, 1, 2 };
     // tmp gets garbage collected
 }
 ```
+Note that I could make this particular code more efficient by allocating `tmp` outside of the loop.
 
 ## [ElementaryCellularAutomaton](https://mathworld.wolfram.com/ElementaryCellularAutomaton.html)
 * Learn about how Wolfram's 1D automata work.
