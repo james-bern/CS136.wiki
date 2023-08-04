@@ -1,5 +1,4 @@
-![image](https://github.com/james-bern/CS136/assets/5091875/71a98171-8808-4cca-a677-7f56df8d25f1)
-# README
+![image](https://github.com/james-bern/CS136/assets/5091875/d197a445-68c7-4ebd-893a-9bbbbc1621c8)# README
 ## Binary
 ## Hex
 
