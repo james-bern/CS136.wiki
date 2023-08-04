@@ -113,8 +113,8 @@ int[] array = { 3, 0, 1, 2 };
 
 * **To get an S:**
     * Implement 2D Conway's Game of Life.
-        * You will almost certainly need to run in a regular Terminal, not DrJava.
-        * You will need some way of clearing the terminal, which will depend on your operating system.
+        * **Hint:** You will almost certainly need to run in a regular Terminal, not DrJava.
+        * **Hint:** You will need some way of clearing the terminal, which will depend on your operating system.
 
 # Submission Instructions
 * **Run `Helpers.grade()`** (you can do this whenever you want, as many times as you want), copy the comment it generates, and paste the comment at the top of your code file.
