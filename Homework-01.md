@@ -45,17 +45,6 @@ class Main {
     static int digitSum(int n) {
         return 0;
     }
-
-    // returns a String representation of n in the following bigendian notation
-    // 0 ->   "0"
-    // 1 ->   "1"
-    // 2 ->  "10"
-    // 3 ->  "11"
-    // 4 -> "100"
-    // ...
-    static String getInBinary(int n) {
-        return ""
-    }
     
     // returns the sum of hex's (base-16) digits
     // NOTE: Hexadecimal works like this 0, ..., 9, A, ..., F
@@ -70,6 +59,17 @@ class Main {
         return 0;
     }
     
+    // returns a String representation of n in the following bigendian notation
+    // 0 ->   "0"
+    // 1 ->   "1"
+    // 2 ->  "10"
+    // 3 ->  "11"
+    // 4 -> "100"
+    // ...
+    static String getInBinary(int n) {
+        return ""
+    }
+
     public static void main(String[] arguments) {
         // Examples.printStringOneCharacterAtATimeForNoReason("Hello World");
         // System.out.println(Examples.numDigits(123));
