@@ -5,7 +5,7 @@
 ## swap pattern
 Imagine you want to swap the values of two variables.
 
-This naive solution doesn't work.
+This naive solution does NOT work.
 ```java
 int a = 0;
 int b = 1;
@@ -25,19 +25,47 @@ int b = 1;
     b = tmp; // b stores 0
 }
 ```
-## current-next pattern
+## scratch buffer
 A related situation is when you want to update elements of array _based on other elements of that array._
-For example, imagine that I have an 
+
+Here is a concrete example (permuting an array according to itself):
+* Consider an array called `array` containing the integers $0, 1, 2, ..., (n - 1)$ all scrambled up.
+* Replace `array[i]` with `array[array[i]]` for all $i$.
+* _E.g.,_ $(3, 0, 1, 2) \to (2, 3, 0, 1)$ since the $3^{rd}$ element is $2$, the $0^{th}$ element is $3$, the $1^{st}$ element is $0$ and the $2^{nd}$ element is $1$
+
+This naive solution does NOT work.
 ``` java
+int[] array = { 3, 0, 1, 2 };
 { // BAD WRONG update
+    // array stores { 2, 0, 1, 2 }
+    // array stores { 2, 2, 1, 2 }
+    // array stores { 2, 2, 2, 2 }
+    // array stores { 2, 2, 2, 2 }
+    for (int i = 0; i < array.length; ++i) {
+       array[i] = array[array[i]];
+    }
 }
 ```
-The solution is to use a temporary variable.
+
+Again, the solution is to use a temporary variable (in this case an entire temporary array of "scratch buffer".)
 ```java
-int[] current = new int[16];
+int[] array = { 3, 0, 1, 2 };
 { // update
-    int[] next = new int[current.length];
-    
+    int[] tmp = new int[array.length]; // tmp stores { 0, 0, 0, 0 }
+
+    // tmp stores { 2, 0, 0, 0 }
+    // tmp stores { 2, 3, 0, 0 }
+    // tmp stores { 2, 3, 0, 0 }
+    // tmp stores { 2, 3, 0, 1 }
+    for (int i = 0; i < array.length; ++i) {
+       tmp[i] = array[array[i]];
+    }
+
+    for (int i = 0; i < array.length; ++i) {
+       array[i] = tmp[i];
+    }
+    // array stores { 2, 3, 0, 1 }
+    // tmp is garbage collected
 }
 ```
 
