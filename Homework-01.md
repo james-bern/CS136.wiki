@@ -1,4 +1,8 @@
 ![image](https://github.com/james-bern/CS136/assets/5091875/71a98171-8808-4cca-a677-7f56df8d25f1)
+# Reading
+## Binary
+## Hex
+
 # Rubric
 * **To get an A:**
     * Implement all functions.
