@@ -77,13 +77,15 @@ int[] array = { 3, 0, 1, 2 };
 
 # Rubric
 * **To get an B:**
-    * Initialize an automaton as an array of 79`int`'s.
-        * The middlemost int should be '1'; all others should be '0'.
-        * **Hint:** You can prototype this in the `Interactions` pane
-    * For 31 generations...
-        * Print the automaton using exactly one call to `System.out.println`
-            * **Hint:** You will need to build up a `String`
-        * Update the automaton according to Rule 22
+    * Simulate Rule 22, specifically
+        * Initialize an automaton as an array of 79`int`'s.
+            * The middlemost int should be '1'; all others should be '0'.
+            * **Hint:** You can prototype this in the `Interactions` pane
+        * For 31 generations...
+            * Print the automaton using exactly one call to `System.out.println`
+                * **Hint:** You will need to build up a `String`
+            * Update the automaton according to Rule 22
+    * **Note:** All your code goes in the body of the function `simulate1DAutomaton`.
     * **Example Output**
         ```
                                                X                                       
@@ -103,13 +105,10 @@ int[] array = { 3, 0, 1, 2 };
                                  X   X   X   X   X   X   X   X                         
                                 XXX XXX XXX XXX XXX XXX XXX XXX                              
         ```
-
-
          
 * **To get an A:**
-    * Initialize an aut
-    * Implement all functions.
-    * **Hint:** There are example programs in the `Examples` class!
+    * Extend your code to simulate whatever `rule` the user inputs.
+    * **Hint:** You will need to consider `rule` in binary (last week's homework should give you some ideas.)
 
 * **To get an S:**
     * Implement 2D Conway's Game of Life.
