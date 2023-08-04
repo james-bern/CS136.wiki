@@ -113,7 +113,7 @@ int[] array = { 3, 0, 1, 2 };
          
 * **To get an A:**
     * Extend your code to simulate whatever `rule` the user inputs.
-    * **Hint:** You will need to consider `rule` in binary (last week's homework should give you some ideas.)
+    * **Hint:** You will need to consider `rule` in binary (recall binary representations of numbers from last week 🙂👍)
 
 * **To get an S:**
     * Implement 2D Conway's Game of Life.
