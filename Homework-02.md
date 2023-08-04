@@ -31,7 +31,11 @@ A related situation is when you want to update elements of array _based on other
 Here is a concrete example (permuting an array according to itself):
 * Consider an array called `array` containing the integers $0, 1, 2, ..., (n - 1)$ all scrambled up.
 * Replace `array[i]` with `array[array[i]]` for all $i$.
-    * _E.g.,_ $(3, 0, 1, 2) \to (2, 3, 0, 1)$ since the $3^{rd}$ element is $2$, the $0^{th}$ element is $3$, the $1^{st}$ element is $0$ and the $2^{nd}$ element is $1$
+    * _E.g.,_ $(3, 0, 1, 2) \to (2, 3, 0, 1)$ since for the original array
+        * the $3^{rd}$ element is $2$
+        * the $0^{th}$ element is $3$
+        * the $1^{st}$ element is $0$
+        * the $2^{nd}$ element is $1$
     * Try working out what happens to $(2, 3, 0, 1)$? Did you get $(0, 1, 2, 3)$?
 
 This naive solution does NOT work.
