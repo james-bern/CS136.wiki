@@ -1,8 +1,5 @@
 # README
-## [ElementaryCellularAutomaton](https://mathworld.wolfram.com/ElementaryCellularAutomaton.html)
-* Learn about how Wolfram's 1D automata work.
-* Try simulating Rule 22 on paper.
-## swap pattern
+## swap
 Imagine you want to swap the values of two variables.
 
 This naive solution does NOT work.
@@ -73,6 +70,10 @@ int[] array = { 3, 0, 1, 2 };
     // tmp is garbage collected
 }
 ```
+
+## [ElementaryCellularAutomaton](https://mathworld.wolfram.com/ElementaryCellularAutomaton.html)
+* Learn about how Wolfram's 1D automata work.
+* Try simulating Rule 22 on paper.
 
 # Rubric
 * **To get an B:**
