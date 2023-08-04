@@ -48,7 +48,6 @@ class Element[] {
 
 ```c
 int[] array = { 3, 9, 81 };
-Cow.print(array);
 ```
 
 ```c
@@ -56,24 +55,18 @@ int[] array = new int[8];
 for (int i = 0; i < array.length; ++i) {
     array[i] = i;
 }
-Cow.print(array);
 ```
 
 ```c
 int[] array = { 1, 2, 3, 4, 5 };
 
-System.out.print("before being reversed: ");
-Cow.print(array);
-
+// reverse array
 for (int i = 0; i < array.length / 2; ++i) {
     int j = (array.length - 1) - i;
     int tmp = array[i];
     array[i] = array[j];
     array[j] = tmp;
 }
-
-System.out.print(" after being reversed: ");
-Cow.print(array);
 ```
 
 ## 🧵 String
