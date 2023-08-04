@@ -69,7 +69,7 @@ class Main {
     // ...
     // HINT: This could be a good opportunity for a do-while.
     static String getInBinary(int n) {
-        return ""
+        return "";
     }
 
     public static void main(String[] arguments) {
