@@ -6,7 +6,7 @@
 Imagine you want to swap the values of two variables.
 
 This naive solution doesn't work.
-```
+```java
 int a = 0;
 int b = 1;
 { // INCORRECT swap
@@ -16,7 +16,7 @@ int b = 1;
 ```
 
 The solution is to use a temporary variable.
-```
+```java
 int a = 0;
 int b = 1;
 { // swap
