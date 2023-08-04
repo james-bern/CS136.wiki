@@ -79,6 +79,7 @@ int[] array = { 3, 0, 1, 2 };
 * **To get an B:**
     * Initialize an automaton as an array of 79`int`'s.
         * The middlemost int should be '1'; all others should be '0'.
+        * **Hint:** You can prototype this in the `Interactions` pane
     * For 31 generations...
         * Print the automaton using exactly one call to `System.out.println`
             * **Hint:** You will need to build up a `String`
