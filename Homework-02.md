@@ -84,25 +84,25 @@ int[] array = { 3, 0, 1, 2 };
         * Print the automaton using exactly one call to `System.out.println`
             * **Hint:** You will need to build up a `String`
         * Update the automaton according to Rule 22
-        * **Example Output**
-            ```
-                                                   X                                       
-                                                  XXX                                      
-                                                 X   X                                     
-                                                XXX XXX                                    
-                                               X       X                                   
-                                              XXX     XXX                                  
-                                             X   X   X   X                                 
-                                            XXX XXX XXX XXX                                
-                                           X               X                               
-                                          XXX             XXX                              
-                                         X   X           X   X                             
-                                        XXX XXX         XXX XXX                            
-                                       X       X       X       X                           
-                                      XXX     XXX     XXX     XXX                          
-                                     X   X   X   X   X   X   X   X                         
-                                    XXX XXX XXX XXX XXX XXX XXX XXX                              
-            ```
+    * **Example Output**
+        ```
+                                               X                                       
+                                              XXX                                      
+                                             X   X                                     
+                                            XXX XXX                                    
+                                           X       X                                   
+                                          XXX     XXX                                  
+                                         X   X   X   X                                 
+                                        XXX XXX XXX XXX                                
+                                       X               X                               
+                                      XXX             XXX                              
+                                     X   X           X   X                             
+                                    XXX XXX         XXX XXX                            
+                                   X       X       X       X                           
+                                  XXX     XXX     XXX     XXX                          
+                                 X   X   X   X   X   X   X   X                         
+                                XXX XXX XXX XXX XXX XXX XXX XXX                              
+        ```
 
 
          
