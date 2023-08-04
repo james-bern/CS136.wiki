@@ -19,7 +19,7 @@ The solution is to use a temporary variable.
 ```
 int a = 0;
 int b = 1;
-{ // INCORRECT swap
+{ // swap
     int tmp = a; // tmp stores 0
     a = b; // a stores 1
     b = tmp; // b stores 0
