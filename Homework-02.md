@@ -1,4 +1,5 @@
 # README
+## [array Documentation](https://github.com/james-bern/CS136/wiki/Documentation#%F0%9F%85%B0%EF%B8%8F-array)
 ## swap
 Imagine you want to swap the values of two variables.
 
@@ -86,7 +87,7 @@ int[] array = { 3, 0, 1, 2 };
                 * **Hint:** You will need to build up a `String`
             * Update the automaton according to Rule 22
     * **Note:** All your code must be in the body of the function `simulate1DAutomaton`.
-    * **Sample Output (first 16 generations)**
+    * **Hint:** The first 16 generations should look like this.
         ```
                                                X                                       
                                               XXX                                      
@@ -116,10 +117,15 @@ int[] array = { 3, 0, 1, 2 };
         * **Hint:** You will need some way of clearing the terminal, which will depend on your operating system.
 
 # Submission Instructions
-* **Run `Helpers.grade()`** (you can do this whenever you want, as many times as you want), copy the comment it generates, and paste the comment at the top of your code file.
-    * 🚨 **You must do this in order to receive points.**
-    * You aren't allowed to modify `Helpers.grade()` of the comment that it generates, but you can (and should!) write your own tests directly in `Main.main`.
 * **Upload** your code file to GradeScope by the due date.
+* **Live demo** your code to Jim, Lida, or a Grading TA in Lab.
+    * 🚨 **You must do this in order to receive points.**
+    * Demo Checklist
+        * `curr.length  / 2` is used instead of, e.g., `39` (they shouldn't have more magic numbers than they need)
+        * Code doesn't print suuuper slow (this happens if they call `System.out.print` a bunch to print a generation instead of building a `String` and calling `System.out.println` once)
+        * Rule 22 output looks correct
+        * Rules 0-4 match https://mathworld.wolfram.com/ElementaryCellularAutomaton.html
+        
 
 
 # Starter Code
