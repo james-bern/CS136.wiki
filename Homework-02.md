@@ -1,8 +1,45 @@
 # README
 ## [ElementaryCellularAutomaton](https://mathworld.wolfram.com/ElementaryCellularAutomaton.html)
-Learn about how Wolfram's 1D automata work.
-Try simulating Rule 22 on paper.
-## curr, next pattern
+* Learn about how Wolfram's 1D automata work.
+* Try simulating Rule 22 on paper.
+## swap pattern
+Imagine you want to swap the values of two variables.
+
+This naive solution doesn't work.
+```
+int a = 0;
+int b = 1;
+{ // INCORRECT swap
+    a = b; // a stores 1
+    b = a; // b stores 1
+}
+```
+
+The solution is to use a temporary variable.
+```
+int a = 0;
+int b = 1;
+{ // INCORRECT swap
+    int tmp = a; // tmp stores 0
+    a = b; // a stores 1
+    b = tmp; // b stores 0
+}
+```
+## current-next pattern
+A related situation is when you want to update elements of array _based on other elements of that array._
+For example, imagine that I have an 
+``` java
+{ // BAD WRONG update
+}
+```
+The solution is to use a temporary variable.
+```java
+int[] current = new int[16];
+{ // update
+    int[] next = new int[current.length];
+    
+}
+```
 
 # Rubric
 * **To get an B:**
