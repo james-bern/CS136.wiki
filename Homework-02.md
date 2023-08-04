@@ -1,4 +1,4 @@
-# Reading
+# README
 ## [ElementaryCellularAutomaton](https://mathworld.wolfram.com/ElementaryCellularAutomaton.html)
 Learn about how Wolfram's 1D automata work.
 Try simulating Rule 22 on paper.
