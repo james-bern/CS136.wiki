@@ -9,7 +9,7 @@ This naive solution doesn't work.
 ```java
 int a = 0;
 int b = 1;
-{ // INCORRECT swap
+{ // INCORRECT swap BAD VERY BAD
     a = b; // a stores 1
     b = a; // b stores 1
 }
