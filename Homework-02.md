@@ -77,16 +77,16 @@ int[] array = { 3, 0, 1, 2 };
 
 # Rubric
 * **To get an B:**
-    * Simulate Rule 22, specifically
+    * Simulate `Rule 22` as described below.
         * Initialize an automaton as an array of 79`int`'s.
             * The middlemost int should be '1'; all others should be '0'.
-            * **Hint:** You can prototype this in the `Interactions` pane
+            * **Hint:** You can prototype this part in the `Interactions` pane.
         * For 31 generations...
             * Print the automaton using exactly one call to `System.out.println`
                 * **Hint:** You will need to build up a `String`
             * Update the automaton according to Rule 22
-    * **Note:** All your code goes in the body of the function `simulate1DAutomaton`.
-    * **Example Output**
+    * **Note:** All your code must be in the body of the function `simulate1DAutomaton`.
+    * **Sample Output (first 16 generations)**
         ```
                                                X                                       
                                               XXX                                      
@@ -122,6 +122,22 @@ int[] array = { 3, 0, 1, 2 };
 * **Upload** your code file to GradeScope by the due date.
 
 
-
-
 # Starter Code
+
+```java
+class Main {
+    static void simulate1DAutomaton(int rule) {
+        // TODO
+    }
+
+    public static void main(String[] arguments) {
+        simulate1DAutomaton(22);
+        // simulate1DAutomaton(0);
+        // simulate1DAutomaton(1);
+        // simulate1DAutomaton(2);
+        // simulate1DAutomaton(3);
+        // simulate1DAutomaton(4);
+        // simulate1DAutomaton(5);
+    }
+}
+```
