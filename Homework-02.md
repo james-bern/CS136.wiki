@@ -115,7 +115,7 @@ int[] array = { 3, 0, 1, 2 };
 
 * **To get an S:**
     * Implement 2D Conway's Game of Life.
-        * **Hint:**
+        * **Hint:** This may be a very challenging bonus problem. Here is a little helper function you'll need to get it animating :)
             ```java
             // You must run your program in a regular Terminal for this function to work.
             // Our Documentation describes how to do this. 
