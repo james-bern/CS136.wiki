@@ -37,12 +37,12 @@ This naive solution does NOT work.
 ``` java
 int[] array = { 3, 0, 1, 2 };
 { // BAD WRONG update
-    // array stores { 2, 0, 1, 2 }
-    // array stores { 2, 2, 1, 2 }
-    // array stores { 2, 2, 2, 2 }
-    // array stores { 2, 2, 2, 2 }
     for (int i = 0; i < array.length; ++i) {
        array[i] = array[array[i]];
+       // i = 0: array stores { 2, 0, 1, 2 }
+       // i = 1: array stores { 2, 2, 1, 2 }
+       // i = 2: array stores { 2, 2, 2, 2 }
+       // i = 3: array stores { 2, 2, 2, 2 }
     }
 }
 ```
@@ -53,12 +53,12 @@ int[] array = { 3, 0, 1, 2 };
 { // update
     int[] tmp = new int[array.length]; // tmp stores { 0, 0, 0, 0 }
 
-    // tmp stores { 2, 0, 0, 0 }
-    // tmp stores { 2, 3, 0, 0 }
-    // tmp stores { 2, 3, 0, 0 }
-    // tmp stores { 2, 3, 0, 1 }
     for (int i = 0; i < array.length; ++i) {
        tmp[i] = array[array[i]];
+       // i = 0: tmp stores { 2, 0, 0, 0 }
+       // i = 1: tmp stores { 2, 3, 0, 0 }
+       // i = 2: tmp stores { 2, 3, 0, 0 }
+       // i = 3: tmp stores { 2, 3, 0, 1 }
     }
 
     for (int i = 0; i < array.length; ++i) {
