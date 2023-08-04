@@ -30,7 +30,11 @@
     * In `Watches`, double-click white box under `Name`, type variable name, press `Enter`
 
 # © javac, java
-**This is how to compile and run Java programs without DrJava 😔 Sometimes very helpful and necessary!**
+**TODO: This is how to compile and run Java programs without DrJava 😔 Sometimes very helpful and necessary!**
+
+## javac
+
+## java
 
 # ☕️ Java basics
 
