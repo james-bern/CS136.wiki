@@ -113,8 +113,22 @@ int[] array = { 3, 0, 1, 2 };
 
 * **To get an S:**
     * Implement 2D Conway's Game of Life.
-        * **Hint:** You will almost certainly need to run in a regular Terminal, not DrJava.
-        * **Hint:** You will need some way of clearing the terminal, which will depend on your operating system.
+        * **Hint:**
+            ```java
+            // You must run your program in a regular Terminal for this function to work.
+            // Our Documentation describes how to do this. 
+            static void sleepThenClearTerminal(int millisecondsToSleep) {
+                try {
+                    Thread.sleep(millisecondsToSleep);
+                    final String os = System.getProperty("os.name");
+                    if (os.contains("Windows")) {
+                        new ProcessBuilder("cmd", "/c", "cls").inheritIO().start().waitFor();
+                    } else Runtime.getRuntime().exec("clear");
+                } catch (Exception exception) {
+                }
+            }
+            ```
+
 
 # Submission Instructions
 * **Upload** your code file to GradeScope by the due date.
