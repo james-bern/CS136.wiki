@@ -47,7 +47,7 @@ int[] array = { 3, 0, 1, 2 };
 }
 ```
 
-Again, the solution is to use a temporary variable (in this case an entire temporary array of "scratch buffer".)
+Again, the solution is to use a temporary variable (in this case, I'll use an entire temporary array we could call a "scratch buffer".)
 ```java
 int[] array = { 3, 0, 1, 2 };
 { // update
