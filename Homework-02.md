@@ -1,6 +1,8 @@
-![image](https://github.com/james-bern/CS136/assets/5091875/7a48d53b-4f85-4cee-bee7-c5c101e51720)
-
-_https://mathworld.wolfram.com/ElementaryCellularAutomaton.html_
+# Reading
+## [ElementaryCellularAutomaton](https://mathworld.wolfram.com/ElementaryCellularAutomaton.html)
+Learn about how Wolfram's 1D automata work.
+Try simulating Rule 22 on paper.
+## curr, next pattern
 
 # Rubric
 * **To get an B:**
@@ -11,26 +13,27 @@ _https://mathworld.wolfram.com/ElementaryCellularAutomaton.html_
         * Print the automaton using exactly one call to `System.out.println`
             * **Hint:** You will need to build up a `String`
         * Update the automaton according to Rule 22
- 
-### Example output
-```
-                                       X                                       
-                                      XXX                                      
-                                     X   X                                     
-                                    XXX XXX                                    
-                                   X       X                                   
-                                  XXX     XXX                                  
-                                 X   X   X   X                                 
-                                XXX XXX XXX XXX                                
-                               X               X                               
-                              XXX             XXX                              
-                             X   X           X   X                             
-                            XXX XXX         XXX XXX                            
-                           X       X       X       X                           
-                          XXX     XXX     XXX     XXX                          
-                         X   X   X   X   X   X   X   X                         
-                        XXX XXX XXX XXX XXX XXX XXX XXX                              
-```
+        * **Example Output**
+            ```
+                                                   X                                       
+                                                  XXX                                      
+                                                 X   X                                     
+                                                XXX XXX                                    
+                                               X       X                                   
+                                              XXX     XXX                                  
+                                             X   X   X   X                                 
+                                            XXX XXX XXX XXX                                
+                                           X               X                               
+                                          XXX             XXX                              
+                                         X   X           X   X                             
+                                        XXX XXX         XXX XXX                            
+                                       X       X       X       X                           
+                                      XXX     XXX     XXX     XXX                          
+                                     X   X   X   X   X   X   X   X                         
+                                    XXX XXX XXX XXX XXX XXX XXX XXX                              
+            ```
+
+
          
 * **To get an A:**
     * Initialize an aut
