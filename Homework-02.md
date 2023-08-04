@@ -25,7 +25,7 @@ int b = 1;
     b = tmp; // b stores 0
 }
 ```
-## scratch buffer
+## work array
 A related situation is when you want to update elements of array _based on other elements of that array._
 
 Here is a concrete example (permuting an array according to itself):
@@ -52,7 +52,7 @@ int[] array = { 3, 0, 1, 2 };
 }
 ```
 
-Again, the solution is to use a temporary variable (in this case, I'll use a temporary _array_ aka a "scratch buffer.")
+Again, the solution is to use a temporary variable (in this case, I'll use a temporary _array_ aka a "work array.")
 ```java
 int[] array = { 3, 0, 1, 2 };
 { // update
