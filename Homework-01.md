@@ -26,7 +26,7 @@ There are multiple systems for representing integers.
             * $7 * 16 + 11 * 1$
             * $7 * 16^1 + 11 * 16^0$
 ### Details
-* There may be times in your life where you used systems other than base-10. _E.g.,_ tally marks are base-1 _aka_ unary.
+* *There may be times in your life where you used systems other than base-10. _E.g.,_ tally marks are base-1 _aka_ unary.
 * Unless we're dealing with _bitwise operators_, we can actually ignore the detail that the computer internally stores integers in binary.  Here are three ways of doing the exact same thing:
     * `int a = 123;` tells the computer "Store the number with decimal representation $123$ in integer `a`."
     * `int a = 0b1111011;` tells the computer "Store the number with binary representation $1111011$ in integer `a`."
