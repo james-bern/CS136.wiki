@@ -35,19 +35,19 @@ There are multiple systems for representing integers.
         * We can repeat this process, extracting one digit at a time, until the result of `a / N` is zero and we are done.
     * Example
         * Let's find the digits of `123` base-2 (you can follow along in the DrJava `Interactions` pane
-            * `123 % 2` returns `1` `//      ...1`
+            * `123 % 2` returns `1`    `//      ...1`
             * `123 / 2` returns `61`
-            * ` 61 % 2` returns `1` `//     ...11`
+            * ` 61 % 2` returns `1`    `//     ...11`
             * ` 61 / 2` returns `30`
-            * ` 30 % 2` returns `0` `//    ...011`
+            * ` 30 % 2` returns `0`    `//    ...011`
             * ` 30 / 2` returns `15`
-            * ` 15 % 2` returns `1` `//   ...1011`
+            * ` 15 % 2` returns `1`    `//   ...1011`
             * ` 15 / 2` returns `7`
-            * `  7 % 2` returns `1` `//  ...11011`
+            * `  7 % 2` returns `1`    `//  ...11011`
             * `  7 / 2` returns `3`
-            * `  3 % 2` returns `1` `// ...111011`
+            * `  3 % 2` returns `1`    `// ...111011`
             * `  3 / 2` returns `1`
-            * `  1 % 2` returns `1` `//   1111011`
+            * `  1 % 2` returns `1`    `//   1111011`
             * `  1 / 2` returns `0`
 
 
