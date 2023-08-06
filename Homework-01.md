@@ -18,7 +18,7 @@ There are multiple systems for representing integers.
        * $1 * 64 + 1 * 32 + 1 * 16 + 1 * 8 + 0 * 4 + 1 * 2 + 1 * 1$
        * $1 * 2^6 + 1 * 2^5 + 1 * 2^4 + 1 * 2^3 + 0 * 2^2 + 1 * 2 ^ 1 + 1 * 2 ^ 0$
 ### Hexadecimal (base-16)
-* **Hexadecimal aka **base-16** is often used to represent colors, _e.g._, `#0ABAB5` is Tiffany blue.
+* **Hexadecimal** aka **base-16** is often used to represent colors, _e.g._, `#FF00FF` is magenta.
     * the digits $0, ..., 9$ have the same meaning as in base-10, and $A, ..., F$ correspond to the numbers $10, ..., 15$
     * `123` would be written as `7B` in binary.
         * A prefix like `0x` or `#` is typically added, _i.e., we might actually write `0x7B`.
