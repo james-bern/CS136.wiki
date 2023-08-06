@@ -25,9 +25,32 @@ There are multiple systems for representing integers.
         * `7B` in hex means...
             * $7 * 16 + 11 * 1$
             * $7 * 16^1 + 11 * 16^0$
-### Converting to base-N
-* Given an `int a`, to convert it to base-$N$, I can do the following
-    * 
+### Finding digits in base-N
+* Here is how to find the digits of some `int a` in base-N.
+    * Algorithm
+        * Imagine expressing $a = \cdots + d_2 N^2 + d_1 N^1 + d_0 N^0$.
+            * Our goal is to find `\cdots, d_2, d_1, d_0`.
+        * The remainder `a % N` returns $d_0$.
+        * Dividing `a / N` will eliminate the last term (`d_0 / N` is less than $1$ and Java _truncates_ when dividing two `int`'s), returning $\cdots + d_2 N^1 + d_1 N^0$.
+        * We can repeat this process, extracting one digit at a time, until the result of `a / N` is zero and we are done.
+    * Example
+        * Let's find the digits of `123` base-2 (you can follow along in the DrJava `Interactions` pane
+            * `123 % 2` returns `1` `//      ...1`
+            * `123 / 2` returns `61`
+            * ` 61 % 2` returns `1` `//     ...11`
+            * ` 61 / 2` returns `30`
+            * ` 30 % 2` returns `0` `//    ...011`
+            * ` 30 / 2` returns `15`
+            * ` 15 % 2` returns `1` `//   ...1011`
+            * ` 15 / 2` returns `7`
+            * `  7 % 2` returns `1` `//  ...11011`
+            * `  7 / 2` returns `3`
+            * `  3 % 2` returns `1` `// ...111011`
+            * `  3 / 2` returns `1`
+            * `  1 % 2` returns `1` `//   1111011`
+            * `  1 / 2` returns `0`
+
+
 
 
 
