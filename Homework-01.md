@@ -1,10 +1,10 @@
 ![image](https://github.com/james-bern/CS136/assets/5091875/d197a445-68c7-4ebd-893a-9bbbbc1621c8)
 # README
 ## Integer Representations
-There are multiple systems to represent integers.
+There are multiple systems for representing integers.
 ### Decimal (base-10)
-* Decimal numbers are the ones you are familiar with.
-* When I type `int a = 123`, I am expressing the right hand side in decimal, _aka_ base-10.
+* Decimal, _aka_ base-10, numbers are the ones you are familiar with.
+* When I type `int a = 123`, I am expressing the right hand side in decimal.
     * `123` means...
         * $1 * 100 + 2 * 10 + 3 * 1$
         * $1 * 10^2 + 2 * 10^1 + 3 * 10^0$
