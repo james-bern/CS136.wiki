@@ -29,7 +29,7 @@
         }
         ```
 ### When should you write a class?
-* When you find you are have some data that is getting annoying to pass around all together, you may choose to "pull it out into a class."
+* When you have some data that is getting annoying to pass around together, you may choose to "pull it out into a class."
 
 ## `static`
 * A `static` member variable or member function, can be used WITHOUT an instance of a class.
