@@ -41,7 +41,7 @@
 | 10   |     13 |     15 |    16 |     17 | [XXX                               ](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week10.pdf) | [              ](https://github.com/james-bern/CS136/wiki/Tutorial-10) | [          ](https://github.com/james-bern/CS136/wiki/Homework-10) |
 | 11   |     20 |        |         |        | [---                               ](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week11.pdf) | [              ](https://github.com/james-bern/CS136/wiki/Tutorial-11) | [          ](https://github.com/james-bern/CS136/wiki/Homework-11) |
 | 12   |     27 |     29 |    30 |     01 | [XXX                               ](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week12.pdf) | [              ](https://github.com/james-bern/CS136/wiki/Tutorial-12) | [          ](https://github.com/james-bern/CS136/wiki/Homework-12) |
-| 13   | Dec 04 |     06 |    07 |     08 | [XXX                               ](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week13.pdf) | [              ](https://github.com/james-bern/CS136/wiki/Tutorial-13) | [          ](https://github.com/james-bern/CS136/wiki/Homework-13) |
+| 13   | Dec 04 |     06 |    07 |     08 | [XXX                               ](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week13.pdf) | [              ](https://github.com/james-bern/CS136/wiki/Tutorial-13) | [HelicopterGame](https://github.com/james-bern/CS136/wiki/Homework-13) |
 
 * 👨‍🏫 Lecture (I'll introduce the major facts for the week)
 * 🧙 Tutorial (Bring your laptop; we'll code together in groups)
