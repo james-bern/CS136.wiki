@@ -31,7 +31,7 @@ There are multiple systems for representing integers.
     * `int a = 123;` tells the computer "Store the number with decimal representation $123$ in integer `a`."
     * `int a = 0b1111011;` tells the computer "Store the number with binary representation $1111011$ in integer `a`."
         * **Note:** The DrJava Interactions pane doesn't support this, but our compiler does. 🙂👍
-    * `int a = 0x7B;` tells the computer "Store the number with hexadecimal representation `7B` in integer `a`."
+    * `int a = 0x7B;` tells the computer "Store the number with hexadecimal representation $7B$ in integer `a`."
 
 ### Finding digits in base-N
 * Here is how to find the digits of some `int a` in base-N.
