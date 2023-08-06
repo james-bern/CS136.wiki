@@ -89,14 +89,15 @@ import java.util.*;
 
 class Main {
     // returns the length of the hypotenuse of right triangle with legs of lengths a and b
-    // NOTE: please assume a and b are positive
     static double pythagoreanTheorem(double a, double b) {
+        assert a >= 0.0; // You can leave these assert's as is.
+        assert b >= 0.0; // They crash the program if a < 0.0 or b < 0.0.
         return 0.0;
     }
     
     // returns whether n is prime
-    // NOTE: please assume n is positive and greater than or equal to 2
     static boolean isPrime(int n) {
+        assert n >= 0;
         return false;
     }
     
