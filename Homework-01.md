@@ -31,7 +31,7 @@ There are multiple systems for representing integers.
         * Imagine expressing $a = \cdots + d_2 N^2 + d_1 N^1 + d_0 N^0$.
             * Our goal is to find $\cdots, d_2, d_1, d_0$.
         * The remainder `a % N` returns $d_0$.
-        * Dividing `a / N` will eliminate the last term (`d_0 / N` is less than $1$ and Java _truncates_ when dividing two `int`'s), returning $\cdots + d_2 N^1 + d_1 N^0$.
+        * Dividing `a / N` will eliminate the last term (`d_0 / N` is less than $1$ and Java _truncates_ when dividing `int`'s), returning $\cdots + d_2 N^1 + d_1 N^0$.
         * We can repeat this process, extracting one digit at a time, until the result of `a / N` is zero and we are done.
     * Example
         * Let's find the digits of `123` base-2 (you can follow along in the DrJava `Interactions` pane
