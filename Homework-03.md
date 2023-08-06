@@ -15,9 +15,24 @@
         * `void`-returning functions do NOT need to have any `return` statements (though they may)
 
 ### When should you write a function?
-## Struct/Class
+* When you have written at least two pieces of code that do basically the same thing, you may choose to "pull them out into a function."
+    * Sometimes this is a good idea. Sometimes it is not.
+## Classes / Structs
 ### What is a class?
+* A class is a collection of data that if useful to "pass around together."
+    * This data takes the form of **member variables** (variables that are "members" of that class) _aka_ fields
+    * In languages like Java, a class can have **member functions** (functions that are "members" of that class) _aka_ methods
+    * Here is the anatomy of a class.
+        ```
+        class ClassName {
+            
+        }
+        ```
 ### When should you write a class?
+* When you find you are have some data that is getting annoying to pass around all together, you may choose to "pull it out into a class."
+
+## `static`
+* A `static` member variable or member function, can be used WITHOUT an instance of a class.
 
 # Rubric
 
