@@ -2,8 +2,8 @@
 
 # README
 ## [the 50 ft rule](http://courses.cms.caltech.edu/cs171/materials/pdfs/50ft_policy.pdf)
-## setup-loop pattern
-In games and Arduino programs, a common setup for a program is to first do some stuff once ("setup"), and then enter into a loop that executes over and over forever (or at least until the user presses the quit button or disconnects power).
+## setup-loop structure
+A simple structure for an interactivep program is to first do some stuff once ("setup"), and then enter into a loop that executes over and over forever (or at least until the user presses the quit button or disconnects power).
 ```java
 public static void main(String[] arguments) {
     // setup
