@@ -9,7 +9,7 @@ There are multiple systems for representing integers.
         * $1 * 100 + 2 * 10 + 3 * 1$
         * $1 * 10^2 + 2 * 10^1 + 3 * 10^0$
             * Note that $10$ is the _base_ of the factors $10^2$, $10^1$, and $10^0$. Hence, base-10.
-            * (Recall that a number to the zeroth power is one.)
+            * (Recall that a non-negative number raised to the zeroth power equals one.)
 ### Binary (base-2)
 * Internally, computers represent integers in binary, _aka_ base-2.
 * `123` would be written as `1111011` in binary.
@@ -25,6 +25,9 @@ There are multiple systems for representing integers.
         * `7B` in hex means...
             * $7 * 16 + 11 * 1$
             * $7 * 16^1 + 11 * 16^0$
+### Converting to base-N
+* Given an `int a`, to convert it to base-$N$, I can do the following
+    * 
 
 
 
