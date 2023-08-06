@@ -1,7 +1,7 @@
 ![image](https://github.com/james-bern/CS136/assets/5091875/d197a445-68c7-4ebd-893a-9bbbbc1621c8)
 # README
 ## Integer Representations
-There are multiple systems for representing integers.
+There are multiple ways to represent integers.
 ### Decimal (base-10)
 * Your whole life* you have been writing numbers in **decimal** _aka_ **base-10**.
 * When I type Java code `int a = 123`, I am expressing the right hand side in decimal.
