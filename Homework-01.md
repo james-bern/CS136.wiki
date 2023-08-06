@@ -3,7 +3,7 @@
 ## Integer Representations
 There are multiple systems for representing integers.
 ### Decimal (base-10)
-* Decimal, _aka_ base-10, numbers are the ones you are familiar with.
+* Your whole life you have been writing numbers in **decimal** _aka_ **base-10**.
 * When I type `int a = 123`, I am expressing the right hand side in decimal.
     * `123` means...
         * $1 * 100 + 2 * 10 + 3 * 1$
@@ -11,17 +11,17 @@ There are multiple systems for representing integers.
             * Note that $10$ is the _base_ of the factors $10^2$, $10^1$, and $10^0$. Hence, base-10.
             * (Recall that a non-negative number raised to the zeroth power equals one.)
 ### Binary (base-2)
-* Internally, computers represent integers in binary, _aka_ base-2.
+* Internally, computers represent integers in **binary** _aka_ **base-2**.
 * `123` would be written as `1111011` in binary.
    * To avoid confusion with decimal, a prefix like `0b` is typically added, _i.e., we might actually write `0b1111011`.
    * `1111011` in binary means...
        * $1 * 64 + 1 * 32 + 1 * 16 + 1 * 8 + 0 * 4 + 1 * 2 + 1 * 1$
        * $1 * 2^6 + 1 * 2^5 + 1 * 2^4 + 1 * 2^3 + 0 * 2^2 + 1 * 2 ^ 1 + 1 * 2 ^ 0$
 ### Hexadecimal (base-16)
-* Hexadecimal, or base-16, is often used to represent colors
+* **Hexadecimal aka **base-16** is often used to represent colors, _e.g._, `#0ABAB5` is Tiffany blue.
     * the digits $0, ..., 9$ have the same meaning as in base-10, and $A, ..., F$ correspond to the numbers $10, ..., 15$
     * `123` would be written as `7B` in binary.
-        * A prefix like `0x` is typically added, _i.e., we might actually write `0x7B`.
+        * A prefix like `0x` or `#` is typically added, _i.e., we might actually write `0x7B`.
         * `7B` in hex means...
             * $7 * 16 + 11 * 1$
             * $7 * 16^1 + 11 * 16^0$
