@@ -3,8 +3,8 @@
 ## Integer Representations
 There are multiple systems for representing integers.
 ### Decimal (base-10)
-* Your whole life you have been writing numbers in **decimal** _aka_ **base-10**.
-* When I type `int a = 123`, I am expressing the right hand side in decimal.
+* Your whole life* you have been writing numbers in **decimal** _aka_ **base-10**.  _*Except for when you used tally marks; that was unary _aka_ base-1_
+* When I type Java code `int a = 123`, I am expressing the right hand side in decimal. (Internally, Java will represent this number in binary, but I actually don't have to worry about that right now.)
     * `123` means...
         * $1 * 100 + 2 * 10 + 3 * 1$
         * $1 * 10^2 + 2 * 10^1 + 3 * 10^0$
