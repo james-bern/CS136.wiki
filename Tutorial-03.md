@@ -106,12 +106,12 @@ Perhaps...like this?
 Automaton1D carl = new Automaton1D(79);
 Automaton1D paul = new Automaton1D(53);
 for (int generation = 0; generation < 16; ++generation) {
-    carl.step();
     carl.print();
+    carl.step();
 }
 for (int generation = 0; generation < 24; ++generation) {
-    paul.step();
     paul.print();
+    paul.step();
 }
 ```
 
