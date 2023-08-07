@@ -1,6 +1,4 @@
-# (Optional) README
-
-* https://caseymuratori.com/blog_0015
+# (Optional) README https://caseymuratori.com/blog_0015
 
 # Class Design
 
