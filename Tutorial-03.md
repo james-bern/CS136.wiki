@@ -43,7 +43,7 @@ for (int generation = 0; generation < 16; ++generation) {
     }
 
     { // update carl
-        // build carlWorkArray
+        // fill in carlWorkArray
         for (int i = 1; i < carl.length - 1; ++i) {
             int count = carl[i - 1] + carl[i] + carl[i + 1];
             if (count == 1) {
@@ -53,7 +53,7 @@ for (int generation = 0; generation < 16; ++generation) {
             }
         }
 
-        // carl <- carlWorkArray
+        // copy over carlWorkArray
         for (int i = 0; i < carl.length; ++i) {
             carl[i] = carlWorkArray[i];
         }
@@ -75,7 +75,7 @@ for (int generation = 0; generation < 24; ++generation) {
     }
 
     { // update paul
-        // build paulWorkArray
+        // fill in paulWorkArray
         for (int i = 1; i < paul.length - 1; ++i) {
             int count = paul[i - 1] + paul[i] + paul[i + 1];
             if (count == 1) {
@@ -85,7 +85,7 @@ for (int generation = 0; generation < 24; ++generation) {
             }
         }
 
-        // paul <- paulWorkArray
+        // copy over paulWorkArray
         for (int i = 0; i < carl.length; ++i) {
             paul[i] = paulWorkArray[i];
         }
@@ -192,7 +192,7 @@ class Automaton1D {
     }
 
     void update() {
-        // workArray
+        // fill in workArray
         for (int i = 1; i < this.array.length - 1; ++i) {
             int count = this.array[i - 1] + this.array[i] + this.array[i + 1];
             if (count == 1) {
