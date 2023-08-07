@@ -3,7 +3,7 @@ Optional Reading: https://caseymuratori.com/blog_0015
 Let's experience how we might end up with a class and some functions.
 # Writeup 
 
-## First Things First: Write straightforward ode that Does 👏 The 👏 Thing
+## First Things First: Write straightforward code that 👏 Does 👏 The 👏 Thing
 
 On the last homework, you implemented code that simulates a 1D cellular automaton.
 If all went well, you ended up with "an extremely straightforward series of things happening."
