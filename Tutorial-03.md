@@ -7,6 +7,7 @@ Let's experience how we might end up with a class and some functions.
 
 On the last homework, you implemented code that simulates a 1D cellular automaton.
 If all went well, you ended up with "an extremely straightforward series of things happening."
+
 Perhaps you had some comments like `// initialize`, `// update`, and `// draw`.
 Or, perhaps your code was so straightforward you that didn't feel any comments were necessary at all. 🤷‍♂️
 
