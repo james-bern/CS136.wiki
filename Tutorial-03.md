@@ -168,7 +168,7 @@ class Automaton1D {
 }
 ```
 
-## Implement the class, adding state as neede
+## Implement the class (ideally, one method at a time) adding "state" as needed
 
 ```java
 class Main {
