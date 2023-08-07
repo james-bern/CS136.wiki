@@ -1,6 +1,4 @@
-# (Optional) README https://caseymuratori.com/blog_0015
-
-# Class Design
+# Writeup
 
 ## Prerequisite: Write straightforward code that 👏 Does 👏 The 👏 Thing
 
@@ -227,3 +225,6 @@ class Automaton1D {
     }
 }
 ```
+
+# (Optional) Additional Reading
+- https://caseymuratori.com/blog_0015
