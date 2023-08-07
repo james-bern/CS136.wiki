@@ -202,7 +202,7 @@ class Automaton1D {
             }
         }
 
-        // copy workArray over
+        // copy over workArray
         for (int i = 0; i < this.array.length; ++i) {
             this.array[i] = this.workArray[i];
         }
