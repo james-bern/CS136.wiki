@@ -13,9 +13,9 @@ Or, perhaps your code was so straightforward you that didn't feel any comments w
 
 ## Class Design: Write the Usage Code first.
 
-Now let's imagine we want to simulate multiple automata, one named Paul and one named Carl.
-They have different lengths, and we'll simulate them for a different number of generations.
-If we were to copy and paste our code from before, we might end up with a solution like this:
+That code worked great, but  now let's imagine we want to simulate multiple automata, one named Paul and one named Carl.
+Carl and Paul have different lengths, and we need to simulate them for a different number of generations.
+One way to solve this problem is by copy and pasting the code we wrote before.
 
 ```java
 // init carl
@@ -54,7 +54,9 @@ for (int generation = 0; generation < 16; ++generation) {
         }
 
         // carl <- carlWorkArray
-        for (int i = 0; i < carl.length; ++i) carl[i] = carlWorkArray[i];
+        for (int i = 0; i < carl.length; ++i) {
+            carl[i] = carlWorkArray[i];
+        }
     }
 }
 
@@ -84,24 +86,30 @@ for (int generation = 0; generation < 24; ++generation) {
         }
 
         // paul <- paulWorkArray
-        for (int i = 0; i < carl.length; ++i) paul[i] = paulWorkArray[i];
+        for (int i = 0; i < carl.length; ++i) {
+            paul[i] = paulWorkArray[i];
+        }
     }
 }
 ```
 
-This approach would work, but it also feels a bit scary.
-This solution is "fragile."
-If we want to change how we print the automata, for example, we have to make changes in two different places.
-And as we keep adding automata, our code is going to get huge and repetitive.
+This approach will work, but it's also "fragile."
+If we want to change how we print the automata, for example, we'll have to change the code in two different places.
+And, if we end up adding more automata, our code is going to get even bigger and repetitive.
+
 Additionally, there's a rather terrifying potential for typos (and resulting hard-to-find bugs).
 E.g., in the code above I wrote `for (int i = 0; i < carl.length; ++i) paul[i] = paulWorkArray[i];` which is wrong bad very bad.
-But it's hard to see typos like that in giant blobs of repeated code.
+But it's hard to see typos like it in giant blobs of repeated code.
+
+What shall we do?
 
 The trick is to pull the repeated code out into functions (and, in Java, we'll typically structure those functions and the data they operate on into a class.)
 
-So, let's imagine we have a cool `Automaton1D` class that encapsulates the functionality we implemented on the last homework.
-How would you *like* to use such a class?
-Perhaps...like this?
+I.e., let's imagine we have a cool `Automaton1D` class that encapsulates the functionality we implemented on the last homework.
+But don't start implementing the class just yet!
+First, write some ✨Usage Code✨, i.e., code that *uses* the class.
+Make it code you would actually enjoy writing and working with.
+Perhaps...something like this?
 
 ```java
 Automaton1D carl = new Automaton1D(79);
@@ -116,8 +124,11 @@ for (int generation = 0; generation < 24; ++generation) {
 }
 ```
 
-Or, if we wanted to wrap things up further (probably not necessary in this case, but c'est la vie), maybe like this?
+That seems pretty nice!
+And we still have control over some nitty gritty things like whether we print the automaton every generation.
 
+Still, in certain cases maybe we want to wrap things up even further.
+Our usage code might then be something like this.
 
 ```java
 Automaton1D carl = new Automaton1D(79);
@@ -126,20 +137,76 @@ carl.simulate(16);
 paul.simulate(24);
 ```
 
-That seems nice!
-Per
+## Skeleton the class
 
 ```java
 class Automaton1D {
-    int[] state;
-
     Automaton1D(int numCells) {
+        // TODO
     }
 
     void update() {
+        // TODO
     }
 
-    String toString() {
+    void print() {
+        // TODO
+    }
+
+    void simulate(int numGenerations) {
+        // TODO
+    }
+}
+```
+
+## Implement the class, adding state as neede
+
+```java
+class Automaton1D {
+    int[] array;
+    int[] workArray;
+
+    Automaton1D(int numCells) {
+        this.array = new int[numCells];
+        this.array[this.array.length  / 2] = 1;
+
+        this.workArray = new int[numCells];
+    }
+
+    void update() {
+        // workArray
+        for (int i = 1; i < this.array.length - 1; ++i) {
+            int count = this.array[i - 1] + this.array[i] + this.array[i + 1];
+            if (count == 1) {
+                this.workArray[i] = 1;
+            } else {
+                this.workArray[i] = 0;
+            }
+        }
+
+        // copy workArray over
+        for (int i = 0; i < this.array.length; ++i) {
+            this.array[i] = this.workArray[i];
+        }
+    }
+
+    void print() {
+        String string = "";
+        for (int i = 0; i < this.array.length; ++i) {
+            if (this.array[i] == 0) {
+                string += ' ';
+            } else {
+                string += 'X';
+            }
+        }
+        System.out.println(string);
+    }
+
+    void simulate(int numGenerations) {
+        for (int generation = 0; generation < numGenerations; ++generation) {
+            this.print();
+            this.step();
+        }    
     }
 }
 ```
