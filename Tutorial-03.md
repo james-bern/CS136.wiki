@@ -24,7 +24,7 @@ carl[carl.length  / 2] = 1;
 int[] carlWorkArray = new int[carl.length];
 
 // init paul
-int[] paul = new int[53];
+int[] paul = new int[47];
 paul[paul.length  / 2] = 1;
 int[] paulWorkArray = new int[paul.length];
 
@@ -113,7 +113,7 @@ Perhaps...something like this?
 
 ```java
 Automaton1D carl = new Automaton1D(79);
-Automaton1D paul = new Automaton1D(53);
+Automaton1D paul = new Automaton1D(47);
 for (int generation = 0; generation < 16; ++generation) {
     carl.print();
     carl.update();
@@ -132,7 +132,7 @@ Our usage code might then be something like this.
 
 ```java
 Automaton1D carl = new Automaton1D(79);
-Automaton1D paul = new Automaton1D(53);
+Automaton1D paul = new Automaton1D(47);
 carl.simulate(16);
 paul.simulate(24);
 ```
@@ -143,7 +143,7 @@ paul.simulate(24);
 class Main {
     public static void main(String[] arguments) {
         Automaton1D carl = new Automaton1D(79);
-        Automaton1D paul = new Automaton1D(53);
+        Automaton1D paul = new Automaton1D(47);
         carl.simulate(16);
         paul.simulate(24);
     }
@@ -174,7 +174,7 @@ class Automaton1D {
 class Main {
     public static void main(String[] arguments) {
         Automaton1D carl = new Automaton1D(79);
-        Automaton1D paul = new Automaton1D(53);
+        Automaton1D paul = new Automaton1D(47);
         carl.simulate(16);
         paul.simulate(24);
     }
