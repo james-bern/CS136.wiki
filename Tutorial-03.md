@@ -116,11 +116,11 @@ Automaton1D carl = new Automaton1D(79);
 Automaton1D paul = new Automaton1D(53);
 for (int generation = 0; generation < 16; ++generation) {
     carl.print();
-    carl.step();
+    carl.update();
 }
 for (int generation = 0; generation < 24; ++generation) {
     paul.print();
-    paul.step();
+    paul.update();
 }
 ```
 
@@ -223,7 +223,7 @@ class Automaton1D {
     void simulate(int numGenerations) {
         for (int generation = 0; generation < numGenerations; ++generation) {
             this.print();
-            this.step();
+            this.update();
         }    
     }
 }
