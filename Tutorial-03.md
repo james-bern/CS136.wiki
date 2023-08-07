@@ -17,7 +17,7 @@ Or maybe simulate an automaton partway, then maybe check its state, perhaps rese
 If we were to copy and paste our code from before, we might end up with a solution like this:
 
 ```java
-
+asdf
 ```
 
 We could do a buuunch of copy and paste, and maybe we should
