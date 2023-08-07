@@ -12,26 +12,121 @@ Or, perhaps your code was so straightforward you that didn't feel any comments w
 
 ## Class Design: Write the Usage Code first.
 
-Now let's imagine we want to simulate multiple automata.
-Or maybe simulate an automaton partway, then maybe check its state, perhaps reset it, simulate it again, etc.
+Now let's imagine we want to simulate multiple automata, one named Paul and one named Carl.
+They have different lengths, and we'll simulate them for a different number of generations.
 If we were to copy and paste our code from before, we might end up with a solution like this:
 
 ```java
-asdf
+// init carl
+int[] carl = new int[79];
+carl[carl.length  / 2] = 1;
+int[] carlWorkArray = new int[carl.length];
+
+// init paul
+int[] paul = new int[53];
+paul[paul.length  / 2] = 1;
+int[] paulWorkArray = new int[paul.length];
+
+// simulate carl
+for (int generation = 0; generation < 16; ++generation) {
+    { // print carl
+        String string = "";
+        for (int i = 0; i < carl.length; ++i) {
+            if (carl[i] == 0) {
+                string += ' ';
+            } else {
+                string += 'X';
+            }
+        }
+        System.out.println(string);
+    }
+
+    { // update carl
+        // build carlWorkArray
+        for (int i = 1; i < carl.length - 1; ++i) {
+            int count = carl[i - 1] + carl[i] + carl[i + 1];
+            if (count == 1) {
+                carlWorkArray[i] = 1;
+            } else {
+                carlWorkArray[i] = 0;
+            }
+        }
+
+        // carl <- carlWorkArray
+        for (int i = 0; i < carl.length; ++i) carl[i] = carlWorkArray[i];
+    }
+}
+
+// simulate paul
+for (int generation = 0; generation < 24; ++generation) {
+    { // print paul
+        String string = "";
+        for (int i = 0; i < paul.length; ++i) {
+            if (paul[i] == 0) {
+                string += ' ';
+            } else {
+                string += 'X';
+            }
+        }
+        System.out.println(string);
+    }
+
+    { // update paul
+        // build paulWorkArray
+        for (int i = 1; i < paul.length - 1; ++i) {
+            int count = paul[i - 1] + paul[i] + paul[i + 1];
+            if (count == 1) {
+                paulWorkArray[i] = 1;
+            } else {
+                paulWorkArray[i] = 0;
+            }
+        }
+
+        // paul <- paulWorkArray
+        for (int i = 0; i < carl.length; ++i) paul[i] = paulWorkArray[i];
+    }
+}
 ```
 
-We could do a buuunch of copy and paste, and maybe we should
+This approach would work, but it also feels a bit scary.
+This solution is "fragile."
+If we want to change how we print the automata, for example, we have to make changes in two different places.
+And as we keep adding automata, our code is going to get huge and repetitive.
+Additionally, there's a rather terrifying potential for typos (and resulting hard-to-find bugs).
+E.g., in the code above I wrote `for (int i = 0; i < carl.length; ++i) paul[i] = paulWorkArray[i];` which is wrong bad very bad.
+But it's hard to see typos like that in giant blobs of repeated code.
 
-We're going to take what may seem like a funny approach to implementing it.
-First, I want you to pretend we already have.
+The trick is to pull the repeated code out into functions (and, in Java, we'll typically structure those functions and the data they operate on into a class.)
 
-Let's imagine we have a cool `Automaton1D` class that encapsulates the functionality we implemented on the last homework.
-
-
+So, let's imagine we have a cool `Automaton1D` class that encapsulates the functionality we implemented on the last homework.
 How would you *like* to use such a class?
-Don't think about what is
+Perhaps...like this?
+
+```java
+Automaton1D carl = new Automaton1D(79);
+Automaton1D paul = new Automaton1D(53);
+for (int generation = 0; generation < 16; ++generation) {
+    carl.step();
+    carl.print();
+}
+for (int generation = 0; generation < 24; ++generation) {
+    paul.step();
+    paul.print();
+}
+```
+
+Or, if we wanted to wrap things up further (probably not necessary in this case, but c'est la vie), maybe like this?
 
 
+```java
+Automaton1D carl = new Automaton1D(79);
+Automaton1D paul = new Automaton1D(53);
+carl.simulate(16);
+paul.simulate(24);
+```
+
+That seems nice!
+Per
 
 ```java
 class Automaton1D {
