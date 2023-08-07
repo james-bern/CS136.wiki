@@ -1,6 +1,7 @@
-Optional Reading: https://caseymuratori.com/blog_0015
+# (Optional) README
 
-Let's experience how we might end up with a class and some functions.
+* https://caseymuratori.com/blog_0015
+
 # Writeup 
 
 ## First Things First: Write straightforward code that 👏 Does 👏 The 👏 Thing
