@@ -140,6 +140,15 @@ paul.simulate(24);
 ## Skeleton the class
 
 ```java
+class Main {
+    public static void main(String[] arguments) {
+        Automaton1D carl = new Automaton1D(79);
+        Automaton1D paul = new Automaton1D(53);
+        carl.simulate(16);
+        paul.simulate(24);
+    }
+}
+
 class Automaton1D {
     Automaton1D(int numCells) {
         // TODO
@@ -162,6 +171,15 @@ class Automaton1D {
 ## Implement the class, adding state as neede
 
 ```java
+class Main {
+    public static void main(String[] arguments) {
+        Automaton1D carl = new Automaton1D(79);
+        Automaton1D paul = new Automaton1D(53);
+        carl.simulate(16);
+        paul.simulate(24);
+    }
+}
+
 class Automaton1D {
     int[] array;
     int[] workArray;
