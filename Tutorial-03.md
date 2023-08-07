@@ -2,9 +2,9 @@
 
 * https://caseymuratori.com/blog_0015
 
-# Writeup 
+# Class Design
 
-## First Things First: Write straightforward code that 👏 Does 👏 The 👏 Thing
+## Prerequisite: Write straightforward code that 👏 Does 👏 The 👏 Thing
 
 On the last homework, you implemented code that simulates a 1D cellular automaton.
 If all went well, you ended up with "an extremely straightforward series of things happening."
@@ -12,7 +12,7 @@ If all went well, you ended up with "an extremely straightforward series of thin
 Perhaps you had some comments like `// initialize`, `// update`, and `// draw`.
 Or, perhaps your code was so straightforward you that didn't feel any comments were necessary at all. 🤷‍♂️
 
-## Class Design: Write the Usage Code first.
+## Write the Usage Code first.
 
 That code worked great, but  now let's imagine we want to simulate multiple automata, one named Paul and one named Carl.
 Carl and Paul have different lengths, and we need to simulate them for a different number of generations.
