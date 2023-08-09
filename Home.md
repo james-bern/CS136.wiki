@@ -14,7 +14,7 @@
 * [Lecture Videos](https://glow.williams.edu/courses/3735791/external_tools/360731)
 * [Submit Homework (Gradescope)](https://www.gradescope.com/courses/562860/assignments)
 
-### Calendar
+### Tentative Calendar
 
 * **Homework** is due the week after it is released on Monday, at 9 pm in Gradescope
 * **Lectures** are Monday, Wednesday, Friday in ???
