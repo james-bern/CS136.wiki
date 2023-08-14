@@ -7,6 +7,8 @@
         * (optional) Press `X` to flip your drawing horizontally.
         * (optional) Press `Y` to flip your drawing vertically.
     * **Note:** You may use whatever array list implementation you like (*e.g.,* java.util's `ArrayList<ElementType>` or our `ToyArrayList<ElementType>`)
+    * **Hint:** * Use `drawLine(...)` to draw a line.
+
 
 * **To get an A:**
     * Create a frame by frame animation (flip book) app.
@@ -17,15 +19,7 @@
 
 * **To get an S:**
     * Implement everything above including the optional parts.
-    * Add at least one other feature of your own choosing. 🙂
-
-# Guidelines
-
-* Use `drawLine(...)` to draw.
-* Use whatever array list implementation you like.
-    * ✨ `ToyArrayList<ElementType>`
-    * Java's [`ArrayList<ElementType>`](https://github.com/james-bern/CS136/wiki/Documentation#-arraylist)
-        * _Note:_ You will need to `import java.util.ArrayList;`
+    * Add at least one other (significant) feature of your own choosing. 🙂
 
 # Starter Code
 ```java
@@ -38,10 +32,19 @@ class FlipBook extends App {
 
     void loop() {
         if (mousePressed) {
-            System.out.println("Mouse Pressed");
+            System.out.println("Mouse pressed.");
         }
         if (mouseHeld) {
-            System.out.println("Mouse Held");
+            System.out.println("Mouse held.");
+        }
+        if (mouseReleased) {
+            System.out.println("Mouse released.");
+        }
+        if (keyPressed('S')) {
+            System.out.println("Key S pressed");
+        }
+        if (keyToggled('P')) {
+            System.out.println("Key P toggled");
         }
         drawLine(new Vector2(0.0, 0.0), mousePosition, Vector3.cyan);
     }
