@@ -1,4 +1,6 @@
-![https://store.steampowered.com/app/1426300/The_Binding_of_Isaac_Repentance/](https://cdn.cloudflare.steamstatic.com/steam/apps/1426300/extras/new_70.gif)
+![https://store.steampowered.com/app/1426300/The_Binding_of_Isaac_Repentance/](
+![](https://cdn.cloudflare.steamstatic.com/steam/apps/1426300/extras/new_70.gif)
+)
 # README
 ## Functions
 ### What is a function?
