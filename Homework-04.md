@@ -40,27 +40,19 @@ class FlipBook extends App {
     void setup() {
         System.out.println("Press Q to quit.");
         System.out.println("Press R to rerun setup().");
+
         foo = new ArrayList<Vector2>();
         foo.add(new Vector2(0.0, 0.0));
         foo.add(new Vector2(0.0, 5.0));
     }
 
     void loop() {
-        if (mousePressed) {
-            System.out.println("Mouse pressed.");
-        }
-        if (mouseHeld) {
-            System.out.println("Mouse held.");
-        }
-        if (mouseReleased) {
-            System.out.println("Mouse released.");
-        }
-        if (keyPressed('S')) {
-            System.out.println("Key S pressed.");
-        }
-        if (keyToggled('P')) {
-            System.out.println("Key P toggled.");
-        }
+        if (mousePressed) { System.out.println("Mouse pressed."); }
+        if (mouseHeld) { System.out.println("Mouse held."); }
+        if (mouseReleased) { System.out.println("Mouse released."); }
+        if (keyPressed('S')) { System.out.println("Key S pressed."); }
+        if (keyToggled('P')) { System.out.println("Key P toggled."); }
+
         drawLine(foo.get(0), foo.get(1));
         drawLine(foo.get(1), mousePosition);
     }
