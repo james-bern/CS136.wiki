@@ -2,7 +2,7 @@
 
 # Rubric
 * **To get a B:**
-    * Create a drawing app like the MS Paint pencil tool.
+    * Create a drawing app similar to Microsoft Paint (just the pencil tool).
         * Click and drag to draw strokes (line strips).
         * (optional) Press `X` to flip your drawing horizontally.
         * (optional) Press `Y` to flip your drawing vertically.
