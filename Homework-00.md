@@ -32,6 +32,7 @@ public static void main(String[] arguments) {
     * Demo Checklist
         * Student understood and followed the 50 ft. rule (OR student does now and will do so moving forward)
         * Student is working on their laptop (OR student strongly prefers using the lab machines)
+        * Student's GitHub is in light mode (OR student very strongly prefers dark mode)
         * DrJava is on the student's `Desktop` (OR student very strongly prefers keeping it elsewhere)
         * Student is actually using DrJava (OR student strongly prefers, e.g., Vim)
         * Student is consistently indenting with 4 spaces (OR student strongly prefers, e.g., 3 spaces, AND is indenting consistently)
