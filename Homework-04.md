@@ -7,7 +7,7 @@
         * (optional) Press `X` to flip your drawing horizontally.
         * (optional) Press `Y` to flip your drawing vertically.
     * **Note:** You may use whatever array list implementation you like (*e.g.,* java.util's `ArrayList<ElementType>` or our `ToyArrayList<ElementType>`)
-    * **Hint:** * Use `drawLine(...)` to draw a line.
+    * **Hint:** Use `drawLine(...)` to draw a line.
 
 
 * **To get an A:**
