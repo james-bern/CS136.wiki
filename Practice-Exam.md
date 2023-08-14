@@ -8,6 +8,37 @@ Week 00
 Week 01
 -------
 
+1. What is the value of `i` after this code runs?
+    ```java
+    int i = 7 / 2;
+    ```
+1. What is the value of `i` after this code runs?
+    ```java
+    int i = 7 % 2;
+    ```
+1. What is the value of `i` after this code runs?
+    ```java
+    int i = 'C' - 'A';
+    ```
+1. What is the value of `i` after this code runs?
+    ```java
+    int i = -('7' - '0');
+    ```
+1. What is the value of `b` after this code runs?
+   ```java
+   boolean b = (2 + 2 == 5);
+   ```
+1. What is the value of 'b' after this code runs?
+   ```java
+   boolean b = (2 + 2 == 5) || false;
+   b = !b;
+   ```
+1. What is the value of `b` after this code funs?
+   ```java
+   boolean b = ('f' >= 'a') && (2 + 2 == 4);
+   b = b && b;
+   ```
+
 Week 02
 -------
 
@@ -15,12 +46,12 @@ Week 02
 1. Write a function `int indexOfMaximumElement(double[] array) { ... }` that returns the index of the maximum element in `array`.
     * **Hint:** `Double.POSITIVE_INFINITY`
 1. Draw the contents of `array` after this code runs.
-```java
-int[] array = new int[5];
-for (int i = 0; i < 7; ++i) {
-    array[i % array.length] = i;
-}
-```
+    ```java
+    int[] array = new int[5];
+    for (int i = 0; i < 7; ++i) {
+        array[i % array.length] = i;
+    }
+    ```
 1. Write a function `void reverseArrayInPlace(double[] array) { ... }` which reverses `array` in-place using swaps.
 1. Write a function `double[] reverseArrayOutOfPlace(double[] array) { ... }` which reverses `array` out-of-place by copying values into a new array. The input array must not be changed. The new (reversed) array is returned.
 1. Write a function `void bubbleSort(double[] array) { ... }` which sorts `array` using [bubble sort](https://en.wikipedia.org/wiki/Bubble_sort).
