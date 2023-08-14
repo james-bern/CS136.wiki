@@ -1,18 +1,4 @@
-```
-_________   _...._              .--.   _..._             
-\        |.'      '-.           |__| .'     '.           
- \        .'```'.    '.         .--..   .-.   .     .|   
-  \      |       \     \   __   |  ||  '   '  |   .' |_  
-   |     |        |    |.:--.'. |  ||  |   |  | .'     | 
-   |      \      /    ./ |   \ ||  ||  |   |  |'--.  .-' 
-   |     |\`'-.-'   .' `" __ | ||  ||  |   |  |   |  |   
-   |     | '-....-'`    .'.''| ||__||  |   |  |   |  |   
-  .'     '.            / /   | |_   |  |   |  |   |  '.' 
-'-----------'          \ \._,\ '/   |  |   |  |   |   /  
-                        `--'  `"    '--'   '--'   `'-'   
-
-Use array lists to give Microsoft Paint a run for its money :D
-```
+![https://andymation.squarespace.com](https://images.squarespace-cdn.com/content/v1/5b1e8e5e12b13fe583922460/1528838824171-OBR13MWKUKJSIPQCV99H/grumpy-anim.gif?format=2500w)
 
 # Rubric
 * **A** (95)
