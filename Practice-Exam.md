@@ -21,6 +21,10 @@ for (int i = 0; i < 7; ++i) {
     array[i % array.length] = i;
 }
 ```
+1. Write a function `void reverseArrayInPlace(double[] array) { ... }` which reverses `array` in-place using swaps.
+1. Write a function `double[] reverseArrayOutOfPlace(double[] array) { ... }` which reverses `array` out-of-place by copying values into a new array. The input array must not be changed. The new (reversed) array is returned.
+1. Write a function `void bubbleSort(double[] array) { ... }` which sorts `array` using [bubble sort](https://en.wikipedia.org/wiki/Bubble_sort) (in-place using swaps).
+
 
 Week 03
 -------
