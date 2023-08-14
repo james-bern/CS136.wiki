@@ -8,11 +8,10 @@ Week 00
 Week 01
 -------
 
-1. Write a function `double sum(double[] array) { ... }` that returns the sum of the elements in `array`.
-
 Week 02
 -------
 
+1. Write a function `double sum(double[] array) { ... }` that returns the sum of the elements in `array`.
 1. Draw the contents of `array` after this code runs.
 ```java
 int[] array = new int[5];
