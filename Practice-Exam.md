@@ -24,19 +24,37 @@ Week 01
     ```java
     int i = -('7' - '0');
     ```
+1. What is the value of `i` after **each line of** this code runs?
+   ```java
+   int i = 0; // i = 0
+   ++i;       // i = ?
+   i++;       // i = ?
+   i *= 2;    // i = ?
+   i %= 3;    // i = ?
+   i /= i;    // i = ?
+   ```
 1. What is the value of `b` after this code runs?
    ```java
    boolean b = (2 + 2 == 5);
    ```
-1. What is the value of 'b' after this code runs?
+1. What is the value of `b` after this code runs?
    ```java
    boolean b = (2 + 2 == 5) || false;
    b = !b;
    ```
-1. What is the value of `b` after this code funs?
+1. What is the value of `b` after this code runs?
    ```java
    boolean b = ('f' >= 'a') && (2 + 2 == 4);
    b = b && b;
+   ```
+1. What is the value of `string` after this code runs?
+   ```java
+   String string = "";
+   for (int i = 0; i < 10; ++i) {
+       if (i % 3 == 0) {
+           string += i;
+       }
+   }
    ```
 
 Week 02
