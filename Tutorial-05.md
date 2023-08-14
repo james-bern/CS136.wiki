@@ -1,4 +1,4 @@
-# Practice Exam
+# Practice Midterm
 
 Week 00
 -------
