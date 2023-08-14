@@ -1,1 +1,11 @@
 # Practice Exam
+
+Week 00
+-------
+
+1. Write a Java program that, when run, prints `Hello, World`.
+
+Week 01
+-------
+
+1. Implement a function `double sum(double[] array);` that returns the sum of the elements in `array`.
