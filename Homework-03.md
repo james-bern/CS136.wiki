@@ -1,5 +1,4 @@
-<img width="769" alt="image" src="https://github.com/james-bern/CS136/assets/5091875/a21bb547-025c-4666-bc60-6db6c4aefc05">
-
+![https://store.steampowered.com/app/1426300/The_Binding_of_Isaac_Repentance/](https://cdn.cloudflare.steamstatic.com/steam/apps/1426300/extras/new_70.gif?t=1617173513)
 # README
 ## Functions
 ### What is a function?
