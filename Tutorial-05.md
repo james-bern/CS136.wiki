@@ -8,12 +8,12 @@ Week 00
 Week 01
 -------
 
-1. Implement a function `double sum(double[] array);` that returns the sum of the elements in `array`.
+1. Write a function `double sum(double[] array);` that returns the sum of the elements in `array`.
 
 Week 02
 -------
 
-1. What is the contents of `array` after this code runs?
+1. Draw the contents of `array` after this code runs.
 ```java
 int[] array = new int[5];
 for (int i = 0; i < 7; ++i) {
