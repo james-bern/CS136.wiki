@@ -1,19 +1,23 @@
 ![https://andymation.squarespace.com](https://images.squarespace-cdn.com/content/v1/5b1e8e5e12b13fe583922460/1528838824171-OBR13MWKUKJSIPQCV99H/grumpy-anim.gif?format=2500w)
 
 # Rubric
-* **A** (95)
-    * Click and drag to draw a stroke
-    * Each stroke is a random color
-    * Press `X` to flip the drawing horizontally
+* **To get a B:**
+    * Create a drawing app like the MS Paint pencil tool.
+        * Click and drag to draw strokes.
+        * (optional) Press `X` to flip your drawing horizontally.
+        * (optional) Press `Y` to flip your drawing vertically.
+    * **Note:** You may use whatever array list implementation you like (*e.g.,* java.util's `ArrayList<ElementType>` or our `ToyArrayList<ElementType>`)
 
-[[/images/test.gif]]
+* **To get an A:**
+    * Create a frame by frame animation (flip book) app.
+        * Press `S` to save a frame of animation.
+        * Press `P` to play back the animation.
+        * (optional) Implement basic [onion skinning](https://en.wikipedia.org/wiki/Onion_skinning).
+        * (optional) Let the user scrub through the frames with the `,` and `.` keys (`,` for previous frame, `.` for next frame). 
 
-* **S** (100) -- Frame by frame animation (flip book)
-    * Press `S` to save keyframe
-    * Press `P` to playback animation
-    * (optional) Implement basic [onion skinning](https://en.wikipedia.org/wiki/Onion_skinning) (_e.g.,_ just one previous frame).
-
-<!-- _Note:_ This sequence of steps is just a rough guide. Don't forget to experiment and to follow your heart. -->
+* **To get an S:**
+    * Implement everything above including the optional parts.
+    * Add at least one other feature of your own choosing. 🙂
 
 # Guidelines
 
@@ -25,20 +29,8 @@
 
 # Starter Code
 ```java
-// // Implement and test one thing at a time!
-// TODO ??? how do they get from here into a place where they can run
-// TODO: Build and run this starter code.
-// TODO: Experiment with the starter code until you (mostly) understand every single line.
-// TODO: Create (and System.out.println(...)) a single stroke.
-// TODO: Draw a single stroke.
-// TODO: Create and draw multiple strokes.
-// TODO: Different colored strokes. 
-// TODO: Add ability to flip the drawing.
-// TODO: ???
-
-class Paint extends App {
-    public static void main(String[] arguments) { new Paint().run(); }
-
+import java.util.*;
+class FlipBook extends App {
     void setup() {
         System.out.println("Press Q to quit.");
         System.out.println("Press R to rerun setup().");
@@ -51,9 +43,9 @@ class Paint extends App {
         if (mouseHeld) {
             System.out.println("Mouse Held");
         }
-        drawLine(new Vector2(0.0, 0.0), mousePosition, new Vector3(1.0, 1.0, 1.0));
+        drawLine(new Vector2(0.0, 0.0), mousePosition, Vector3.cyan);
     }
+
+    public static void main(String[] arguments) { new FlipBook().run(); }
 }
 ```
-
-<!-- video; hours spent; expected grade -->
