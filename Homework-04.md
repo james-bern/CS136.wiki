@@ -3,7 +3,7 @@
 # Rubric
 * **To get a B:**
     * Create a drawing app like the MS Paint pencil tool.
-        * Click and drag to draw strokes.
+        * Click and drag to draw strokes (line strips).
         * (optional) Press `X` to flip your drawing horizontally.
         * (optional) Press `Y` to flip your drawing vertically.
     * **Note:** You may use whatever array list implementation you like (*e.g.,* java.util's `ArrayList<ElementType>` or our `ToyArrayList<ElementType>`)
@@ -11,9 +11,9 @@
 
 
 * **To get an A:**
-    * Create a frame by frame animation (flip book) app.
-        * Press `S` to save a frame of animation.
-        * Press `P` to play back the animation.
+    * Create a frame by frame animation (flip-book) app.
+        * Press `S` to save a frame of animation (a single drawing).
+        * Press `P` to play back the whole animation (the flip-book).
         * (optional) Implement basic [onion skinning](https://en.wikipedia.org/wiki/Onion_skinning).
         * (optional) Let the user scrub through the frames with the `,` and `.` keys (`,` for previous frame, `.` for next frame). 
 
