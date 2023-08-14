@@ -35,9 +35,14 @@ import java.util.*;
 
 class FlipBook extends App {
 
+    ArrayList<Vector2> foo;
+
     void setup() {
         System.out.println("Press Q to quit.");
         System.out.println("Press R to rerun setup().");
+        foo = new ArrayList<Vector2>();
+        foo.add(new Vector2(0.0, 0.0));
+        foo.add(new Vector2(0.0, 5.0));
     }
 
     void loop() {
@@ -51,12 +56,13 @@ class FlipBook extends App {
             System.out.println("Mouse released.");
         }
         if (keyPressed('S')) {
-            System.out.println("Key S pressed");
+            System.out.println("Key S pressed.");
         }
         if (keyToggled('P')) {
-            System.out.println("Key P toggled");
+            System.out.println("Key P toggled.");
         }
-        drawLine(new Vector2(0.0, 0.0), mousePosition, Vector3.cyan);
+        drawLine(foo.get(0), foo.get(1));
+        drawLine(foo.get(1), mousePosition);
     }
 
     public static void main(String[] arguments) { new FlipBook().run(); }
