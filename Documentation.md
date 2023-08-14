@@ -12,7 +12,7 @@
 ## Compile and Run
 1. press `Compile`
 1. press `Run`
-    * To run with command line arguments, go into the `Interactions` pane and run `run ClassName arg0 arg1 ...`, _e.g._, `run Main 42`
+    * To run with command line arguments in the `Interactions` Pane, use `run ClassName arg0 arg1 ...`, _e.g._, `run Main 42`
 1. if you get caught in an infinite loop, press `Reset`
  
 ## Find / Replace
