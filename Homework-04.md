@@ -21,10 +21,20 @@
     * Implement everything above including the optional parts.
     * Add at least one other (significant) feature of your own choosing. 🙂
 
+# Submission Instructions
+* **Upload** your code file to GradeScope by the due date.
+* **Live demo** your code to Jim, Lida, or a Grading TA in Lab.
+    * 🚨 **You must do this in order to receive points.**
+    * **If you are trying for an S, you must demo to Jim.**
+    * **Demo Checklist**
+        * There is exactly one array list stored on the class. Depending on how far the student got, it might be an `ArrayList<Vector2> stroke;`, an `ArrayList<ArrayList<Vector2>> frame;` or an `ArrayList<ArrayList<ArrayList<Vector2>>> flipbook;`.
+
 # Starter Code
 ```java
 import java.util.*;
+
 class FlipBook extends App {
+
     void setup() {
         System.out.println("Press Q to quit.");
         System.out.println("Press R to rerun setup().");
@@ -50,5 +60,6 @@ class FlipBook extends App {
     }
 
     public static void main(String[] arguments) { new FlipBook().run(); }
+
 }
 ```
