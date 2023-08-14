@@ -12,6 +12,8 @@ Week 02
 -------
 
 1. Write a function `double sum(double[] array) { ... }` that returns the sum of the elements in `array`.
+1. Write a function `int indexOfMaximumElement(double[] array) { ... }` that returns the index of the maximum element in `array`.
+    * **Hint:** `Double.POSITIVE_INFINITY`
 1. Draw the contents of `array` after this code runs.
 ```java
 int[] array = new int[5];
