@@ -23,8 +23,8 @@
         }
         // Option C: copy x and y from some other Vector2 instance/object
         Vector2(Vector2 other) {
-            this.x = other;
-            this.y = other;
+            this.x = other.x;
+            this.y = other.x;
         }
 
         // // instance methods
