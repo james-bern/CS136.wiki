@@ -9,7 +9,7 @@
         * `ArrayList<ArrayList<Vector2>> drawing = new ArrayList<>();` is a list of lists of points, which could store an entire drawing.
         * `ArrayList<ArrayList<ArrayList<Vector2>>> flipbook = new ArrayList<>();` is a list of lists of lists of points, which could store an entire animation.
 ## Learn about simple animation software
-* Play around in [Brush Ninja](https://brush.ninja)
+* Make a simple animation in [Brush Ninja](https://brush.ninja)
     * Press `o` to toggle onion skinning
 * Watch a video about [DigiCel's FlipBook](https://digicel.net/flipbook/)
 # Rubric
