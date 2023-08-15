@@ -6,14 +6,16 @@
 * the difference between primitives and non-primitives (objects) is very, very, very important
     * luckily, it's also simple!
 * **primitive types** include `bool` `int`, `double`, and `char`
-    * primitive types are passed by value
+    * you 
+    * `int a;` is "an `int`"
         ```java
         int a = 1; // a = 1;        a is an int
-        int b = a; // a = 1, b = 1; a and b are DIFFERENT ints
+        int b = a; // a = 1, b = 1; a and b are DIFFERENT ints (which happen to have the same value)
         ++a;       // a = 2, b = 1;
         ```
 * in Java, everything else (*i.e.,* instances of classes) are **non-primitive types**
     * you create an instance of a new non-primitive using the **`new`** keyword, which returns a **reference** to the object
+    * `Vector2 a;` is "a reference to an instance of the `Vector2` class" (*aka* an "object of the `Vector2` class")
        ```java
        Vector2 a = new Vector2(0.0, 0.0); // a -> (0.0, 0.0)
        Vector2 b = a;                     // a, b -> (0.0, 0.0);
