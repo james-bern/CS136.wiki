@@ -2,6 +2,9 @@
 
 # README (Before Lab)
 
+## Vector2
+* our first class is CSCI 136 is `Vector2`
+
 ## Java Memory Model
 * the difference between primitives and non-primitives (objects) is very, very, very important
     * luckily, it's also simple!
@@ -32,7 +35,6 @@
 
 
 
-## Vector2
 
 ## Functions
 ### What is a function?
