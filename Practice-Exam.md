@@ -20,9 +20,6 @@ Week 01
     ```java
     int i = 'C' - 'A';
     ```
-1. What is the value of `i` after this code runs?
-    ```java
-    int i = -('7' - '0');
     ```
 1. What is the value of `i` after **each line of** this code runs?
    ```java
@@ -53,6 +50,17 @@ Week 01
    for (int i = 0; i < 10; ++i) {
        if (i % 3 == 0) {
            string += i;
+       }
+   }
+   ```
+1. Will this code compile? Why or why not?
+   ```java
+   class Main {
+       public static void main(String[] arguments) {
+           {
+               int a = 0;
+           }
+           System.out.println(a);
        }
    }
    ```
