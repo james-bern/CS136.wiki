@@ -127,7 +127,7 @@ int[] array = { 3, 0, 1, 2 };
     * **If you are trying for an S, you must demo to Jim.**
     * **Demo Checklist**
         * Code doesn't print suuuper slow (this happens if they call `System.out.print` a bunch to print a generation instead of building a `String` and calling `System.out.println` once)
-        * `array.length  / 2` is used instead of `39` (they shouldn't have more magic numbers than they need)
+        * `(array.length / 2)` is used instead of `39` (they shouldn't have more magic numbers than they need)
         * Rule 22 output looks correct
         * Rules 0-4 match https://mathworld.wolfram.com/ElementaryCellularAutomaton.html
         
