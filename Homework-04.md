@@ -47,6 +47,7 @@
         * All other code should be in main (there is really no need to write helper functions on this homework.)
 
 # Starter Code
+## [Cow.java](https://raw.githubusercontent.com/james-bern/CS136/main/Cow.java)
 ```java
 import java.util.*;
 
