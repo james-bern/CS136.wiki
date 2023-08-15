@@ -1,4 +1,4 @@
-![https://store.steampowered.com/app/1426300/The_Binding_of_Isaac_Repentance/](https://cdn.cloudflare.steamstatic.com/steam/apps/1426300/extras/new_70.gif)
+![https://static.wikia.nocookie.net/bindingofisaacre_gamepedia/images/c/c5/NightLightGif.gif/revision/latest?cb=20151026180138](https://static.wikia.nocookie.net/bindingofisaacre_gamepedia/images/c/c5/NightLightGif.gif/revision/latest?cb=20151026180138)
 
 # README (Before Lab)
 
