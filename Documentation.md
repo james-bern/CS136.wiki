@@ -76,7 +76,7 @@ for (int i = 0; i < array.length / 2; ++i) {
 ```
 
 ## 🧵 String
-**Internally, this is pretty much just an array of characters.**
+**Internally, this is an array of characters.**
 ```c
 class String {
     int length();
@@ -102,7 +102,7 @@ System.out.println("(" + x + ", " + y + ")");
 # 🔨 java.util.*
 
 ## 💪 ArrayList
-**An automatically-expanding array, aka a stretchy buffer, dynamic array, vector, ... Internally, this is pretty much just an array.**
+**An automatically-expanding array, aka a stretchy buffer, dynamic array, vector, ... Internally, this is an array.**
 ```c
 class ArrayList<Element> {
     int size();
