@@ -40,7 +40,8 @@
         * `javac *.java` to compile all Java files in the current directory
     1. `java ClassName` to run the `main` in class `ClassName`
 
-# ☕️ Java basics
+# ☕️ Java
+**Java is a programming language.**
 
 ## 🅰️ array
 **TODO: A sequence of contiguous elements. For primitive types, they** 
@@ -165,6 +166,7 @@ System.out.println("}");
 ```
 
 # 🐮 Cow.java
+**A little file Jim wrote to help you make games and stuff.**
 ## 🏹 Vector2, Vector3
 **Simple 2D and 3D mathematical vectors. Typically, `Vector2` is used for vector math and `Vector3` is used to store colors.**
 ```java
