@@ -1,7 +1,6 @@
 [[https://upload.wikimedia.org/wikipedia/commons/e/e6/Conways_game_of_life_breeder_animation.gif]]
 
 # README
-## [array Documentation](https://github.com/james-bern/CS136/wiki/Documentation#%F0%9F%85%B0%EF%B8%8F-array)
 ## swap
 Imagine you want to swap the values of two variables.
 
@@ -78,6 +77,8 @@ int[] array = { 3, 0, 1, 2 };
 ## Learn about how Wolfram's 1D automata work.
 * Read (skim) this article on [ElementaryCellularAutomaton](https://mathworld.wolfram.com/ElementaryCellularAutomaton.html).
 * Try simulating Rule 22 on paper.
+
+## [array Documentation](https://github.com/james-bern/CS136/wiki/Documentation#%F0%9F%85%B0%EF%B8%8F-array)
 
 # Rubric
 * **To get a B:**
