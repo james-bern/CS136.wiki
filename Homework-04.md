@@ -1,6 +1,10 @@
 ![https://andymation.squarespace.com](https://images.squarespace-cdn.com/content/v1/5b1e8e5e12b13fe583922460/1528838824171-OBR13MWKUKJSIPQCV99H/grumpy-anim.gif?format=2500w)
 
 # README
+## (Before Lab) Learn about simple animation software
+* Make a simple animation in [Brush Ninja](https://brush.ninja)
+    * Press `o` to toggle onion skinning
+* Watch a video about [DigiCel's FlipBook](https://digicel.net/flipbook/)
 ## [`ArrayList` Documentation](https://github.com/james-bern/CS136/wiki/Documentation#-arraylist)
 ## generics of generics of ...
 * Java's `ArrayList<ElementType>` is *generic*, which means you get to say what type `ElementType` is.
@@ -8,10 +12,6 @@
         * `ArrayList<Vector2> stroke = new ArrayList<>();` is a list of points, which could store a single stroke of a drawing.
         * `ArrayList<ArrayList<Vector2>> drawing = new ArrayList<>();` is a list of lists of points, which could store an entire drawing.
         * `ArrayList<ArrayList<ArrayList<Vector2>>> flipbook = new ArrayList<>();` is a list of lists of lists of points, which could store an entire animation.
-## Learn about simple animation software
-* Make a simple animation in [Brush Ninja](https://brush.ninja)
-    * Press `o` to toggle onion skinning
-* Watch a video about [DigiCel's FlipBook](https://digicel.net/flipbook/)
 # Rubric
 * **To get a B:**
     * Create a drawing app similar to Microsoft Paint (just the pencil tool).
