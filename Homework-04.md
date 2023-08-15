@@ -5,9 +5,9 @@
 ## generics of generics of ...
 * Java's `ArrayList<ElementType>` if *generic*, which means you get to say what type `ElementType` is.
     * For example...
-        * `ArrayList<Vector2> stroke = new ArrayList<>();` is a list of points, representing a single stroke of a drawing.
-        * `ArrayList<ArrayList<Vector2>> drawing = new ArrayList<>();` is a list of lists of points, representing an entire drawing.
-        * `ArrayList<ArrayList<ArrayList<Vector2>>> flipbook = new ArrayList<>();` is a list of lists of lists of points, representing an animation.
+        * `ArrayList<Vector2> stroke = new ArrayList<>();` is a list of points, which could store a single stroke of a drawing.
+        * `ArrayList<ArrayList<Vector2>> drawing = new ArrayList<>();` is a list of lists of points, which could store an entire drawing.
+        * `ArrayList<ArrayList<ArrayList<Vector2>>> flipbook = new ArrayList<>();` is a list of lists of lists of points, which could store an entire animation.
 
 # Rubric
 * **To get a B:**
