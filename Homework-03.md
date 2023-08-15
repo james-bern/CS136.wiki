@@ -3,6 +3,9 @@
 # TODO Java memory model
 
 # README
+
+# ToyVector2
+
 ## Functions
 ### What is a function?
 * A function is a chunk of code you can "call" from somewhere else.
