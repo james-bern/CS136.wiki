@@ -231,41 +231,74 @@ class Vector3 {
 
 ```java
 class App {
-    // TODO
-    App(...);
-
-    // To run an App, create a new instance of it and call its run.
-    // This method calls setup() and starts looping.
+    // To run an App, create a new instance of it and call this method.
+    // This method calls setup() once and then calls loop() over and over.
     void run();
-    void run(...); // TODO
 
     // This method is called once before the app starts looping, and whenever the user presses 'R'.
     // It sets up (or resets) the app state.
-    // You may optionally implement this method in the child class.
+    // You may implement this method in the child class.
     void setup();
 
     // This method is called once per frame until the user presses 'Q'.
     // It updates the app state and draws everything.
-    // You must implement this method in the child class.
+    // You may implement this method in the child class.
     void loop();
 
+    // input
     Vector2 mousePosition;
-    boolean mousePressed;
-    boolean mouseHeld;
-    boolean mouseReleased;
+    boolean mousePressed = false;
+    boolean mouseHeld = false;
+    boolean mouseReleased = false;
+    boolean keyHeld(int key);
+    boolean keyPressed(int key);
+    boolean keyReleased(int key);
+    boolean keyToggled(int key);
+
+    // draw
+    void drawLine(Vector2 pointA, Vector2 pointB, Vector3 color);
+    void drawCircle(Vector2 center, double radius, Vector3 color);
+    void drawCenterRectangle(Vector2 center, Vector2 size, Vector3 color);
+    void drawCornerRectangle(Vector2 cornerA, Vector2 cornerB, Vector3 color);
+
+    // window
+    void setWindowBackgroundColor(double red, double green, double blue);
+    void setWindowBackgroundColor(Vector3 color);
+    void setWindowSizeInWorldUnits(double width, double height);
+    void setWindowCenterInWorldUnits(double x, double y);
+    void setWindowHeightInPixels(int height);
+    void setWindowTopLeftCornerInPixels(int x, int y);
 }
 ```
 
-### examples
-
 ```java
-class Paint extends App {
-    public static void main(String[] arguments) {
-        new Paint().run();
-    }
+class ExampleApp extends App {
+    Vector2 chaserPosition;
+    double time;
+
     void setup() {
+        chaserPosition = new Vector2();
+        time = 0.0;
     }
+
     void loop() {
+        if (!keyToggled('P')) { time += 0.0167; }
+        if (mouseHeld) {
+            chaserPosition = chaserPosition.plus(Vector2.directionVectorFrom(chaserPosition, mousePosition));
+        }
+        drawLine(chaserPosition, mousePosition, Vector3.white);
+        drawCircle(chaserPosition, 2.0, Vector3.rainbowSwirl(time));
+        drawCenterRectangle(mousePosition, new Vector2(4.0), Vector3.cyan);
+    }
+
+    public static void main(String[] arguments) {
+        App app = new ExampleApp();
+        app.setWindowBackgroundColor(Vector3.black);
+        app.setWindowSizeInWorldUnits(64.0, 64.0);
+        app.setWindowCenterInWorldUnits(0.0, 0.0);
+        app.setWindowHeightInPixels(512);
+        app.setWindowTopLeftCornerInPixels(64, 64);
+        app.run();
     }
 }
 ```
