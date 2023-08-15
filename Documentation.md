@@ -168,7 +168,7 @@ System.out.println("}");
 # 🐮 Cow.java
 **A little file Jim wrote to help you make games and stuff.**
 ## 🏹 Vector2, Vector3
-**Simple 2D and 3D mathematical vectors. Typically, `Vector2` is used for vector math and `Vector3` is used to store colors.**
+**Simple 2D and 3D mathematical vectors. Usually, `Vector2` is used for math and `Vector3` is used for colors.**
 ```java
 class Vector2 {
     double x;
