@@ -6,8 +6,8 @@
 * **primitive types** include `bool` `int`, `double`, and `char`
     * primitive types are passed by value
         ```java
-        int a = 1; // a = 1
-        int b = a; // a = 1, b = 1; a and b are different variables
+        int a = 1; // a = 1;        a is an int
+        int b = a; // a = 1, b = 1; a and b are DIFFERENT ints
         ++a;       // a = 2, b = 1;
         ```
 * in Java, everything else (*i.e.,* instances of classes) are **non-primitive types**
