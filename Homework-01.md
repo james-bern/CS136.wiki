@@ -1,5 +1,5 @@
 ![image](https://github.com/james-bern/CS136/assets/5091875/d197a445-68c7-4ebd-893a-9bbbbc1621c8)
-# README (Integer Representations)
+# README: Integer Representations
 ## Play with this simple [converter app](https://www.rapidtables.com/convert/number/hex-dec-bin-converter.html)
 ## Decimal (base-10)
 * Your whole life* you have been writing numbers in **decimal** _aka_ **base-10**.
