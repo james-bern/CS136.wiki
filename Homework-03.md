@@ -135,7 +135,7 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
                         for (Turret turret : turrets) {
                             ...
                         }
-            * Both the turrets and the player should fire bullets using something like `static void fireBullet(...) { ... }`, which will need to take the bullet's type (`Bullet.TYPE_PLAYER` or `BULLET.TYPE_TURRET`) as one of its argument
+            * Both the turrets and the player should fire bullets using something like `static void fireBullet(...) { ... }`, which will need to take the bullet's type (`Bullet.TYPE_PLAYER` or `BULLET.TYPE_TURRET`) as one of its arguments.
             * The code should not have the same intersection math in 2 different places.
                 * They are welcome to write a function something like `boolean circleCircleIntersection(...) { ...}`, however this is probably not necessary.
 
