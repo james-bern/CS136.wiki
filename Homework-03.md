@@ -18,14 +18,15 @@
 * in Java, everything else (*i.e.,* instances/objects of classes) are **non-primitive types**
     * you create a new instance/object of a class using the **`new`** keyword, which returns a **reference** to that instance/object
     * `Vector2 a;` is "a reference to an instance/objects of the Vector2 class"
-       ```java
-       Vector2 a = new Vector2(0.0, 0.0); // a -> (0.0, 0.0)
-       Vector2 b = a;                     // a, b -> (0.0, 0.0);
-                                          // a and b are references to the SAME instance of the Vector2 class
-                                          // there is only 1 instance because we only called new once!
-       a.x = 1.0;                         // a, b -> (1.0, 0.0)
-       ```      
-       <kbd><img width="512" alt="image" src="https://github.com/james-bern/CS136/assets/5091875/fa49a65a-5685-4f2d-ad6a-abb1bfc05787"></kbd>
+        ```java
+        Vector2 a = new Vector2(0.0, 0.0); // a -> (0.0, 0.0)
+        Vector2 b = a;                     // a, b -> (0.0, 0.0);
+                                           // a and b are references to the SAME instance of the Vector2 class
+                                           // there is only 1 instance because we only called new once!
+        a.x = 1.0;                         // a, b -> (1.0, 0.0)
+        ```
+    * in diagrams, we often draw references as arrows  
+        <kbd><img width="512" alt="image" src="https://github.com/james-bern/CS136/assets/5091875/fa49a65a-5685-4f2d-ad6a-abb1bfc05787"></kbd>
 
 
 
