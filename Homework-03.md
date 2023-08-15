@@ -6,32 +6,32 @@
 * i wrote a class caleed [`Vector2`](https://github.com/james-bern/CS136/wiki/Documentation#-vector2-vector3), which represents a 2D mathematical vector (or point)
    * *e.g.,* in high-school geometry, $(0.0, 0.0)^T$ was the origin of the plane, and $(1.0, 0.0)^T$ was the $x$-axis
 * here is an excerpt of the class:
-    ```java
-    class Vector2 {
-        // // instance variables
-        double x;
-        double y;
+```java
+class Vector2 {
+    // // instance variables
+    double x;
+    double y;
 
-        // // constructors
-        // Option A: default constructor (instance variables cleared to zero automatically)
-        Vector2() { }
-        // Option B: specify x and y separately
-        Vector2(double x, double y) {
-            this.x = x;
-            this.y = y;
-        }
-        // Option C: copy x and y from some other Vector2 instance/object
-        Vector2(Vector2 other) {
-            this.x = other.x;
-            this.y = other.x;
-        }
-
-        // // instance methods
-        Vector2 add(Vector2 other) {
-            return new Vector2(this.x + other.x, this.y + other.y);
-        }
+    // // constructors
+    // Option A: default constructor (instance variables cleared to zero automatically)
+    Vector2() { }
+    // Option B: specify x and y separately
+    Vector2(double x, double y) {
+        this.x = x;
+        this.y = y;
     }
-    ```
+    // Option C: copy x and y from some other Vector2 instance/object
+    Vector2(Vector2 other) {
+        this.x = other.x; 
+        this.y = other.x;
+    }
+
+    // // instance methods
+    Vector2 add(Vector2 other) {
+        return new Vector2(this.x + other.x, this.y + other.y);
+    }
+}
+```
 
 ### examples
 
