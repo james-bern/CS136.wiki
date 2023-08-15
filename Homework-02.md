@@ -85,7 +85,7 @@ int[] array = { 3, 0, 1, 2 };
         * Initialize an automaton as an array of 79`int`'s.
             * The middlemost int should be '1'; all others should be '0'.
             * **Hint:** You can prototype this part in the `Interactions` pane.
-        * For 31 generations...
+        * For 32 generations...
             * Print the automaton using exactly one call to `System.out.println`
                 * **Hint:** Print as below, where live cells are marked with an `'X'` and dead cells are marked with a `' '`.
                 * **Hint:** You will need to build up a `String`
