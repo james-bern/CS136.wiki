@@ -75,7 +75,7 @@ int b = a; // a = 1, b = 1; a and b are DIFFERENT ints
 ### non-primtives (instances/objects of classess)
 * in Java, everything else (*i.e.,* instances/objects of classes) are **non-primitive types**
     * you create a new instance/object of a class using the **`new`** keyword, which returns a **reference** to that instance/object
-    * `Vector2 a;` is "a reference to an instance/objects of the Vector2 class"
+    * `Vector2 a;` is "a reference to an instance of the Vector2 class"
     * in diagrams, we often draw references as arrows
 #### example
 ```java
