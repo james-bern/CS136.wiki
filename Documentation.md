@@ -104,7 +104,7 @@ System.out.println("(" + x + ", " + y + ")");
 ```
 
 # 🔨 java.util.*
-**The official generic data structures that ship with Java. Feel free to use them, just understand that they aren't anything special.**
+**The official generic data structures that ship with Java. Nothing special; feel free to use them.**
 
 ## 💪 ArrayList
 **An automatically-expanding array, aka a stretchy buffer, dynamic array, vector, ... Internally, this is an array.**
