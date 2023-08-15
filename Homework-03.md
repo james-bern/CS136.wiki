@@ -14,7 +14,7 @@
         ++a;       // a = 2, b = 1;
         ```
 * in Java, everything else (*i.e.,* instances/objects of classes) are **non-primitive types**
-    * you create an instance of a new non-primitive using the **`new`** keyword, which returns a **reference** to the object
+    * you create a new instance/object of a class using the **`new`** keyword, which returns a **reference** to that instance/object
     * `Vector2 a;` is "a reference to an instance/objects of the Vector2 class"
        ```java
        Vector2 a = new Vector2(0.0, 0.0); // a -> (0.0, 0.0)
