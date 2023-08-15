@@ -1,9 +1,7 @@
 ![image](https://github.com/james-bern/CS136/assets/5091875/d197a445-68c7-4ebd-893a-9bbbbc1621c8)
-# README
-## Integer Representations
-There are multiple ways to represent integers.
-### Play with this simple [converter app](https://www.rapidtables.com/convert/number/hex-dec-bin-converter.html)
-### Decimal (base-10)
+# README (Integer Representations)
+## Play with this simple [converter app](https://www.rapidtables.com/convert/number/hex-dec-bin-converter.html)
+## Decimal (base-10)
 * Your whole life* you have been writing numbers in **decimal** _aka_ **base-10**.
 * When I type Java code `int a = 123`, I am expressing the right hand side in decimal.
     * `123` means...
@@ -11,14 +9,14 @@ There are multiple ways to represent integers.
         * $1 * 10^2 + 2 * 10^1 + 3 * 10^0$
             * Note that $10$ is the _base_ of the factors $10^2$, $10^1$, and $10^0$. Hence, base-10.
             * (Recall that a non-negative number raised to the zeroth power equals one.)
-### Binary (base-2)
+## Binary (base-2)
 * Internally, computers represent integers in **binary** _aka_ **base-2**.
 * `123` could be written as `1111011` in binary.
    * To avoid confusion with decimal, a prefix like `0b` is typically added, _i.e., we might actually write `0b1111011`.
    * `1111011` in binary means...
        * $1 * 64 + 1 * 32 + 1 * 16 + 1 * 8 + 0 * 4 + 1 * 2 + 1 * 1$
        * $1 * 2^6 + 1 * 2^5 + 1 * 2^4 + 1 * 2^3 + 0 * 2^2 + 1 * 2 ^ 1 + 1 * 2 ^ 0$
-### Hexadecimal (base-16)
+## Hexadecimal (base-16)
 * **Hexadecimal** aka **base-16** is often used to represent colors, _e.g._, `#FF00FF` is magenta.
     * the digits $0, ..., 9$ have the same meaning as in base-10, and $A, ..., F$ correspond to the numbers $10, ..., 15$
     * `123` could be written as `7B` in binary.
@@ -26,7 +24,7 @@ There are multiple ways to represent integers.
         * `7B` in hex means...
             * $7 * 16 + 11 * 1$
             * $7 * 16^1 + 11 * 16^0$
-### Details
+## Details
 * *There may be times in your life where you used systems other than base-10. _E.g.,_ tally marks are base-1 _aka_ unary.
 * Unless we're dealing with _bitwise operators_, we can actually ignore the detail that the computer internally stores integers in binary.  Here are three ways of doing the exact same thing:
     * `int a = 123;` tells the computer "Store the number with decimal representation $123$ in integer `a`."
@@ -34,7 +32,7 @@ There are multiple ways to represent integers.
         * **Note:** The DrJava Interactions pane doesn't support this, but our compiler does. 🙂👍
     * `int a = 0x7B;` tells the computer "Store the number with hexadecimal representation $7B$ in integer `a`."
 
-### Finding digits in base-N
+## Finding digits in base-N
 * Here is how to find the digits of some `int a` in base-N.
     * Algorithm
         * Imagine expressing $a = \cdots + d_2 N^2 + d_1 N^1 + d_0 N^0$.
