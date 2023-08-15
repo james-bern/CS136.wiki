@@ -34,7 +34,7 @@
 
 ## What if I don't want to use Dr Java?
 * First, how dare you.
-* But second, you can compile in a Terminal 🙂👍
+* Second, you can compile in a Terminal 🙂👍 (DrJava is great, but its printing is horrifyingly slow and it's good to know how to compile in a Terminal regardless)
     1. `javac FileName.java` to compile a file
         * `javac FileName0.java FileName1.java ...` to compile multiple files
         * `javac *.java` to compile all Java files in the current directory
