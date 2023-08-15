@@ -3,14 +3,67 @@
 # README (Before Lab)
 
 ## Vector2
-* our first class is CSCI 136 is `Vector2`, which represents a 2D mathematical vector
-    * 
+* our first class is [`Vector2`](https://github.com/james-bern/CS136/wiki/Documentation#-vector2-vector3), which represents a 2D mathematical vector; here is an excerpt:
     ```java
     class Vector2 {
+        // // instance variables
         double x;
         double y;
+
+        // // constructors
+        // A: default constructor (instance variables cleared to zero automatically)
+        Vector2() { }
+        // B: specify x and y
+        Vector2(double x, double y) {
+            this.x = x;
+            this.y = y;
+        }
+        // C: copy x and y from another Vector2 object
+        Vector2(Vector2 other) {
+            this.x = other;
+            this.y = other;
+        }
+
+        // // instance methods
+        Vector2 add(Vector2 other) {
+            Vector2 result = new Vector2();
+            result.x = this.x + other.x; 
+            result.y = this.y + other.y;
+            return result;
+        }
     }
     ```
+
+### examples
+
+```math
+\mathbf{a} = \begin{bmatrix}1.0\\2.0\end{bmatrix}
+```
+
+```java
+Vector2 a = new Vector2();
+a.x = 1.0;
+a.y = 2.0;
+```
+
+```java
+Vector2 a = new Vector2(1.0, 2.0);
+```
+
+```math
+\mathbf{a} = \begin{bmatrix}1.0\\2.0\end{bmatrix}
+\mathbf{b} = \begin{bmatrix}3.0\\4.0\end{bmatrix}
+\mathbf{c} = \mathbf{a} + \mathbf{b}
+```
+```java
+Vector2 a = new Vector2(1.0, 2.0);
+Vector2 b = new Vector2(3.0, 4.0);
+Vector2 c = a.plus(b);
+```
+```java
+Vector2 c = (new Vector2(1.0, 2.0)).plus(new Vector2(3.0, 4.0));
+```
+    
 
 ## Java Memory Model
 * the difference between primitives and non-primitives (objects) is very, very, very important
