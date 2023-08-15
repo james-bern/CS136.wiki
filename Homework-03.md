@@ -87,9 +87,46 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
 ```
 <kbd><img width="512" alt="image" src="https://github.com/james-bern/CS136/assets/5091875/fa49a65a-5685-4f2d-ad6a-abb1bfc05787"></kbd>
 
+## Circle-Circle Intersection
+Consider two circles A and B.
+Circle A has center position $\matbhf{c}_A$ and radius $r_A$.
+Circle B has center position $\matbhf{c}_B$ and radius $r_B$.
+The circles intersect if the distance between $\matbhf{c}_A$ and $\matbhf{c}_B$ is less than $r_A + r_B.$
+
+## Skim the [Documentation](https://github.com/james-bern/CS136/wiki/Documentation#-vector2-vector3) for `Vector2`, `Vector3`, and `App`
 
 # Rubric
+* **To get a B:**
+    * Create a drawing app similar to Microsoft Paint (just the pencil tool).
+        * Click and drag to draw strokes (line strips).
+        * (optional) Press `X` to flip your drawing horizontally.
+        * (optional) Press `Y` to flip your drawing vertically.
+    * **Note:** You may use whatever array list implementation you like (*e.g.,* java.util's `ArrayList<ElementType>` or our `ToyArrayList<ElementType>`)
+    * **Hint:** You may find it useful to understand this snippet.
+        ```java
+        for (int i = 0; i < array.length - 1; ++i) {
+            int j = i + 1;
+            ...
+        }
+        ```
+
+* **To get an A:**
+    * Turn the starter code into a twin-stick shooter
+        * Hold `I`, `J`, `K`, or `L` to make player fire bullets up, left, down, or right
+        * 
+
+* **To get an S:**
+    * Make the game good. 🙂
 
 # Submission Instructions
+* **Upload** your code file to GradeScope by the due date.
+* **Live demo** your code to Jim, Lida, or a Grading TA in Lab.
+    * 🚨 **You must do this in order to receive points.**
+    * **If you are trying for an S, you must demo to Jim.**
+    * **Demo Checklist**
+        * There is exactly one array list stored on the class. Depending on how far the student got, it might be an `ArrayList<Vector2> stroke;`, an `ArrayList<ArrayList<Vector2>> frame;` or an `ArrayList<ArrayList<ArrayList<Vector2>>> flipbook;`.
+            * It's possible they store all three, though this is (in my opinion) not the most elegant solution. It's k though.
+        * All other code should be in main (there is really no need to write helper functions on this homework.)
+
 
 # Starter Code
