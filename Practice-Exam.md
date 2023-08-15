@@ -63,6 +63,7 @@ Week 01
        }
    }
    ```
+1. Your friend tells you that in Java you can increment a `double` using either of the `++` operators. Write a small program (or sequence of commands for the `Interactions` pane) that you can run to test whether your friend is telling the truth.
 
 Week 02
 -------
