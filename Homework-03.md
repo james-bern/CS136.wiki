@@ -59,11 +59,7 @@ Vector2 a = new Vector2(1.0, 2.0);
 Vector2 a = new Vector2(1.0, 2.0);
 Vector2 b = new Vector2(3.0, 4.0);
 Vector2 c = a.plus(b);
-```
-```java
-Vector2 c = (new Vector2(1.0, 2.0)).plus(new Vector2(3.0, 4.0));
-```
-    
+``` 
 
 ## Java Memory Model
 * the difference between primitives and non-primitives (objects) is very, very, very important
