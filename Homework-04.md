@@ -7,7 +7,13 @@
         * (optional) Press `X` to flip your drawing horizontally.
         * (optional) Press `Y` to flip your drawing vertically.
     * **Note:** You may use whatever array list implementation you like (*e.g.,* java.util's `ArrayList<ElementType>` or our `ToyArrayList<ElementType>`)
-    * **Hint:** Use `drawLine(...)` to draw a line.
+    * **Hint:** You may find it useful to understand this snippet.
+        ```java
+        for (int i = 0; i < array.length - 1; ++i) {
+            int j = i + 1;
+            ...
+        }
+        ```
 
 
 * **To get an A:**
@@ -29,6 +35,7 @@
     * **Demo Checklist**
         * There is exactly one array list stored on the class. Depending on how far the student got, it might be an `ArrayList<Vector2> stroke;`, an `ArrayList<ArrayList<Vector2>> frame;` or an `ArrayList<ArrayList<ArrayList<Vector2>>> flipbook;`.
             * It's possible they store all three, though this is (in my opinion) not the most elegant solution. It's k though.
+        * All other code should be in main (there is really no need to write helper functions on this homework.)
 
 # Starter Code
 ```java
