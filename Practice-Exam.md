@@ -79,6 +79,21 @@ Week 02
 Week 03
 -------
 
+1. What is the value of `bar` after this code runs?
+```java
+int foo = 1;
+int bar = foo;
+++foo;
+```
+
+1. Draw the contents of `bar` after this code runs.
+```java
+ArrayList<Integer> foo = new ArrayList<>();
+foo.add(1);
+ArrayList<Integer> bar = foo;
+bar.add(2);
+```
+
 Week 04
 -------
 
