@@ -32,7 +32,7 @@
     * `Resume`, `Step Into`, `Step Over`, `Step Out`
     * In `Watches`, double-click white box under `Name`, type variable name, press `Enter`
 
-## What if I don't want to use Dr Java?
+## What if I don't like Dr Java?
 * First, how dare you.
 * Second, you can compile in a Terminal 🙂👍 (DrJava is great, but its printing is horrifyingly slow and it's good to know how to compile in a Terminal regardless)
     1. `javac FileName.java` to compile a file
