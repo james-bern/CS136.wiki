@@ -51,9 +51,9 @@ Vector2 a = new Vector2(1.0, 2.0);
 ```
 
 ```math
-\mathbf{a} = \begin{bmatrix}1.0\\2.0\end{bmatrix}\\
+\displaylines{\mathbf{a} = \begin{bmatrix}1.0\\2.0\end{bmatrix}\\
 \mathbf{b} = \begin{bmatrix}3.0\\4.0\end{bmatrix}\\
-\mathbf{c} = \mathbf{a} + \mathbf{b}
+\mathbf{c} = \mathbf{a} + \mathbf{b}}
 ```
 ```java
 Vector2 a = new Vector2(1.0, 2.0);
