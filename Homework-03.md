@@ -8,9 +8,9 @@
 * **primitive types** include `bool` `int`, `double`, and `char`
     * `int a;` is "an int"
         ```java
-        int a = 1; // a = 1;        // a is an int
-        int b = a; // a = 1, b = 1; // a and b are DIFFERENT ints
-                                    // (which happen to have the same value)
+        int a = 1; // a = 1;        a is an int
+        int b = a; // a = 1, b = 1; a and b are DIFFERENT ints
+                                    (which happen to have the same value)
         ++a;       // a = 2, b = 1;
         ```
 * in Java, everything else (*i.e.,* instances of classes) are **non-primitive types**
