@@ -28,6 +28,7 @@
     * **If you are trying for an S, you must demo to Jim.**
     * **Demo Checklist**
         * There is exactly one array list stored on the class. Depending on how far the student got, it might be an `ArrayList<Vector2> stroke;`, an `ArrayList<ArrayList<Vector2>> frame;` or an `ArrayList<ArrayList<ArrayList<Vector2>>> flipbook;`.
+            * It's possible they store all three, though this is (in my opinion) not the most elegant solution. It's k though.
 
 # Starter Code
 ```java
