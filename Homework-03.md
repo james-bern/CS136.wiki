@@ -3,6 +3,8 @@
 # README (Before Lab)
 
 ## Java Memory Model
+* the difference between primitives and non-primitives (objects) is very, very, very important
+    * luckily, it's also simple!
 * **primitive types** include `bool` `int`, `double`, and `char`
     * primitive types are passed by value
         ```java
