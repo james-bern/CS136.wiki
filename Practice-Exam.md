@@ -80,22 +80,29 @@ Week 03
 -------
 
 1. What is the value of `bar` after this code runs?
-```java
-int foo = 1;
-int bar = foo;
-++foo;
-```
+    ```java
+    int foo = 1;
+    int bar = foo;
+    ++foo;
+    ```
 
 1. Draw the contents of `bar` after this code runs.
-```java
-ArrayList<Integer> foo = new ArrayList<>();
-foo.add(1);
-ArrayList<Integer> bar = foo;
-bar.add(2);
-```
+    ```java
+    Vector2 foo = new Vector2(0.0, 0.0);
+    Vector2 bar = foo;
+    foo.x = 1.0;
+    ```
 
 Week 04
 -------
+
+1. Draw the contents of `bar` after this code runs.
+    ```java
+    ArrayList<Integer> foo = new ArrayList<>();
+    foo.add(1);
+    ArrayList<Integer> bar = foo;
+    bar.add(2);
+    ```
 
 # Practice Final
 
