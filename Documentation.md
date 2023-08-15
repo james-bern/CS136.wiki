@@ -172,9 +172,27 @@ final static String[] pokemon = { "Bulbasaur", "Ivysaur", "Venusaur", "Charmande
 **Simple 2D and 3D mathematical vectors. Typically, `Vector2` is used for vector math and `Vector3` is used to store colors.**
 ```java
 class Vector2 {
+    double x;
+    double y;
+
+    Vector2 plus(Vector2 other); // this + other
+    Vector2 minus(Vector2 other); // this - other
+    Vector2 times(double scalar); // scalar * this
+    Vector2 dividedBy(double scalar); (1.0 / scalar) * this
+    double squaredLength(); // length * length
+    double length();
+    Vector2 direction(); // unit vector pointing in same direction as this
+
+    static double distanceBetween(Vector2 a, Vector2 b); // || b - a ||
+    static Vector2 directionFrom(Vector2 a, Vector2 b); // (b - a) / || b - a||
+
 }
 
 class Vector3 {
+    double x;
+    double y;
+    double z;
+
     static final Vector3 red;
     static final Vector3 yellow;
     static final Vector3 green;
