@@ -12,7 +12,9 @@
         int b = a; // a = 1, b = 1; a and b are DIFFERENT ints
                    //               (which happen to have the same value)
         ++a;       // a = 2, b = 1;
-        ```
+        ```     
+        <kbd><img width="512" alt="image" src="https://github.com/james-bern/CS136/assets/5091875/3f70b660-a85a-49e5-a302-773eeb5e112e"></kbd>
+
 * in Java, everything else (*i.e.,* instances/objects of classes) are **non-primitive types**
     * you create a new instance/object of a class using the **`new`** keyword, which returns a **reference** to that instance/object
     * `Vector2 a;` is "a reference to an instance/objects of the Vector2 class"
@@ -22,7 +24,11 @@
                                           // a and b are references to the SAME instance of the Vector2 class
                                           // there is only 1 instance because we only called new once!
        a.x = 1.0;                         // a, b -> (1.0, 0.0)
-       ```
+       ```      
+       <kbd><img width="512" alt="image" src="https://github.com/james-bern/CS136/assets/5091875/efa6e461-93ea-4bbc-b2fb-9cab88af4b2d"></kbd>
+
+
+
 
 
 ## Vector2
