@@ -75,8 +75,8 @@ int[] array = { 3, 0, 1, 2 };
 }
 ```
 
-## [ElementaryCellularAutomaton](https://mathworld.wolfram.com/ElementaryCellularAutomaton.html)
-* Learn about how Wolfram's 1D automata work.
+## Learn about how Wolfram's 1D automata work.
+* Read (skim) this article on [ElementaryCellularAutomaton](https://mathworld.wolfram.com/ElementaryCellularAutomaton.html).
 * Try simulating Rule 22 on paper.
 
 # Rubric
