@@ -61,8 +61,6 @@ Vector2 c = a.plus(b);
 ``` 
 
 ## Java Memory Model
-* the difference between primitives and non-primitives (objects) is very, very, very important
-    * luckily, it's also simple!
 ### primtive
 * **primitive types** include `bool` `int`, `double`, and `char`
     * `int a;` is "an int"
