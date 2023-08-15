@@ -3,7 +3,7 @@
 # README (Before Lab)
 
 ## Vector2
-* our first class is [`Vector2`](https://github.com/james-bern/CS136/wiki/Documentation#-vector2-vector3), which represents a 2D mathematical vector; here is an excerpt:
+* our first class is [`Vector2`](https://github.com/james-bern/CS136/wiki/Documentation#-vector2-vector3), which represents a 2D mathematical vector or point, *e.g.,* $(0.0, 0.0)$ is the origin of the Cartesian plane from highschool Geometry; here is an excerpt of the class:
     ```java
     class Vector2 {
         // // instance variables
@@ -26,10 +26,7 @@
 
         // // instance methods
         Vector2 add(Vector2 other) {
-            Vector2 result = new Vector2();
-            result.x = this.x + other.x; 
-            result.y = this.y + other.y;
-            return result;
+            return new Vector2(this.x + other.x, this.y + other.y);
         }
     }
     ```
