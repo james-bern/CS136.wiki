@@ -160,29 +160,34 @@ for (String key : table.keySet()) {
 System.out.println("}");
 ```
 
-## 👩‍🍳 Cookbook
+# 👩‍🍳 Cookbook
 **Some useful ingredients for your code.**
 ```java
 // The names of the first 151 Pokemon in order.
 final static String[] pokemon = { "Bulbasaur", "Ivysaur", "Venusaur", "Charmander", "Charmeleon", "Charizard", "Squirtle", "Wartortle", "Blastoise", "Caterpie", "Metapod", "Butterfree", "Weedle", "Kakuna", "Beedrill", "Pidgey", "Pidgeotto", "Pidgeot", "Rattata", "Raticate", "Spearow", "Fearow", "Ekans", "Arbok", "Pikachu", "Raichu", "Sandshrew", "Sandslash", "Nidoran♀", "Nidorina", "Nidoqueen", "Nidoran♂", "Nidorino", "Nidoking", "Clefairy", "Clefable", "Vulpix", "Ninetales", "Jigglypuff", "Wigglytuff", "Zubat", "Golbat", "Oddish", "Gloom", "Vileplume", "Paras", "Parasect", "Venonat", "Venomoth", "Diglett", "Dugtrio", "Meowth", "Persian", "Psyduck", "Golduck", "Mankey", "Primeape", "Growlithe", "Arcanine", "Poliwag", "Poliwhirl", "Poliwrath", "Abra", "Kadabra", "Alakazam", "Machop", "Machoke", "Machamp", "Bellsprout", "Weepinbell", "Victreebel", "Tentacool", "Tentacruel", "Geodude", "Graveler", "Golem", "Ponyta", "Rapidash", "Slowpoke", "Slowbro", "Magnemite", "Magneton", "Farfetch'd", "Doduo", "Dodrio", "Seel", "Dewgong", "Grimer", "Muk", "Shellder", "Cloyster", "Gastly", "Haunter", "Gengar", "Onix", "Drowzee", "Hypno", "Krabby", "Kingler", "Voltorb", "Electrode", "Exeggcute", "Exeggutor", "Cubone", "Marowak", "Hitmonlee", "Hitmonchan", "Lickitung", "Koffing", "Weezing", "Rhyhorn", "Rhydon", "Chansey", "Tangela", "Kangaskhan", "Horsea", "Seadra", "Goldeen", "Seaking", "Staryu", "Starmie", "Mr. Mime", "Scyther", "Jynx", "Electabuzz", "Magmar", "Pinsir", "Tauros", "Magikarp", "Gyarados", "Lapras", "Ditto", "Eevee", "Vaporeon", "Jolteon", "Flareon", "Porygon", "Omanyte", "Omastar", "Kabuto", "Kabutops", "Aerodactyl", "Snorlax", "Articuno", "Zapdos", "Moltres", "Dratini", "Dragonair", "Dragonite", "Mewtwo", "Mew" };}
 ```
 
-### examples
-
-```java
-Cow.ASSERT(2 + 2 == 5);
-```
-
-```java
-for (int i = 0; i < Cow.pokemon.length; ++i) {
-    System.out.println(i + ": " + Cow.pokemon[i]); 
-} 
-```
-
+# 🐮 Cow.java
 ## 🏹 Vector2, Vector3
-**Simple 2D and 3D mathematical vectors.**
+**Simple 2D and 3D mathematical vectors. Typically, `Vector2` is used for vector math and `Vector3` is used to store colors.**
 ```java
 class Vector2 {
+}
+
+class Vector3 {
+    static final Vector3 red;
+    static final Vector3 yellow;
+    static final Vector3 green;
+    static final Vector3 cyan;
+    static final Vector3 blue;
+    static final Vector3 magenta;
+    static final Vector3 black;
+    static final Vector3 gray;
+    static final Vector3 white;
+
+    // returns a color from a silly cyclic rainbow colormap
+    // NOTE: t is wrapped to the internal [0.0, 1.0)
+    static Vector3 rainbowSwirl(double t);
 }
 ```
 
