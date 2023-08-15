@@ -62,7 +62,7 @@ class FlipBook extends App {
     
     public static void main(String[] arguments) {
         App app = new FlipBook();
-        app.setWindowBackgroundColor(Vector3.white);
+        app.setWindowBackgroundColor(1.0, 1.0, 1.0);
         app.setWindowSizeInWorldUnits(8.0, 8.0);
         app.setWindowCenterInWorldUnits(0.0, 0.0);
         app.setWindowHeightInPixels(512);
