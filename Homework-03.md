@@ -3,6 +3,23 @@
 # README (Before Lab)
 
 ## Java Memory Model
+* **primitive types** include `bool` `int`, `double`, and `char`
+    * primitive types are passed by value
+        ```java
+        int a = 1; // a = 1
+        int b = a; // a = 1, b = 1; a and b are different variables
+        ++a;       // a = 2, b = 1;
+        ```
+* in Java, everything else (*i.e.,* instances of classes) are **non-primitive types**
+    * you create an instance of a new non-primitive using the **`new`** keyword, which returns a **reference** to the object
+       ```java
+       Vector2 a = new Vector2(0.0, 0.0); // a -> (0.0, 0.0)
+       Vector2 b = a;                     // a, b -> (0.0, 0.0);
+                                          // a and b are references to the SAME instance of the Vector2 class
+                                          // there is only 1 instance because we only called new once!
+       a.x = 1.0;                         // a, b -> (1.0, 0.0)
+       ```
+
 
 ## Vector2
 
