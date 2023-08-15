@@ -98,19 +98,28 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
 # Rubric
 * **To get an A:**
     * Turn the starter code into a twin-stick shooter.
-        * Make the game have two turrets instead of one.
+        * Make the game have two turrets instead of one. They should both fire at the player.
         * Hold `I`, `J`, `K`, or `L` to make the player fire bullets up, left, down, or right.
+        * If the player gets hit by a turret bullet, the game should reset.
+            * Just call `reset();` 🙂👍 
+        * If the turret gets hit by a player bullet, that bullet should disappear.
+            * You can just set `bullet.alive = false;` 🙂👍        
 
 * **To get an S:**
-    * Make the game good. 🙂
+    * Make the game good. 🙂 Here is some inspiration:
+        * Turrets have health and die after getting hit a few times.
+        * When turret gets hit it should flash a different colors.
+        * More weapons.
+        * Particle effects.
+        * ???
 
 # Submission Instructions
 * **Upload** your code file to GradeScope by the due date.
 * **Live demo** your code to Jim, Lida, or a Grading TA in Lab.
     * 🚨 **You must do this in order to receive points.**
     * **If you are trying for an S, you must demo to Jim.**
-    * **Demo Checklist**
-        * The student should avoid repetition by creating functions.
+    * **Demo Checklist** 
+        * The student should try to avoid repetition by creating functions and using arrays and for-loops.
             * The turrets should be stored using something like `Turret[] turrets;`.
                 * It should be initialized in `setup` using something like `turret = new Turret[2];`
                 * It should be iterated over in `loop` using something like this:
@@ -125,7 +134,7 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
                         for (Turret turret : turrets) {
                             ...
                         }
-            * _E.g., something like `static void createBullet(...) { ... }` should be used both for turrets to shoot and for the player to shoot
+            * Both the turrets and the play should fire bullets using something like `static void fireBullet(...) { ... }`, which will need to take the bullet's type (`Bullet.TYPE_PLAYER` or `BULLET.TYPE_TURRET`) as one of its argument
 
 
 # Starter Code
