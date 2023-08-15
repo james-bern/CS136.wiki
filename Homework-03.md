@@ -13,7 +13,7 @@
                    //               (which happen to have the same value)
         ++a;       // a = 2, b = 1;
         ```     
-        <kbd><img width="895" alt="image" src="https://github.com/james-bern/CS136/assets/5091875/84540f2c-ba1f-4771-bff1-e8641c7e667b"></kbd>
+        <kbd><img width="512" alt="image" src="https://github.com/james-bern/CS136/assets/5091875/84540f2c-ba1f-4771-bff1-e8641c7e667b"></kbd>
 
 * in Java, everything else (*i.e.,* instances/objects of classes) are **non-primitive types**
     * you create a new instance/object of a class using the **`new`** keyword, which returns a **reference** to that instance/object
@@ -25,7 +25,7 @@
                                           // there is only 1 instance because we only called new once!
        a.x = 1.0;                         // a, b -> (1.0, 0.0)
        ```      
-       <kbd><img width="895" alt="image" src="https://github.com/james-bern/CS136/assets/5091875/5b9956fe-e8c6-4123-94c8-a3b578e611b6"></kbd>
+       <kbd><img width="512" alt="image" src="https://github.com/james-bern/CS136/assets/5091875/5b9956fe-e8c6-4123-94c8-a3b578e611b6"></kbd>
 
 
 
