@@ -12,7 +12,9 @@
 ## Compile and Run
 1. press `Compile`
 1. press `Run`
-    * To run with command line arguments in the `Interactions` Pane, use `run ClassName arg0 arg1 ...`, _e.g._, `run Main 42`
+    * This will run the `main` of the first class in the file you currently have open.
+    * If you would like to run the `main` of a different class, you can go into the `Interactions` pane, type `run ClassName`, and press `Enter`
+        * This also lets you supply command line arguments, *e.g.*, `run Main 42 Jim`
 1. if you get caught in an infinite loop, press `Reset`
  
 ## Find / Replace
