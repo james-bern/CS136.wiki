@@ -11,7 +11,7 @@
 ## Learn about simple animation software
 * Play around in [Brush Ninja](https://brush.ninja)
     * Press `o` to toggle onion skinning
-* Learn about [DigiCel's FlipBook](https://digicel.net/flipbook/)
+* Watch a video about [DigiCel's FlipBook](https://digicel.net/flipbook/)
 # Rubric
 * **To get a B:**
     * Create a drawing app similar to Microsoft Paint (just the pencil tool).
