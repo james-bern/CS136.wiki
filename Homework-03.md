@@ -122,8 +122,8 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
     * **Demo Checklist** 
         * The student should try to avoid repetition by creating functions and using arrays and for-loops.
             * The turrets should be stored using something like `Turret[] turrets;`.
-                * It should be initialized in `setup` using something like `turret = new Turret[2];`
-                * It should be iterated over in `loop` using something like this:
+                * The turret array should be initialized in `setup` using something like `turret = new Turret[2];`
+                * The turret array should be iterated over in `loop` using something like this:
                     ```java
                     for (int turretIndex = 0; turretIndex < turrets.length; ++turretIndex) {
                         Turret turret = turrets[turretIndex];
@@ -135,7 +135,9 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
                         for (Turret turret : turrets) {
                             ...
                         }
-            * Both the turrets and the play should fire bullets using something like `static void fireBullet(...) { ... }`, which will need to take the bullet's type (`Bullet.TYPE_PLAYER` or `BULLET.TYPE_TURRET`) as one of its argument
+            * Both the turrets and the player should fire bullets using something like `static void fireBullet(...) { ... }`, which will need to take the bullet's type (`Bullet.TYPE_PLAYER` or `BULLET.TYPE_TURRET`) as one of its argument
+            * The code should not have the same intersection math in 2 different places.
+                * They are welcome to write a function something like `boolean circleCircleIntersection(...) { ...}`, however this is probably not necessary.
 
 
 # Starter Code
