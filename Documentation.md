@@ -103,6 +103,7 @@ System.out.println("(" + x + ", " + y + ")");
 ```
 
 # 🔨 java.util.*
+**The official generic data structures that ship with Java. Feel free to use them, just understand that they aren't anything special.**
 
 ## 💪 ArrayList
 **An automatically-expanding array, aka a stretchy buffer, dynamic array, vector, ... Internally, this is an array.**
@@ -133,10 +134,10 @@ arrayList.removeElementAt(0);
 System.out.println(arrayList); // [81]
 ```
 
-## 🗺️ Hashtable
+## 🗺️ HashMap
 **A map/dictionary (similar to Python or Lua's dictionary). Internally, this is an array.**
 ```c
-class Hashtable<Key, Value> {
+class HashMap<Key, Value> {
     void put(Key key, Value value);
     Value get(Key key);
     int size();
@@ -146,7 +147,7 @@ class Hashtable<Key, Value> {
 ```
 
 ```c
-Hashtable<String, Integer> table = new Hashtable<String, Integer>();
+HashMap<String, Integer> table = new HashMap<String, Integer>();
 table.put("Ekans", 23);
 table.put("Arbok", 24);
 table.put("Jigglypuff", -1);
