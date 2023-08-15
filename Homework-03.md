@@ -11,14 +11,14 @@
         double y;
 
         // // constructors
-        // A: default constructor (instance variables cleared to zero automatically)
+        // Option A: default constructor (instance variables cleared to zero automatically)
         Vector2() { }
-        // B: specify x and y
+        // Option B: specify x and y
         Vector2(double x, double y) {
             this.x = x;
             this.y = y;
         }
-        // C: copy x and y from another Vector2 object
+        // Option C: copy x and y from another Vector2 object
         Vector2(Vector2 other) {
             this.x = other;
             this.y = other;
