@@ -178,7 +178,7 @@ class Vector2 {
     Vector2 plus(Vector2 other); // this + other
     Vector2 minus(Vector2 other); // this - other
     Vector2 times(double scalar); // scalar * this
-    Vector2 dividedBy(double scalar); (1.0 / scalar) * this
+    Vector2 dividedBy(double scalar); // (1.0 / scalar) * this
     double squaredLength(); // length * length
     double length();
     Vector2 direction(); // unit vector pointing in same direction as this
