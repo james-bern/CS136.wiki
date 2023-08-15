@@ -1,7 +1,7 @@
 ![https://andymation.squarespace.com](https://images.squarespace-cdn.com/content/v1/5b1e8e5e12b13fe583922460/1528838824171-OBR13MWKUKJSIPQCV99H/grumpy-anim.gif?format=2500w)
 
-# README
-## (Before Lab) Learn about simple animation software
+# README (Before Lab)
+## Experience some simple animation software
 * Make a simple animation in [Brush Ninja](https://brush.ninja)
     * Press `o` to toggle onion skinning
 * Watch a video about [DigiCel's FlipBook](https://digicel.net/flipbook/)
