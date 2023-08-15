@@ -16,12 +16,12 @@
         // // constructors
         // Option A: default constructor (instance variables cleared to zero automatically)
         Vector2() { }
-        // Option B: specify x and y
+        // Option B: specify x and y separately
         Vector2(double x, double y) {
             this.x = x;
             this.y = y;
         }
-        // Option C: copy x and y from another Vector2 object
+        // Option C: copy x and y from some other Vector2 instance/object
         Vector2(Vector2 other) {
             this.x = other;
             this.y = other;
