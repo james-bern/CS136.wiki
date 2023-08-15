@@ -61,7 +61,7 @@ Vector2 c = a.plus(b);
 ``` 
 
 ## Java Memory Model
-### primtive
+### primtives
 * **primitive types** include `bool` `int`, `double`, and `char`
     * `int a;` is "an int"
 #### example
@@ -72,7 +72,7 @@ int b = a; // a = 1, b = 1; a and b are DIFFERENT ints
 ++a;       // a = 2, b = 1;
 ```     
 <kbd><img width="512" alt="image" src="https://github.com/james-bern/CS136/assets/5091875/84540f2c-ba1f-4771-bff1-e8641c7e667b"></kbd>
-### non-primtive (instance/object of a class)
+### non-primtives (instances/objects of classess)
 * in Java, everything else (*i.e.,* instances/objects of classes) are **non-primitive types**
     * you create a new instance/object of a class using the **`new`** keyword, which returns a **reference** to that instance/object
     * `Vector2 a;` is "a reference to an instance/objects of the Vector2 class"
