@@ -192,8 +192,8 @@ class Vector2 {
     Vector2 directionVector(); // unit (length = 1) vector pointing in same direction as this
 
     // static methods
-    static double distanceFrom(Vector2 a, Vector2 b); // distance between points a and b
-    static Vector2 directionVectorFrom(Vector2 a, Vector2 b); // unit (length = 1) vector pointing from a -> b
+    static double distanceBetween(Vector2 a, Vector2 b); // distance between points a and b
+    static Vector2 directionVectorFrom(Vector2 a, Vector2 b); // unit (length = 1) vector pointing from a to b
 
     // constants
     static final Vector2 right; // ( 1.0,  0.0)
@@ -201,7 +201,8 @@ class Vector2 {
     static final Vector2 up;    // ( 0.0,  1.0)
     static final Vector2 down;  // ( 0.0, -1.0)
 }
-
+```
+```java
 class Vector3 {
     double x;
     double y;
