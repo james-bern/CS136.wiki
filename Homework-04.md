@@ -8,7 +8,9 @@
         * `ArrayList<Vector2> stroke = new ArrayList<>();` is a list of points, which could store a single stroke of a drawing.
         * `ArrayList<ArrayList<Vector2>> drawing = new ArrayList<>();` is a list of lists of points, which could store an entire drawing.
         * `ArrayList<ArrayList<ArrayList<Vector2>>> flipbook = new ArrayList<>();` is a list of lists of lists of points, which could store an entire animation.
-
+## Play around in [Brush Ninja](https://brush.ninja)
+* Press `o` to toggle onion skinning
+## Learn about [DigiCel's FlipBook](https://digicel.net/flipbook/)
 # Rubric
 * **To get a B:**
     * Create a drawing app similar to Microsoft Paint (just the pencil tool).
@@ -91,3 +93,5 @@ class FlipBook extends App {
     
 }
 ```
+# Further Reading
+* Animator's Survival Kit ([here](http://www.cs.cmu.edu/~15464-s13/handouts/Animators_Survival_Kit_walks.pdf)is a random chapter)
