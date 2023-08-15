@@ -175,17 +175,32 @@ class Vector2 {
     double x;
     double y;
 
+    // constructors
+    Vector2(); // (0.0, 0.0)
+    Vector2(double x, double y); // (x, y)
+    Vector2(Vector2 other); // (other.x, other.y)
+    Vector2(double s); // (s, s)
+
+    // arithmetic operators
     Vector2 plus(Vector2 other); // this + other
     Vector2 minus(Vector2 other); // this - other
     Vector2 times(double scalar); // scalar * this
     Vector2 dividedBy(double scalar); // (1.0 / scalar) * this
-    double squaredLength(); // length * length
+
+    // other non-static methods
     double length();
-    Vector2 direction(); // unit vector pointing in same direction as this
+    double squaredLength(); // length * length
+    Vector2 directionVector(); // unit vector pointing in same direction as this
 
+    // static methods
     static double distanceBetween(Vector2 a, Vector2 b); // || b - a ||
-    static Vector2 directionFrom(Vector2 a, Vector2 b); // (b - a) / || b - a||
+    static Vector2 directionVectorFrom(Vector2 a, Vector2 b); // (b - a) / || b - a||
 
+    // constants
+    static final Vector2 right; // ( 1.0,  0.0)
+    static final Vector2 left;  // (-1.0,  0.0)
+    static final Vector2 up;    // ( 0.0,  1.0)
+    static final Vector2 down;  // ( 0.0, -1.0)
 }
 
 class Vector3 {
@@ -193,6 +208,13 @@ class Vector3 {
     double y;
     double z;
 
+    // constructors
+    Vector3(); // (0.0, 0.0, 0.0)
+    Vector3(double x, double y, double z); // (x, y, z)
+    Vector3(Vector3 other); // (other.x, other.y, other.z)
+    Vector3(double s); // (s, s, s)
+
+    // constants
     static final Vector3 red;
     static final Vector3 yellow;
     static final Vector3 green;
