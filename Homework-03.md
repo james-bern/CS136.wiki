@@ -97,9 +97,9 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
 
 # Rubric
 * **To get an A:**
-    * Turn the starter code into a twin-stick shooter
-        * Hold `I`, `J`, `K`, or `L` to make player fire bullets up, left, down, or right
-        * 
+    * Turn the starter code into a twin-stick shooter.
+        * Make the game have two turrets instead of one.
+        * Hold `I`, `J`, `K`, or `L` to make the player fire bullets up, left, down, or right.
 
 * **To get an S:**
     * Make the game good. 🙂
@@ -110,7 +110,22 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
     * 🚨 **You must do this in order to receive points.**
     * **If you are trying for an S, you must demo to Jim.**
     * **Demo Checklist**
-        * 
+        * The student should avoid repetition by creating functions.
+            * The turrets should be stored using something like `Turret[] turrets;`.
+                * It should be initialized in `setup` using something like `turret = new Turret[2];`
+                * It should be iterated over in `loop` using something like this:
+                    ```java
+                    for (int turretIndex = 0; turretIndex < turrets.length; ++turretIndex) {
+                        Turret turret = turrets[turretIndex];
+                        ...
+                    }
+                    ```
+                    * If the student is already familiar with for-each loops, they are welcome to use something like this instead:
+                        ```java
+                        for (Turret turret : turrets) {
+                            ...
+                        }
+            * _E.g., something like `static void createBullet(...) { ... }` should be used both for turrets to shoot and for the player to shoot
 
 
 # Starter Code
