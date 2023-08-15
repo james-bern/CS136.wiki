@@ -40,10 +40,6 @@
         * `javac *.java` to compile all Java files in the current directory
     1. `java ClassName` to run the `main` in class `ClassName`
 
-## javac
-
-## java
-
 # ☕️ Java basics
 
 ## 🅰️ array
