@@ -44,7 +44,7 @@
 **Java is a programming language.**
 
 ## 🅰️ array
-**TODO: A sequence of contiguous elements. For primitive types, they** 
+**A fixed-size sequence of elements of the same type.** 
 ```c
 class Element[] {
     final int length;
