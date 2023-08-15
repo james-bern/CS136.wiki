@@ -25,7 +25,7 @@
                                           // there is only 1 instance because we only called new once!
        a.x = 1.0;                         // a, b -> (1.0, 0.0)
        ```      
-       <kbd><img width="512" alt="image" src="https://github.com/james-bern/CS136/assets/5091875/5b9956fe-e8c6-4123-94c8-a3b578e611b6"></kbd>
+       <kbd><img width="512" alt="image" src="https://github.com/james-bern/CS136/assets/5091875/fa49a65a-5685-4f2d-ad6a-abb1bfc05787"></kbd>
 
 
 
