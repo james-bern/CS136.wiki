@@ -32,8 +32,13 @@
     * `Resume`, `Step Into`, `Step Over`, `Step Out`
     * In `Watches`, double-click white box under `Name`, type variable name, press `Enter`
 
-# © javac, java
-**TODO: This is how to compile and run Java programs without DrJava 😔 Sometimes very helpful and necessary!**
+## What if I don't want to use Dr Java?
+* First, how dare you.
+* But second, you can compile in a Terminal 🙂👍
+    1. `javac FileName.java` to compile a file
+        * `javac FileName0.java FileName1.java ...` to compile multiple files
+        * `javac *.java` to compile all Java files in the current directory
+    1. `java ClassName` to run the `main` in class `ClassName`
 
 ## javac
 
