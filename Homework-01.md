@@ -2,6 +2,7 @@
 # README
 ## Integer Representations
 There are multiple ways to represent integers.
+### Play with this simple [converter app](https://www.rapidtables.com/convert/number/hex-dec-bin-converter.html)
 ### Decimal (base-10)
 * Your whole life* you have been writing numbers in **decimal** _aka_ **base-10**.
 * When I type Java code `int a = 123`, I am expressing the right hand side in decimal.
