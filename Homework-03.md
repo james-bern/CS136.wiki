@@ -4,7 +4,7 @@
 
 ## Vector2
 * i wrote a class caleed [`Vector2`](https://github.com/james-bern/CS136/wiki/Documentation#-vector2-vector3), which represents a 2D mathematical vector (or point)
-   * *e.g.,* in high-school geometry, $(0.0, 0.0)^T$ was the origin of the plane, and $(1.0, 0.0()^T$ was the $x$-axis
+   * *e.g.,* in high-school geometry, $(0.0, 0.0)^T$ was the origin of the plane, and $(1.0, 0.0)^T$ was the $x$-axis
 * here is an excerpt of the class:
     ```java
     class Vector2 {
