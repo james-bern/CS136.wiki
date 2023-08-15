@@ -5,8 +5,7 @@
 ## Vector2
 * our first class is [`Vector2`](https://github.com/james-bern/CS136/wiki/Documentation#-vector2-vector3), which represents a 2D mathematical vector or point
    * *e.g.,* in high-school geometry, $(0.0, 0.0)^T$ was the origin of the plane
-       * the specific notation is not important; what matters is that there is an $x$-coordinate and a $y$-coordinate
-           * we can store these as doubles!
+       * the specific notation is not important; what matters is that there is an $x$-coordinate and a $y$-coordinate that we can store these as doubles!
 * here is an excerpt of the class:
     ```java
     class Vector2 {
