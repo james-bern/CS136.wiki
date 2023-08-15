@@ -106,12 +106,13 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
             * You can just set `bullet.alive = false;` 🙂👍        
 
 * **To get an S:**
-    * Make the game good. 🙂 Here is some inspiration:
-        * Turrets have health and die after getting hit a few times.
-        * When turret gets hit it should flash a different colors.
-        * More weapons.
-        * Particle effects.
-        * ???
+    * Make the game good. 🙂
+        * Some ideas...
+            * Turrets have health and die after getting hit a few times.
+            * When turret gets hit it should flash a different colors.
+            * More weapons.
+            * Particle effects.
+            * ???
 
 # Submission Instructions
 * **Upload** your code file to GradeScope by the due date.
