@@ -187,13 +187,13 @@ class Vector2 {
     Vector2 dividedBy(double scalar); // (1.0 / scalar) * this
 
     // other non-static methods
-    double length();
+    double length(); // distance formula: Math.sqrt(x * x + y * y)
     double squaredLength(); // length * length
-    Vector2 directionVector(); // unit vector pointing in same direction as this
+    Vector2 directionVector(); // unit (length = 1) vector pointing in same direction as this
 
     // static methods
-    static double distanceBetween(Vector2 a, Vector2 b); // || b - a ||
-    static Vector2 directionVectorFrom(Vector2 a, Vector2 b); // (b - a) / || b - a||
+    static double distanceFrom(Vector2 a, Vector2 b); // distance between points a and b
+    static Vector2 directionVectorFrom(Vector2 a, Vector2 b); // unit (length = 1) vector pointing from a -> b
 
     // constants
     static final Vector2 right; // ( 1.0,  0.0)
