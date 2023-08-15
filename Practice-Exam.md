@@ -20,7 +20,6 @@ Week 01
     ```java
     int i = 'C' - 'A';
     ```
-    ```
 1. What is the value of `i` after **each line of** this code runs?
    ```java
    int i = 0; // i = 0
