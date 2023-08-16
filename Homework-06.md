@@ -2,16 +2,25 @@
 
 # (Before Class) README
 
-## PostScript
-* PostScript is a cool little programming language.
-    * A (very simple) PostScript program consists of...
-        * **numbers** like `4.0`
-        * **booleans** like `true`
-        * **commands** like `add`
-    * A PostScript interpreter uses a stack.
+## PostScript Overview
+* PostScript is a cool programming language.
+    * Like Python, it is an **interpreted language**.
+        * PostScript programs are not compiled.
+        * Instead, they are _interpreted_ by another program called an **interpreter**
+            * In this homework, we will write the world's simplest PostScript interpreter! 🎉
+
+* our PostScript programs will consist of **tokens**, which include...
+    * **numbers** like `4.0`
+    * **booleans** like `true` and `false`
+    * **commands** like `add` (basically built-in functions)
+    * non-command **symbols** like `pi` or `pythag` (which let us define our own constants and functions)
+
+* a PostScript interpreter chews through a PostScript program one token a time, from top to bottom
+    * the interpreter will make use of a stack
+    * the interpreter ignores comments, which start with a `%`
     
-### [Documentation](https://personal.math.ubc.ca/~cass/courses/ps.html)
-### simple example
+## [PostScript Reference (`Control + F` / `⌘ + F` is your friend)](https://personal.math.ubc.ca/~cass/courses/ps.html)
+## simple example
 ```ps
 4.0    % 1
 2.0    % 2
