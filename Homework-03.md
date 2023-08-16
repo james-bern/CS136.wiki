@@ -55,6 +55,17 @@ Vector2 a = new Vector2(1.0, 2.0);
 \mathbf{c} = \mathbf{a} + \mathbf{b}}
 ```
 ```java
+Vector2 a = new Vector2();
+a.x = 1.0;
+a.y = 2.0;
+Vector2 b = new Vector2();
+b.x = 3.0;
+b.y = 4.0;
+Vector2 c = new Vector2();
+c.x = a.x + b.x;
+c.y = a.y + b.y;
+```
+```java
 Vector2 a = new Vector2(1.0, 2.0);
 Vector2 b = new Vector2(3.0, 4.0);
 Vector2 c = a.plus(b);
