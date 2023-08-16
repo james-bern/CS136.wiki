@@ -31,10 +31,13 @@ class Vector2 {
         this.y = other.x;
     }
 
-    // // instance methods
+    // // instance methods (called on an instance of the Vector2 class)
     Vector2 add(Vector2 other) {
         return new Vector2(this.x + other.x, this.y + other.y);
     }
+
+    // // static methods (NOT called on an instance of the Vector2 class
+    static Vector2 distanceFrom(Vector2 a, Vector2 b) { ... }
 }
 ```
 
@@ -45,13 +48,14 @@ class Vector2 {
 ```
 
 ```java
-Vector2 a = new Vector2();
-a.x = 1.0;
-a.y = 2.0;
+Vector2 a = new Vector2(1.0, 2.0);
 ```
 
 ```java
-Vector2 a = new Vector2(1.0, 2.0);
+// This is the same thing but with more typing.
+Vector2 a = new Vector2();
+a.x = 1.0;
+a.y = 2.0;
 ```
 
 ```math
@@ -60,6 +64,7 @@ Vector2 a = new Vector2(1.0, 2.0);
 \mathbf{c} = \mathbf{a} + \mathbf{b}}
 ```
 ```java
+// This is the same thing but with more typing.
 Vector2 a = new Vector2();
 a.x = 1.0;
 a.y = 2.0;
@@ -75,6 +80,16 @@ Vector2 a = new Vector2(1.0, 2.0);
 Vector2 b = new Vector2(3.0, 4.0);
 Vector2 c = a.plus(b);
 ``` 
+```math
+\displaylines{\mathbf{a} = \begin{bmatrix}1.0\\2.0\end{bmatrix}\\
+\mathbf{b} = \begin{bmatrix}3.0\\4.0\end{bmatrix}\\
+d\text{ is the distance from point }\mathbf{a}\text{ to point }\mathbf{b}}
+```
+```java
+Vector2 a = new Vector2(1.0, 2.0);
+Vector2 b = new Vector2(3.0, 4.0);
+double c = Vector2.distanceFrom(a, b);
+```
 
 ## Java Memory Model
 ### primtives
