@@ -103,12 +103,13 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
         * If the player gets hit by a turret bullet, the game should reset.
             * Just call `reset();` 🙂👍 
         * If the turret gets hit by a player bullet, that bullet should disappear.
-            * You can just set `bullet.alive = false;` 🙂👍        
+            * You can just set `bullet.alive = false;` 🙂👍       
+        * (optional) Turrets have health and die after getting hit a few times.
 
 * **To get an S:**
+    * Implement everything above including the optional parts.
     * Make the game good. 🙂
         * Some ideas...
-            * Turrets have health and die after getting hit a few times.
             * When turret gets hit it should flash a different colors.
             * More weapons.
             * Particle effects.
