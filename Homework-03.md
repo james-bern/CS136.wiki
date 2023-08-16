@@ -5,10 +5,10 @@
 ## Vector2
 * i wrote a class caleed [`Vector2`](https://github.com/james-bern/CS136/wiki/Documentation#-vector2-vector3), which represents a 2D mathematical vector (or point)
    * *e.g.,* in high-school geometry, $(0.0, 0.0)^T$ was the origin of the plane, and $(1.0, 0.0)^T$ was the $x$-axis
-* here is an excerpt of the class:
+* here is a simplified version of the class:
 ```java
 class Vector2 {
-    // // instance variables
+    // // INSTANCE VARIABLES
     double x;
     double y;
 
@@ -17,7 +17,7 @@ class Vector2 {
         return "(" + x + ", " + y + ")";
     }
 
-    // // constructors
+    // // CONSTRUCTORS
     // Option A: default constructor (instance variables cleared to zero automatically)
     Vector2() { }
     // Option B: specify x and y separately
@@ -31,13 +31,21 @@ class Vector2 {
         this.y = other.x;
     }
 
-    // // instance methods (called on an instance of the Vector2 class)
+    // // INSTANCE METHODS (called on an instance of the Vector2 class)
+    // this + other
     Vector2 add(Vector2 other) {
         return new Vector2(this.x + other.x, this.y + other.y);
     }
+    // this - other
+    Vector2 minus(Vector2 other) {
+        return new Vector2(this.x - other.x, this.y - other.y);
+    }
 
-    // // static methods (NOT called on an instance of the Vector2 class
-    static Vector2 distanceFrom(Vector2 a, Vector2 b) { ... }
+    // // STATIC METHODS (NOT called on an instance of the Vector2 class)
+    static Vector2 distanceBetween(Vector2 a, Vector2 b) {
+        Vector2 v = b.minus(a);
+        return Math.sqrt(v.x * v.x + v.y * v.y);
+    }
 }
 ```
 
@@ -88,7 +96,7 @@ d\text{ is the distance from point }\mathbf{a}\text{ to point }\mathbf{b}}
 ```java
 Vector2 a = new Vector2(1.0, 2.0);
 Vector2 b = new Vector2(3.0, 4.0);
-double c = Vector2.distanceFrom(a, b);
+double c = Vector2.distanceBetween(a, b);
 ```
 
 ## Java Memory Model
