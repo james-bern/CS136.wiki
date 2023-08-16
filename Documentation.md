@@ -16,7 +16,11 @@
     * If you would like to run the `main` of a different class, you can go into the `Interactions` pane, type `run ClassName`, and press `Enter`
         * This also lets you supply command line arguments, *e.g.*, `run Main 42 Jim`
 1. if you get caught in an infinite loop, press `Reset`
- 
+
+## Close (a file)
+1. click on file in left pane
+1. press `Close`
+
 ## Find / Replace
 1. `Edit` -> `Find / Replace` (`Control + F` on Windows, `⌘ + F` on Mac)
 1. Fill in `Find Next` and `Replace Next`
