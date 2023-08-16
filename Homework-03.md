@@ -99,7 +99,7 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
 * **To get an A:**
     * Turn the starter code into a twin-stick shooter.
         * Make the game have two turrets instead of one. They should both fire at the player.
-        * Hold `I`, `J`, `K`, or `L` to make the player fire bullets up, left, down, or right.
+        * Hold `I`, `J`, `K`, or `L` to make the player fire bullets up, left, down, or right. These "player bullets" should be the same color as the player.
         * If the player gets hit by a turret bullet, the game should reset.
             * Just call `reset();` 🙂👍 
         * If the turret gets hit by a player bullet, that bullet should disappear.
@@ -122,7 +122,7 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
     * **Demo Checklist** 
         * The student should try to avoid repetition by creating functions and using arrays and for-loops.
             * The turrets should be stored using something like `Turret[] turrets;`.
-                * The turret array should be initialized in `setup` using something like `turret = new Turret[2];`
+                * The turret array should be initialized in `setup` using something like `turrets = new Turret[2];`
                 * The turret array should be iterated over in `loop` using something like this:
                     ```java
                     for (int turretIndex = 0; turretIndex < turrets.length; ++turretIndex) {
@@ -135,9 +135,13 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
                         for (Turret turret : turrets) {
                             ...
                         }
-            * Both the turrets and the player should fire bullets using something like `static void fireBullet(...) { ... }`, which will need to take the bullet's type (`Bullet.TYPE_PLAYER` or `BULLET.TYPE_TURRET`) as one of its arguments.
-            * The code should not have the same intersection math in 2 different places.
-                * They are welcome to write a function something like `boolean circleCircleIntersection(...) { ...}`, however this is probably not necessary.
+            * Both the turrets and the player should fire bullets using a function something like `static void fireBullet(...) { ... }`, which will need to take the bullet's type (`Bullet.TYPE_PLAYER` or `BULLET.TYPE_TURRET`) as one of its arguments.
+            * The circle-circle intersection code should be in exactly one place.
+                * Perhaps inside a function like `boolean circleCircleIntersection(...) { ...}`; perhaps not.
 
 
 # Starter Code
+## [Cow.java](https://raw.githubusercontent.com/james-bern/CS136/main/Cow.java)
+## HW03.java
+```java
+```
