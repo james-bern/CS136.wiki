@@ -9,12 +9,12 @@
         * Instead, they are _interpreted_ by another program called an **interpreter**
             * In this homework, we will write the world's simplest PostScript interpreter! 🎉
 
-* our PostScript programs will consist of **tokens**, which include...
+* Our PostScript programs will consist of **tokens**, including...
     * **booleans** like `true` and `false`
     * **doubles** like `4.0`
     * **Strings**, including...
         * built-in **functions** like `add`
-        * non-command **symbols** like `pi` or `pythag` (which let us define our own constants and functions)
+        * other (non-built-in) **symbols** like `pi` or `pythag` (which let us define our own constants and functions)
 
 * a PostScript interpreter chews through a PostScript program one token a time, from top to bottom
     * the interpreter will make use of a stack
