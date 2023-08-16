@@ -95,23 +95,29 @@ Week 03
     ++foo;
     ```
 
-1. What does this code print?
+1. Draw the contents of the `Vector2` referenced by `bar` after this code runs.
     ```java
     Vector2 foo = new Vector2(0.0, 0.0);
     Vector2 bar = foo;
     foo.x = 1.0;
-    System.out.println("(" + bar.x, + ", " + bar.y + ")");
     ```
 
 Week 04
 -------
 
-1. Draw the contents of `bar` after this code runs.
+1. Draw the contents of the `ArrayList` referenced by `bar` after this code runs.
     ```java
     ArrayList<Integer> foo = new ArrayList<>();
     foo.add(1);
     ArrayList<Integer> bar = foo;
     bar.add(2);
+    ```
+1. Assume foo's inner array is initially of length 4 and is resized by doubling its length. Draw the contents of **the inner array of** the `ArrayList` referenced by `foo` after this code runs.
+    ```java
+    ArrayList<Integer> foo = new ArrayList<>();
+    for (int i = 0; i < 5; ++i) {
+        foo.add(i);
+    }
     ```
 
 # Practice Final
