@@ -198,7 +198,7 @@ class TurretGame extends App {
         static final int TYPE_PLAYER = 0;
         static final int TYPE_TURRET = 1;
     }
-        
+    
     ////////////////////////////////////////////////////////////////////////////
     
     Player player;
@@ -226,7 +226,6 @@ class TurretGame extends App {
         bullets = new Bullet[256];
         for (int bulletIndex = 0; bulletIndex < bullets.length; ++bulletIndex) {
             bullets[bulletIndex] = new Bullet();
-            bullets[bulletIndex].radius = 2.0; // FORNOW: all bullets have same radius
         }
     }
     
@@ -246,12 +245,14 @@ class TurretGame extends App {
             for (int bulletIndex = 0; bulletIndex < bullets.length; ++bulletIndex) {
                 Bullet bullet = bullets[bulletIndex];
                 if (!bullet.alive) { // write to first empty ("dead") slot in bullets array
-                    bullet.alive = true;
-                    bullet.age = 0;
                     bullet.position = turret.position;
                     bullet.velocity = Vector2.directionVectorFrom(turret.position, player.position);
-                    bullet.type = Bullet.TYPE_TURRET;
+                    bullets[bulletIndex].radius = 2.0;
                     bullet.color = turret.color;
+                    bullet.alive = true;
+                    bullet.age = 0;
+                    bullet.type = Bullet.TYPE_TURRET;
+                    
                     break;
                 }
             }
