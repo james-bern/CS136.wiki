@@ -31,7 +31,6 @@ add    % 3
 sub    % 5
 5.0    % 6
 eq     % 7
-pstack % 8
 ```
 1. `4.0` is pushed to the stack
     ```
@@ -78,4 +77,3 @@ pstack % 8
     -----
     stack
     ```
-1. `pstack` prints the stack (which only contains `true`)
