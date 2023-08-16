@@ -107,12 +107,25 @@ double y = 2.0;
 System.out.println("(" + x + ", " + y + ")");
 ```
 
+# 🧮 java.lang.*
+**Some useful math-y functions.**
+```java
+class Math {
+    static double sqrt(double x); // square root of x
+
+    static double abs(double x); // absolute value of x
+    static int abs(int x);
+}
+
+```
+
+
 # 🔨 java.util.*
 **The official generic data structures that ship with Java. Nothing special; feel free to use them.**
 
 ## 💪 ArrayList
 **An automatically-expanding array, aka a stretchy buffer, dynamic array, vector, ... Internally, this is an array.**
-```c
+```java
 class ArrayList<Element> {
     int size();
     void add(Element element);
