@@ -108,8 +108,12 @@ System.out.println("(" + x + ", " + y + ")");
 ```
 
 # 🧮 java.lang.*
-**Some useful math-y functions.**
+**Some useful math-y stuff.**
 ```java
+class Double {
+    static final double POSITIVE_INFINITY;
+    static final double NEGATIVE_INFINITY;
+}
 class Math {
     static double sqrt(double x); // square root of x
 
