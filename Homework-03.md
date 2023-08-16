@@ -42,6 +42,7 @@ class Vector2 {
     }
 
     // // STATIC METHODS (NOT called on an instance of the Vector2 class)
+    // distance between points a and b
     static Vector2 distanceBetween(Vector2 a, Vector2 b) {
         Vector2 v = b.minus(a);
         return Math.sqrt(v.x * v.x + v.y * v.y);
