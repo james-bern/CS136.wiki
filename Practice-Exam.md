@@ -95,11 +95,12 @@ Week 03
     ++foo;
     ```
 
-1. Draw the contents of `bar` after this code runs.
+1. What does this code print?
     ```java
     Vector2 foo = new Vector2(0.0, 0.0);
     Vector2 bar = foo;
     foo.x = 1.0;
+    System.out.println("(" + bar.x, + ", " + bar.y + ")");
     ```
 
 Week 04
