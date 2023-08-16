@@ -4,6 +4,12 @@
 
 ## PostScript
 * PostScript is a cool little programming language.
+    * A (very simple) PostScript program consists of...
+        * **numbers** like `4.0`
+        * **booleans** like `true`
+        * **commands** like `add`
+    * A PostScript interpreter uses a stack.
+    
 ### [Documentation](https://personal.math.ubc.ca/~cass/courses/ps.html)
 ### examples
 ```ps
@@ -12,7 +18,9 @@
 add    % 3
 1.0    % 4
 sub    % 5
-pstack % 6
+5.0    % 6
+eq     % 7
+pstack % 8
 ```
 1. `4.0` is pushed to the stack
     ```
@@ -40,10 +48,23 @@ pstack % 6
     -----
     stack
     ```
-1. `sub` pops `1.0` and `6.0`, and pushes `6.0 - 1.0 = 5.0` to the stack
+1. `sub` pops `1.0` and `6.0`, and pushes `(6.0 - 1.0) => 5.0` to the stack
     ```
      5.0
     -----
     stack
     ```
-1. `pstack` prints the stack
+1. `5.0` is pushed to the stack
+    ```
+     5.0
+     5.0
+    -----
+    stack
+    ```
+1. `eq` pops `5.0` and `5.0`, and pushes `(5.0 == 5.0) => true` to the stack
+    ```
+    true
+    -----
+    stack
+    ```
+1. `pstack` prints the stack (which only contains `true`)
