@@ -1,0 +1,49 @@
+<img width="454" alt="image" src="https://github.com/james-bern/CS136/assets/5091875/8629464a-28ce-403a-9f72-8ffe7d8212e6">
+
+# (Before Class) README
+
+## PostScript
+* PostScript is a cool little programming language.
+### [Documentation](https://personal.math.ubc.ca/~cass/courses/ps.html)
+### examples
+```ps
+4.0    % 1
+2.0    % 2
+add    % 3
+1.0    % 4
+sub    % 5
+pstack % 6
+```
+1. `4.0` is pushed to the stack
+    ```
+     4.0
+    -----
+    stack
+    ```
+1. `2.0` is pushed to the stack
+    ```
+     2.0
+     4.0
+    -----
+    stack
+    ```
+1. `add` pops `2.0` and `4.0`, and pushes `4.0 + 2.0 = 6.0` to the stack
+    ```
+     6.0
+    -----
+    stack
+    ```
+1. `1.0` is pushed to the stack
+    ```
+     1.0
+     6.0
+    -----
+    stack
+    ```
+1. `sub` pops `1.0` and `6.0`, and pushes `6.0 - 1.0 = 5.0` to the stack
+    ```
+     5.0
+    -----
+    stack
+    ```
+1. `pstack` prints the stack
