@@ -173,20 +173,20 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
 ```java
 class TurretGame extends App {
     
-    class Player {
+    static class Player {
         Vector2 position;
         double radius;
         Vector3 color;
     }
     
-    class Turret {
+    static class Turret {
         Vector2 position;
         double radius;
         Vector3 color;
         int framesSinceFired;
     }
     
-    class Bullet {
+    static class Bullet {
         Vector2 position;
         Vector2 velocity;
         double radius;
