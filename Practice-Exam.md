@@ -1,9 +1,167 @@
+# Practice Midterm
+
 Week 00
 -------
 
 1. Write a Java program that, when run, prints `Hello, World`.
 
+1. What does this code print?
+```java
+for (int i = 0; i < 10; ++i) {
+    if (i == 3) {
+        break;
+    }
+    System.out.println(i);
+}
+```
+
+1. What does this code print?
+```java
+for (int i = 0; i < 10; ++i) {
+    if (i == 3) {
+        continue;
+    }
+    System.out.println(i);
+}
+```
+
 Week 01
 -------
 
-1. Implement a function `double sum(double[] array);` that returns the sum of the elements in `array`.
+1. What is the value of `i` after this code runs?
+    ```java
+    int i = 7 / 2;
+    ```
+1. What is the value of `i` after this code runs?
+    ```java
+    int i = 7 % 2;
+    ```
+1. What is the value of `i` after this code runs?
+    ```java
+    int i = 'C' - 'A';
+    ```
+1. What is the value of `i` after **each line of** this code runs?
+   ```java
+   int i = 0; // i = 0
+   ++i;       // i = ?
+   i++;       // i = ?
+   i *= 2;    // i = ?
+   i %= 3;    // i = ?
+   i /= i;    // i = ?
+   ```
+1. What is the value of `b` after this code runs?
+   ```java
+   boolean b = (2 + 2 == 5);
+   ```
+1. What is the value of `b` after this code runs?
+   ```java
+   boolean b = (2 + 2 == 5) || false;
+   b = !b;
+   ```
+1. What is the value of `b` after this code runs?
+   ```java
+   boolean b = ('f' >= 'a') && (2 + 2 == 4);
+   b = b && b;
+   ```
+1. What is the value of `string` after this code runs?
+   ```java
+   String string = "";
+   for (int i = 0; i < 10; ++i) {
+       if (i % 3 == 0) {
+           string += i;
+       }
+   }
+   ```
+1. Will this code compile? Why or why not?
+   ```java
+   class Main {
+       public static void main(String[] arguments) {
+           {
+               int a = 0;
+           }
+           System.out.println(a);
+       }
+   }
+   ```
+1. Your friend tells you that in Java you can increment a `double` using either of the `++` operators. Write a small program (or sequence of commands for the `Interactions` pane) that you can run to test whether your friend is telling the truth.
+
+Week 02
+-------
+
+1. Write a function `double sum(double[] array) { ... }` that returns the sum of the elements in `array`.
+1. Write a function `int indexOfMaximumElement(double[] array) { ... }` that returns the index of the maximum element in `array`.
+    * **Note:** If `array` is empty (has length = 0), function should return `-1`.
+    * **Hint:** `Double.POSITIVE_INFINITY`
+1. Draw the contents of `array` after this code runs.
+    ```java
+    int[] array = new int[5];
+    for (int i = 0; i < 7; ++i) {
+        array[i % array.length] = i;
+    }
+    ```
+1. Write a function `void reverseArrayInPlace(double[] array) { ... }` which reverses `array` in-place using swaps.
+1. Write a function `double[] reverseArrayOutOfPlace(double[] array) { ... }` which reverses `array` out-of-place by copying values into a new array. The input array must not be changed. The new (reversed) array is returned.
+1. Write a function `void bubbleSort(double[] array) { ... }` which sorts `array` using [bubble sort](https://en.wikipedia.org/wiki/Bubble_sort).
+    * **Hint:** Bubble sort is an in-place algorithm; you will need to use swaps.
+
+
+Week 03
+-------
+
+1. What is the value of `bar` after this code runs?
+    ```java
+    int foo = 1;
+    int bar = foo;
+    ++foo;
+    ```
+
+1. What will this code print? **Note:** Don't worry about "(x, y)" versus "[x, y]"; just get the numbers right.
+    ```java
+    Vector2 foo = new Vector2(0.0, 0.0);
+    Vector2 bar = foo;
+    foo.x = 1.0;
+    System.out.println(foo);
+    ```
+
+Week 04
+-------
+
+1. What will this code print?
+    ```java
+    ArrayList<Integer> foo = new ArrayList<>();
+    foo.add(1);
+    ArrayList<Integer> bar = foo;
+    bar.add(2);
+    System.out.println(bar);
+    ```
+1. Assume a `ToyArrayList` object's inner array is initially `[ null, null, null, null ]` (length = 4) and its `add(ElementType element)` method doubles the inner array's length if there's no room to add `element`. Draw the contents **of the inner array** of the array list referenced by `foo` after this code runs.
+    ```java
+    ToyArrayList<Integer> foo = new ToyArrayList<>();
+    for (int i = 0; i < 9; ++i) {
+        foo.add(foo.length);
+    }
+    ```
+
+# Practice Final
+
+Week 06
+-------
+
+Week 07
+-------
+
+Week 08
+-------
+
+Week 09
+-------
+
+Week 10
+-------
+
+Week 11
+-------
+
+Week 12
+-------
+

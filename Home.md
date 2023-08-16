@@ -9,36 +9,48 @@
 
 
 ### Links
+* [Documentation](https://github.com/james-bern/CS136/wiki/Documentation)
+* [Help Hours](https://docs.google.com/spreadsheets/d/1RMnAX-a_dZqIZU0KUKtYfLQkDUp_5aErHFWLoeoXJ4Y/edit?usp=sharing)
+* [Lecture Videos](https://glow.williams.edu/courses/3735791/external_tools/360731)
+* [Submit Homework (Gradescope)](https://www.gradescope.com/courses/562860/assignments)
 
-[Documentation](https://github.com/james-bern/CS136/wiki/Documentation) |  [Lecture Videos](https://glow.williams.edu/) | [Help Hours](https://docs.google.com/spreadsheets/d/1RMnAX-a_dZqIZU0KUKtYfLQkDUp_5aErHFWLoeoXJ4Y/edit?usp=sharing) | [Kahoots](#) | [Practice Exam](https://github.com/james-bern/CS136/wiki/Practice-Exam)
+### Tentative Calendar
 
-### Calendar
+* **Homework** is due the week after it is released on Monday, at 9 pm in Gradescope
+* **Lectures** are Monday, Wednesday, Friday in ???
+    * Lecture Section 01: 9 - 9:50 am
+    * Lecture Section 02: 10 - 10:50 am
+* **Labs** are in TCL 217
+    * Lab Section 03: Wednesday, from 1 - 2:30 pm
+    * Lab Section 04: Wednesday, from 2:30 - 4 pm 
+    * Lab Section 05: Thursday, from 1 - 2:30 pm
+    * Lab Section 06: Thursday, from 2:30 - 4 pm
 
-* Homework is due the following week on **Monday, at 8 pm**.
-
-| Week | 👨‍🏫 Mon    | 🧙 Wed    | 👨‍🔬 Thu     | 🦉✨ Fri     | Slides                                                                                                                            | Tutorial                                                               | Homework                                                        |
+| Week | 👨‍🏫 Mon    | 🧙+👩‍🔬 Wed    | 👨‍🔬 Thu     | 🦉✨ Fri     | Slides                                                                                                                            | Tutorial                                                               | Homework                                                        |
 | :--: |  --:   |  --:   |  --:    |  --:    | --                                                                                                                                | :--:                                                                   | :--:                                                            |
-|  0   |        |        |         | Sep 08 | [hellO                             ](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week00.pdf) | [`HelloWorld`  ](https://github.com/james-bern/CS136/wiki/Tutorial-00) | [          ](https://github.com/james-bern/CS136/wiki/Homework-00) |
-|  1   |     11 |     13 |    _14_ |     15 | [primitives, operators, and scope  ](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week01.pdf) | [              ](https://github.com/james-bern/CS136/wiki/Tutorial-01) | [          ](https://github.com/james-bern/CS136/wiki/Homework-01) |
-|  2   |     18 |     20 |    _21_ |     22 | [arrays, while loops, and for loops](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week02.pdf) | [`ReverseArray`; `ForLoopToSetAVariable`](https://github.com/james-bern/CS136/wiki/Tutorial-02) | [          ](https://github.com/james-bern/CS136/wiki/Homework-02) |
-|  3   |     25 |     27 |    _28_ |     29 | [functions and objects             ](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week03.pdf) | [`state machine`        ](https://github.com/james-bern/CS136/wiki/Tutorial-03) | [`Automata`](https://github.com/james-bern/CS136/wiki/Homework-03) |
-|  4   | Oct 02 |     04 |    _05_ |  🏔 06 | [array list                        ](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week04.pdf) | [`ToyArrayList`](https://github.com/james-bern/CS136/wiki/Tutorial-04) | [`Paint`   ](https://github.com/james-bern/CS136/wiki/Homework-04) |
-|  5   |        |     11 | 📝 _12_ |  🏔 13 | [midterm review                    ](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week05.pdf) | [              ](https://github.com/james-bern/CS136/wiki/Tutorial-05) | [          ](https://github.com/james-bern/CS136/wiki/Homework-05) |
-|  6   |     16 |     18 |    _19_ |  🏔 20 | [stacks and queues                 ](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week06.pdf) | [              ](https://github.com/james-bern/CS136/wiki/Tutorial-06) | [          ](https://github.com/james-bern/CS136/wiki/Homework-06) |
-|  7   |     23 |     25 |    _26_ |     27 | [hash tables                       ](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week07.pdf) | [              ](https://github.com/james-bern/CS136/wiki/Tutorial-07) | [          ](https://github.com/james-bern/CS136/wiki/Homework-07) |
-|  8   |     30 | Nov 01 |    _02_ |     03 | [linked lists                      ](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week08.pdf) | [              ](https://github.com/james-bern/CS136/wiki/Tutorial-08) | [          ](https://github.com/james-bern/CS136/wiki/Homework-08) |
-|  9   |     06 |     08 |    _09_ |     10 | [trees                             ](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week09.pdf) | [              ](https://github.com/james-bern/CS136/wiki/Tutorial-09) | [          ](https://github.com/james-bern/CS136/wiki/Homework-09) |
-| 10   |     13 |     15 |    _16_ |     17 | [XXX                               ](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week10.pdf) | [              ](https://github.com/james-bern/CS136/wiki/Tutorial-10) | [          ](https://github.com/james-bern/CS136/wiki/Homework-10) |
-| 11   |     20 |        |         |        | [---                               ](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week11.pdf) | [              ](https://github.com/james-bern/CS136/wiki/Tutorial-11) | [          ](https://github.com/james-bern/CS136/wiki/Homework-11) |
-| 12   |     27 |     29 |    _30_ |     01 | [XXX                               ](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week12.pdf) | [              ](https://github.com/james-bern/CS136/wiki/Tutorial-12) | [          ](https://github.com/james-bern/CS136/wiki/Homework-12) |
-| 13   | Dec 04 |     06 |    _07_ |     08 | [XXX                               ](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week13.pdf) | [              ](https://github.com/james-bern/CS136/wiki/Tutorial-13) | [          ](https://github.com/james-bern/CS136/wiki/Homework-13) |
+|  0   |      🌞|     🌞 |     🌞  | Sep 08 | [hello](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week00.pdf) | [Paging Dr. Java](https://github.com/james-bern/CS136/wiki/Tutorial-00) | [Text Adventure<br>(tentative)](https://github.com/james-bern/CS136/wiki/Homework-00) |
+|  1   |     11 |     13 |    14 |     15 | [primitives, operators, loops, & scope](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week01.pdf) | [Practice Exam Problems](https://github.com/james-bern/CS136/wiki/Practice-Exam) | [FUNdaMENTALs<br>(tentative)](https://github.com/james-bern/CS136/wiki/Homework-01) |
+|  2   |     18 |     20 |    21 |     22 | [arrays & big O](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week02.pdf) | [More Practice Exam Problems](https://github.com/james-bern/CS136/wiki/Practice-Exam) | [Automata<br>(tentative)](https://github.com/james-bern/CS136/wiki/Homework-02) |
+|  3   |     25 |     27 |    28 |     29 | [functions & classes](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week03.pdf) | [`class Automaton1D`](https://github.com/james-bern/CS136/wiki/Tutorial-03) | [Turret Game<br>(tentative)](https://github.com/james-bern/CS136/wiki/Homework-03) |
+|  4   | Oct 02 |     04 |    05 |  🏔 06 | [array list](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week04.pdf) | [`ToyArrayList`](https://github.com/james-bern/CS136/wiki/Tutorial-04) | [Flip Book<br>(tentative)](https://github.com/james-bern/CS136/wiki/Homework-04) |
+|  5   |      📚|     11 | ✏️ **12** |  🏔 13 | [midterm review](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week05.pdf) | [Practice Midterm<br>(available now!)](https://github.com/james-bern/CS136/wiki/Practice-Exam) | ✏️[](https://github.com/james-bern/CS136/wiki/Homework-05) |
+|  6   |     16 |     18 |    19 |  🏔 20 | [stacks & queues](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week06.pdf) | [`ToyStack` & `ToyQueue`](https://github.com/james-bern/CS136/wiki/Tutorial-06) | [PostScript Interpreter<br>(tentative)](https://github.com/james-bern/CS136/wiki/Homework-06) |
+|  7   |     23 |     25 |    26 |     27 | [hash tables](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week07.pdf) | [`ToyHashTable`](https://github.com/james-bern/CS136/wiki/Tutorial-07) | [Text Generator<br>(tentative)](https://github.com/james-bern/CS136/wiki/Homework-07) |
+|  8   |     30 | Nov 01 |    02 |     03 | [linked lists](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week08.pdf) | [`ToySinglyLinkedList`](https://github.com/james-bern/CS136/wiki/Tutorial-08) | [???<br>(tentative)](https://github.com/james-bern/CS136/wiki/Homework-08) |
+|  9   |     06 |     08 |    09 |     10 | [trees & graphs](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week09.pdf) | [`ToyTree`](https://github.com/james-bern/CS136/wiki/Tutorial-09) | [Lexicon Trie<br>(tentative)](https://github.com/james-bern/CS136/wiki/Homework-09) |
+| 10   |     13 |     15 |    16 |     17 | [search and sort](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week10.pdf) | [`ToyBinarySearchTree`](https://github.com/james-bern/CS136/wiki/Tutorial-10) | [Sorting<br>(tentative)](https://github.com/james-bern/CS136/wiki/Homework-10) |
+| 11   |     20 |     🦃|      🦃|     🦃| [heap sort and/or radix sort](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week11.pdf) | 🦃[](https://github.com/james-bern/CS136/wiki/Tutorial-11) | 🦃[](https://github.com/james-bern/CS136/wiki/Homework-11) |
+| 12   |     27 |     29 |    30 |     01 | [recursion & dynamic programing](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week12.pdf) | [Subset Sum](https://github.com/james-bern/CS136/wiki/Tutorial-12) | [Recursion<br>(tentative)](https://github.com/james-bern/CS136/wiki/Homework-12) |
+| 13   | Dec 04 |     06 |    07 |     08 | [game design](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week13.pdf) | [Helicopter Game](https://github.com/james-bern/CS136/wiki/Tutorial-13) | [HelicopterGame<br>(tentative)](https://github.com/james-bern/CS136/wiki/Homework-13) |
+| | | | | | | [Practice Final<br>(available now!)](https://github.com/james-bern/CS136/wiki/Practice-Exam) | |
 
 * 👨‍🏫 Lecture (I'll introduce the major facts for the week)
 * 🧙 Tutorial (Bring your laptop; we'll code together in groups)
 * 👨‍🔬 Lab (Work on the homework)
 * 🦉✨ Kahoot! and Advanced Topics
-* 📝 Exam
+* ✏️ Exam
 * 🏔 Mountain Day?
+* 🌞📚🦃 No Class
 ---
 
 # Syllabus
@@ -67,9 +79,9 @@
         * Is data that tends to be passed around together pulled out into classes?
 
 * Homework is graded on this **scale**:
-    * **A** (95): Homework that is correct and reasonably clear.
-    * **B** (85): Homework with some incorrectness or major clarity issues.
-    * **C** (75): Homework with major incorrectness or extreme clarity issues.
+    * **A** (95): Homework that is complete, correct, and reasonably clear.
+    * **B** (85): Homework with some incompleteness, some incorrectness, or major clarity issues.
+    * **C** (75): Homework with major incompleteness, major incorrectness, or extreme clarity issues.
     * **D** (65): Homework that does not compile.  
     * **S** (A+): A-tier homework that goes above and beyond (either by completing a challenging extra credit question or by pushing the regular assignment further than anticipated)
 
@@ -91,7 +103,3 @@
 ## Health and Accessibility Resources
 
 * Students with disabilities or disabling conditions who experience barriers in this course are encouraged to contact me to discuss options for access and full course participation. The Office of Accessible Education is also available to facilitate the removal of barriers and to ensure access and reasonable accommodations.  Students with documented disabilities or disabling conditions of any kind who may need accommodations for this course or who have questions about appropriate resources are encouraged to contact the Office of Accessible Education at [oaestaff@williams.edu](mailto:oaestaff@williams.edu).
-
----
-
-* owl by hjm -- https://ascii.co.uk/art/owl

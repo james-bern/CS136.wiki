@@ -1,111 +1,54 @@
+# 🩺 DrJava
 
-# 🐮 CS136 Stuff
-## 🦇 buildAndRun.bat
+**DrJava is the best IDE ever.**
 
-A tiny, cross-platform build script that clears your terminal, builds all *.java files in the current directory, runs the main method in a class of your choice, and deletes all *.class files when it's done.
+## Open...
+1. `File` -> `Open...`
+1. Select files
+    * You can multi-select a range of files by clicking on the first file in the range and then clicking on the last file in the range while holding `Shift`
+    * You can multi-select individual files by clicking on each file while holding `Control`
+1. press `Open`
 
-Please use this script! It will protect you from all sorts of weirdness, e.g., forgetting to build before you run.
-* **Mac:** in zsh or bash, call `source buildAndRun.bat NameOfClassWhoseMainYouWantToRun`
-   * **alternative (recommended):** call `./buildAndRun.bat NameOfClassWhoseMainYouWantToRun`, provided that you have previously called `chmod +x buildAndRun.bat` to make the build script _exectuable_
-* **Windows:** in cmd, call `buildAndRun.bat NameOfClassWhoseMainYouWantToRun`
+## Compile and Run
+1. press `Compile`
+1. press `Run`
+    * This will run the `main` of the first class in the file you currently have open.
+    * If you would like to run the `main` of a different class, you can go into the `Interactions` pane, type `run ClassName`, and press `Enter`
+        * This also lets you supply command line arguments, *e.g.*, `run Main 42 Jim`
+1. if you get caught in an infinite loop, press `Reset`
 
-**Note:** Please get used to pressing the `Tab` key so you don't have to type out an entire filename. E.g., instead of typing `buildAndRun.bat`, instead type `b` and then press `Tab`. Additionally, your terminal has a history, which you can access by pressing the up arrow key. To rerun the command you just ran, you can press the up arrow key once and then press `Enter`.
+## Close (a file)
+1. click on file in left pane
+1. press `Close`
 
-**Note:** For convenience, the build script does NOT care whether you add the `.java` extension, _e.g._, `buildAndRun.bat Tetris` and `buildAndRun.bat Tetris.java` are equivalent. The second version is more amenable to tab completion; e.g., I might type `b`, then press `Tab`, then type `Space`, then type `T`, then press `Tab`, and then finally press `Enter`.
+## Find / Replace
+1. `Edit` -> `Find / Replace` (`Control + F` on Windows, `⌘ + F` on Mac)
+1. Fill in `Find Next` and `Replace Next`
+1. `Replace` one at a time to be careful; `Replace All` to yolo it.
 
-## 🐄 Cow
-**The Cow class provides some useful static methods and cute static variables.**
-```java
-class Cow {
-    // Crashes the program if b is false.
-    // Super duper useful! Use this!
-    static void ASSERT(boolean b);
+## Debug
+1. press `Compile`
+1. `Debugger` -> `Debug Mode`
+1. Click and drag the vertical separator to the right so you can see your `Watches`
+1. Right-click on a line (Control-click on Mac) -> `Toggle Breakpoint`
+1. press `Run`
+1. Debug
+    * `Resume`, `Step Into`, `Step Over`, `Step Out`
+    * In `Watches`, double-click white box under `Name`, type variable name, press `Enter`
 
-    // Prints the actual contents of an array.
-    // ☠️ If array is generic AND member of another class, crashes in horrifying fashion.
-    static void printArray(ElementType[] array);
+## What if I don't like Dr Java?
+* First, how dare you.
+* Second, you can compile in a Terminal 🙂👍 (DrJava is great, but its printing is horrifyingly slow and it's good to know how to compile in a Terminal regardless)
+    1. `javac FileName.java` to compile a file
+        * `javac FileName0.java FileName1.java ...` to compile multiple files
+        * `javac *.java` to compile all Java files in the current directory
+    1. `java ClassName` to run the `main` in class `ClassName`
 
-    // Returns a random double.
-    // FORNOW: Always starts with the same random seed.
-    static double randomDouble();
-
-    // TODO static Scanner fileScanner
-
-    // Names of all 151 Pokemon.
-    static String[] pokemon;
-}
-```
-
-### examples
-
-```java
-Cow.ASSERT(2 + 2 == 5);
-```
-
-```java
-for (int i = 0; i < Cow.pokemon.length; ++i) {
-    System.out.println(i + ": " + Cow.pokemon[i]); 
-} 
-```
-
-## 🏹 Vector2, Vector3
-**Simple 2D and 3D mathematical vectors.**
-```java
-class Vector2 {
-}
-```
-
-## 
-
-## 🎨 App
-**The App class makes it easy to write games and other interactive applications.**
-
-```java
-class App {
-    // TODO
-    App(...);
-
-    // To run an App, create a new instance of it and call its run.
-    // This method calls setup() and starts looping.
-    void run();
-    void run(...); // TODO
-
-    // This method is called once before the app starts looping, and whenever the user presses 'R'.
-    // It sets up (or resets) the app state.
-    // You may optionally implement this method in the child class.
-    void setup();
-
-    // This method is called once per frame until the user presses 'Q'.
-    // It updates the app state and draws everything.
-    // You must implement this method in the child class.
-    void loop();
-
-    Vector2 mousePosition;
-    boolean mousePressed;
-    boolean mouseHeld;
-    boolean mouseReleased;
-}
-```
-
-### examples
-
-```java
-class Paint extends App {
-    public static void main(String[] arguments) {
-        new Paint().run();
-    }
-    void setup() {
-    }
-    void loop() {
-    }
-}
-```
-
-
-# ☕️ Java basics
+# ☕️ Java
+**Java is a programming language.**
 
 ## 🅰️ array
-**TODO: A sequence of contiguous elements. For primitive types, they** 
+**A fixed-size sequence of elements of the same type.** 
 ```c
 class Element[] {
     final int length;
@@ -113,13 +56,12 @@ class Element[] {
 ```
 
 * ```int[] array = new int[16];``` creates a new array (in this case, of 16 ints)
-* ```double[] array = { 42.0, 0.0, -1.0 };``` creates and initializes an array (in this case, of 3 doubles 42.0, 0.0, and -1.0)
+* ```double[] array = { 42.0, 0.0, -1.0 };``` creates and initializes an array (in this case, of 3 doubles)
 * ```array[i] = foo;``` sets the i-th element of an array (in this case, to foo)
 * ```foo = array[i];``` gets the i-th element of an array (and, in this case, assigns it to foo)
 
 ```c
 int[] array = { 3, 9, 81 };
-Cow.print(array);
 ```
 
 ```c
@@ -127,28 +69,22 @@ int[] array = new int[8];
 for (int i = 0; i < array.length; ++i) {
     array[i] = i;
 }
-Cow.print(array);
 ```
 
 ```c
 int[] array = { 1, 2, 3, 4, 5 };
 
-System.out.print("before being reversed: ");
-Cow.print(array);
-
+// reverse array
 for (int i = 0; i < array.length / 2; ++i) {
     int j = (array.length - 1) - i;
     int tmp = array[i];
     array[i] = array[j];
     array[j] = tmp;
 }
-
-System.out.print(" after being reversed: ");
-Cow.print(array);
 ```
 
 ## 🧵 String
-**Internally, this is pretty much just an array of characters.**
+**Internally, this is an array of characters.**
 ```c
 class String {
     int length();
@@ -172,9 +108,10 @@ System.out.println("(" + x + ", " + y + ")");
 ```
 
 # 🔨 java.util.*
+**The official generic data structures that ship with Java. Nothing special; feel free to use them.**
 
 ## 💪 ArrayList
-**An automatically-expanding array, aka a stretchy buffer, dynamic array, vector, ... Internally, this is pretty much just an array.**
+**An automatically-expanding array, aka a stretchy buffer, dynamic array, vector, ... Internally, this is an array.**
 ```c
 class ArrayList<Element> {
     int size();
@@ -202,10 +139,10 @@ arrayList.removeElementAt(0);
 System.out.println(arrayList); // [81]
 ```
 
-## 🗺️ Hashtable
+## 🗺️ HashMap
 **A map/dictionary (similar to Python or Lua's dictionary). Internally, this is an array.**
 ```c
-class Hashtable<Key, Value> {
+class HashMap<Key, Value> {
     void put(Key key, Value value);
     Value get(Key key);
     int size();
@@ -215,7 +152,7 @@ class Hashtable<Key, Value> {
 ```
 
 ```c
-Hashtable<String, Integer> table = new Hashtable<String, Integer>();
+HashMap<String, Integer> table = new HashMap<String, Integer>();
 table.put("Ekans", 23);
 table.put("Arbok", 24);
 table.put("Jigglypuff", -1);
@@ -232,8 +169,170 @@ for (String key : table.keySet()) {
 System.out.println("}");
 ```
 
+# 🐮 Cow.java
+**A little file Jim wrote to help you make games and stuff.**
+## 🏹 Vector2, Vector3
+**Simple 2D and 3D mathematical vectors. Usually, `Vector2` is used for math and `Vector3` is used for colors.**
+```java
+class Vector2 {
+    double x;
+    double y;
 
-### safe
-To compile/build a file Main.java, we can call ```javac Main.java``` from the command line. This will create a file Main.class. To run Main.class, we can call ```java Main``` from the command line.
+    // constructors
+    Vector2(); // (0.0, 0.0)
+    Vector2(double x, double y); // (x, y)
+    Vector2(Vector2 other); // (other.x, other.y)
+    Vector2(double s); // (s, s)
 
-To do both in a single command, we can call ```javac Main.java && java Main```.
+    // arithmetic operators
+    Vector2 plus(Vector2 other); // this + other
+    Vector2 minus(Vector2 other); // this - other
+    Vector2 times(double scalar); // scalar * this
+    Vector2 dividedBy(double scalar); // (1.0 / scalar) * this
+
+    // other non-static methods
+    double length(); // distance formula: Math.sqrt(x * x + y * y)
+    double squaredLength(); // length * length
+    Vector2 directionVector(); // unit (length = 1) vector pointing in same direction as this
+
+    // static methods
+    static double distanceBetween(Vector2 a, Vector2 b); // distance between points a and b
+    static Vector2 directionVectorFrom(Vector2 a, Vector2 b); // unit (length = 1) vector pointing from a to b
+
+    // constants
+    static final Vector2 right; // ( 1.0,  0.0)
+    static final Vector2 left;  // (-1.0,  0.0)
+    static final Vector2 up;    // ( 0.0,  1.0)
+    static final Vector2 down;  // ( 0.0, -1.0)
+}
+```
+```java
+class Vector3 {
+    double x;
+    double y;
+    double z;
+
+    // constructors
+    Vector3(); // (0.0, 0.0, 0.0)
+    Vector3(double x, double y, double z); // (x, y, z)
+    Vector3(Vector3 other); // (other.x, other.y, other.z)
+    Vector3(double s); // (s, s, s)
+
+    // constants
+    static final Vector3 red;
+    static final Vector3 yellow;
+    static final Vector3 green;
+    static final Vector3 cyan;
+    static final Vector3 blue;
+    static final Vector3 magenta;
+    static final Vector3 black;
+    static final Vector3 gray;
+    static final Vector3 white;
+
+    // returns a color from a silly cyclic rainbow colormap
+    // NOTE: t is wrapped to the internal [0.0, 1.0)
+    static Vector3 rainbowSwirl(double t);
+}
+```
+
+## 
+
+## 🎨 App
+**The App class makes it easy to write games and other interactive applications.**
+
+```java
+class App {
+    // To run an App, create a new instance of it and call this method.
+    // This method calls setup() once and then calls loop() over and over.
+    void run();
+
+    // This method is called once before the app starts looping, and whenever the user presses 'R'.
+    // It sets up (or resets) the app state.
+    // You may implement this method in the child class.
+    void setup();
+
+    // This method is called once per frame until the user presses 'Q'.
+    // It updates the app state and draws everything.
+    // You may implement this method in the child class.
+    void loop();
+
+    // input
+    Vector2 mousePosition;
+    boolean mousePressed = false;
+    boolean mouseHeld = false;
+    boolean mouseReleased = false;
+    boolean keyHeld(int key);
+    boolean keyPressed(int key);
+    boolean keyReleased(int key);
+    boolean keyToggled(int key);
+
+    // draw
+    void drawLine(Vector2 pointA, Vector2 pointB, Vector3 color);
+    void drawCircle(Vector2 center, double radius, Vector3 color);
+    void drawCenterRectangle(Vector2 center, Vector2 size, Vector3 color);
+    void drawCornerRectangle(Vector2 cornerA, Vector2 cornerB, Vector3 color);
+
+    // window
+    void setWindowBackgroundColor(double red, double green, double blue);
+    void setWindowBackgroundColor(Vector3 color);
+    void setWindowSizeInWorldUnits(double width, double height);
+    void setWindowCenterInWorldUnits(double x, double y);
+    void setWindowHeightInPixels(int height);
+    void setWindowTopLeftCornerInPixels(int x, int y);
+}
+```
+
+```java
+class ExampleApp extends App {
+    Vector2 chaserPosition;
+    double time;
+
+    void setup() {
+        chaserPosition = new Vector2();
+        time = 0.0;
+    }
+
+    void loop() {
+        if (!keyToggled('P')) { time += 0.0167; }
+        if (mouseHeld) {
+            chaserPosition = chaserPosition.plus(Vector2.directionVectorFrom(chaserPosition, mousePosition));
+        }
+        drawLine(chaserPosition, mousePosition, Vector3.white);
+        drawCircle(chaserPosition, 2.0, Vector3.rainbowSwirl(time));
+        drawCenterRectangle(mousePosition, new Vector2(4.0), Vector3.cyan);
+    }
+
+    public static void main(String[] arguments) {
+        App app = new ExampleApp();
+        app.setWindowBackgroundColor(Vector3.black);
+        app.setWindowSizeInWorldUnits(64.0, 64.0);
+        app.setWindowCenterInWorldUnits(0.0, 0.0);
+        app.setWindowHeightInPixels(512);
+        app.setWindowTopLeftCornerInPixels(64, 64);
+        app.run();
+    }
+}
+```
+
+# ✂️ Snippets
+**Some useful little things for you to copy and paste into your code.**
+```java
+// The names of the first 151 Pokemon in order.
+final static String[] pokemon = { "Bulbasaur", "Ivysaur", "Venusaur", "Charmander", "Charmeleon", "Charizard", "Squirtle", "Wartortle", "Blastoise", "Caterpie", "Metapod", "Butterfree", "Weedle", "Kakuna", "Beedrill", "Pidgey", "Pidgeotto", "Pidgeot", "Rattata", "Raticate", "Spearow", "Fearow", "Ekans", "Arbok", "Pikachu", "Raichu", "Sandshrew", "Sandslash", "Nidoran♀", "Nidorina", "Nidoqueen", "Nidoran♂", "Nidorino", "Nidoking", "Clefairy", "Clefable", "Vulpix", "Ninetales", "Jigglypuff", "Wigglytuff", "Zubat", "Golbat", "Oddish", "Gloom", "Vileplume", "Paras", "Parasect", "Venonat", "Venomoth", "Diglett", "Dugtrio", "Meowth", "Persian", "Psyduck", "Golduck", "Mankey", "Primeape", "Growlithe", "Arcanine", "Poliwag", "Poliwhirl", "Poliwrath", "Abra", "Kadabra", "Alakazam", "Machop", "Machoke", "Machamp", "Bellsprout", "Weepinbell", "Victreebel", "Tentacool", "Tentacruel", "Geodude", "Graveler", "Golem", "Ponyta", "Rapidash", "Slowpoke", "Slowbro", "Magnemite", "Magneton", "Farfetch'd", "Doduo", "Dodrio", "Seel", "Dewgong", "Grimer", "Muk", "Shellder", "Cloyster", "Gastly", "Haunter", "Gengar", "Onix", "Drowzee", "Hypno", "Krabby", "Kingler", "Voltorb", "Electrode", "Exeggcute", "Exeggutor", "Cubone", "Marowak", "Hitmonlee", "Hitmonchan", "Lickitung", "Koffing", "Weezing", "Rhyhorn", "Rhydon", "Chansey", "Tangela", "Kangaskhan", "Horsea", "Seadra", "Goldeen", "Seaking", "Staryu", "Starmie", "Mr. Mime", "Scyther", "Jynx", "Electabuzz", "Magmar", "Pinsir", "Tauros", "Magikarp", "Gyarados", "Lapras", "Ditto", "Eevee", "Vaporeon", "Jolteon", "Flareon", "Porygon", "Omanyte", "Omastar", "Kabuto", "Kabutops", "Aerodactyl", "Snorlax", "Articuno", "Zapdos", "Moltres", "Dratini", "Dragonair", "Dragonite", "Mewtwo", "Mew" };}
+```
+```java
+// NOTE: This code does NOT work inside DrJava.
+// You must run your program in a regular Terminal if you want it to work.
+// Instructions for doing so are in Documentation under "What if I don't like DrJava?"
+static void sleepThenClearTerminal(int millisecondsToSleep) {
+    try {
+        Thread.sleep(millisecondsToSleep);
+        if (System.getProperty("os.name").contains("Windows")) {
+            new ProcessBuilder("cmd", "/c", "cls").inheritIO().start().waitFor();
+        } else {
+            System.out.print("\033\143");
+        } 
+    } catch (Exception exception) {
+    }
+}
+```
