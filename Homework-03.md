@@ -89,9 +89,9 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
 
 ## Circle-Circle Intersection
 * Consider two circles A and B.
-    * Circle A has center position $\mathbf{c}_A$ and radius $r_A$.
-    * Circle B has center position $\mathbf{c}_B$ and radius $r_B$.
-    * The two circles intersect if the distance between $\mathbf{c}_A$ and $\mathbf{c}_B$ is less than $r_A + r_B.$
+    * Circle A has center position $\mathbf{p}_A$ and radius $r_A$.
+    * Circle B has center position $\mathbf{p}_B$ and radius $r_B$.
+    * The two circles intersect if the distance between $\mathbf{p}_A$ and $\mathbf{p}_B$ is less than $r_A + r_B.$
 
 ## Skim the [Documentation](https://github.com/james-bern/CS136/wiki/Documentation#-vector2-vector3) for `Vector2`, `Vector3`, and `App`
 
