@@ -95,22 +95,24 @@ Week 03
     ++foo;
     ```
 
-1. Draw the contents of the `Vector2` referenced by `bar` after this code runs.
+1. What will this code print? **Note:** Don't worry about "(x, y)" versus "[x, y]"; just get the numbers right.
     ```java
     Vector2 foo = new Vector2(0.0, 0.0);
     Vector2 bar = foo;
     foo.x = 1.0;
+    System.out.println(foo);
     ```
 
 Week 04
 -------
 
-1. Draw the contents of the `ArrayList` referenced by `bar` after this code runs.
+1. What will this code print?
     ```java
     ArrayList<Integer> foo = new ArrayList<>();
     foo.add(1);
     ArrayList<Integer> bar = foo;
     bar.add(2);
+    System.out.println(bar);
     ```
 1. Assume a `ToyArrayList` object's inner array is initially `[ null, null, null, null ]` (length = 4) and its `add(ElementType element)` method doubles the inner array's length if there's no room to add `element`. Draw the contents **of the inner array** of the array list referenced by `foo` after this code runs.
     ```java
