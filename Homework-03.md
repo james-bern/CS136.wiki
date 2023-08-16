@@ -160,19 +160,19 @@ class TurretGame extends App {
     
     class Turret {
         Vector2 position;
-        int framesSinceFired;
         double radius;
         Vector3 color;
+        int framesSinceFired;
     }
     
     class Bullet {
         Vector2 position;
         Vector2 velocity;
+        double radius;
+        Vector3 color;
         boolean alive;
         int age;
         int type;
-        double radius;
-        Vector3 color;
         
         static final int TYPE_PLAYER = 0;
         static final int TYPE_TURRET = 1;
