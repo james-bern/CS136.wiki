@@ -11,7 +11,7 @@
     * A PostScript interpreter uses a stack.
     
 ### [Documentation](https://personal.math.ubc.ca/~cass/courses/ps.html)
-### examples
+### simple example
 ```ps
 4.0    % 1
 2.0    % 2
