@@ -20,8 +20,9 @@
     * the interpreter ignores comments, which start with a `%`
     
 ## [PostScript Reference (`Control + F` / `⌘ + F` is your friend)](https://personal.math.ubc.ca/~cass/courses/ps.html)
-## simple example
+## simple example program
 ```ps
+% (((4 + 2) - 1) == 5)
 4.0    % 1
 2.0    % 2
 add    % 3
