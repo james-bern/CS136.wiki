@@ -112,7 +112,7 @@ Week 04
     ArrayList<Integer> bar = foo;
     bar.add(2);
     ```
-1. Assume a `ToyArrayList` object's inner array is initially `[ null, null, null, null ]` (length = 4) and its `add(...)` method resizes by doubling the inner array's length. Draw the contents of the **inner array** of the array list referenced by `foo` after this code runs.
+1. Assume a `ToyArrayList` object's inner array is initially `[ null, null, null, null ]` (length = 4) and its `add(ElementType element)` method doubles the inner array's length if there's no room to add `element`. Draw the contents **of the inner array** of the array list referenced by `foo` after this code runs.
     ```java
     ToyArrayList<Integer> foo = new ToyArrayList<>();
     for (int i = 0; i < 9; ++i) {
