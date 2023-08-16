@@ -5,6 +5,26 @@ Week 00
 
 1. Write a Java program that, when run, prints `Hello, World`.
 
+1. What does this code print?
+```java
+for (int i = 0; i < 10; ++i) {
+    if (i == 3) {
+        break;
+    }
+    System.out.println(i);
+}
+```
+
+1. What does this code print?
+```java
+for (int i = 0; i < 10; ++i) {
+    if (i == 3) {
+        continue;
+    }
+    System.out.println(i);
+}
+```
+
 Week 01
 -------
 
