@@ -13,7 +13,7 @@ class Vector2 {
     double y;
 
     // // toString() is a special Java method that is called automatically by System.out.print*
-    String toString() {
+    public String toString() {
         return "(" + x + ", " + y + ")";
     }
 
