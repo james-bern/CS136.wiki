@@ -176,7 +176,6 @@ class TurretGame extends App {
         
         static final int TYPE_PLAYER = 0;
         static final int TYPE_TURRET = 1;
-
     }
         
     ////////////////////////////////////////////////////////////////////////////
