@@ -139,7 +139,7 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
                             ...
                         }
             * Both the turrets and the player should fire bullets using a function something like `void fireBullet(...) { ... }`, which will need to take the bullet's type (`Bullet.TYPE_PLAYER` or `BULLET.TYPE_TURRET`) as one of its arguments.
-            * The circle-circle intersection code should be in exactly one place.
+            * The circle-circle intersection math code should be in exactly one place.
                 * Perhaps inside a function like `boolean circleCircleIntersection(...) { ...}`; perhaps not.
 
 
