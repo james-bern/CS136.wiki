@@ -12,6 +12,11 @@ class Vector2 {
     double x;
     double y;
 
+    // // toString() is a special Java method that is called automatically by System.out.print*
+    String toString() {
+        return "(" + x + ", " + y + ")";
+    }
+
     // // constructors
     // Option A: default constructor (instance variables cleared to zero automatically)
     Vector2() { }
