@@ -10,10 +10,11 @@
             * In this homework, we will write the world's simplest PostScript interpreter! 🎉
 
 * our PostScript programs will consist of **tokens**, which include...
-    * **numbers** like `4.0`
+    * **doubles** (numbers) like `4.0`
     * **booleans** like `true` and `false`
-    * **commands** like `add` (basically built-in functions)
-    * non-command **symbols** like `pi` or `pythag` (which let us define our own constants and functions)
+    * **Strings**, including...
+        * built-in **functions** like `add`
+        * non-command **symbols** like `pi` or `pythag` (which let us define our own constants and functions)
 
 * a PostScript interpreter chews through a PostScript program one token a time, from top to bottom
     * the interpreter will make use of a stack
