@@ -112,6 +112,8 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
             * When turret gets hit it should flash a different colors.
             * More weapons.
             * Particle effects.
+            * Make the turret chase you around.
+            * More enemies.
             * ???
 
 # Submission Instructions
