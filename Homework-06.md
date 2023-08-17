@@ -61,10 +61,10 @@ stack
 ```
 ### pi <- 3.14; tau <- (pi + pi)
 ```ps
-pi 3.14 def tau pi pi add def
+/pi 3.14 def /tau pi pi add def
 ```
 ```
-> pi
+> /pi
 
 pi
 ----- 
@@ -82,7 +82,7 @@ stack
 ----- 
 stack + map {pi=3.14}
 
-> tau
+> /tau
 
 tau
 ----- 
@@ -114,4 +114,5 @@ stack + map {pi=3.14}
 
 ----- 
 stack + map {pi=3.14, tau=6.28}
+
 ```
