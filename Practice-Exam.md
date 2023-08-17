@@ -25,6 +25,18 @@ for (int i = 0; i < 10; ++i) {
 }
 ```
 
+1. Will this code compile? Why or why not?
+   ```java
+   class Main {
+       public static void main(String[] arguments) {
+           {
+               int a = 0;
+           }
+           System.out.println(a);
+       }
+   }
+   ```
+
 Week 01
 -------
 
@@ -72,15 +84,11 @@ Week 01
        }
    }
    ```
-1. Will this code compile? Why or why not?
+1. What does this code print?
    ```java
-   class Main {
-       public static void main(String[] arguments) {
-           {
-               int a = 0;
-           }
-           System.out.println(a);
-       }
+   String string = "";
+   for (char c = 'a'; c <= 'f'; ++c) {
+       System.out.print(c);
    }
    ```
 1. Your friend tells you that in Java you can increment a `double` using either of the `++` operators. Write a small program (or sequence of commands for the `Interactions` pane) that you can run to test whether your friend is telling the truth.
