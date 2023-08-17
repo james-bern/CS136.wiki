@@ -1,3 +1,5 @@
+**Note:** The exams will also test your knowledge of the homework. To prepare for those questions, practice doing (or redoing) the homework independently.
+
 # Practice Midterm
 
 Week 00
