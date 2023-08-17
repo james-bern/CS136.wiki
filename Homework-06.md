@@ -21,59 +21,110 @@
     * the interpreter ignores comments, which start with a `%`
     
 ## [PostScript Reference (`Control + F` / `⌘ + F` is your friend)](https://personal.math.ubc.ca/~cass/courses/ps.html)
-## simple example program
+## examples
+### simple
 ```ps
-% (((4 + 2) - 1) == 5)
-4.0    % 1
-2.0    % 2
-add    % 3
-1.0    % 4
-sub    % 5
-5.0    % 6
-eq     % 7
+4.0 2.0 add 1.0 sub 5.0 eq
 ```
-1. `4.0` is pushed to the stack
-    ```
-     4.0
-    -----
-    stack
-    ```
-1. `2.0` is pushed to the stack
-    ```
-     2.0
-     4.0
-    -----
-    stack
-    ```
-1. `add` pops `2.0` and `4.0`, and pushes `4.0 + 2.0 = 6.0` to the stack
-    ```
-     6.0
-    -----
-    stack
-    ```
-1. `1.0` is pushed to the stack
-    ```
-     1.0
-     6.0
-    -----
-    stack
-    ```
-1. `sub` pops `1.0` and `6.0`, and pushes `(6.0 - 1.0) => 5.0` to the stack
-    ```
-     5.0
-    -----
-    stack
-    ```
-1. `5.0` is pushed to the stack
-    ```
-     5.0
-     5.0
-    -----
-    stack
-    ```
-1. `eq` pops `5.0` and `5.0`, and pushes `(5.0 == 5.0) => true` to the stack
-    ```
-    true
-    -----
-    stack
-    ```
+```
+> 4.0
+
+4.0
+----- 
+stack
+
+> 2.0
+
+2.0
+4.0
+----- 
+stack
+
+> add
+
+6.0
+----- 
+stack
+
+> 1.0
+
+1.0
+6.0
+----- 
+stack
+
+> sub
+
+5.0
+----- 
+stack
+
+> 5.0
+
+5.0
+5.0
+----- 
+stack
+
+> eq
+
+true
+----- 
+stack
+```
+### using def
+```ps
+pi 3.14 def tau pi pi add def
+```
+```
+> pi
+
+pi
+----- 
+stack
+
+> 3.14
+
+3.14
+pi
+----- 
+stack
+
+> def
+
+----- 
+stack + map {pi=3.14}
+
+> tau
+
+tau
+----- 
+stack + map {pi=3.14}
+
+> pi
+
+3.14
+tau
+----- 
+stack + map {pi=3.14}
+
+> pi
+
+3.14
+3.14
+tau
+----- 
+stack + map {pi=3.14}
+
+> add
+
+6.28
+tau
+----- 
+stack + map {pi=3.14}
+
+> def
+
+----- 
+stack + map {pi=3.14, tau=6.28}
+```
