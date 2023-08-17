@@ -14,7 +14,7 @@
     * **doubles** like `4.0`
     * **Strings**, including...
         * built-in **functions** like `add`
-        * other (non-built-in) **symbols** like `pi` or `pythag` (which let us define our own constants and functions)
+        * other (non-built-in) **symbols**  starting with a `'/'` like `/pi` or `/pythag` (which let us define our own constants and functions)
 
 * a PostScript interpreter chews through a PostScript program one token a time, from top to bottom
     * the interpreter will make use of a stack
