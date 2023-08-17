@@ -131,8 +131,7 @@ Week 03
 
 Week 04
 -------
-
-1. What will this code print?
+1. What will this code print?  **Note:** Don't worry about "(a, b, c, ...)" versus "[a, b, c, ...]"; just get the elements right.
     ```java
     ArrayList<Integer> foo = new ArrayList<>();
     foo.add(1);
