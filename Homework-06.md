@@ -22,47 +22,34 @@
     
 ## [PostScript Reference (`Control + F` / `⌘ + F` is your friend)](https://personal.math.ubc.ca/~cass/courses/ps.html)
 ## examples
-### simple
+### (5 - 2) == 3
 ```ps
-4.0 2.0 add 1.0 sub 5.0 eq
+5.0 2.0 sub 3.0 eq
 ```
 ```
-> 4.0
+> 5.0
 
-4.0
+5.0
 ----- 
 stack
 
 > 2.0
 
 2.0
-4.0
------ 
-stack
-
-> add
-
-6.0
------ 
-stack
-
-> 1.0
-
-1.0
-6.0
+5.0
 ----- 
 stack
 
 > sub
 
-5.0
+3.0
 ----- 
 stack
 
-> 5.0
+> 3.0
 
-5.0
-5.0
+3.0
+3.0
 ----- 
 stack
 
@@ -72,7 +59,7 @@ true
 ----- 
 stack
 ```
-### using def
+### pi <- 3.14; tau <- (pi + pi)
 ```ps
 pi 3.14 def tau pi pi add def
 ```
