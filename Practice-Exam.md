@@ -1,4 +1,4 @@
-**Note:** The exams will also test your knowledge of the homework. To prepare for those questions, practice doing (or redoing) the homework independently.
+**Note:** These are sample standalone questions to test your knowledge of core concepts and facts. The exams will also test your knowledge of the homework. To prepare for those questions, practice doing (or redoing) the homework independently.
 
 # Practice Midterm
 
