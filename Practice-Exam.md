@@ -6,26 +6,24 @@ Week 00
 1. Write a Java program that, when run, prints `Hello, World`.
 
 1. What does this code print?
-```java
-for (int i = 0; i < 10; ++i) {
-    if (i == 3) {
-        break;
+    ```java
+    for (int i = 0; i < 10; ++i) {
+        if (i == 3) {
+            break;
+        }
+        System.out.println(i);
     }
-    System.out.println(i);
-}
-```
-
+    ```
 1. What does this code print?
-```java
-for (int i = 0; i < 10; ++i) {
-    if (i == 3) {
-        continue;
+    ```java
+    for (int i = 0; i < 10; ++i) {
+        if (i == 3) {
+            continue;
+        }
+        System.out.println(i);
     }
-    System.out.println(i);
-}
-```
-
-1. Will this code compile? Why or why not?
+    ```
+1. Does this code compile? Why or why not?
    ```java
    class Main {
        public static void main(String[] arguments) {
