@@ -1,3 +1,5 @@
+![](https://gifdb.com/images/thumbnail/kermit-keyboard-typing-4f0lo7iopip9gjjf.gif)
+
 # Starter Code
 
 * straight shot through `main`
