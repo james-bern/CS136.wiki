@@ -150,7 +150,7 @@ if (any.type == Token.TYPE_BOOLEAN) {
 ```
 
 # Rubric
-* **Note:** Unless you're starting from scratch or are otherwise feeling confident, only code inside of the `interpret(Token token);` function. 🙂👍
+* **Note:** (Unless you're starting from scratch) Only code inside of the `interpret(Token token);` function. 🙂👍
 * **To get a B:**
     * Implement an `interpret(Token token);` that can successfully run the first two example programs.
 
