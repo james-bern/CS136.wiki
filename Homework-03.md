@@ -92,7 +92,7 @@ c.y = a.y + b.y;
 ```math
 \displaylines{\mathbf{a} = \begin{bmatrix}1.0\\2.0\end{bmatrix}\\
 \mathbf{b} = \begin{bmatrix}3.0\\4.0\end{bmatrix}\\
-d\text{ is the distance from point }\mathbf{a}\text{ to point }\mathbf{b}}
+d\text{ is the distance between point }\mathbf{a}\text{ to point }\mathbf{b}}
 ```
 ```java
 Vector2 a = new Vector2(1.0, 2.0);
