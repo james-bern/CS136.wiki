@@ -161,11 +161,17 @@ System.out.println(arrayList); // [81]
 **A map/dictionary (similar to Python or Lua's dictionary). Internally, this is an array.**
 ```c
 class HashMap<Key, Value> {
-    void put(Key key, Value value);
-    Value get(Key key);
-    int size();
+    void put(Key key, Value value); // put a key-value pair into the map; overwrites old value if pair already exists
+    Value get(Key key); // get the value corresponding to key in the map; returns null if map doesn't contain key
+    int size(); // number of key-value pairs in the map
+    boolean containsKey(Key key);
+    boolean containsValue(Key key);
 
-    Set<Key> keySet(); // for (Key key : hashMap.keySet()) { ... }
+    // set of all keys in the hash map
+    // useful for for-each loops over the keys:
+    // for (Key key : hashMap.keySet()) { ... }
+    // NOTE: keys are not in any particular order
+    Set<Key> keySet(); 
 }
 ```
 
@@ -175,20 +181,19 @@ table.put("Ekans", 23);
 table.put("Arbok", 24);
 table.put("Jigglypuff", -1);
 table.put("Jigglypuff", 39);
-
 System.out.println(table.get("Jigglypuff")); // 39
-
 System.out.println(table.get("Ash Ketchum")); // null
-
-System.out.print("{ ");
+System.out.println(table.size()); // 3
 for (String key : table.keySet()) {
-    System.out.print("(" + key + ", " + map.get(key) + "), ");
+    System.out.println(key);
 }
-System.out.println("}");
+// Jigglypuff
+// Arbok
+// Ekans
 ```
 
 # 🐮 Cow.java
-**A little file Jim wrote to help you make games and stuff.**
+**A teeny tiny game engine.**
 ## 🏹 Vector2, Vector3
 **Simple 2D and 3D mathematical vectors. Usually, `Vector2` is used for math and `Vector3` is used for colors.**
 ```java
