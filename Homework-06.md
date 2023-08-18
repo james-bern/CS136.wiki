@@ -525,65 +525,22 @@ class Main {
         }
 
         void interpret(Token token) {
-            if (token.type == Token.TYPE_DOUBLE) {
-                stackPush(token);
-            } else if (token.type == Token.TYPE_LIST) {
-                stackPush(token);
-            } else if (token.type == Token.TYPE_STRING) {
-                String string = token.getString();
-                if (string.equals("pstack")) {
-                    stackPrint();
-                } else if (string.equals("dup")) {
-                    Token any = stackPopToken();
-                    stackPush(any);
-                    stackPush(any);
-                } else if (string.equals("exch")) {
-                    Token token2 = stackPopToken();
-                    Token token1 = stackPopToken();
-                    stackPush(token2);
-                    stackPush(token1);
-                } else if (string.equals("def")) {
-                    Token value = stackPopToken();
-                    String key = stackPopString();
-                    mapPut(key, value);
-                } else if (string.equals("sqrt")) {
-                    stackPush(Math.sqrt(stackPopDouble()));
-                } else {
-                    if (string.equals("add") || string.equals("sub") || string.equals("eq") || string.equals("neq") || string.equals("mul")) {
-                        double num2 = stackPopDouble();
-                        double num1 = stackPopDouble();
-                        if      (string.equals("add")) { stackPush(num1 +  num2);  }
-                        else if (string.equals("sub")) { stackPush(num1 -  num2);  }
-                        else if (string.equals("eq" )) { stackPush(num1 == num2); }
-                        else if (string.equals("neq")) { stackPush(num1 != num2); }
-                        else if (string.equals("mul")) { stackPush(num1 *  num2); }
-                    } else { 
-                        if (string.charAt(0) == '/') {
-                            stackPush(string.substring(1, string.length()));
-                        } else {
-                            Token any = mapGet(string);
-                            if (any.type == Token.TYPE_LIST) {
-                                interpret(any.getList());
-                            } else {
-                                interpret(any); // just pushes
-                            }
-                        }
-                    }
-                }
-            }
+            // TODO: Implement this function.
+            // NOTE: You can get an A with ~50 lines of code.
+            //       (But feel free to use more. Just not like...way more.)
         }
     }
 
     public static void main(String[] arguments) {
-        // Definitely write your own teeny tiny programs to help you develop.
+        // Definitely write your own teeny tiny PostScript programs to help you develop.
         // Implement one feature at a time!
         // A good program to start with is just "5.0"
 
-        String postScriptProgram = "5.0 2.0 sub 3.0 eq";
-        // String postScriptProgram = "/pi 3.14 def /tau pi pi add def";
-        // String postScriptProgram = "/pythag { dup mul exch dup mul add sqrt } def 3.0 4.0 pythag";
+        String program = "5.0 2.0 sub 3.0 eq";
+        // String program = "/pi 3.14 def /tau pi pi add def";
+        // String program = "/pythag { dup mul exch dup mul add sqrt } def 3.0 4.0 pythag";
 
-        ArrayList<Token> tokens = Token.tokenize(postScriptProgram);
+        ArrayList<Token> tokens = Token.tokenize(program);
 
         Interpreter interpreter = new Interpreter();
         interpreter.interpret(tokens);
