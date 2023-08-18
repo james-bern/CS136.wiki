@@ -79,8 +79,8 @@
 
 ### Token
 * Simple class that can represent any type of token.
-* Convenient getters with assert statements.
-* Static method to tokenize program.
+    * Convenient getters with assert statements.
+    * Static method to tokenize program.
 ```java
 class Token {
     int type; // type of Token; can be TYPE_BOOLEAN, TYPE_DOUBLE, or TYPE_STRING
@@ -98,9 +98,10 @@ class Token {
 ```
 
 ### Interpreter
-* Method to interpret a PostScript program that helpfully prints out the stack and map for you.
-* Method to interpret a single token (the only thing you need to implement).
-* Convenient methods for working with the stack and map with assert statements.
+* Class that wraps up the stack and the map
+    * Method to interpret a PostScript program that helpfully prints out the stack and map for you.
+    * Method to interpret a single token (the only thing you need to implement).
+    * Convenient methods for working with the stack and map with assert statements.
 ```java
 class Interpreter {
     void interpret(ArrayList<Token> tokens); // interprets a list of tokens
