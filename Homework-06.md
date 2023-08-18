@@ -17,8 +17,7 @@
         * other (non-built-in) **keys**
             * the first occurrence will start with a `'/'` like `/pi`
             * subsequent occurrences will not, and will be like `pi`
-
-* Our PostScript interpreter consumes one token at a time     
+    * ...and our PostScript interpreter consumes one token at a time
 
 * Our PostScript interpreter uses two data structures
     * a **stack** to store token we're still working with 
