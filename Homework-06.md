@@ -26,7 +26,7 @@
         * `def` will which will let us define our own constants and functions using `def`
 
 * 🚨 The order of arguments to PostScript functions can be confusing
-    * Consider `sub` which has the following documentation
+    * Consider `sub` which has the following documentation:
         ```
         sub
             num1 num2 sub
