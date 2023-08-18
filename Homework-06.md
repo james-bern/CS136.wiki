@@ -87,13 +87,15 @@ if (string.equals("sub")) {
 class Token {
     int type; // type of Token; can be TYPE_BOOLEAN, TYPE_DOUBLE, or TYPE_STRING
 
-    Token(boolean value); // creates a new boolean type token with given value
-    Token(double  value); // creates a new double  type token with given value
-    Token(String  value); // creates a new String  type token with given value
+    Token(boolean           value); // creates a new boolean type token with given value
+    Token(double            value); // creates a new double  type token with given value
+    Token(String            value); // creates a new string  type token with given value
+    Token(ArrayList<Token>  value); // creates a new list    type token with given value
 
-    boolean getBoolean(); // gets token's value as a boolean (crashes if not type boolean) 
-    double  getDouble();  // gets token's value as a double  (crashes if not type double) 
-    String  getString();  // gets token's value as a String  (crashes if not type String) 
+    boolean getBoolean(); // gets token's value as a  boolean          (crashes if not type boolean) 
+    double  getDouble();  // gets token's value as a  double           (crashes if not type double) 
+    String  getString();  // gets token's value as a  string           (crashes if not type string)
+    String  getList();    // gets token's value as an ArrayList<Token> (crashes if not type list) 
 
     static ArrayList<Token> tokenize(String postScriptProgram); // turns PostScript program into a list of tokens
 }
@@ -109,14 +111,16 @@ class Interpreter {
     void interpret(ArrayList<Token> tokens); // interprets a list of tokens
     void interpret(Token token); // interprets a single token
 
-    Token   stackPopToken();   // pops a Token from the stack
-    boolean stackPopBoolean(); // pops a Token from the stack and gets its value as a boolean (crashes if not type boolean)
-    double  stackPopDouble();  // pops a Token from the stack and gets its value as a double  (crashes if not type double)
-    String  stackPopString();  // pops a Token from the stack and gets its value as a String  (crashes if not type String)
-    void stackPush(Token   token); // pushes a Token with given value to the stack
-    void stackPush(boolean value); // creates a new boolean type token with given value and pushes it to the stack
-    void stackPush(double  value); // creates a new double  type token with given value and pushes it to the stack
-    void stackPush(String  value); // creates a new String  type token with given value and pushes it to the stack
+    Token             stackPopToken();   // pops a Token from the stack
+    boolean           stackPopBoolean(); // pops a Token from the stack and gets its value as a  boolean           (crashes if not type boolean)
+    double            stackPopDouble();  // pops a Token from the stack and gets its value as a  double            (crashes if not type double)
+    String            stackPopString();  // pops a Token from the stack and gets its value as a  String            (crashes if not type string)
+    ArrayList<Token>  stackPopList();    // pops a Token from the stack and gets its value as an ArrayList<Token>  (crashes if not type list)
+    void stackPush(Token             token); // pushes a Token with given value to the stack
+    void stackPush(boolean           value); // creates a new boolean type token with given value and pushes it to the stack
+    void stackPush(double            value); // creates a new double  type token with given value and pushes it to the stack
+    void stackPush(String            value); // creates a new string  type token with given value and pushes it to the stack
+    void stackPush(ArrayList<Token>  value); // creates a new list    type token with given value and pushes it to the stack
     
     void  mapPut(String key, Token value); // puts a key-value pair into the map
     Token mapGet(String key); // for the given key, looks up the corresponding value in the map (crashes if key not in map)
@@ -140,6 +144,8 @@ if (any.type == Token.TYPE_BOOLEAN) {
 } else if (any.type == Token.TYPE_STRING) {
     String string = any.getString();
     ...
+} else if (any.type == Token.TYPE_LIST) {
+    ArrayList<Token> list = any.getList();
 } ...
 ```
 
