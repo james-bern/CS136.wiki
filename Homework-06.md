@@ -119,7 +119,7 @@ class Interpreter {
     Token mapGet(String key); // for the given key, looks up the corresponding value in the map (crashes if key not in map)
 }
 ```
-#### Special versus general `stackPop*()` functions
+#### Special-purpose vs. General-purpose `stackPop*()` functions
 If you know the token you're about to pop must be, e.g., type `double` (e.g., when handling the `sub` command), then you should call `stackPopDouble()`, which calls `stackPopToken()`, asserts the result is of type `double`, and returns the result of calling `getDouble()` on it.
 ```java
 double num = stackPopDouble();
@@ -136,7 +136,6 @@ if (token.type == Token.TYPE_BOOLEAN) {
     String string = any.getString();
 } ...
 ```
-
     
 ## examples
 ### basics: (5 - 2) == 3
@@ -232,4 +231,5 @@ stack + map {pi=3.14}
 ----- 
 stack + map {pi=3.14, tau=6.28}
 ```
+
 ## proc:
