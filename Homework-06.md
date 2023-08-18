@@ -13,12 +13,65 @@
     * **booleans** like `true` and `false`
     * **doubles** like `4.0`
     * **Strings**, including...
-        * built-in **functions** like `add`
-        * other (non-built-in) **symbols**  starting with a `'/'` like `/pi` or `/pythag` (which let us define our own constants and functions)
+        * built-in PostScript **functions** like `add`
+        * other (non-built-in) **keys**
+            * the first occurrence will start with a `'/'` like `/pi`
+            * subsequent occurrences will not, and will be like `pi`
 
-* a PostScript interpreter chews through a PostScript program one token a time, from top to bottom
-    * the interpreter will make use of a stack
-    * the interpreter ignores comments, which start with a `%`
+* Our PostScript interpreter consumes one token at a time     
+
+* Our PostScript interpreter uses two data structures
+    * a **stack** to store token we're still working with 
+        * _e.g._, the `sub` function pops two tokens (which must be doubles) from the stack, subtracts them, and pushes the result to the stack
+    * a **map** (_aka_, dictionary, table) to store key-token pairs
+        * `def` will which will let us define our own constants and functions using `def`
+
+* 🚨 The order of arguments to PostScript functions can be confusing
+    * Consider `sub` which has the following documentation
+        ```
+        sub
+            num1 num2 sub
+            num1 - num2
+        ```
+        * This means that the teeny tiny PostScript program `num1 num2 sub` will compute `num1 - num2`. Let's break it down!
+            * First, num1 gets pushed to the stack
+                ```
+                > num1
+
+                num1
+                -----
+                stack
+                ```
+            * Next, num2 gets pushed to the stack
+                ```
+                > num2
+
+                num2
+                num1
+                -----
+                stack
+                ```
+            * Then, `sub` gets called, pops `num2` and `num1`, and pushes `num1 - num2`
+                ```
+                > sub
+
+                num1 - num2
+                -----
+                stack
+                ```
+        * Note that `num2` gets popped *before* `num1`! So to implement `sub`, we need to do something like this...
+            ```
+            double num2 = stackPopDouble();
+            double num1 = stackPopDouble();
+            if (string.equals("sub")) {
+                stackPush(num1 - num2);
+            }
+            ```
+
+
+
+
+
     
 ## [PostScript Reference (`Control + F` / `⌘ + F` is your friend)](https://personal.math.ubc.ca/~cass/courses/ps.html)
 ## examples
