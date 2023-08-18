@@ -161,15 +161,15 @@ class HashMap<Key, Value> {
 ```
 
 ```c
-HashMap<String, Integer> table = new HashMap<String, Integer>();
-table.put("Ekans", 23);
-table.put("Arbok", 24);
-table.put("Jigglypuff", -1);
-table.put("Jigglypuff", 39);
-System.out.println(table.get("Jigglypuff")); // 39
-System.out.println(table.get("Ash Ketchum")); // null
-System.out.println(table.size()); // 3
-for (String key : table.keySet()) {
+HashMap<String, Integer> map = new HashMap<String, Integer>();
+map.put("Ekans", 23);
+map.put("Arbok", 24);
+map.put("Jigglypuff", -1);
+map.put("Jigglypuff", 39);
+System.out.println(map.get("Jigglypuff")); // 39
+System.out.println(map.get("Ash Ketchum")); // null
+System.out.println(map.size()); // 3
+for (String key : map.keySet()) {
     System.out.println(key);
 }
 // Jigglypuff
