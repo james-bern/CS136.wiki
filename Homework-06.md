@@ -423,10 +423,10 @@ class Main {
             return "";
         }
 
-        boolean         getBoolean() { assert type == TYPE_BOOLEAN : "Token type is " + stringFromType(type); return _valueIfTypeBoolean; }
-        double           getDouble() { assert type == TYPE_DOUBLE  : "Token type is " + stringFromType(type); return _valueIfTypeDouble;  }
-        String           getString() { assert type == TYPE_STRING  : "Token type is " + stringFromType(type); return _valueIfTypeString;  }
-        ArrayList<Token>  getList()  { assert type == TYPE_LIST    : "Token type is " + stringFromType(type); return _valueIfTypeList;    }
+        boolean           getBoolean() { assert type == TYPE_BOOLEAN : "Token type is " + stringFromType(type); return _valueIfTypeBoolean; }
+        double            getDouble()  { assert type == TYPE_DOUBLE  : "Token type is " + stringFromType(type); return _valueIfTypeDouble;  }
+        String            getString()  { assert type == TYPE_STRING  : "Token type is " + stringFromType(type); return _valueIfTypeString;  }
+        ArrayList<Token>  getList()    { assert type == TYPE_LIST    : "Token type is " + stringFromType(type); return _valueIfTypeList;    }
 
         static ArrayList<Token> tokenize(String postScriptProgram) {
             ArrayList<Token> result = new ArrayList<>();
@@ -463,15 +463,17 @@ class Main {
             _map = new HashMap<>();
         }
 
-        Token   stackPopToken()   { assert _stack.size() > 0 : "can't pop; stack is empty"; return _stack.pop(); }
-        boolean stackPopBoolean() { Token token = stackPopToken(); return token.getBoolean(); }
-        double  stackPopDouble()  { Token token = stackPopToken(); return token.getDouble();  }
-        String  stackPopString()  { Token token = stackPopToken(); return token.getString();  }
+        Token             stackPopToken()   { assert _stack.size() > 0 : "can't pop; stack is empty"; return _stack.pop(); }
+        boolean           stackPopBoolean() { Token token = stackPopToken(); return token.getBoolean(); }
+        double            stackPopDouble()  { Token token = stackPopToken(); return token.getDouble();  }
+        String            stackPopString()  { Token token = stackPopToken(); return token.getString();  }
+        ArrayList<Token>  stackPopList()    { Token token = stackPopToken(); return token.getList();  }
 
-        void stackPush(Token   token) { _stack.push(token);            }
-        void stackPush(boolean value) { _stack.push(new Token(value)); }
-        void stackPush(double  value) { _stack.push(new Token(value)); }
-        void stackPush(String  value) { _stack.push(new Token(value)); }
+        void stackPush(Token             token) { _stack.push(token);            }
+        void stackPush(boolean           value) { _stack.push(new Token(value)); }
+        void stackPush(double            value) { _stack.push(new Token(value)); }
+        void stackPush(String            value) { _stack.push(new Token(value)); }
+        void stackPush(ArrayList<Token>  value) { _stack.push(new Token(value)); }
 
         void stackPrint() {
             ArrayList<Token> tmp = new ArrayList<>();
@@ -523,9 +525,52 @@ class Main {
         }
 
         void interpret(Token token) {
-            // TODO: Implement this function.
-            // NOTE: You can get an A with ~50 lines of code.
-            //       (But feel free to use more. Just not like...way more.)
+            if (token.type == Token.TYPE_DOUBLE) {
+                stackPush(token);
+            } else if (token.type == Token.TYPE_LIST) {
+                stackPush(token);
+            } else if (token.type == Token.TYPE_STRING) {
+                String string = token.getString();
+                if (string.equals("pstack")) {
+                    stackPrint();
+                } else if (string.equals("dup")) {
+                    Token any = stackPopToken();
+                    stackPush(any);
+                    stackPush(any);
+                } else if (string.equals("exch")) {
+                    Token token2 = stackPopToken();
+                    Token token1 = stackPopToken();
+                    stackPush(token2);
+                    stackPush(token1);
+                } else if (string.equals("def")) {
+                    Token value = stackPopToken();
+                    String key = stackPopString();
+                    mapPut(key, value);
+                } else if (string.equals("sqrt")) {
+                    stackPush(Math.sqrt(stackPopDouble()));
+                } else {
+                    if (string.equals("add") || string.equals("sub") || string.equals("eq") || string.equals("neq") || string.equals("mul")) {
+                        double num2 = stackPopDouble();
+                        double num1 = stackPopDouble();
+                        if      (string.equals("add")) { stackPush(num1 +  num2);  }
+                        else if (string.equals("sub")) { stackPush(num1 -  num2);  }
+                        else if (string.equals("eq" )) { stackPush(num1 == num2); }
+                        else if (string.equals("neq")) { stackPush(num1 != num2); }
+                        else if (string.equals("mul")) { stackPush(num1 *  num2); }
+                    } else { 
+                        if (string.charAt(0) == '/') {
+                            stackPush(string.substring(1, string.length()));
+                        } else {
+                            Token any = mapGet(string);
+                            if (any.type == Token.TYPE_LIST) {
+                                interpret(any.getList());
+                            } else {
+                                interpret(any); // just pushes
+                            }
+                        }
+                    }
+                }
+            }
         }
     }
 
