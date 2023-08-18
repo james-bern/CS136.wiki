@@ -71,9 +71,10 @@
             ```
 ## API
 Here are some useful classes and functions I wrote for you (they are optional; if you want a (much) more challenging experience, start with a blank file) 🙂👍
+
 ### Token
-* Simple class that can represent the various token types.
-* Convenient getters with assert statements to catch bugs.
+* Simple class that can represent any type of token.
+* Convenient getters with assert statements.
 * Static method to tokenize program.
 ```java
 class Token {
@@ -112,7 +113,28 @@ class Interpreter {
     void mapPut(String key, Token value); // puts a key-value pair into the map
     Token mapGet(String key); // for the given key, looks up the corresponding value in the map
 }
+#### Special versus general pop functions
 ```
+If you know the token you're about to pop must be, e.g., type double (e.g., when handling the `sub` command), then you should use:
+```java
+double num = stackPopDouble();
+```
+This function calls `stackPopToken()`, asserts the result is of type double, and returns the result of calling `getDouble()` on it.
+
+(And if you know the token you're about to pop must be a boolean, then use `stackPopBoolean()`, if you know it must be a String, then use `stackPopString()`, etc.)
+
+If you don't know what type the token you're about to pop is, then you will have to use something like:
+```java
+Token any = stackPopToken();
+if (token.type == Token.TYPE_BOOLEAN) {
+    boolean bool = any.getBoolean();
+} else if (token.type == Token.TYPE_DOUBLE) {
+    double num = any.getBoolean();
+} else if (token.type == Token.TYPE_STRING) {
+    String string = any.getString();
+} ...
+```
+
     
 ## examples
 ### (5 - 2) == 3
