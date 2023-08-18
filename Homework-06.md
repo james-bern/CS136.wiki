@@ -121,12 +121,12 @@ class Interpreter {
 }
 ```
 #### Special-purpose vs. General-purpose `stackPop*()` functions
-If you know the token you're about to pop must be, e.g., type `double` (e.g., when handling the `sub` command), then you should call `stackPopDouble()`, which calls `stackPopToken()`, asserts the result is of type `double`, and returns the result of calling `getDouble()` on it.
+* If you know the token you're about to pop must be, e.g., type `double` (e.g., when handling the `sub` command), then you should call `stackPopDouble()`
+    * `stackPopDouble()` calls `stackPopToken()`, asserts the result is of type `double`, and returns the result of calling `getDouble()` on it.
 ```java
 double num = stackPopDouble();
 ```
-
-However, if you don't know what type the token you're about to pop is, then you will have to use `stackPopToken()` and, depending on the situation, use something like:
+* However, if you don't know what type the token you're about to pop is, then you will have to use `stackPopToken()` and, depending on the situation, use something like:
 ```java
 Token any = stackPopToken();
 if (token.type == Token.TYPE_BOOLEAN) {
