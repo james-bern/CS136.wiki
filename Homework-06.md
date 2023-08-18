@@ -61,18 +61,19 @@
                 stack
                 ```
         * Note that `num2` gets popped *before* `num1` gets popped! Be careful!
-            ```
-            // example of how sub might be implemented using our API (see below)
+```
+// example of how sub might be implemented using our API (see below)
 
-            double num2 = stackPopDouble();
-            double num1 = stackPopDouble();
+double num2 = stackPopDouble();
+double num1 = stackPopDouble();
 
-            ...
+...
 
-            if (string.equals("sub")) {
-                stackPush(num1 - num2);
-            }
-            ```
+if (string.equals("sub")) {
+    stackPush(num1 - num2);
+}
+```
+
 ## API
 * Here are some useful classes and functions I wrote for you in the starter code
     * They are optional; if you want a (much) more challenging experience, start with a blank file 🙂👍
