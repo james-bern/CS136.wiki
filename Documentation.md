@@ -88,8 +88,8 @@ for (int i = 0; i < array.length / 2; ++i) {
 **Internally, this is an array of characters.**
 ```c
 class String {
-    int length();
-    char charAt(int index);
+    int length(); // number of characters in the string
+    char charAt(int index); // character at index
     String substring(int beginIndexInclusive, int endIndexExclusive);
 }
 ```
@@ -125,11 +125,11 @@ class Math {
 **An automatically-expanding array, aka a stretchy buffer, dynamic array, vector, ... Internally, this is an array.**
 ```java
 class ArrayList<Element> {
-    int size();
-    void add(Element element);
-    Element get(int index);
-    boolean removeElement(Element element);
-    void removeElementAt(int index);
+    int size(); // number of elements in the list
+    void add(Element element); // add element to the end of the list
+    Element get(int index); // get element at index
+    void removeElementAt(int index); // remove element by index
+    boolean removeElement(Element element); // remove element by value
 }
 ```
 
