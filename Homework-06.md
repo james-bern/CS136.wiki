@@ -87,10 +87,10 @@ if (string.equals("sub")) {
 class Token {
     int type; // type of Token; can be TYPE_BOOLEAN, TYPE_DOUBLE, or TYPE_STRING
 
-    Token(boolean           value); // creates a new boolean type token with given value
-    Token(double            value); // creates a new double  type token with given value
-    Token(String            value); // creates a new string  type token with given value
-    Token(ArrayList<Token>  value); // creates a new list    type token with given value
+    Token(boolean          value); // creates a new boolean type token with given value
+    Token(double           value); // creates a new double  type token with given value
+    Token(String           value); // creates a new string  type token with given value
+    Token(ArrayList<Token> value); // creates a new list    type token with given value
 
     boolean getBoolean(); // gets token's value as a  boolean          (crashes if not type boolean) 
     double  getDouble();  // gets token's value as a  double           (crashes if not type double) 
@@ -402,10 +402,10 @@ class Main {
         private String            _valueIfTypeString;
         private ArrayList<Token>  _valueIfTypeList;
 
-        static final int TYPE_BOOLEAN    = 0;
-        static final int TYPE_DOUBLE     = 1;
-        static final int TYPE_STRING     = 2;
-        static final int TYPE_LIST       = 3;
+        static final int TYPE_BOOLEAN = 0;
+        static final int TYPE_DOUBLE  = 1;
+        static final int TYPE_STRING  = 2;
+        static final int TYPE_LIST    = 3;
         static final String[] _typeNames = { "boolean", "double", "String", "list" };
         static String stringFromType(int type) { return _typeNames[type]; }
 
