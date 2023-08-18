@@ -265,7 +265,7 @@ stack + map {pi=3.14, tau=6.28}
    
 
 # Submission Instructions
-* Self-grade your assignment and put a comment at the top with your grade (if you scored lower than a B, put C).
+* Self-grade your assignment according to the rubric and put your grade in a comment at the top of your code file (if you scored lower than a B, just put C).
     * 🚨 **You must do this in order to receive points.**
 * **Upload** your code file to GradeScope by the due date.
 * Go over your code with Jim, Lida, or a Grading TA in Lab.
