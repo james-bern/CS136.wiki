@@ -74,7 +74,8 @@
             }
             ```
 ## API
-Here are some useful classes and functions I wrote for you (they are optional; if you want a (much) more challenging experience, start with a blank file) 🙂👍
+* Here are some useful classes and functions I wrote for you in the starter code
+    * They are optional; if you want a (much) more challenging experience, start with a blank file 🙂👍
 
 ### Token
 * Simple class that can represent any type of token.
