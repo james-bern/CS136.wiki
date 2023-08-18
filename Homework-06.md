@@ -70,7 +70,7 @@
             }
             ```
 ## API
-Here are some useful classes and functions I wrote for you (using them is optional; if you want the full experience, start with a blank file) 🙂👍
+Here are some useful classes and functions I wrote for you (they are optional; if you want a richer experience, start with a blank file) 🙂👍
 ### Token
 * Simple class that can represent the various token types.
 * Convenient getters with assert statements to catch bugs.
