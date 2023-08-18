@@ -17,13 +17,14 @@
         * other (non-built-in) **keys**
             * the first occurrence will start with a `'/'` like `/pi`
             * subsequent occurrences will not, and will be like `pi`
-    * ...and our PostScript interpreter consumes one token at a time
+    * **lists** of tokens
+        * this one is kind of weird and will be used to define our own functions
 
 * Our PostScript interpreter uses 2 data structures:
     * a **stack** to store token we're still working with 
         * _e.g._, the `sub` function pops two tokens (which must be doubles) from the stack, subtracts them, and pushes the result to the stack
     * a **map** (_aka_, dictionary, table) to store key-token pairs
-        * `def` will which will let us define our own constants and functions using `def`
+        * `def` which will let us define our own constants and functions using `def`
 
 ## [PostScript Reference (`Control + F` / `⌘ + F` is your friend)](https://personal.math.ubc.ca/~cass/courses/ps.html)
 * 🚨 The order of arguments can be confusing.
@@ -181,7 +182,7 @@ true
 stack
 ```
 
-### def: pi <- 3.14; tau <- (pi + pi)
+### def (to define a constant): pi <- 3.14; tau <- (pi + pi)
 ```ps
 /pi 3.14 def /tau pi pi add def
 ```
@@ -238,7 +239,7 @@ stack + map {pi=3.14}
 stack + map {pi=3.14, tau=6.28}
 ```
 
-### proc: pythag(num1, num2) <- sqrt(num1 * num1 + num2 * num2); pythag(3, 4)
+### def (to define a function): pythag(num1, num2) <- sqrt(num1 * num1 + num2 * num2); pythag(3, 4)
 ```ps
 /pythag { dup mul exch mul add sqrt } def
 ```
