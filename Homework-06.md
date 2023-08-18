@@ -113,8 +113,8 @@ class Interpreter {
     void mapPut(String key, Token value); // puts a key-value pair into the map
     Token mapGet(String key); // for the given key, looks up the corresponding value in the map
 }
-#### Special versus general pop functions
 ```
+#### Special versus general `stackPop*()` functions
 If you know the token you're about to pop must be, e.g., type double (e.g., when handling the `sub` command), then you should use:
 ```java
 double num = stackPopDouble();
