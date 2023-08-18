@@ -180,7 +180,7 @@ for (String key : map.keySet()) {
 # 🐮 Cow.java
 **A teeny tiny game engine.**
 ## 🏹 Vector2, Vector3
-**Simple 2D and 3D mathematical vectors. Usually, `Vector2` is used for math and `Vector3` is used for colors.**
+**Simple 2D and 3D mathematical vectors. Usually, `Vector2` is used for position/velocity and `Vector3` is used for color.**
 ```java
 class Vector2 {
     double x;
