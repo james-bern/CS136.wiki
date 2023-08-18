@@ -42,7 +42,8 @@
     1. `javac FileName.java` to compile a file
         * `javac FileName0.java FileName1.java ...` to compile multiple files
         * `javac *.java` to compile all Java files in the current directory
-    1. `java ClassName` to run the `main` in class `ClassName`
+    1. `java -ea ClassName` to run the `main` in class `ClassName`
+        * the `-ea` enables assertions (we always want them turned on this course; they are turned on in DrJava by default)
 
 # ☕️ Java
 **Java is a programming language.**
