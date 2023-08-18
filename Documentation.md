@@ -291,7 +291,7 @@ class App {
 ```
 
 ```java
-class ExampleApp extends App {
+class Main extends App {
     Vector2 chaserPosition;
     double time;
 
@@ -311,7 +311,7 @@ class ExampleApp extends App {
     }
 
     public static void main(String[] arguments) {
-        App app = new ExampleApp();
+        App app = new Main();
         app.setWindowBackgroundColor(Vector3.black);
         app.setWindowSizeInWorldUnits(64.0, 64.0);
         app.setWindowCenterInWorldUnits(0.0, 0.0);
