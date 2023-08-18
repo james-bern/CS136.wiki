@@ -25,7 +25,8 @@
     * a **map** (_aka_, dictionary, table) to store key-token pairs
         * `def` will which will let us define our own constants and functions using `def`
 
-* 🚨 The order of arguments to PostScript functions can be confusing
+## [PostScript Reference (`Control + F` / `⌘ + F` is your friend)](https://personal.math.ubc.ca/~cass/courses/ps.html)
+* 🚨 The order of arguments can be confusing.
     * Consider `sub` which has the following documentation:
         ```
         sub
@@ -59,17 +60,21 @@
                 -----
                 stack
                 ```
-        * Note that `num2` must get popped *before* `num1` gets popped! When implementing `sub`, we need to remember this fact!
+        * Note that `num2` must get popped *before* `num1` gets popped!
             ```
             double num2 = stackPopDouble();
             double num1 = stackPopDouble();
+
             if (string.equals("sub")) {
                 stackPush(num1 - num2);
             }
             ```
-
 ## API
+Here are some useful classes and functions I wrote for you (using them is optional; if you want the full experience, start with a blank file) 🙂👍
 ### Token
+* Simple class that can represent the various token types.
+* Convenient getters with assert statements to catch bugs.
+* Static method to tokenize program.
 ```java
 class Token {
     int type; // type of Token; can be TYPE_BOOLEAN, TYPE_DOUBLE, or TYPE_STRING
@@ -87,23 +92,28 @@ class Token {
 ```
 
 ### Interpreter
+* High-level function to interpret a program that prints out the stack and map.
+* Function to handle a single token (the only thing you need to implement).
+* Convenient error-checked methods for working with the stack stack with assert statements to catch bugs.
 ```java
 class Interpreter {
+    void interpret(ArrayList<Token> tokens); // interprets a list of tokens
+    void handleToken(Token token); // deals with a single token
+
     Token   stackPopToken();   // pops a Token from the stack
     boolean stackPopBoolean(); // pops a Token from the stack and gets its value as a boolean (crashes if not type boolean)
     double  stackPopDouble();  // pops a Token from the stack and gets its value as a double  (crashes if not type double)
     String  stackPopString();  // pops a Token from the stack and gets its value as a String  (crashes if not type String)
-
     void stackPush(Token   token); // pushes a Token with given value to the stack
     void stackPush(boolean value); // creates a new boolean type token with given value and pushes it to the stack
     void stackPush(double  value); // creates a new double  type token with given value and pushes it to the stack
     void stackPush(String  value); // creates a new String  type token with given value and pushes it to the stack
-
-    void stackPrint(); // prints the stack
+    
+    void mapPut(String key, Token value); // puts a key-value pair into the map
+    Token mapGet(String key); // for the given key, looks up the corresponding value in the map
 }
 ```
     
-## [PostScript Reference (`Control + F` / `⌘ + F` is your friend)](https://personal.math.ubc.ca/~cass/courses/ps.html)
 ## examples
 ### (5 - 2) == 3
 ```ps
