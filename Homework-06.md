@@ -125,7 +125,7 @@ If you know the token you're about to pop must be, e.g., type `double` (e.g., wh
 double num = stackPopDouble();
 ```
 
-However, if you don't know what type the token you're about to pop is, then you will have to use `stackPopToken()` and fall back to something like:
+However, if you don't know what type the token you're about to pop is, then you will have to use `stackPopToken()` and, depending on the situation, use something like:
 ```java
 Token any = stackPopToken();
 if (token.type == Token.TYPE_BOOLEAN) {
