@@ -100,7 +100,7 @@ class Token {
 ### Interpreter
 * High-level function to interpret a program that prints out the stack and map.
 * Function to handle a single token (the only thing you need to implement).
-* Convenient error-checked methods for working with the stack stack with assert statements to catch bugs.
+* Convenient methods for working with the stack stack with assert statements to catch bugs.
 ```java
 class Interpreter {
     void interpret(ArrayList<Token> tokens); // interprets a list of tokens
@@ -116,11 +116,11 @@ class Interpreter {
     void stackPush(String  value); // creates a new String  type token with given value and pushes it to the stack
     
     void mapPut(String key, Token value); // puts a key-value pair into the map
-    Token mapGet(String key); // for the given key, looks up the corresponding value in the map
+    Token mapGet(String key); // for the given key, looks up the corresponding value in the map (crashes if key not in map)
 }
 ```
 #### Special versus general `stackPop*()` functions
-If you know the token you're about to pop must be, e.g., type `double` (e.g., when handling the `sub` command), then you should call `stackPopDouble()`, which calls `stackPopToken()`, asserts the result is of type double, and returns the result of calling `getDouble()` on it.
+If you know the token you're about to pop must be, e.g., type `double` (e.g., when handling the `sub` command), then you should call `stackPopDouble()`, which calls `stackPopToken()`, asserts the result is of type `double`, and returns the result of calling `getDouble()` on it.
 ```java
 double num = stackPopDouble();
 ```
