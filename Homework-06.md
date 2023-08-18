@@ -167,8 +167,8 @@ if (any.type == Token.TYPE_BOOLEAN) {
                 num is_prime
                 returns boolean for whether num is prime
             ```
-        1. Calls is_prime on `2`, `3`, `33`, and `37`
-            * Or, if you're feeling really ambitious, uses some sort of PostScript for loop to call it on the first `100` numbers 
+        1. Calls `is_prime` on `2`, `3`, `33`, and `37`
+            * Or, if you're feeling really ambitious, uses some sort of PostScript for loop or something to call `is_prime` on the first `100` numbers 
     * Implement an `interpret(Token token);` that can successfully run the PostScript program you wrote :D
 
 # Submission Instructions
