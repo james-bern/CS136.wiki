@@ -265,10 +265,11 @@ stack + map {pi=3.14, tau=6.28}
    
 
 # Submission Instructions
-* **Upload** your code file to GradeScope by the due date.
-* **Live demo** your code to Jim, Lida, or a Grading TA in Lab.
+* Self-grade your assignment and put a comment at the top with your grade (if you scored lower than a B, put C).
     * 🚨 **You must do this in order to receive points.**
+* **Upload** your code file to GradeScope by the due date.
+* Go over your code with Jim, Lida, or a Grading TA in Lab.
     * **If you are trying for an S, you must demo to Jim.**
-    * **Demo Checklist**
+    * **Code Review Checklist**
         * Reasonable use of provided API.
         * Very little repetition.
