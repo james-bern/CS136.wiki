@@ -66,6 +66,8 @@
             double num2 = stackPopDouble();
             double num1 = stackPopDouble();
 
+            ...
+
             if (string.equals("sub")) {
                 stackPush(num1 - num2);
             }
