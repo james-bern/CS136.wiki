@@ -239,7 +239,7 @@ stack + map {pi=3.14}
 stack + map {pi=3.14, tau=6.28}
 ```
 
-### def (to define a function): pythag(num1, num2) <- sqrt(num1 * num1 + num2 * num2); pythag(3, 4)
+### def (to define a function): pythag(num1, num2) <- sqrt(num1^2 + num2^2); pythag(3, 4)
 ```ps
 /pythag { dup mul exch mul add sqrt } def
 ```
