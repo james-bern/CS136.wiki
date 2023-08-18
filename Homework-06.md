@@ -62,6 +62,7 @@
                 ```
         * Note that `num2` must get popped *before* `num1` gets popped!
             ```
+            // example of how this could be achieved with our API (see below)
             double num2 = stackPopDouble();
             double num1 = stackPopDouble();
 
