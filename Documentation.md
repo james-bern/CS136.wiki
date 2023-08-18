@@ -166,12 +166,7 @@ class HashMap<Key, Value> {
     int size(); // number of key-value pairs in the map
     boolean containsKey(Key key);
     boolean containsValue(Key key);
-
-    // set of all keys in the hash map
-    // useful for for-each loops over the keys:
-    // for (Key key : hashMap.keySet()) { ... }
-    // NOTE: keys are not in any particular order
-    Set<Key> keySet(); 
+    Set<Key> keySet(); // set of all keys contained in the hash map; keys are not in any particular order
 }
 ```
 
