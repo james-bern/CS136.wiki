@@ -262,7 +262,7 @@ stack + map {pi=3.14, tau=6.28}
             ```
         1. Calls is_prime on `2`, `3`, `33`, and `37`
             * Or, if you're feeling really ambitious, uses some sort of PostScript for loop to call it on the first `100` numbers 
-   
+    * Implement an `interpret(Token token);` that can successfully run the PostScript program you wrote :D
 
 # Submission Instructions
 * Self-grade your assignment according to the rubric and put your grade in a comment at the top of your code file (if you scored lower than a B, just put C).
