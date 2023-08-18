@@ -129,13 +129,16 @@ double num = stackPopDouble();
 ```
 * However, if you don't know what type the token you're about to pop is, then you will have to use `stackPopToken()` and, depending on the situation, use something like:
 ```java
-Token any = stackPopToken();
+Token token = stackPopToken();
 if (token.type == Token.TYPE_BOOLEAN) {
-    boolean bool = any.getBoolean();
+    boolean bool = token.getBoolean();
+    ...
 } else if (token.type == Token.TYPE_DOUBLE) {
-    double num = any.getBoolean();
+    double num = token.getDouble();
+    ...
 } else if (token.type == Token.TYPE_STRING) {
     String string = any.getString();
+    ...
 } ...
 ```
 
@@ -235,4 +238,7 @@ stack + map {pi=3.14}
 stack + map {pi=3.14, tau=6.28}
 ```
 
-### proc:
+### proc: pythag(num1, num2) <- sqrt(num1 * num1 + num2 * num2); pythag(3, 4)
+```ps
+/pythag { dup mul exch mul add sqrt } def
+```
