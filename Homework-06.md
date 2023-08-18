@@ -98,9 +98,9 @@ class Token {
 ```
 
 ### Interpreter
-* Function to interpret a PostScript program that helpfully prints out the stack and map for you.
-* Function to interpret a single token (the only thing you need to implement).
-* Convenient methods for working with the stack stack with assert statements to catch bugs.
+* Method to interpret a PostScript program that helpfully prints out the stack and map for you.
+* Method to interpret a single token (the only thing you need to implement).
+* Convenient methods for working with the stack and map with assert statements.
 ```java
 class Interpreter {
     void interpret(ArrayList<Token> tokens); // interprets a list of tokens
