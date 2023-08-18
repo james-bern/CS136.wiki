@@ -129,14 +129,14 @@ double num = stackPopDouble();
 ```
 * However, if you don't know what type the token you're about to pop is, then you will have to use `stackPopToken()` and, depending on the situation, use something like:
 ```java
-Token token = stackPopToken();
-if (token.type == Token.TYPE_BOOLEAN) {
-    boolean bool = token.getBoolean();
+Token any = stackPopToken();
+if (any.type == Token.TYPE_BOOLEAN) {
+    boolean bool = any.getBoolean();
     ...
-} else if (token.type == Token.TYPE_DOUBLE) {
-    double num = token.getDouble();
+} else if (any.type == Token.TYPE_DOUBLE) {
+    double num = any.getDouble();
     ...
-} else if (token.type == Token.TYPE_STRING) {
+} else if (any.type == Token.TYPE_STRING) {
     String string = any.getString();
     ...
 } ...
