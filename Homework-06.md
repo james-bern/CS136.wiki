@@ -19,7 +19,7 @@
             * subsequent occurrences will not, and will be like `pi`
     * ...and our PostScript interpreter consumes one token at a time
 
-* Our PostScript interpreter uses two data structures
+* Our PostScript interpreter uses 2 data structures:
     * a **stack** to store token we're still working with 
         * _e.g._, the `sub` function pops two tokens (which must be doubles) from the stack, subtracts them, and pushes the result to the stack
     * a **map** (_aka_, dictionary, table) to store key-token pairs
@@ -32,7 +32,8 @@
             num1 num2 sub
             num1 - num2
         ```
-        * This means that the teeny tiny PostScript program `num1 num2 sub` will compute `num1 - num2`. Let's break it down!
+        * This means that the teeny tiny PostScript program `num1 num2 sub` will compute `num1 - num2`.
+        * Let's work out what happens on paper:
             * First, num1 gets pushed to the stack
                 ```
                 > num1
