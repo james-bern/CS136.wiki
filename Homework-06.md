@@ -9,7 +9,7 @@
         * Instead, they are _interpreted_ by another program called an **interpreter**
             * In this homework, we will write the world's simplest PostScript interpreter! 🎉
 
-* Our PostScript programs will consist of **tokens**, including...
+* Our PostScript interpreter will interpret one **token** at a time. Tokens include...
     * **booleans** like `true` and `false`
     * **doubles** like `4.0`
     * **Strings**, including...
@@ -98,13 +98,13 @@ class Token {
 ```
 
 ### Interpreter
-* High-level function to interpret a program that prints out the stack and map.
-* Function to handle a single token (the only thing you need to implement).
+* Function to interpret a PostScript program that helpfully prints out the stack and map for you.
+* Function to interpret a single token (the only thing you need to implement).
 * Convenient methods for working with the stack stack with assert statements to catch bugs.
 ```java
 class Interpreter {
     void interpret(ArrayList<Token> tokens); // interprets a list of tokens
-    void handleToken(Token token); // deals with a single token
+    void interpret(Token token); // interprets a single token
 
     Token   stackPopToken();   // pops a Token from the stack
     boolean stackPopBoolean(); // pops a Token from the stack and gets its value as a boolean (crashes if not type boolean)
