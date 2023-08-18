@@ -246,7 +246,7 @@ class Vector3 {
 ## 
 
 ## 🎨 App
-**The App class makes it easy to write games and other interactive applications.**
+**setup, loop, some basic UI and drawing; internally just a wrapper around Swing**
 
 ```java
 class App {
