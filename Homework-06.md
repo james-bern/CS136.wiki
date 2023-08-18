@@ -488,30 +488,27 @@ class Main {
         void mapPrint() { System.out.println(_map); }
 
         void interpret(ArrayList<Token> tokens) {
-            boolean PRINT_BEGIN_AND_END = true;
             boolean PRINT_TOKEN = true;
-            boolean PRINT_STACK_AND_HEAP = true;
+            boolean PRINT_STACK_AND_MAP = true;
+            boolean PRINT_BEGIN_AND_END_INTERPRETING = true;
 
-            if (PRINT_BEGIN_AND_END) {
+            if (PRINT_BEGIN_AND_END_INTERPRETING) {
                 System.out.println("--- BEGIN INTERPRETING " + tokens + " ----------\n");
             }
 
             for (Token token : tokens) {
                 if (PRINT_TOKEN) {
-                    System.out.println("> " + token);
-                    System.out.println();
+                    System.out.println("> " + token + "\n");
                 }
 
                 interpret(token);
 
-                if (PRINT_STACK_AND_HEAP) {
+                if (PRINT_STACK_AND_MAP) {
                     // only prints map if nonempty
                     stackPrint();
-                    System.out.println("----- ");
-                    System.out.print("stack");
+                    System.out.println("----- \nstack");
                     if (_map.size() > 0) {
-                        System.out.print(" + ");
-                        System.out.print("map ");
+                        System.out.print(" + map ");
                         mapPrint();
                     } else {
                         System.out.println();
@@ -520,7 +517,7 @@ class Main {
                 }
             }
 
-            if (PRINT_BEGIN_AND_END) {
+            if (PRINT_BEGIN_AND_END_INTERPRETING) {
                 System.out.println("--- END INTERPRETING " + tokens + " ------------\n");
             }
         }
