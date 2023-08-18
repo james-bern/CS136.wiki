@@ -121,6 +121,8 @@ Notes:
 * Type `42 / 0` and press `Enter`
 * Type `-(-1)` and press `Enter`
 
+# Do the [Practice Exam](https://github.com/james-bern/CS136/wiki/Practice-Exam) questions for Week 00 (and check your work by running code!)
+
 # Configure Your Settings
 ## DrJava
 * Click and drag the bottom pane up a bit so you can see more lines inside `Interactions`, etc.
