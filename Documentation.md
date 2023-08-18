@@ -95,17 +95,10 @@ class String {
 ```
 
 ```c
-String string = "lorem ipsum dolor";
-```
-
-```c
-System.out.println("Hello World!");
-```
-
-```c
-double x = 1.0;
-double y = 2.0;
-System.out.println("(" + x + ", " + y + ")");
+String string = "hello";
+System.out.println(string.length()); // 5
+System.out.println(string.charAt(1)); // e
+System.out.println(string.substring(0, 3)); // hel
 ```
 
 # 🧮 java.lang.*
@@ -142,19 +135,16 @@ class ArrayList<Element> {
 
 ```c
 ArrayList<Integer> arrayList = new ArrayList<Integer>();
-arrayList.add(3);
+arrayList.add(7);
+arrayList.add(8);
 arrayList.add(9);
-arrayList.add(81);
-
-System.out.println(arrayList); // [3, 9, 81]
-
-arrayList.removeElement(3);
-
-System.out.println(arrayList); // [9, 81]
-
+System.out.println(arrayList); // [7, 8, 9]
+System.out.println(arrayList.size()); // 3
+System.out.println(arrayList.get(1)); // 8
+arrayList.removeElement(9);
+System.out.println(arrayList); // [7, 8]
 arrayList.removeElementAt(0);
-
-System.out.println(arrayList); // [81]
+System.out.println(arrayList); // [8]
 ```
 
 ## 🗺️ HashMap
