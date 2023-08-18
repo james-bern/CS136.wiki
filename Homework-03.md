@@ -1,4 +1,4 @@
-![https://static.wikia.nocookie.net/bindingofisaacre_gamepedia/images/c/c5/NightLightGif.gif/revision/latest?cb=20151026180138](https://static.wikia.nocookie.net/bindingofisaacre_gamepedia/images/c/c5/NightLightGif.gif/revision/latest?cb=20151026180138)
+![](https://i.pinimg.com/originals/46/cc/77/46cc77f6ed8688a4e930d5052a1cc053.gif)
 
 # README (Before Lab)
 
