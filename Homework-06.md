@@ -1,6 +1,6 @@
 <img width="454" alt="image" src="https://github.com/james-bern/CS136/assets/5091875/8629464a-28ce-403a-9f72-8ffe7d8212e6">
 
-# (Before Class) README
+# README (Before Lab)
 
 ## PostScript Overview
 * PostScript is a cool programming language.
