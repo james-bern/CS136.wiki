@@ -38,12 +38,12 @@
 
 ## What if I don't like Dr Java?
 * First, how dare you.
-* Second, you can compile in a Terminal 🙂👍 (DrJava is great, but its printing is horrifyingly slow and it's good to know how to compile in a Terminal regardless)
+* Second, you can use whatever IDE you want and then compile and run in a Terminal 🙂👍 (DrJava is great, but its printing is horrifyingly slow and it's good to know how to compile in a Terminal anywhoozle.)
     1. `javac FileName.java` to compile a file
         * `javac FileName0.java FileName1.java ...` to compile multiple files
         * `javac *.java` to compile all Java files in the current directory
     1. `java -ea ClassName` to run the `main` in class `ClassName`
-        * the `-ea` enables assertions (we always want them turned on this course; they are turned on in DrJava by default)
+        * `-ea` enables assertions (we always want them turned on this course; DrJava has them on by default)
 
 # ☕️ Java
 **Java is a programming language.**
