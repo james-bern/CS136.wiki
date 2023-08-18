@@ -139,7 +139,7 @@ if (token.type == Token.TYPE_BOOLEAN) {
 
     
 ## examples
-### (5 - 2) == 3
+### basics: (5 - 2) == 3
 ```ps
 5.0 2.0 sub 3.0 eq
 ```
@@ -176,7 +176,7 @@ true
 ----- 
 stack
 ```
-### pi <- 3.14; tau <- (pi + pi)
+### def: pi <- 3.14; tau <- (pi + pi)
 ```ps
 /pi 3.14 def /tau pi pi add def
 ```
@@ -231,5 +231,5 @@ stack + map {pi=3.14}
 
 ----- 
 stack + map {pi=3.14, tau=6.28}
-
 ```
+## proc:
