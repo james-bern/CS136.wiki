@@ -423,9 +423,9 @@ class Main {
             return "";
         }
 
-        boolean getBoolean()         { assert type == TYPE_BOOLEAN : "Token type is " + stringFromType(type); return _valueIfTypeBoolean; }
-        double  getDouble()          { assert type == TYPE_DOUBLE  : "Token type is " + stringFromType(type); return _valueIfTypeDouble;  }
-        String  getString()          { assert type == TYPE_STRING  : "Token type is " + stringFromType(type); return _valueIfTypeString;  }
+        boolean         getBoolean() { assert type == TYPE_BOOLEAN : "Token type is " + stringFromType(type); return _valueIfTypeBoolean; }
+        double           getDouble() { assert type == TYPE_DOUBLE  : "Token type is " + stringFromType(type); return _valueIfTypeDouble;  }
+        String           getString() { assert type == TYPE_STRING  : "Token type is " + stringFromType(type); return _valueIfTypeString;  }
         ArrayList<Token>  getList()  { assert type == TYPE_LIST    : "Token type is " + stringFromType(type); return _valueIfTypeList;    }
 
         static ArrayList<Token> tokenize(String postScriptProgram) {
