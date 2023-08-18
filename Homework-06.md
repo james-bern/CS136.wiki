@@ -122,8 +122,9 @@ class Interpreter {
     void stackPush(String            value); // creates a new string  type token with given value and pushes it to the stack
     void stackPush(ArrayList<Token>  value); // creates a new list    type token with given value and pushes it to the stack
     
-    void  mapPut(String key, Token value); // puts a key-value pair into the map
-    Token mapGet(String key); // for the given key, looks up the corresponding value in the map (crashes if key not in map)
+    void    mapPut(String key, Token value); // puts a key-value pair into the map
+    Token   mapGet(String key); // for the given key, looks up the corresponding value in the map (crashes if key not in map)
+    boolean mapContainsKey(String key); // returns whether the map contains a key-value pair with the given key
 }
 ```
 #### Special-purpose vs. General-purpose `stackPop*()` functions
