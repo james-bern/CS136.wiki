@@ -243,3 +243,32 @@ stack + map {pi=3.14, tau=6.28}
 ```ps
 /pythag { dup mul exch mul add sqrt } def
 ```
+
+# Rubric
+* **To get a B:**
+    * Implement an `interpret(Token token);` that can successfully run the first two example programs.
+
+* **To get an A:**
+    * Implement an `interpret(Token token);` that can successfully run all three example programs.
+
+* **To get an S:**
+    * Implement everything above.
+    * Write a Postscript program that...
+        1. Defines a custom function `is_prime` using `def` (you may implement and use any standard PostScript commands from the reference).
+            ```
+            is_prime
+                num is_prime
+                returns boolean for whether num is prime
+            ```
+        1. Calls is_prime on `2`, `3`, `33`, and `37`
+            * Or, if you're feeling really ambitious, uses some sort of PostScript for loop to call it on the first `100` numbers 
+   
+
+# Submission Instructions
+* **Upload** your code file to GradeScope by the due date.
+* **Live demo** your code to Jim, Lida, or a Grading TA in Lab.
+    * 🚨 **You must do this in order to receive points.**
+    * **If you are trying for an S, you must demo to Jim.**
+    * **Demo Checklist**
+        * Reasonable use of provided API.
+        * Very little repetition.
