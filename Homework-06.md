@@ -59,7 +59,7 @@
                 -----
                 stack
                 ```
-        * Note that `num2` gets popped *before* `num1`! So to implement `sub`, we need to do something like this...
+        * Note that `num2` must get popped *before* `num1` gets popped! When implementing `sub`, we need to remember this fact!
             ```
             double num2 = stackPopDouble();
             double num1 = stackPopDouble();
@@ -68,10 +68,38 @@
             }
             ```
 
+## API
+### Token
+```java
+class Token {
+    int type; // type of Token; can be TYPE_BOOLEAN, TYPE_DOUBLE, or TYPE_STRING
 
+    Token(boolean value); // creates a new boolean type token with given value
+    Token(double  value); // creates a new double  type token with given value
+    Token(String  value); // creates a new String  type token with given value
 
+    boolean getBoolean(); // gets token's value as a boolean (crashes if not type boolean) 
+    double  getDouble();  // gets token's value as a double  (crashes if not type double) 
+    String  getString();  // gets token's value as a String  (crashes if not type String) 
 
+    static ArrayList<Token> tokenize(String postScriptProgram); // turns PostScript program into a list of tokens
+}
+```
 
+### Interpreter
+```java
+        Token   stackPopToken();   // pops a Token from the stack
+        boolean stackPopBoolean(); // pops a Token from the stack and gets its value as a boolean (crashes if not type boolean)
+        double  stackPopDouble();  // pops a Token from the stack and gets its value as a double  (crashes if not type double)
+        String  stackPopString();  // pops a Token from the stack and gets its value as a String  (crashes if not type String)
+
+        void stackPush(Token   token); // pushes a Token with given value to the stack
+        void stackPush(boolean value); // creates a new boolean type token with given value and pushes it to the stack
+        void stackPush(double  value); // creates a new double  type token with given value and pushes it to the stack
+        void stackPush(String  value); // creates a new String  type token with given value and pushes it to the stack
+
+        void stackPrint(); // prints the stack
+```
     
 ## [PostScript Reference (`Control + F` / `⌘ + F` is your friend)](https://personal.math.ubc.ca/~cass/courses/ps.html)
 ## examples
