@@ -115,7 +115,7 @@ class Interpreter {
     void stackPush(double  value); // creates a new double  type token with given value and pushes it to the stack
     void stackPush(String  value); // creates a new String  type token with given value and pushes it to the stack
     
-    void mapPut(String key, Token value); // puts a key-value pair into the map
+    void  mapPut(String key, Token value); // puts a key-value pair into the map
     Token mapGet(String key); // for the given key, looks up the corresponding value in the map (crashes if key not in map)
 }
 ```
