@@ -151,6 +151,7 @@ if (any.type == Token.TYPE_BOOLEAN) {
 
 ## examples
 ### basics: (5 - 2) == 3
+This function performs the subtraction $5 - 2$ and checks whether the result is (approximately) equal to $3$. It sure is!
 ```ps
 5.0 2.0 sub 3.0 eq
 ```
@@ -189,6 +190,7 @@ stack
 ```
 
 ### def (to define a constant): pi <- 3.14; tau <- (pi + pi)
+This function defines $\pi = 3.14$ (which is like...close), and then defines $\tau = 2\pi$.
 ```ps
 /pi 3.14 def /tau pi pi add def
 ```
@@ -246,8 +248,9 @@ stack + map {pi=3.14, tau=6.28}
 ```
 
 ### def (to define a function): pythag(num1, num2) <- sqrt(num1^2 + num2^2); pythag(3, 4)
+`pythag` is a custom function that takes the lengths of the two legs of a right triangle and returns the length of the hypotenuse by applying the formula $a^2 + b^2 = c^2 \implies c = \sqrt{a^2 + b^2}$
 ```ps
-/pythag { dup mul exch mul add sqrt } def
+/pythag { dup mul exch mul add sqrt } def 3.0 4.0 pythag
 ```
 
 # Rubric
