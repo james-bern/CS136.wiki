@@ -149,6 +149,36 @@ if (any.type == Token.TYPE_BOOLEAN) {
 } ...
 ```
 
+# Rubric
+* **To get a B:**
+    * Implement an `interpret(Token token);` that can successfully run the first two example programs.
+
+* **To get an A:**
+    * Implement an `interpret(Token token);` that can successfully run all three example programs.
+
+* **To get an S:**
+    * Implement everything above.
+    * Write a Postscript program that...
+        1. Defines a custom function `is_prime` using `def` (you may implement and use any standard PostScript commands from the reference).
+            ```
+            is_prime
+                num is_prime
+                returns boolean for whether num is prime
+            ```
+        1. Calls is_prime on `2`, `3`, `33`, and `37`
+            * Or, if you're feeling really ambitious, uses some sort of PostScript for loop to call it on the first `100` numbers 
+    * Implement an `interpret(Token token);` that can successfully run the PostScript program you wrote :D
+
+# Submission Instructions
+* Self-grade your assignment according to the rubric and put your grade in a comment at the top of your code file (if you scored lower than a B, just put C).
+    * 🚨 **You must do this in order to receive points.**
+* **Upload** your code file to GradeScope by the due date.
+* Go over your code with Jim, Lida, or a Grading TA in Lab.
+    * **If you are trying for an S, you must demo to Jim.**
+    * **Code Review Checklist**
+        * Reasonable use of provided API.
+        * Very little repetition.
+
 ## examples
 ### basics: (5 - 2) == 3
 This function performs the subtraction $5 - 2$ and checks whether the result is (approximately) equal to $3$. It sure is!
@@ -156,6 +186,8 @@ This function performs the subtraction $5 - 2$ and checks whether the result is 
 5.0 2.0 sub 3.0 eq
 ```
 ```
+--- BEGIN INTERPRETING [5.0, 2.0, sub, 3.0, eq] ----------
+
 > 5.0
 
 5.0
@@ -187,6 +219,8 @@ stack
 true
 ----- 
 stack
+
+--- END INTERPRETING [5.0, 2.0, sub, 3.0, eq] ------------
 ```
 
 ### def (to define a constant): pi <- 3.14; tau <- (pi + pi)
@@ -195,6 +229,8 @@ This function defines $\pi = 3.14$ (which is like...close), and then defines $\t
 /pi 3.14 def /tau pi pi add def
 ```
 ```
+--- BEGIN INTERPRETING [/pi, 3.14, def, /tau, pi, pi, add, def] ----------
+
 > /pi
 
 pi
@@ -245,42 +281,111 @@ stack + map {pi=3.14}
 
 ----- 
 stack + map {pi=3.14, tau=6.28}
+
+--- END INTERPRETING [/pi, 3.14, def, /tau, pi, pi, add, def] ------------
 ```
 
 ### def (to define a function): pythag(num1, num2) <- sqrt(num1^2 + num2^2); pythag(3, 4)
 `pythag` is a custom function that takes the lengths of the two legs of a right triangle and returns the length of the hypotenuse by applying the formula $a^2 + b^2 = c^2 \implies c = \sqrt{a^2 + b^2}$
 
 given leg lengths $3$ and $4$, this program finds the length of the hypotenuse (5)
+
+**Hint:** Read the sample output carefully!
 ```ps
-/pythag { dup mul exch mul add sqrt } def 3.0 4.0 pythag
+/pythag { dup mul exch dup mul add sqrt } def 3.0 4.0 pythag
 ```
+```
+--- BEGIN INTERPRETING [/pythag, [dup, mul, exch, dup, mul, add, sqrt], def, 3.0, 4.0, pythag] ----------
 
-# Rubric
-* **To get a B:**
-    * Implement an `interpret(Token token);` that can successfully run the first two example programs.
+> /pythag
 
-* **To get an A:**
-    * Implement an `interpret(Token token);` that can successfully run all three example programs.
+pythag
+----- 
+stack
 
-* **To get an S:**
-    * Implement everything above.
-    * Write a Postscript program that...
-        1. Defines a custom function `is_prime` using `def` (you may implement and use any standard PostScript commands from the reference).
-            ```
-            is_prime
-                num is_prime
-                returns boolean for whether num is prime
-            ```
-        1. Calls is_prime on `2`, `3`, `33`, and `37`
-            * Or, if you're feeling really ambitious, uses some sort of PostScript for loop to call it on the first `100` numbers 
-    * Implement an `interpret(Token token);` that can successfully run the PostScript program you wrote :D
+> [dup, mul, exch, dup, mul, add, sqrt]
 
-# Submission Instructions
-* Self-grade your assignment according to the rubric and put your grade in a comment at the top of your code file (if you scored lower than a B, just put C).
-    * 🚨 **You must do this in order to receive points.**
-* **Upload** your code file to GradeScope by the due date.
-* Go over your code with Jim, Lida, or a Grading TA in Lab.
-    * **If you are trying for an S, you must demo to Jim.**
-    * **Code Review Checklist**
-        * Reasonable use of provided API.
-        * Very little repetition.
+[dup, mul, exch, dup, mul, add, sqrt]
+pythag
+----- 
+stack
+
+> def
+
+----- 
+stack + map {pythag=[dup, mul, exch, dup, mul, add, sqrt]}
+
+> 3.0
+
+3.0
+----- 
+stack + map {pythag=[dup, mul, exch, dup, mul, add, sqrt]}
+
+> 4.0
+
+4.0
+3.0
+----- 
+stack + map {pythag=[dup, mul, exch, dup, mul, add, sqrt]}
+
+> pythag
+
+--- BEGIN INTERPRETING [dup, mul, exch, dup, mul, add, sqrt] ----------
+
+> dup
+
+4.0
+4.0
+3.0
+----- 
+stack + map {pythag=[dup, mul, exch, dup, mul, add, sqrt]}
+
+> mul
+
+16.0
+3.0
+----- 
+stack + map {pythag=[dup, mul, exch, dup, mul, add, sqrt]}
+
+> exch
+
+3.0
+16.0
+----- 
+stack + map {pythag=[dup, mul, exch, dup, mul, add, sqrt]}
+
+> dup
+
+3.0
+3.0
+16.0
+----- 
+stack + map {pythag=[dup, mul, exch, dup, mul, add, sqrt]}
+
+> mul
+
+9.0
+16.0
+----- 
+stack + map {pythag=[dup, mul, exch, dup, mul, add, sqrt]}
+
+> add
+
+25.0
+----- 
+stack + map {pythag=[dup, mul, exch, dup, mul, add, sqrt]}
+
+> sqrt
+
+5.0
+----- 
+stack + map {pythag=[dup, mul, exch, dup, mul, add, sqrt]}
+
+--- END INTERPRETING [dup, mul, exch, dup, mul, add, sqrt] ------------
+
+5.0
+----- 
+stack + map {pythag=[dup, mul, exch, dup, mul, add, sqrt]}
+
+--- END INTERPRETING [/pythag, [dup, mul, exch, dup, mul, add, sqrt], def, 3.0, 4.0, pythag] ------------
+```
