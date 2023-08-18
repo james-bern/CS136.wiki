@@ -246,7 +246,7 @@ class Vector3 {
 ## 
 
 ## 🎨 App
-**An "app" featuring setup, loop, keyboard input, mouse input, and some simple graphics. Internally, this is just a wrapper around Swing.**
+**An "app" featuring setup/reset, loop, keyboard input, mouse input, and some simple graphics. Internally, this is just a wrapper around Swing.**
 
 ```java
 class App {
