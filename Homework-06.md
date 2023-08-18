@@ -136,7 +136,7 @@ if (token.type == Token.TYPE_BOOLEAN) {
     String string = any.getString();
 } ...
 ```
-    
+
 ## examples
 ### basics: (5 - 2) == 3
 ```ps
@@ -175,6 +175,7 @@ true
 ----- 
 stack
 ```
+
 ### def: pi <- 3.14; tau <- (pi + pi)
 ```ps
 /pi 3.14 def /tau pi pi add def
@@ -232,4 +233,4 @@ stack + map {pi=3.14}
 stack + map {pi=3.14, tau=6.28}
 ```
 
-## proc:
+### proc:
