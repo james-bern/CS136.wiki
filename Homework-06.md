@@ -161,7 +161,7 @@ if (any.type == Token.TYPE_BOOLEAN) {
 * **To get an S:**
     * Implement everything above.
     * Write a Postscript program that...
-        1. Defines a custom function `is_prime` using `def` (you may implement and use any standard PostScript commands from the reference).
+        1. Defines a custom function `is_prime` using `def` (you may implement and use any standard PostScript commands from the reference, e.g., `if`, `mod`).
             ```
             is_prime
                 num is_prime
