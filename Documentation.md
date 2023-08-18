@@ -332,8 +332,8 @@ final static String[] pokemon = { "Bulbasaur", "Ivysaur", "Venusaur", "Charmande
 // Sleep for a bit then clear the terminal.
 // This is useful for when you want to do "graphics" with the Terminal as your display.
 // Just stick sleepThenClearTerminal(17) at the very end of your while loop and presto!
-// NOTE: This code does NOT work inside DrJava.
-//       You must run your program in a regular Terminal if you want it to work.
+// NOTE: This function does NOT work inside DrJava.
+//       You must run your program in a regular Terminal if you want this function to work.
 //       Instructions for doing so are in Documentation under "What if I don't like DrJava?"
 static void sleepThenClearTerminal(int millisecondsToSleep) {
     try {
