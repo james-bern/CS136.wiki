@@ -2,7 +2,7 @@
 
 # README (Before Lab)
 
-## Overview
+## High-Level Overview
 
 Imagine you want a computer to write you a book, one `char` at a time. Here is one way that could work.
 * You provide the computer with a `String seed;` which is how you want the book to start. For example, `String seed = "four sco";` The length of your seed is `8` (the space counts).
@@ -12,7 +12,7 @@ Imagine you want a computer to write you a book, one `char` at a time. Here is o
 * Next, the computer examines the last `8` characters of the book it's writing, and asks *Hm, what character do I expect to follow `"our scon"`?*
 * The process continues, and in no time at all, you could have `"four scon-mediated cKO approach transforms object is a vertical matrix of NSFormCell objects"` A masterpiece!
 
-## Details
+## Algorithm
 
 ### Building `frequencyTables`
 
@@ -41,7 +41,7 @@ Imagine you want a computer to write you a book, one `char` at a time. Here is o
     ```
 * The computer stores all this data in a table of tables that we can call `frequencyTables`.
     * Or `HashMap<String, HashMap<Character, Integer>> frequencyTables` to be precise.
-        * It looks intimidating, but it's really not so bad! `frequencyTables.get("ban").get('a')` is the *number of times the substring `"ban"` was followed by the character `'a'` in the source text.*  Here's a picture:
+        * It looks intimidating, but it's really not so bad! `frequencyTables.get("ban").get('a')` is the *number of times the substring `"ban"` was followed by the character `'a'` in the source text.*
     ```
     > bananas
     > ---^
@@ -66,10 +66,32 @@ Imagine you want a computer to write you a book, one `char` at a time. Here is o
 
 ### Generating Text
 
+Text generation works by sampling the frequency table corresponding to the last `windowLength` characters (suffix) of the generated text.
 
+```
+ban
+---^
 
+> frequencyTables["ban"] = {a=1}
+> randomly chose character 'a' 
 
-## In-Depth Example
+bana
+ ---^
+
+> frequencyTables["ana"] = {s=1, n=1}
+> randomly chose character 'n' 
+
+banan
+```
+
+The tricky bit will be implementing a function something like this:
+```
+static char sample(HashMap<Character, Integer> frequencyTable) {
+    ...
+}
+```
+
+## Complete Example with Details
 
 * `sourceText = "bananas";`
 * `windowLength = 3;`
