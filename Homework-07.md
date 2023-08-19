@@ -2,11 +2,47 @@
 
 # README (Before Lab)
 
-* `windowLength`
+## Motivation
+
+Imagine you want a computer to write you a book. Here's one way that could work.
+* You provide the computer with a `String seed;` which is how the book will start. For example `String seed = "four sco";` In this case your seed (and later you *window* will be length `8`)--the space counts.
+* The computer looks at this seed and asks, *Hm, what character do I expect to follow `"four sco"`?* It has been reading a bunch, and in its experience 90% of the time `"four sco"` is followed by `'r'` (e.g., *four score and seven years ago...*) and 10% of the time `"four sco"` is followed by `'n'` (e.g. *...four scones, four small coffees, for Jim.*). In this example, the computer has never seen `"four sco"` followed by any character other than an `'r'` or and `'n'`. The computer could just choose the more likely character (`'r'`), but that would mean we'd never ever get to hear about those four scones, which would be heartbreaking. Instead, the computer will use ✨probability✨. The computer calls a rather clever function called `sample(...)` that uses a random number generator. In this particular case, `sample(...)` will return `'r'` 90% of the time and `'n'` 10% of the time. For the sake of fun, let's say we get `'n'`.
+* The computer appends `'n'` to the book its writing, so it now says `"four scon"`.
+* Now it looks at the last `8` characters of *that*, and asks *Hm, what character do I expect to follow `"our scon"`, and the process continues!
+* In no time at all, you could have `"four scon-mediated cKO approach transforms object is a vertical matrix of NSFormCell objects"`
+    * A masterpiece!
+
+
+## Terminology
+
+* `String sourceText;` is the book we're trying to emulate. It could be the entirety of Moby Dick, or it could literally just be the string `"bananas"`. Remember that song Hollaback Girl? I sure do.
+* We will sample the source text by moving a **window** that is **int windowLength;** many characters wide along the source text. For example, if `sourceText = "bananas"` and `windowLength = 3`, then our first substring would be `"ban"`, our second window substring would be `"ana", our third substring would be `"nan"`, and so on.  Here's a picture:
+    ```
+    > bananas
+    > ---
+    
+    > bananas
+    >  ---
+
+    > bananas
+    >   ---
+    ```
+* As we move the window, we'll pay special attention to what `character` is immediately to the right of the substring currently in our window. Our first substring `"ban"` is followed by `'a'`, our second substring `"ana"` is followed by `'n'`, our third substring `"nan"` is followed by `'a'`, and so on.Here's a picture:
+    ```
+    > bananas
+    > ---^
+    
+    > bananas
+    >  ---^
+
+    > bananas
+    >   ---^
+    ```
+* We're interested which characters follow which substring 
 
 ## Example
 
-* `sourceText = "bananas";
+* `sourceText = "bananas";`
 * `windowLength = 3;`
 * **Note:** In order to make our sampling "wrap around," we modify the source text adding its first `windowLength` characters to the source text's end. I.e., `sourceText += sourceText.substring(0, windowLength);` After this simple pre-processing step, `sourceText` for this example stores `"bananasban"`. The reason we do this is subtle, and we'll talk about it after you understand the example below.
 
@@ -108,7 +144,7 @@ banananasba
 
 ### "Wrap-Around" Explanation
 
-Imagine we didn't "wrap-around" when sampling. I.e., we just dragged a window across `"bananas"` like this:
+Imagine we didn't "wrap-around" when sampling, but instead just dragged our window across `"bananas"` like this:
 
 ```
 > bananas
