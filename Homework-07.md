@@ -1,5 +1,100 @@
 ![](https://gifdb.com/images/thumbnail/kermit-keyboard-typing-4f0lo7iopip9gjjf.gif)
 
+# README (Before Lab)
+
+* `windowLength`
+
+## Building the frequency tables
+
+* `sourceText = "bananas";`
+* `windowLength = 3;`
+
+```
+> bananaban
+> ---^
+
+frequencyTables = {ban={a=1}}
+
+> bananaban
+>  ---^
+
+frequencyTables = {ana={n=1}, ban={a=1}}
+
+> bananaban
+>   ---^
+
+frequencyTables = {ana={n=1}, nan={a=1}, ban={a=1}}
+
+> bananaban
+>    ---^
+
+frequencyTables = {ana={b=1, n=1}, nan={a=1}, ban={a=1}}
+
+> bananaban
+>     ---^
+
+frequencyTables = {ana={b=1, n=1}, nan={a=1}, ban={a=1}, nab={a=1}}
+
+> bananaban
+>      ---^
+
+frequencyTables = {aba={n=1}, ana={b=1, n=1}, nan={a=1}, ban={a=1}, nab={a=1}}
+```
+
+## Generating Text
+```
+ban
+---^
+
+> frequencyTables["ban"] = {a=1}
+> randomly chose character 'a' 
+
+bana
+ ---^
+
+> frequencyTables["ana"] = {b=1, n=1}
+> randomly chose character 'n' 
+
+banan
+  ---^
+
+> frequencyTables["nan"] = {a=1}
+> randomly chose character 'a' 
+
+banana
+   ---^
+
+> frequencyTables["ana"] = {b=1, n=1}
+> randomly chose character 'n' 
+
+bananan
+    ---^
+
+> frequencyTables["nan"] = {a=1}
+> randomly chose character 'a' 
+
+bananana
+     ---^
+
+> frequencyTables["ana"] = {b=1, n=1}
+> randomly chose character 'b' 
+
+banananab
+      ---^
+
+> frequencyTables["nab"] = {a=1}
+> randomly chose character 'a' 
+
+banananaba
+       ---^
+
+> frequencyTables["aba"] = {n=1}
+> randomly chose character 'n' 
+
+banananaban
+```
+
+
 # Starter Code
 
 * straight shot through `main`
