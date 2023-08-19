@@ -5,7 +5,7 @@
 ## Motivation
 
 Imagine you want a computer to write you a book, one `char` at a time. Here is one way that could work.
-* You provide the computer with a `String seed;` which is how the book will start. For example `String seed = "four sco";` In this case your seed (and later you *window* will be length `8`)--the space counts.
+* You provide the computer with a `String seed;` which is how you want the book to start. For example `String seed = "four sco";` In this case your seed (and later you *window* will be length `8`)--the space counts.
 * The computer looks at this seed and asks, *Hm, what character do I expect to follow `"four sco"`?* It has been reading a bunch, and in its experience 90% of the time `"four sco"` is followed by `'r'` (e.g., *four score and seven years ago...*) and 10% of the time `"four sco"` is followed by `'n'` (e.g. *...four scones, four small coffees, for Jim.*). In this example, the computer has never seen `"four sco"` followed by any character other than an `'r'` or and `'n'`. The computer could just choose the more likely character (`'r'`), but that would mean we'd never ever get to hear about those four scones, which would be heartbreaking. Instead, the computer will use ✨probability✨. The computer calls a rather clever function called `sample(...)` that uses a random number generator. In this particular case, `sample(...)` will return `'r'` 90% of the time and `'n'` 10% of the time. For the sake of fun, let's say we get `'n'`.
 * The computer appends `'n'` to the book its writing, so it now says `"four scon"`.
 * Now it looks at the last `8` characters of *that*, and asks *Hm, what character do I expect to follow `"our scon"`, and the process continues!
