@@ -8,7 +8,7 @@
 
 * `sourceText = "banana"; // modified to "wrap around" by appending first windowLength characters`
 * `windowLength = 3;`
-* **Note:** For the purpose of sampling, the source text is modified to "wrap around" by appending the first `windowLength` characters. I.e., `sourceText += sourceText.substring(0, windowLength);`
+* **Note:** For the purpose of sampling, the source text is modified to "wrap around" by appending the first `windowLength` characters. I.e., `sourceText += sourceText.substring(0, windowLength);` After this simple pre-processing step, `sourceText = "bananaban";`
 
 ### Building Frequency Tables
 
