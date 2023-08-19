@@ -4,10 +4,12 @@
 
 * `windowLength`
 
-## Building the frequency tables
+## Example
 
 * `sourceText = "bananas";`
 * `windowLength = 3;`
+
+### Building Frequency Tables
 
 ```
 > bananaban
@@ -41,7 +43,10 @@ frequencyTables = {ana={b=1, n=1}, nan={a=1}, ban={a=1}, nab={a=1}}
 frequencyTables = {aba={n=1}, ana={b=1, n=1}, nan={a=1}, ban={a=1}, nab={a=1}}
 ```
 
-## Generating Text
+### Generating Text
+
+* `seed = "ban";`
+
 ```
 ban
 ---^
