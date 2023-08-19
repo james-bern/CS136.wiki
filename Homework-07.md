@@ -95,6 +95,17 @@ static char sample(HashMap<Character, Integer> frequencyTable) {
     ...
 }
 ```
+Imagine sampling a character from the frequency table `{a=2, b=5, x=3}`.
+There are `10` total occurrences of characters in the table.
+That is, the function `sample(...)`, called on this frequency table, should return `'a'` 2/10 times, `'b'` 5/10 times, and `'x'` 3/10 times.
+
+A naive solution would be to actually build an array `char[] array = ['a', 'a', 'b', 'b', 'b', 'b', 'b', 'x', 'x', 'x']`;. Now choose a random int `i` uniformly from the interval [0, array.length), i.e., randomly choose one of these numbers { 0, 1, 2, ..., array.length - 1 }. Then return `array[i]`. The end.
+
+This naive solution will work, but it's reaaaaally inefficient (so inefficient that it won't score points 😔).
+
+You will have to do better!
+
+Good luck! 🎉🤪
 
 ## Complete Example with Details
 
