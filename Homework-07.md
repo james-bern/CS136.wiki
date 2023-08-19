@@ -2,7 +2,7 @@
 
 # README (Before Lab)
 
-## Motivation
+## Overview
 
 Imagine you want a computer to write you a book, one `char` at a time. Here is one way that could work.
 * You provide the computer with a `String seed;` which is how you want the book to start. For example, `String seed = "four sco";` The length of your seed is `8` (the space counts).
@@ -12,11 +12,12 @@ Imagine you want a computer to write you a book, one `char` at a time. Here is o
 * Next, the computer examines the last `8` characters of the book it's writing, and asks *Hm, what character do I expect to follow `"our scon"`?*
 * The process continues, and in no time at all, you could have `"four scon-mediated cKO approach transforms object is a vertical matrix of NSFormCell objects"` A masterpiece!
 
+## Details
 
-## Terminology
+### Building `frequencyTables`
 
-* `String sourceText;` is the book we're trying to emulate. It could be the entirety of Moby Dick, or it could literally just be the string `"bananas"`. Remember that song Hollaback Girl? I sure do.
-* We will sample the source text by moving a **window** that is **int windowLength;** many characters wide along the source text. For example, if `sourceText = "bananas"` and `windowLength = 3`, then our first substring would be `"ban"`, our second window substring would be `"ana", our third substring would be `"nan"`, and so on.  Here's a picture:
+* `String sourceText;` is the text the computer read beforehand. It could be the entirety of Moby Dick, or it could literally just be the string `"bananas"`. Remember that song Hollaback Girl? I sure do.
+* The process of the computer "reading" (which the story above just glossed over) works like this. The computer **samples** the source text by moving a **window** that is **int windowLength;** many characters wide along the source text. For example, if `sourceText = "bananas"` and `windowLength = 3`, then our first substring would be `"ban"`, our second window substring would be `"ana"`, our third substring would be `"nan"`, and so on.  Here's a picture:
     ```
     > bananas
     > ---
@@ -27,7 +28,7 @@ Imagine you want a computer to write you a book, one `char` at a time. Here is o
     > bananas
     >   ---
     ```
-* As we move the window, we'll pay special attention to what `character` is immediately to the right of the substring currently in our window. Our first substring `"ban"` is followed by `'a'`, our second substring `"ana"` is followed by `'n'`, our third substring `"nan"` is followed by `'a'`, and so on.Here's a picture:
+* As the computer moves the window, it pays special attention to what character is immediately to the right of the substring currently in our window. Our first substring `"ban"` is followed by `'a'`, our second substring `"ana"` is followed by `'n'`, our third substring `"nan"` is followed by `'a'`, and so on.  Here's a picture:
     ```
     > bananas
     > ---^
@@ -38,9 +39,37 @@ Imagine you want a computer to write you a book, one `char` at a time. Here is o
     > bananas
     >   ---^
     ```
-* We're interested which characters follow which substring 
+* The computer stores all this data in a table of tables that we can call `frequencyTables`.
+    * Or `HashMap<String, HashMap<Character, Integer>> frequencyTables` to be precise.
+        * It looks intimidating, but it's really not so bad! `frequencyTables.get("ban").get('a')` is the *number of times the substring `"ban"` was followed by the character `'a'` in the source text.*  Here's a picture:
+    ```
+    > bananas
+    > ---^
 
-## Example
+    frequencyTables = {ban={a=1}}
+
+    > bananas
+    >  ---^
+
+    frequencyTables = {ana={n=1}, ban={a=1}}
+
+    > bananas
+    >   ---^
+
+    frequencyTables = {ana={n=1}, nan={a=1}, ban={a=1}}
+
+    > bananas
+    >    ---^
+
+    frequencyTables = {ana={s=1, n=1}, nan={a=1}, ban={a=1}}
+    ```
+
+### Generating Text
+
+
+
+
+## In-Depth Example
 
 * `sourceText = "bananas";`
 * `windowLength = 3;`
