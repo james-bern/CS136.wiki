@@ -27,6 +27,9 @@ Imagine you want a computer to write you a book, one `char` at a time. Here is o
 
     > bananas
     >   ---
+
+    > bananas
+    >    ---
     ```
 * As the computer moves the window, it pays special attention to what character is immediately to the right of the substring currently in our window. Our first substring `"ban"` is followed by `'a'`, our second substring `"ana"` is followed by `'n'`, our third substring `"nan"` is followed by `'a'`, and so on.  Here's a picture:
     ```
@@ -38,6 +41,9 @@ Imagine you want a computer to write you a book, one `char` at a time. Here is o
 
     > bananas
     >   ---^
+
+    > bananas
+    >    ---^
     ```
 * The computer stores all this data in a table of tables that we can call `frequencyTables`.
     * Or `HashMap<String, HashMap<Character, Integer>> frequencyTables` to be precise.
