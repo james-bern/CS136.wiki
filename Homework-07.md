@@ -296,6 +296,26 @@ This is because `"nas"` only shows up at the very end of our source text (*no ch
 The cute solution to this problem is to make the source text wrap-around like I talked about earlier.
 If the source text is a big ol' loop, then it has no (dead) end. 🙂👍
 
+# Rubric
+* **Note:** (Unless you're starting from scratch) Only code inside of the `interpret(Token token);` function. 🙂👍
+* **To get a A:**
+    * Implement a working text generator.
+    * Pass your code review.
+
+* **To get an S:**
+    * Implement everything above.
+    *
+
+# Submission Instructions
+* Self-grade your assignment according to the rubric and put your grade in a comment at the top of your code file (if you scored lower than a B, just put C).
+    * 🚨 **You must do this in order to receive points.**
+* **Upload** your code file to GradeScope by the due date.
+* Go over your code with Jim, Lida, or a Grading TA in Lab.
+    * **If you are trying for an S, you must demo to Jim.**
+    * **Code Review Checklist**
+        * Reasonable use of provided API.
+        * Very little repetition.
+
 # Starter Code
 
 ## HW07.cpp
@@ -326,9 +346,10 @@ class Main {
 
     public static void main(String[] arguments) {
         // Definitely try out your own source texts! Very fun!
-        // I found the leather source text useful good for testing.
+        // Also, try "aaaabbbb" with a windowLength of 3; If you get aaaaaaaaaaaaaa..., then something is wrong.
 
-        String sourceText = "bananas";
+        String sourceText = "aaaabbbb";
+        // String sourceText = "bananas";
         // String sourceText = "red leather yellow leather ";
         // String sourceText = Helpers.readTxtFileIntoString("HW07.java", false);
 
