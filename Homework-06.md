@@ -175,7 +175,7 @@ if (any.type == Token.TYPE_BOOLEAN) {
 * Self-grade your assignment according to the rubric and put your grade in a comment at the top of your code file (if you scored lower than a B, just put C).
     * 🚨 **You must do this in order to receive points.**
 * **Upload** your code file to GradeScope by the due date.
-* Go over your code with Jim, Lida, or a Grading TA in Lab.
+* Go over your code with Jim or a Grading TA in Lab.
     * **If you are trying for an S, you must demo to Jim.**
     * **Code Review Checklist**
         * Reasonable use of provided API.
