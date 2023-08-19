@@ -297,3 +297,73 @@ The cute solution to this problem is to make the source text wrap-around like I 
 If the source text is a big ol' loop, then it has no (dead) end. 🙂👍
 
 # Starter Code
+
+## HW07.cpp
+
+Starter code is actually optional this week. It is totally valid if you would prefer to code the entire thing is `main` with no additional functions whatsoever.
+
+```java
+import java.util.*;
+import java.nio.file.*;
+
+class Main {
+    static HashMap<String, HashMap<Character, Integer>> buildFrequencyTables(String sourceText, int windowLength) {
+        HashMap<String, HashMap<Character, Integer>> result = new HashMap<>();
+        // TODO
+        return result;
+    }
+
+    static char sample(HashMap<Character, Integer> frequencyTable) {
+        // TODO
+        return 'X';
+    }
+
+    static String generateText(int windowLength, HashMap<String, HashMap<Character, Integer>> frequencyTables, String seed, int numberOfCharactersToGenerate) {
+        String result = seed;
+        // TODO
+        return result;
+    }
+
+    public static void main(String[] arguments) {
+        // Definitely try out your own source texts! Very fun!
+        // I found the leather source text useful good for testing.
+
+        String sourceText = "bananas";
+        // String sourceText = "red leather yellow leather ";
+        // String sourceText = Helpers.readTxtFileIntoString("HW07.java", false);
+
+        int windowLength = 3;
+        int numberOfCharactersToGenerate = 8;
+        String seed = sourceText.substring(0, windowLength);
+        HashMap<String, HashMap<Character, Integer>> frequencyTables = buildFrequencyTables(sourceText, windowLength);
+        String generatedText = generateText(windowLength, frequencyTables, seed, numberOfCharactersToGenerate);
+        System.out.println(generatedText);
+    }
+}
+
+class Helpers {
+    // return a random int in range [0, upperBoundExclusive)
+    // e.g., getRandomInt(10) returns a random number from { 0, 1, 2, 3, 4, 5, 6, 7, 8, 9 }
+    // NOTE: behavior will be the same each time you run your program
+    //       if you want it to be non-repeatably random, change Random(0) -> Random()
+    static int getRandomInt(int upperBoundExclusive) {
+        return _random.nextInt(upperBoundExclusive);
+    }
+    static Random _random = new Random(0);
+
+    // pass true for removeExcessWhiteSpace to condense multiple spaces and newlines into a single space
+    static String readTxtFileIntoString(String fileName, boolean removeExcessWhiteSpace) {
+        String result = null;
+        try {
+            result = new String(Files.readAllBytes(Paths.get(fileName)));
+        } catch (Exception exception) {
+            System.out.println(exception);
+            assert false;
+        }
+        if (removeExcessWhiteSpace) {
+            result = result.replaceAll("[ \n]+", " ");
+        }
+        return result;
+    }
+}
+```
