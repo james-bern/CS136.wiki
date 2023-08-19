@@ -6,7 +6,7 @@
 
 ## Example
 
-* `sourceText = "bananas";`
+* `sourceText = "banana"; // modified to "wrap around" by appending first windowLength characters`
 * `windowLength = 3;`
 
 ### Building Frequency Tables
