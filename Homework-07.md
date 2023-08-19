@@ -101,7 +101,7 @@ static char sample(HashMap<Character, Integer> frequencyTable) {
 
 * `sourceText = "bananas";`
 * `windowLength = 3;`
-* **Note:** In order to make our sampling "wrap around," we modify the source text adding its first `windowLength` characters to the source text's end. I.e., `sourceText += sourceText.substring(0, windowLength);` After this simple pre-processing step, `sourceText` for this example stores `"bananasban"`. The reason we do this is subtle, and we'll talk about it after you understand the example below.
+* **Note:** In order to make our sampling "wrap around," we modify the source text adding its first `windowLength` characters to the source text's end. I.e., `sourceText += sourceText.substring(0, windowLength);` After this simple pre-processing step, `sourceText` for this example stores `"bananasban"`. The reason we do this is subtle, and we'll talk about it after your look over the example below.
 
 ### Building Frequency Tables
 
