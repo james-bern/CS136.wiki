@@ -300,23 +300,17 @@ If the source text is a big ol' loop, then it has no (dead) end. 🙂👍
 * **Note:** (Unless you're starting from scratch) Only code inside of the `interpret(Token token);` function. 🙂👍
 * **To get a A:**
     * Implement a working text generator.
-        * Check `sourceText = "aaaabbbb"` with `windowLength = 3`
-        * Check `sourceText = Helpers.readTxtFileIntoString("HW07.java", false)` with `windowLength = 7`
+        * Generate 100 characters from `sourceText = "aaaabbbb"` with `windowLength = 3`
+        * Generate 1000 characters `sourceText = Helpers.readTxtFileIntoString("HW07.java", false)` with `windowLength = 7`
     * Pass your code review.
 
-* **To get an S:**
-    * Implement everything above.
-    *
-
 # Submission Instructions
-* Self-grade your assignment according to the rubric and put your grade in a comment at the top of your code file (if you scored lower than a B, just put C).
+* Put the output of the tests specified in the Rubric in a comment at the top of your code file.
     * 🚨 **You must do this in order to receive points.**
 * **Upload** your code file to GradeScope by the due date.
-* Go over your code with Jim, Lida, or a Grading TA in Lab.
-    * **If you are trying for an S, you must demo to Jim.**
+* Go over your code with Jim or a Grading TA in Lab.
     * **Code Review Checklist**
-        * Reasonable use of provided API.
-        * Very little repetition.
+        * Code does not build a massive array in order to implement `sample(...)`
 
 # Starter Code
 
