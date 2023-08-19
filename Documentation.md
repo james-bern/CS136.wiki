@@ -43,7 +43,8 @@
         * `javac FileName0.java FileName1.java ...` to compile multiple files
         * `javac *.java` to compile all Java files in the current directory
     1. `java -ea ClassName` to run the `main` in class `ClassName`
-        * `-ea` enables assertions (we always want them turned on this course; DrJava has them on by default)
+        * The `-ea` switch enables assertions (we always want them turned on this course; DrJava has them on by default)
+    1. **Note:** The (apparently harmless) warning about the code cache being full can be suppressed by adding the additional switch `-Djava.compiler=NONE`
 
 # ☕️ Java
 **Java is a programming language.**
