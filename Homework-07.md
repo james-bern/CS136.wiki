@@ -225,7 +225,7 @@ frequencyTables = {ana={n=1}, nan={a=1}, ban={a=1}}
 frequencyTables = {ana={s=1, n=1}, nan={a=1}, ban={a=1}}
 ```
 
-Now, let's generate text from this frequency table.
+Now, imagine generating some text from this "non-wrap-around" `frequencyTables`.
 
 ```
 ban
@@ -276,26 +276,10 @@ Exception in thread "main" java.lang.NullPointerException
 
 Do you see what went wrong?
 Everything went fine until the text we were generating had suffix/window `"nas"`.
-The string `"nas"` isn't in our frequency tables at all because it only shows up at the very end of our source text (*nothing follows it*).
+`frequencyTables` does not contain the key `"nas"`!
+This is because `"nas"` only shows up at the very end of our source text (*no characters follow it*).
 
 The cute solution to this problem is to make the source text wrap-around like I talked about earlier.
-If the source text is one big loop, then it has no (dead) end. 🙂👍
+If the source text is a big ol' loop, then it has no (dead) end. 🙂👍
 
 # Starter Code
-
-* straight shot through `main`
-    * you're welcome to introduce functions and store data on the class, but only if you have a good reason
-        * not repeating yourself is a good reason
-
-```java
-class Main {
-    public static void main(String[] arguments) {
-        HashMap<String, HashMap<Character, Integer>> data; {
-            data = new HashMap<>();
-            // TODO: read in data from file
-        }
-
-        // TODO
-    }
-}
-```
