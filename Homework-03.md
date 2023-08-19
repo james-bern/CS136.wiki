@@ -159,7 +159,7 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
 
 # Submission Instructions
 * **Upload** your code file to GradeScope by the due date.
-* **Live demo** your code to Jim, Lida, or a Grading TA in Lab.
+* **Live demo** your code to Jim or a Grading TA in Lab.
     * 🚨 **You must do this in order to receive points.**
     * **If you are trying for an S, you must demo to Jim.**
     * **Demo Checklist**
