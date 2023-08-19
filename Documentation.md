@@ -228,11 +228,11 @@ class Vector3 {
     Vector3(double s); // (s, s, s)
 
     // constants
-    static final Vector3 white     = new Vector3(1.0, 1.0, 1.0);
-    static final Vector3 lightGray = new Vector3(0.5, 0.5, 0.5);
-    static final Vector3 gray      = new Vector3(0.5, 0.5, 0.5);
-    static final Vector3 darkGray  = new Vector3(0.5, 0.5, 0.5);
-    static final Vector3 black     = new Vector3(0.0, 0.0, 0.0);
+    static final Vector3 white;
+    static final Vector3 lightGray;
+    static final Vector3 gray;
+    static final Vector3 darkGray;
+    static final Vector3 black;
     static final Vector3 red;
     static final Vector3 orange;
     static final Vector3 yellow;
