@@ -8,6 +8,7 @@
 
 * `sourceText = "banana"; // modified to "wrap around" by appending first windowLength characters`
 * `windowLength = 3;`
+* **Note:** For the purpose of sampling, the source text is modified to "wrap around" by appending the first `windowLength` characters. I.e., `sourceText += sourceText.substring(0, windowLength);`
 
 ### Building Frequency Tables
 
@@ -46,7 +47,7 @@ frequencyTables = {aba={n=1}, ana={b=1, n=1}, nan={a=1}, ban={a=1}, nab={a=1}}
 ### Generating Text
 
 * `seed = "ban";`
-* `numberOfCharactersToGenerate = 8`
+* `numberOfCharactersToGenerate = 8;`
 
 ```
 ban
