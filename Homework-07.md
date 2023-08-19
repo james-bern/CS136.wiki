@@ -6,42 +6,47 @@
 
 ## Example
 
-* `sourceText = "banana"; // modified to "wrap around" by appending first windowLength characters`
+* `sourceText = "bananas"; // modified to "wrap around" by appending first windowLength characters`
 * `windowLength = 3;`
-* **Note:** For the purpose of sampling, the source text is modified to "wrap around" by appending the first `windowLength` characters. I.e., `sourceText += sourceText.substring(0, windowLength);` After this simple pre-processing step, `sourceText = "bananaban";`
+* **Note:** For the purpose of sampling, the source text is modified to "wrap around" by appending the first `windowLength` characters. I.e., `sourceText += sourceText.substring(0, windowLength);` After this simple pre-processing step, `sourceText` stores `"bananasban"`.
 
 ### Building Frequency Tables
 
 ```
-> bananaban
+> bananasban
 > ---^
 
 frequencyTables = {ban={a=1}}
 
-> bananaban
+> bananasban
 >  ---^
 
 frequencyTables = {ana={n=1}, ban={a=1}}
 
-> bananaban
+> bananasban
 >   ---^
 
 frequencyTables = {ana={n=1}, nan={a=1}, ban={a=1}}
 
-> bananaban
+> bananasban
 >    ---^
 
-frequencyTables = {ana={b=1, n=1}, nan={a=1}, ban={a=1}}
+frequencyTables = {ana={s=1, n=1}, nan={a=1}, ban={a=1}}
 
-> bananaban
+> bananasban
 >     ---^
 
-frequencyTables = {ana={b=1, n=1}, nan={a=1}, ban={a=1}, nab={a=1}}
+frequencyTables = {nas={b=1}, ana={s=1, n=1}, nan={a=1}, ban={a=1}}
 
-> bananaban
+> bananasban
 >      ---^
 
-frequencyTables = {aba={n=1}, ana={b=1, n=1}, nan={a=1}, ban={a=1}, nab={a=1}}
+frequencyTables = {nas={b=1}, asb={a=1}, ana={s=1, n=1}, nan={a=1}, ban={a=1}}
+
+> bananasban
+>       ---^
+
+frequencyTables = {nas={b=1}, asb={a=1}, sba={n=1}, ana={s=1, n=1}, nan={a=1}, ban={a=1}}
 ```
 
 ### Generating Text
@@ -59,7 +64,7 @@ ban
 bana
  ---^
 
-> frequencyTables["ana"] = {b=1, n=1}
+> frequencyTables["ana"] = {s=1, n=1}
 > randomly chose character 'n' 
 
 banan
@@ -71,7 +76,7 @@ banan
 banana
    ---^
 
-> frequencyTables["ana"] = {b=1, n=1}
+> frequencyTables["ana"] = {s=1, n=1}
 > randomly chose character 'n' 
 
 bananan
@@ -83,22 +88,22 @@ bananan
 bananana
      ---^
 
-> frequencyTables["ana"] = {b=1, n=1}
-> randomly chose character 'b' 
+> frequencyTables["ana"] = {s=1, n=1}
+> randomly chose character 's' 
 
-banananab
+banananas
       ---^
 
-> frequencyTables["nab"] = {a=1}
-> randomly chose character 'a' 
+> frequencyTables["nas"] = {b=1}
+> randomly chose character 'b' 
 
-banananaba
+banananasb
        ---^
 
-> frequencyTables["aba"] = {n=1}
-> randomly chose character 'n' 
+> frequencyTables["asb"] = {a=1}
+> randomly chose character 'a' 
 
-banananaban
+banananasba
 ```
 
 
