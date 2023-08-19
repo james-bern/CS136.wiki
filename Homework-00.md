@@ -27,7 +27,7 @@ public static void main(String[] arguments) {
 
 # Submission Instructions
 * **Upload** your code file to GradeScope by the due date.
-* **Live demo** your code to Jim, Lida, or a Grading TA in Lab.
+* **Live demo** your code to Jimr a Grading TA in Lab.
     * 🚨 **You must do this in order to receive points.**
     * Demo Checklist
         * Student understood and followed the 50 ft. rule (OR student does now and will do so moving forward)
