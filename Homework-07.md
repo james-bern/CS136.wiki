@@ -345,8 +345,9 @@ class Main {
     }
 
     public static void main(String[] arguments) {
-        // Definitely try out your own source texts! Very fun!
-        // Also, try "aaaabbbb" with a windowLength of 3; If you get aaaaaaaaaaaaaa..., then something is wrong.
+        // Definitely try out your own sourceText's and windowLength's! Very fun!
+        // Also, try the "aaaabbbb" sourceText with a windowLength of 3
+        // - If you get aaaaaaaaaaaaaa..., then something is wrong.
 
         String sourceText = "aaaabbbb";
         // String sourceText = "bananas";
