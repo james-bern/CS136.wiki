@@ -46,6 +46,7 @@ frequencyTables = {aba={n=1}, ana={b=1, n=1}, nan={a=1}, ban={a=1}, nab={a=1}}
 ### Generating Text
 
 * `seed = "ban";`
+* `numberOfCharactersToGenerate = 8`
 
 ```
 ban
