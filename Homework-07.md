@@ -72,7 +72,11 @@ Imagine you want a computer to write you a book, one `char` at a time. Here is o
 
 ### Generating Text
 
-Text generation works by repeatedly grabbing the last `windowLength` characters (suffix) of the text generated so far, looking up the frequency table keyed by that suffix, sampling a character from the frequency table, and appending that character to the text it's generating.
+Text generation works by repeatedly...
+1. grabbing the last `windowLength` characters (suffix) of the generated text,
+1. grabbing the frequency table keyed by that suffix,
+1. randomly sampling a character from that frequency table, and
+1. appending that character to the generated text.
 ```
 ban
 ---^
