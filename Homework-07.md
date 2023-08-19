@@ -300,8 +300,8 @@ If the source text is a big ol' loop, then it has no (dead) end. 🙂👍
 * **Note:** (Unless you're starting from scratch) Only code inside of the `interpret(Token token);` function. 🙂👍
 * **To get a A:**
     * Implement a working text generator.
-        * Generate 100 characters from `sourceText = "aaaabbbb"` with `windowLength = 3`
-        * Generate 1000 characters `sourceText = Helpers.readTxtFileIntoString("HW07.java", false)` with `windowLength = 7`
+        * Generate 100 characters from `sourceText = "aaaabbbb"` with `windowLength = 3` and verify for yourself it looks "right."
+        * Generate 1000 characters `sourceText = Helpers.readTxtFileIntoString("HW07.java", false)` with `windowLength = 6` and verify for yourself it looks "right."
     * Pass your code review.
 
 # Submission Instructions
