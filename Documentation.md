@@ -128,6 +128,7 @@ class Math {
 class ArrayList<Element> {
     int size(); // number of elements in the list
     void add(Element element); // add element to the end of the list
+    void add(int index, Element element); // insert element into the list at index
     Element get(int index); // get element at index
     void removeElementAt(int index); // remove element by index
     boolean removeElement(Element element); // remove element by value
@@ -136,9 +137,9 @@ class ArrayList<Element> {
 
 ```c
 ArrayList<Integer> arrayList = new ArrayList<Integer>();
-arrayList.add(7);
-arrayList.add(8);
-arrayList.add(9);
+arrayList.add(7); // [7]
+arrayList.add(9); // [7, 9]
+arrayList.add(1, 8); // [7, 8, 9]
 System.out.println(arrayList); // [7, 8, 9]
 System.out.println(arrayList.size()); // 3
 System.out.println(arrayList.get(1)); // 8
