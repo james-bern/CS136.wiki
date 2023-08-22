@@ -187,7 +187,7 @@ class Helpers {
         GRADER_BEGIN_PROBLEM("hexDigitSum");
         try { GRADER_ASSERT(Main.hexDigitSum("") == 0); } catch (Exception exception) { GRADER_HANDLE_EXCEPTION(); }
         try { GRADER_ASSERT(Main.hexDigitSum("22") == 4); } catch (Exception exception) { GRADER_HANDLE_EXCEPTION(); }
-        try { GRADER_ASSERT(Main.hexDigitSum("F1") == 17); } catch (Exception exception) { GRADER_HANDLE_EXCEPTION(); }
+        try { GRADER_ASSERT(Main.hexDigitSum("F1") == 16); } catch (Exception exception) { GRADER_HANDLE_EXCEPTION(); }
         try { GRADER_ASSERT(Main.hexDigitSum("AB23") == 26); } catch (Exception exception) { GRADER_HANDLE_EXCEPTION(); }
         
         GRADER_BEGIN_PROBLEM("getInBinary");
