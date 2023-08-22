@@ -101,7 +101,7 @@ class Main {
     }
     
     // returns the sum of n's (base-10) digits
-    // NOTE: digitSum should NOT call itself
+    // NOTE: don't use recursion
     static int digitSum(int n) {
         return 0;
     }
@@ -115,6 +115,7 @@ class Main {
     //       - digit (character) in range ['A', 'F']
     //       - (Optional) any other digit -- print an error and return -1
     // NOTE: please assume hex is a valid hex number, e.g. "A7" or "33333"
+    // NOTE: don't use recursion
     static int hexDigitSum(String hex) {
         return 0;
     }
@@ -127,6 +128,7 @@ class Main {
     // 4 -> "100"
     // ...
     // HINT: This could be a good opportunity for a do-while.
+    // NOTE: don't use recursion
     static String getInBinary(int n) {
         return "";
     }
