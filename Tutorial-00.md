@@ -53,6 +53,7 @@ Notes:
 ## DrJava
 1. Download [drjava.jar](https://drive.google.com/file/d/14n-QncsVEq3lpa_zRUj56RX7DG6YGKPp/view?usp=drive_link) **to your Desktop.**
     * **If that link doesn't work (give it a couple minutes before giving up):** Click `Download Jar File` on this website: https://drjava.sourceforge.net
+    * If you need help getting the file you downloaded onto your Desktop, please raise your hand.
 1. Run DrJava.
     * **Windows:** Double-click `drjava.jar`
     * **Mac:**
@@ -108,7 +109,7 @@ Notes:
             * **Mac:** `⌘ + A`
         * Press `Tab`
 1. Compile and Run
-    * Press `Compile`
+    * Press `Compile` (you may have to make the DrJava window wider in order for this button to appear)
     * Press `Run`
         * **If you see a green `Hello World` in `Interactions`:** You did it! 😃
         * **You get an error:** Please raise your hand. Don't give up we can do this. 🙂👍     
