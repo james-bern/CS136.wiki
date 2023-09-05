@@ -70,7 +70,7 @@
 
 * You are highly encouraged to collaborate on all homework provided you follow the spirit of the [50 ft rule](http://courses.cms.caltech.edu/cs171/materials/pdfs/50ft_policy.pdf).
 
-* You may use Google, StackOverflow, GeeksforGeeks, ChatGPT, etc.. However, the 50ft rule applies. You are NOT allowed to copy and paste code (unless the code came from me 🙂👍). To make sure you're prepared for the exam, I recommend primarily relying on our official course Documentation.
+* You may use Google, StackOverflow, GeeksforGeeks, ChatGPT, etc. However, the 50ft rule applies. You are NOT allowed to copy and paste (or transcribe) code from any source or person (unless the code came from me 🙂👍). To make sure you're prepared for the exam, I recommend primarily relying on our official course Documentation. 
 
 * Homework is graded on these **axes**:
     * **Correctness**: Is the output correct?
