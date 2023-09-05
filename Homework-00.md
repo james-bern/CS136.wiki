@@ -17,8 +17,7 @@ class Main {
     }
 }
 ```
-
-But don't take my word for it! Try actually running the above code!
+🧪 Don't just take my word for it! Try actually running the above code!
 
 # Rubric
 * **To get an A:**
