@@ -96,6 +96,8 @@
     * You must include an explanation of why the correct answer is correct, and, if appropriate, why your original answer was incorrect.
     * You must physically hand your midterm corrections to Jim.--->
 
+---
+
 ## Resources
 * Java Structures and structure5: http://www.cs.williams.edu/~bailey/JavaStructures/Welcome.html
 
