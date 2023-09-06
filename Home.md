@@ -56,7 +56,7 @@
 # Syllabus
 
 ## What to Expect
-* The **lectures** will cover key points and thought-provoking examples. We will Kahoot weekly. 🦉
+* The **lectures** will cover key points and thought-provoking examples. We may even Kahoot! 🦉
 * The **homework** will involve challenging programming in Java. The TA’s and I will be there to help you along the way.
 * The **exams** will test your grasp of the homework, practice exam, and lectures.  
 
