@@ -51,7 +51,6 @@
 * ✏️ Exam
 * 🏔 Mountain Day?
 * 🌞📚🦃 No Class
----
 
 # Syllabus
 
