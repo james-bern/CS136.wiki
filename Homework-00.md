@@ -5,16 +5,19 @@
 ## setup-loop structure
 A simple structure for an interactive computer program is to first do some stuff once ("setup"), and then enter into a loop that executes over and over forever (or at least until, for us, the user presses the `Reset` button or `Control + C`.)
 ```java
-public static void main(String[] arguments) {
-    // setup
-    System.out.println(“This line gets executed only once.”);
+class Main {
+    public static void main(String[] arguments) {
+        // setup
+        System.out.println(“This line gets executed only once.”);
 
-    while (true) {
-        // loop
-        System.out.println(“This line gets executed over and over.”);
+        while (true) {
+            // loop
+            System.out.println(“This line gets executed over and over.”);
+        }
     }
 }
 ```
+🧪 Don't just take my word for it! Try actually running the above code!
 
 # Rubric
 * **To get an A:**
@@ -27,7 +30,7 @@ public static void main(String[] arguments) {
 
 # Submission Instructions
 * **Upload** your code file to GradeScope by the due date.
-* **Live demo** your code to Jimr a Grading TA in Lab.
+* **Live demo** your code to Jim a Grading TA in Lab.
     * 🚨 **You must do this in order to receive points.**
     * Demo Checklist
         * Student understood and followed the 50 ft. rule (OR student does now and will do so moving forward)

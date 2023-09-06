@@ -47,7 +47,7 @@
     1. **Note:** The (apparently harmless) warning about the code cache being full can be suppressed by adding the additional switch `-Djava.compiler=NONE`
 
 # ☕️ Java
-**Java is a programming language.**
+**Java is an object-oriented, garbage-collected programming language.**
 
 ## 🅰️ array
 **A fixed-size sequence of elements of the same type.** 

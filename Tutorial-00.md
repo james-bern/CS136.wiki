@@ -51,7 +51,8 @@ Notes:
         * **...and you're on Mac:** Perhaps you didn't actually run the installer? Please raise your hand.
 
 ## DrJava
-1. Download [drjava.jar](https://drive.google.com/file/d/14n-QncsVEq3lpa_zRUj56RX7DG6YGKPp/view?usp=drive_link) **to your Desktop.**
+1. Download [drjava.jar](https://drive.google.com/file/d/14n-QncsVEq3lpa_zRUj56RX7DG6YGKPp/view?usp=drive_link) **to your Desktop.** (The rest of this tutorial assumes you have put drjava.jar on your Desktop.)
+    * ✨ If you need help getting drjava.jar moved onto your Desktop, please raise your hand.
     * **If that link doesn't work (give it a couple minutes before giving up):** Click `Download Jar File` on this website: https://drjava.sourceforge.net
 1. Run DrJava.
     * **Windows:** Double-click `drjava.jar`
@@ -108,7 +109,7 @@ Notes:
             * **Mac:** `⌘ + A`
         * Press `Tab`
 1. Compile and Run
-    * Press `Compile`
+    * Press `Compile` (you may have to make the DrJava window wider in order for this button to appear)
     * Press `Run`
         * **If you see a green `Hello World` in `Interactions`:** You did it! 😃
         * **You get an error:** Please raise your hand. Don't give up we can do this. 🙂👍     
@@ -134,7 +135,9 @@ Notes:
         * `Show All Line Numbers` -> Check box.
         * **Mac:** (Optional) `Look and Feel` -> Select `Nimbus`.
     * `Fonts`
-        * Set all font sizes to `14`.
+        * Set all font sizes to `14` (or a bigger number if `14` is too small for you to read comfortably)
+        * **Windows:** Set top two fonts to `Consolas`.
+        * **Windows:** Set bottom three fonts to `Arial`.
         * **Mac:** Set bottom three fonts to `Helvetica`.
 
 ## Github

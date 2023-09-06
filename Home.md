@@ -16,8 +16,8 @@
 
 ### Tentative Calendar
 
-* **Homework** is due the week after it is released on Monday, at 9 pm in Gradescope
-* **Lectures** are Monday, Wednesday, Friday in ???
+* **Homework** is due in Gradescope on **Monday, at 9 pm**
+* **Lectures** are Monday, Wednesday, Friday in Wachenheim 114
     * Lecture Section 01: 9 - 9:50 am
     * Lecture Section 02: 10 - 10:50 am
 * **Labs** are in TCL 217
@@ -28,7 +28,7 @@
 
 | Week | 👨‍🏫 Mon    | 🧙+👩‍🔬 Wed    | 👨‍🔬 Thu     | 🦉✨ Fri     | Slides                                                                                                                            | Tutorial                                                               | Homework                                                        |
 | :--: |  --:   |  --:   |  --:    |  --:    | --                                                                                                                                | :--:                                                                   | :--:                                                            |
-|  0   |      🇺🇸|     🌞 |     🌞  | Sep 08 | [hello](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week00.pdf) | [Paging Dr. Java](https://github.com/james-bern/CS136/wiki/Tutorial-00) | [Text Adventure<br>(tentative)](https://github.com/james-bern/CS136/wiki/Homework-00) |
+|  0   |      🇺🇸|     🌞 |     🌞  | Sep 08 | [hello](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week00.pdf) | [Paging Dr. Java](https://github.com/james-bern/CS136/wiki/Tutorial-00) | [Text Adventure](https://github.com/james-bern/CS136/wiki/Homework-00) |
 |  1   |     11 |     13 |    14 |     15 | [primitives, operators, loops, & scope](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week01.pdf) | [Practice Exam Problems](https://github.com/james-bern/CS136/wiki/Practice-Exam) | [FUNdaMENTALs<br>(tentative)](https://github.com/james-bern/CS136/wiki/Homework-01) |
 |  2   |     18 |     20 |    21 |     22 | [arrays & big O](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week02.pdf) | [More Practice Exam Problems](https://github.com/james-bern/CS136/wiki/Practice-Exam) | [Automata<br>(tentative)](https://github.com/james-bern/CS136/wiki/Homework-02) |
 |  3   |     25 |     27 |    28 |     29 | [functions & classes](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week03.pdf) | [`class Automaton1D`](https://github.com/james-bern/CS136/wiki/Tutorial-03) | [Twin-Stick Shooter<br>(tentative)](https://github.com/james-bern/CS136/wiki/Homework-03) |
@@ -51,12 +51,11 @@
 * ✏️ Exam
 * 🏔 Mountain Day?
 * 🌞📚🦃 No Class
----
 
 # Syllabus
 
 ## What to Expect
-* The **lectures** will cover key points and thought-provoking examples. We will Kahoot weekly. 🦉
+* The **lectures** will cover key points and thought-provoking examples. We may even Kahoot! 🦉
 * The **homework** will involve challenging programming in Java. The TA’s and I will be there to help you along the way.
 * The **exams** will test your grasp of the homework, practice exam, and lectures.  
 
@@ -69,16 +68,19 @@
 ## Homework
 
 * You are highly encouraged to collaborate on all homework provided you follow the spirit of the [50 ft rule](http://courses.cms.caltech.edu/cs171/materials/pdfs/50ft_policy.pdf).
+
+* You may use Google, StackOverflow, GeeksforGeeks, ChatGPT, etc. However, the 50ft rule applies. You are NOT allowed to copy and paste (or transcribe) code from any source or person (unless the code came from me 🙂👍). To make sure you're prepared for the exam, I recommend primarily relying on our official course Documentation. 
+
 * Homework is graded on these **axes**:
     * **Correctness**: Is the output correct?
     * **Clarity**
-        * Is indentation reasonable?
-        * Are variable names reasonable?
-        * Are tricky bits of code explained with comments?
+        * Is indentation reasonable and consistent?
+        * Are variable names reasonable and consistent?
+        * Are especially tricky bits of code explained with comments?
         * Is repeated code pulled out into loops or functions?   
         * Is data that tends to be passed around together pulled out into classes?
 
-* Homework is graded on this **scale**:
+* Homework is generally graded on this **scale**:
     * **A** (95): Homework that is complete, correct, and reasonably clear.
     * **B** (85): Homework with some incompleteness, some incorrectness, or major clarity issues.
     * **C** (75): Homework with major incompleteness, major incorrectness, or extreme clarity issues.
@@ -87,11 +89,13 @@
 
 ## Exams
 
-* The **midterm and final exams** will be in-class, paper exams with no notes permitted.
-* You may submit **midterm corrections** for up to 50% of the missed points back.
+* The **midterm and final exams** will be in-class, on-paper exams with no notes permitted.
+* A **practice exam** is linked on the course home page. You are encouraged to complete it as we go.
+<!--- * You may submit **midterm corrections** for up to 50% of the missed points back.
     * You must submit midterm corrections at least one week before the final.
     * You must include an explanation of why the correct answer is correct, and, if appropriate, why your original answer was incorrect.
-    * You must physically hand your midterm corrections to Jim.
+    * You must physically hand your midterm corrections to Jim.--->
+
 
 ## Resources
 * Java Structures and structure5: http://www.cs.williams.edu/~bailey/JavaStructures/Welcome.html
