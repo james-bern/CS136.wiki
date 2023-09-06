@@ -75,9 +75,9 @@
 * Homework is graded on these **axes**:
     * **Correctness**: Is the output correct?
     * **Clarity**
-        * Is indentation reasonable?
-        * Are variable names reasonable?
-        * Are tricky bits of code explained with comments?
+        * Is indentation reasonable and consistent?
+        * Are variable names reasonable and consistent?
+        * Are especially tricky bits of code explained with comments?
         * Is repeated code pulled out into loops or functions?   
         * Is data that tends to be passed around together pulled out into classes?
 
