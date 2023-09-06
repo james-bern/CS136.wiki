@@ -91,7 +91,7 @@
 ## Exams
 
 * The **midterm and final exams** will be in-class, on-paper exams with no notes permitted.
-* A practice exam is linked on the course home page.
+* A practice exam is linked on the course home page. You are encouraged to complete it as we go.
 <!--- * You may submit **midterm corrections** for up to 50% of the missed points back.
     * You must submit midterm corrections at least one week before the final.
     * You must include an explanation of why the correct answer is correct, and, if appropriate, why your original answer was incorrect.
