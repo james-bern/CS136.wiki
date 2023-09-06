@@ -90,11 +90,11 @@
 
 ## Exams
 
-* The **midterm and final exams** will be in-class, paper exams with no notes permitted.
-* You may submit **midterm corrections** for up to 50% of the missed points back.
+* The **midterm and final exams** will be in-class, on-paper exams with no notes permitted.
+<!--- * You may submit **midterm corrections** for up to 50% of the missed points back.
     * You must submit midterm corrections at least one week before the final.
     * You must include an explanation of why the correct answer is correct, and, if appropriate, why your original answer was incorrect.
-    * You must physically hand your midterm corrections to Jim.
+    * You must physically hand your midterm corrections to Jim.--->
 
 ## Resources
 * Java Structures and structure5: http://www.cs.williams.edu/~bailey/JavaStructures/Welcome.html
