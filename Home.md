@@ -81,7 +81,7 @@
         * Is repeated code pulled out into loops or functions?   
         * Is data that tends to be passed around together pulled out into classes?
 
-* Homework is graded on this **scale**:
+* Homework is generally graded on this **scale**:
     * **A** (95): Homework that is complete, correct, and reasonably clear.
     * **B** (85): Homework with some incompleteness, some incorrectness, or major clarity issues.
     * **C** (75): Homework with major incompleteness, major incorrectness, or extreme clarity issues.
