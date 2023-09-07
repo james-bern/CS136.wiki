@@ -49,9 +49,8 @@
 * 👨‍🔬 Lab (Work on the homework)
 * 🦉✨ Kahoot! and Advanced Topics
 * 🏔 Mountain Day?
-* 🇺🇸🌞📚🦃 No Class
 * ✏️ No Class (Evening Midterm)
-
+* 🇺🇸🌞📚🦃 No Class (Holiday)
 
 # Syllabus
 
