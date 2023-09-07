@@ -90,9 +90,9 @@
 ## Exams
 
 * The **midterm and final exams** will be in-person, on-paper exams with no notes permitted.
-    * The midterm will be Wednesday, October 11 2023.
-        * Slot 1: 6 - 7:30 pm
-        * Slot 2: 8 - 9:30 pm
+    * The midterm will be Wednesday, October 11 2023, with two slots you can choose from:
+        * 6 - 7:30 pm
+        * 8 - 9:30 pm
 * A **practice exam** is linked on the course home page. You are encouraged to complete it as we go.
 <!--- * You may submit **midterm corrections** for up to 50% of the missed points back.
     * You must submit midterm corrections at least one week before the final.
