@@ -96,6 +96,8 @@
     * You must include an explanation of why the correct answer is correct, and, if appropriate, why your original answer was incorrect.
     * You must physically hand your midterm corrections to Jim.--->
 
+## Honor Code
+* Solutions to assignments should not be posted in any public forum, including public GitHub repositories. Students taking our courses should not be looking for solutions, but tempting them by making solutions available is inappropriate. This applies not just to the semester you are taking the course, but to the future as well.
 
 ## Resources
 * Java Structures and structure5: http://www.cs.williams.edu/~bailey/JavaStructures/Welcome.html
