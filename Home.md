@@ -50,7 +50,7 @@
 * 🦉✨ Kahoot! and Advanced Topics
 * ✏️ Exam
 * 🏔 Mountain Day?
-* 🌞📚🦃 No Class
+* 🇺🇸🌞📚🦃 No Class
 
 # Syllabus
 
