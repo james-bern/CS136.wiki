@@ -48,9 +48,10 @@
 * 🧙 Tutorial (Bring your laptop; we'll code together in groups)
 * 👨‍🔬 Lab (Work on the homework)
 * 🦉✨ Kahoot! and Advanced Topics
-* ✏️ Exam
 * 🏔 Mountain Day?
 * 🇺🇸🌞📚🦃 No Class
+* ✏️ No Class (Evening Midterm)
+
 
 # Syllabus
 
