@@ -8,11 +8,11 @@ A simple structure for an interactive computer program is to first do some stuff
 class Main {
     public static void main(String[] arguments) {
         // setup
-        System.out.println(“This line gets executed only once.”);
+        System.out.println("This line gets executed only once.");
 
         while (true) {
             // loop
-            System.out.println(“This line gets executed over and over.”);
+            System.out.println("This line gets executed over and over.");
         }
     }
 }

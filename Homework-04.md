@@ -37,7 +37,7 @@
 
 * **To get an S:**
     * Implement everything above including the optional parts.
-    * Add at least one other (significant) feature of your own choosing. 🙂
+    * Add at least one other (significant) feature of your own choosing. Recommendation: The ability to make multiple different animations (you're gonna need another list) 🙂
 
 # Submission Instructions
 * **Upload** your code file to GradeScope by the due date.

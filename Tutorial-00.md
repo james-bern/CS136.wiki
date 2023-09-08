@@ -60,7 +60,7 @@ Notes:
         * Do the following setup (you only have to do it the first time).
             * Configure your Terminal to not pop up weird windows.
                 * Open a Terminal.
-                * `Terminal` -> `Preferences` -> `Profiles` -> `Shell` -> `When the shell exits`; Select `Close if the shell exited cleanly`
+                * `Terminal` -> `Preferences` (or `Settings`) -> `Profiles` -> `Shell` -> `When the shell exits`; Select `Close if the shell exited cleanly`
                 * Close the Terminal.
             * **Make a Desktop shortcut:** Open a Terminal and run the following commands (you can copy and paste them all in at once.)
                 ```
@@ -69,7 +69,7 @@ Notes:
                 chmod +x runDrJava
                ```
         * Double-click `runDrJava`
-1. In `Check for New Versions of DrJava`, select `Check for:` -> `none (disabled)`; press `Close`.
+1. (If you get a pop-up) In `Check for New Versions of DrJava`, select `Check for:` -> `none (disabled)`; press `Close`.
 1. Help DrJava find the JDK we downloaded.
     * **If `Compiler` is `JDK 8.0_372` or `JDK 8.0_382`:** The JDK was found automatically. Please continue to the next step.
     * **If `Compiler` is `JDK 8.0_222`:** We're going to need to tell DrJava where to look.

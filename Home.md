@@ -33,24 +33,24 @@
 |  2   |     18 |     20 |    21 |     22 | [arrays & big O](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week02.pdf) | [More Practice Exam Problems](https://github.com/james-bern/CS136/wiki/Practice-Exam) | [Automata<br>(tentative)](https://github.com/james-bern/CS136/wiki/Homework-02) |
 |  3   |     25 |     27 |    28 |     29 | [functions & classes](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week03.pdf) | [`class Automaton1D`](https://github.com/james-bern/CS136/wiki/Tutorial-03) | [Twin-Stick Shooter<br>(tentative)](https://github.com/james-bern/CS136/wiki/Homework-03) |
 |  4   | Oct 02 |     04 |    05 |  🏔 06 | [array list](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week04.pdf) | [`ToyArrayList`](https://github.com/james-bern/CS136/wiki/Tutorial-04) | [Flip Book<br>(tentative)](https://github.com/james-bern/CS136/wiki/Homework-04) |
-|  5   |      📚|     11 | ✏️ **12** |  🏔 13 | [midterm review](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week05.pdf) | [Practice Midterm<br>(available now!)](https://github.com/james-bern/CS136/wiki/Practice-Exam) | ✏️[](https://github.com/james-bern/CS136/wiki/Homework-05) |
+|  5   |      📚|  ✏️ 11 |   12 |  🏔 13 | [midterm review](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week05.pdf) | [Practice Midterm<br>(available now!)](https://github.com/james-bern/CS136/wiki/Practice-Exam) | ✏️[](https://github.com/james-bern/CS136/wiki/Homework-05) |
 |  6   |     16 |     18 |    19 |  🏔 20 | [stacks & queues](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week06.pdf) | [`ToyStack` & `ToyQueue`](https://github.com/james-bern/CS136/wiki/Tutorial-06) | [PostScript Interpreter<br>(tentative)](https://github.com/james-bern/CS136/wiki/Homework-06) |
 |  7   |     23 |     25 |    26 |     27 | [hash tables](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week07.pdf) | [`ToyHashTable`](https://github.com/james-bern/CS136/wiki/Tutorial-07) | [Text Generator<br>(tentative)](https://github.com/james-bern/CS136/wiki/Homework-07) |
-|  8   |     30 | Nov 01 |    02 |     03 | [linked lists](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week08.pdf) | [`ToySinglyLinkedList`](https://github.com/james-bern/CS136/wiki/Tutorial-08) | [???<br>(tentative)](https://github.com/james-bern/CS136/wiki/Homework-08) |
+|  8   |     30 | Nov 01 |    02 |     03 | [linked lists](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week08.pdf) | [`ToySinglyLinkedList`](https://github.com/james-bern/CS136/wiki/Tutorial-08) | [Linked Liszt<br>(tentative)](https://github.com/james-bern/CS136/wiki/Homework-08) |
 |  9   |     06 |     08 |    09 |     10 | [trees & graphs](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week09.pdf) | [`ToyTree`](https://github.com/james-bern/CS136/wiki/Tutorial-09) | [Lexicon Trie<br>(tentative)](https://github.com/james-bern/CS136/wiki/Homework-09) |
 | 10   |     13 |     15 |    16 |     17 | [search and sort](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week10.pdf) | [`ToyBinarySearchTree`](https://github.com/james-bern/CS136/wiki/Tutorial-10) | [Sorting<br>(tentative)](https://github.com/james-bern/CS136/wiki/Homework-10) |
 | 11   |     20 |     🦃|      🦃|     🦃| [heap sort and/or radix sort](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week11.pdf) | 🦃[](https://github.com/james-bern/CS136/wiki/Tutorial-11) | 🦃[](https://github.com/james-bern/CS136/wiki/Homework-11) |
 | 12   |     27 |     29 |    30 |     01 | [recursion & dynamic programing](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week12.pdf) | [Subset Sum](https://github.com/james-bern/CS136/wiki/Tutorial-12) | [Recursion<br>(tentative)](https://github.com/james-bern/CS136/wiki/Homework-12) |
-| 13   | Dec 04 |     06 |    07 |     08 | [game design](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week13.pdf) | [Helicopter Game](https://github.com/james-bern/CS136/wiki/Tutorial-13) | [HelicopterGame<br>(tentative)](https://github.com/james-bern/CS136/wiki/Homework-13) |
+| 13   | Dec 04 |     06 |    07 |     08 | [advanced Java](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week13.pdf) | [???](https://github.com/james-bern/CS136/wiki/Tutorial-13) | [Game<br>(tentative)](https://github.com/james-bern/CS136/wiki/Homework-13) |
 | | | | | | | [Practice Final<br>(available now!)](https://github.com/james-bern/CS136/wiki/Practice-Exam) | |
 
 * 👨‍🏫 Lecture (I'll introduce the major facts for the week)
 * 🧙 Tutorial (Bring your laptop; we'll code together in groups)
 * 👨‍🔬 Lab (Work on the homework)
 * 🦉✨ Kahoot! and Advanced Topics
-* ✏️ Exam
 * 🏔 Mountain Day?
-* 🌞📚🦃 No Class
+* ✏️ No Class (Evening Midterm)
+* 🇺🇸🌞📚🦃 No Class (Holiday)
 
 # Syllabus
 
@@ -89,13 +89,19 @@
 
 ## Exams
 
-* The **midterm and final exams** will be in-class, on-paper exams with no notes permitted.
-* A **practice exam** is linked on the course home page. You are encouraged to complete it as we go.
+* The **midterm and final exams** will be in-person, on-paper exams with no notes permitted.
+    * The midterm will be Wednesday, October 11 2023, with two slots you can choose from:
+        * 6 - 7:30 pm
+        * 8 - 9:30 pm
+    * The final will be scheduled by registrar.
+    * A **practice exam** is linked on the course home page. You are encouraged to complete it as we go.
 <!--- * You may submit **midterm corrections** for up to 50% of the missed points back.
     * You must submit midterm corrections at least one week before the final.
     * You must include an explanation of why the correct answer is correct, and, if appropriate, why your original answer was incorrect.
     * You must physically hand your midterm corrections to Jim.--->
 
+## Honor Code
+* Solutions to assignments should not be posted in any public forum, including public GitHub repositories. Students taking our courses should not be looking for solutions, but tempting them by making solutions available is inappropriate. This applies not just to the semester you are taking the course, but to the future as well.
 
 ## Resources
 * Java Structures and structure5: http://www.cs.williams.edu/~bailey/JavaStructures/Welcome.html
