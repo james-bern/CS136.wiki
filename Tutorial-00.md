@@ -60,7 +60,7 @@ Notes:
         * Do the following setup (you only have to do it the first time).
             * Configure your Terminal to not pop up weird windows.
                 * Open a Terminal.
-                * `Terminal` -> `Preferences` -> `Profiles` -> `Shell` -> `When the shell exits`; Select `Close if the shell exited cleanly`
+                * `Terminal` -> `Preferences` (or `Settings`) -> `Profiles` -> `Shell` -> `When the shell exits`; Select `Close if the shell exited cleanly`
                 * Close the Terminal.
             * **Make a Desktop shortcut:** Open a Terminal and run the following commands (you can copy and paste them all in at once.)
                 ```
