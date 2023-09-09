@@ -22,8 +22,9 @@ Notes:
 ## Java Development Kit (JDK)
 1. Uninstall any versions of Java already on your computer.
     * Open a Terminal and run `java -version`
-    * **If you get an error:** You have no Java! Please continue to the next step. 🙂👍
-    * **If you don't get an error (Terminal tells you that, e.g., Java 19 is installed):** We need to uninstall Java!
+    * **If you get an error (command java not found):** You have no Java! Please continue to the next step. 🙂👍
+    * **If an ancient Java version (e.g., 1.8) is installed:** This is actually probably fine, especially if you're on a Windows laptop. Continue to the next step for now. 🙂👍
+    * **If a more recent Java version (e.g., Java 19) is installed:** We need to uninstall Java!
         * **Windows:** Press `⊞ Win`, type `add or remove programs`, and press `Enter`; Uninstall Java.
         * **Mac:**
             * Open a Terminal and run the following commands (you can copy and paste them all in at once.)
@@ -62,17 +63,18 @@ Notes:
                 * Open a Terminal.
                 * `Terminal` -> `Preferences` (or `Settings`) -> `Profiles` -> `Shell` -> `When the shell exits`; Select `Close if the shell exited cleanly`
                 * Close the Terminal.
-            * **Make a Desktop shortcut:** Open a Terminal and run the following commands (you can copy and paste them all in at once.)
+            * **Make a "Desktop shortcut":** Open a Terminal and run the following commands (you can copy and paste them all in at once.)
                 ```
                 cd ~/Desktop
                 echo 'cd "`dirname "$0"`" && java -jar drjava.jar &' > runDrJava
                 chmod +x runDrJava
                ```
-        * Double-click `runDrJava`
-1. (If you get a pop-up) In `Check for New Versions of DrJava`, select `Check for:` -> `none (disabled)`; press `Close`.
+        * Double-click the `runDrJava` script on your Desktop.
+1. (If you get an annoying pop-up) In `Check for New Versions of DrJava`, select `Check for:` -> `none (disabled)`; press `Close`.
 1. Help DrJava find the JDK we downloaded.
-    * **If `Compiler` is `JDK 8.0_372` or `JDK 8.0_382`:** The JDK was found automatically. Please continue to the next step.
-    * **If `Compiler` is `JDK 8.0_222`:** We're going to need to tell DrJava where to look.
+    * Please click `Compiler Output` at the bottom of the screen.
+    * **If `Compiler` is `JDK 8.0_372` or `JDK 8.0_382` (usually the case on Windows):** The JDK was found automatically. Please continue to the next step.
+    * **If `Compiler` is `JDK 8.0_222` (usually the case on Mac):** We're going to need to tell DrJava where to look.
         * `Edit` -> `Preferences...`
         * `Resource Locations` -> `Tools.jar Location` -> `...`
             * **Windows:** Copy and paste this in -> `C:\Program Files\Amazon Corretto\jdk1.8.0_372\lib\tools.jar`
