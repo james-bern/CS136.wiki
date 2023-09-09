@@ -71,7 +71,8 @@ Notes:
                ```
         * Double-click the `runDrJava` script on your Desktop.
 1. (If you get an annoying pop-up) In `Check for New Versions of DrJava`, select `Check for:` -> `none (disabled)`; press `Close`.
-1. Help DrJava find the JDK we downloaded. Please click on `Compiler Output` at the bottom of the screen.
+1. Help DrJava find the JDK we downloaded.
+    * Please click `Compiler Output` at the bottom of the screen.
     * **If `Compiler` is `JDK 8.0_372` or `JDK 8.0_382`:** The JDK was found automatically. Please continue to the next step.
     * **If `Compiler` is `JDK 8.0_222`:** We're going to need to tell DrJava where to look.
         * `Edit` -> `Preferences...`
