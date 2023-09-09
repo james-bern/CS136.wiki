@@ -63,13 +63,13 @@ Notes:
                 * Open a Terminal.
                 * `Terminal` -> `Preferences` (or `Settings`) -> `Profiles` -> `Shell` -> `When the shell exits`; Select `Close if the shell exited cleanly`
                 * Close the Terminal.
-            * **Make a Desktop shortcut:** Open a Terminal and run the following commands (you can copy and paste them all in at once.)
+            * **Make a "Desktop shortcut":** Open a Terminal and run the following commands (you can copy and paste them all in at once.)
                 ```
                 cd ~/Desktop
                 echo 'cd "`dirname "$0"`" && java -jar drjava.jar &' > runDrJava
                 chmod +x runDrJava
                ```
-        * Double-click `runDrJava`
+        * Double-click the `runDrJava` script on your Desktop.
 1. (If you get an annoying pop-up) In `Check for New Versions of DrJava`, select `Check for:` -> `none (disabled)`; press `Close`.
 1. Help DrJava find the JDK we downloaded. Please click on `Compiler Output` at the bottom of the screen.
     * **If `Compiler` is `JDK 8.0_372` or `JDK 8.0_382`:** The JDK was found automatically. Please continue to the next step.
