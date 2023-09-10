@@ -99,7 +99,7 @@ class String {
 String string = "Hello"; // makes a new String
 System.out.println(string.length()); // 5 
 System.out.println(string.charAt(1)); // 'e' 
-System.out.println(string.substring(0, 3)); // "Hel"
+System.out.println(string.substring(0, 3)); // "Hel" (characters 0, 1, 2, but NOT 3)
 ```
 
 # 🧮 java.lang.*
@@ -109,11 +109,19 @@ class Double {
     static final double POSITIVE_INFINITY;
     static final double NEGATIVE_INFINITY;
 }
+```
+```java
 class Math {
-    static double sqrt(double x); // square root of x
+    static double sqrt(double x); // returns the square root of x
 
-    static double abs(double x); // absolute value of x
+    static double abs(double x); // returns the absolute value of x
     static int abs(int x);
+
+    static int min(int x, int y); // returns the smaller of x and y
+    static double min(double x, double y);
+
+    static int max(int x, int y); // returns the larger of x and y
+    static double max(double x, double y);
 }
 
 ```
