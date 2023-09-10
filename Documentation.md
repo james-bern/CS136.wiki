@@ -109,6 +109,8 @@ class Double {
     static final double POSITIVE_INFINITY;
     static final double NEGATIVE_INFINITY;
 }
+```
+```java
 class Math {
     static double sqrt(double x); // returns the square root of x
 
