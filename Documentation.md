@@ -110,10 +110,16 @@ class Double {
     static final double NEGATIVE_INFINITY;
 }
 class Math {
-    static double sqrt(double x); // square root of x
+    static double sqrt(double x); // returns the square root of x
 
-    static double abs(double x); // absolute value of x
+    static double abs(double x); // returns the absolute value of x
     static int abs(int x);
+
+    static int min(int x, int y); // returns the smaller of x and y
+    static double min(double x, double y);
+
+    static int max(int x, int y); // returns the larger of x and y
+    static double max(double x, double y);
 }
 
 ```
