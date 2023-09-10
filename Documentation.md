@@ -96,10 +96,10 @@ class String {
 ```
 
 ```c
-String string = "hello";
-System.out.println(string.length()); // 5
-System.out.println(string.charAt(1)); // e
-System.out.println(string.substring(0, 3)); // hel
+String string = "Hello"; // makes a new String
+System.out.println(string.length()); // 5 
+System.out.println(string.charAt(1)); // 'e' 
+System.out.println(string.substring(0, 3)); // "Hel"
 ```
 
 # 🧮 java.lang.*
