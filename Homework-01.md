@@ -66,7 +66,7 @@
     * Implement all functions.
     * **Hint:** There are example programs in the `Examples` class!
     * 🚨 **Note:** All problems should be solved using techniques like the ones we talked about in the class and on the homework. I.e., magical Java one-liners like `Integer.toBinaryString(int decimal)` will typically not score points (even if the autograder is happy). If in any doubt, ask!
-* ** To get an S:**
+* **To get an S:**
     * Do everything above.
     * Make a Project Euler account, and solve [https://projecteuler.net/problem=14](https://projecteuler.net/problem=14) (actually submit it on Project Euler). If you are successful, include a link in the comment at the top of your code file. **Note:** If you have already done this problem, do any other problem instead.
 
