@@ -17,7 +17,7 @@
 
 ### Tentative Calendar
 
-* **Homework** is due in Gradescope on **Monday, at 10 pm**
+* **Homework** is released on Monday and is due on the following **Monday, at 10 pm** in Gradescope
 * **Lectures** are Monday, Wednesday, Friday in Wachenheim 114
     * Lecture Section 01: 9 - 9:50 am
     * Lecture Section 02: 10 - 10:50 am
