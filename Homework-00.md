@@ -30,7 +30,7 @@ class Main {
 
 # Submission Instructions
 * **Upload** your code file to GradeScope by the due date.
-* **Live demo** your code to Jim a Grading TA in Lab.
+* **Live demo** your code to Jim a Grading TA in Lab on Wed/Thu.
     * 🚨 **You must do this in order to receive points.**
     * Demo Checklist
         * Student understood and followed the 50 ft. rule (OR student does now and will do so moving forward)
