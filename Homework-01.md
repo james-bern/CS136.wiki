@@ -69,6 +69,7 @@
 * **To get an S:**
     * Do everything above.
     * Make a Project Euler account, and solve [https://projecteuler.net/problem=14](https://projecteuler.net/problem=14) (actually submit it on Project Euler). Once you are successful, include a link in the comment at the top of your code file. **Note:** If you have already done this problem, do any other problem instead.
+        * 🚨 **Hint:** Use a `long` to store the $n$ instead of an `int`. An `int` does not have enough bits to store numbers as large as you will encounter!
 
 # Submission Instructions
 * **Run `Helpers.grade()`** (you can do this whenever you want, as many times as you want), copy the comment it generates, and paste the comment at the top of your code file.
