@@ -107,6 +107,9 @@ System.out.println(string.substring(0, 3)); // "Hel" (characters 0, 1, 2, but NO
 String string = "Hello" + 3; // "Hello3"
 ```
 ```java
+String string = "" + 3; // "3"
+```
+```java
 System.out.println("You have been asleep for " + numberOfDaysInRoom + " days.");
 ```
 
