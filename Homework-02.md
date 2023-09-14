@@ -118,7 +118,7 @@ int[] array = { 3, 0, 1, 2 };
 
 * **To get an S:**
     * Implement 2D Conway's Game of Life.
-        * **Hint:** See the Snippets sections of the documentation for a function you'll need. 
+        * **Hint:** See the Snippets sections of the Documentation for a function you'll need. 
 
 # Submission Instructions
 * **Upload** your code file to GradeScope by the due date.
