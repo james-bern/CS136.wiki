@@ -101,6 +101,14 @@ System.out.println(string.length()); // 5
 System.out.println(string.charAt(1)); // 'e' 
 System.out.println(string.substring(0, 3)); // "Hel" (characters 0, 1, 2, but NOT 3)
 ```
+### the `+` operator for String concatenation and converstion
+**The `+` operator is oddly convenient.**
+```java
+String string = "Hello" + 3; // "Hello3"
+```
+```java
+System.out.println("You have been asleep for " + numberOfDaysInRoom + " days.");
+```
 
 # 🧮 java.lang.*
 **Some useful math-y stuff.**
