@@ -37,7 +37,7 @@ class Main {
         * Student is working on their laptop (OR student strongly prefers using the lab machines)
         * Student's GitHub is in light mode (OR student very strongly prefers dark mode)
         * Student is actually using DrJava (OR student strongly prefers, e.g., Vim)
-        * Student is consistently indenting with 4 spaces (OR student strongly prefers, e.g., 3 spaces, AND is indenting consistently)
+        * Student has DrJava set up to indent with 4 Spaces and display Line Numbers (OR student strongly prefers, e.g., 3 spaces, AND is indenting consistently)
         * Student has been asked how they are feeling about CSCI 136 (if concerned, Student has been informed about the Purple Tuesday 7-9 HW/Lecture Help Hours) 🙂👍
 # Starter Code
 
