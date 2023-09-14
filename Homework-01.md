@@ -115,7 +115,6 @@ class Main {
     //       instead, have only two cases:
     //       - digit (character) in range ['0', '9']
     //       - digit (character) in range ['A', 'F']
-    //       - (Optional) any other digit -- print an error and return -1
     // NOTE: should crash using an assert if hex is not a valid hex number
     // NOTE: don't use recursion
     static int hexDigitSum(String hex) {
