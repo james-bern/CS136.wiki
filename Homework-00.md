@@ -38,8 +38,7 @@ class Main {
         * Student's GitHub is in light mode (OR student very strongly prefers dark mode)
         * Student is actually using DrJava (OR student strongly prefers, e.g., Vim)
         * Student is consistently indenting with 4 spaces (OR student strongly prefers, e.g., 3 spaces, AND is indenting consistently)
-        * Student is not currently terrified of CSCI 136 (OR student has been referred to Jim) 🙂👍
-
+        * Student has been asked how they are feeling about CSCI 136 (if concerned, Student has been informed about the Purple Tuesday 7-9 HW/Lecture Help Hours) 🙂👍
 # Starter Code
 
 _Please paste this code into a file named `HW00.java`._
