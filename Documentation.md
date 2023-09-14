@@ -135,7 +135,9 @@ class Math {
     static int max(int x, int y); // returns the larger of x and y
     static double max(double x, double y);
 }
-
+```
+```java
+double foo = Math.sqrt(9.0); // 3.0
 ```
 
 
