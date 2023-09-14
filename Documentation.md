@@ -1,51 +1,3 @@
-# 🩺 DrJava
-
-**DrJava is the best IDE ever.**
-
-## Open...
-1. `File` -> `Open...`
-1. Select files
-    * You can multi-select a range of files by clicking on the first file in the range and then clicking on the last file in the range while holding `Shift`
-    * You can multi-select individual files by clicking on each file while holding `Control`
-1. press `Open`
-
-## Compile and Run
-1. press `Compile`
-1. press `Run`
-    * This will run the `main` of the first class in the file you currently have open.
-    * If you would like to run the `main` of a different class, you can go into the `Interactions` pane, type `run ClassName`, and press `Enter`
-        * This also lets you supply command line arguments, *e.g.*, `run Main 42 Jim`
-1. if you get caught in an infinite loop, press `Reset`
-
-## Close (a file)
-1. click on file in left pane
-1. press `Close`
-
-## Find / Replace
-1. `Edit` -> `Find / Replace` (`Control + F` on Windows, `⌘ + F` on Mac)
-1. Fill in `Find Next` and `Replace Next`
-1. `Replace` one at a time to be careful; `Replace All` to yolo it.
-
-## Debug
-1. press `Compile`
-1. `Debugger` -> `Debug Mode`
-1. Click and drag the vertical separator to the right so you can see your `Watches`
-1. Right-click on a line (Control-click on Mac) -> `Toggle Breakpoint`
-1. press `Run`
-1. Debug
-    * `Resume`, `Step Into`, `Step Over`, `Step Out`
-    * In `Watches`, double-click white box under `Name`, type variable name, press `Enter`
-
-## What if I don't like Dr Java?
-* First, how dare you.
-* Second, you can use whatever IDE you want and then compile and run in a Terminal 🙂👍 (DrJava is great, but its printing is horrifyingly slow and it's good to know how to compile in a Terminal anywhoozle.)
-    1. `javac FileName.java` to compile a file
-        * `javac FileName0.java FileName1.java ...` to compile multiple files
-        * `javac *.java` to compile all Java files in the current directory
-    1. `java -ea ClassName` to run the `main` in class `ClassName`
-        * The `-ea` switch enables assertions (we always want them turned on this course; DrJava has them on by default)
-    1. **Note:** The (apparently harmless) warning about the code cache being full can be suppressed by adding the additional switch `-Djava.compiler=NONE`
-
 # ☕️ Java
 **Java is an object-oriented, garbage-collected programming language.**
 
@@ -374,3 +326,51 @@ static void sleepThenClearTerminal(int millisecondsToSleep) {
     }
 }
 ```
+
+# 🩺 DrJava
+
+**DrJava is the best IDE ever.**
+
+## Open...
+1. `File` -> `Open...`
+1. Select files
+    * You can multi-select a range of files by clicking on the first file in the range and then clicking on the last file in the range while holding `Shift`
+    * You can multi-select individual files by clicking on each file while holding `Control`
+1. press `Open`
+
+## Compile and Run
+1. press `Compile`
+1. press `Run`
+    * This will run the `main` of the first class in the file you currently have open.
+    * If you would like to run the `main` of a different class, you can go into the `Interactions` pane, type `run ClassName`, and press `Enter`
+        * This also lets you supply command line arguments, *e.g.*, `run Main 42 Jim`
+1. if you get caught in an infinite loop, press `Reset`
+
+## Close (a file)
+1. click on file in left pane
+1. press `Close`
+
+## Find / Replace
+1. `Edit` -> `Find / Replace` (`Control + F` on Windows, `⌘ + F` on Mac)
+1. Fill in `Find Next` and `Replace Next`
+1. `Replace` one at a time to be careful; `Replace All` to yolo it.
+
+## Debug
+1. press `Compile`
+1. `Debugger` -> `Debug Mode`
+1. Click and drag the vertical separator to the right so you can see your `Watches`
+1. Right-click on a line (Control-click on Mac) -> `Toggle Breakpoint`
+1. press `Run`
+1. Debug
+    * `Resume`, `Step Into`, `Step Over`, `Step Out`
+    * In `Watches`, double-click white box under `Name`, type variable name, press `Enter`
+
+## What if I don't like Dr Java?
+* First, how dare you.
+* Second, you can use whatever IDE you want and then compile and run in a Terminal 🙂👍 (DrJava is great, but its printing is horrifyingly slow and it's good to know how to compile in a Terminal anywhoozle.)
+    1. `javac FileName.java` to compile a file
+        * `javac FileName0.java FileName1.java ...` to compile multiple files
+        * `javac *.java` to compile all Java files in the current directory
+    1. `java -ea ClassName` to run the `main` in class `ClassName`
+        * The `-ea` switch enables assertions (we always want them turned on this course; DrJava has them on by default)
+    1. **Note:** The (apparently harmless) warning about the code cache being full can be suppressed by adding the additional switch `-Djava.compiler=NONE`
