@@ -29,13 +29,15 @@ for (int i = 0; i < array.length; ++i) {
 ```c
 int[] array = { 1, 2, 3, 4, 5 };
 
-// reverse array
+// reverse array in place
 for (int i = 0; i < array.length / 2; ++i) {
     int j = (array.length - 1) - i;
     int tmp = array[i];
     array[i] = array[j];
     array[j] = tmp;
 }
+
+// { 5, 4, 3, 2, 1, }
 ```
 
 ## 🧵 String
