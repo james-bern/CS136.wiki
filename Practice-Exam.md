@@ -86,7 +86,6 @@ Week 01
    ```
 1. What does this code print?
    ```java
-   String string = "";
    for (char c = 'a'; c <= 'f'; ++c) {
        System.out.print(c);
    }
