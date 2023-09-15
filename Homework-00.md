@@ -76,7 +76,7 @@ class Helpers {
         if (scanner.hasNextInt()) {
             return scanner.nextInt();
         }
-        System.err.println("[scannerNextInt] ERROR: user did not type an integer; returning Integer.MIN_VALUE.");
+        System.err.println("[getIntFromUser] ERROR: user did not type an integer; returning Integer.MIN_VALUE.");
         return Integer.MIN_VALUE; 
     }
 }
