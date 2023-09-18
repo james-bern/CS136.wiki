@@ -103,8 +103,8 @@ int[] array = { 3, 0, 1, 2 };
 # Rubric
 * **To get a B:**
     * Simulate just `Rule 22`.
-        * Initialize an automaton as an array of 79`int`'s.
-            * The middlemost int should be '1'; all others should be '0'.
+        * To store the automaton's state, create a new array of 79`int`'s.
+            * Set the middlemost element to '1'; leave all the others elements be '0'.
             * **Hint:** You can prototype this part in the `Interactions` pane.
         * For 32 generations...
             * Print the automaton using exactly one call to `System.out.println`
