@@ -43,7 +43,7 @@ for (int i = 0; i < array.length / 2; ++i) {
 }
 ```
 ## work array
-However, sometimes it can be really convenient to use a second array.
+In-place algorithms are very cool, but, sometimes it can be really convenient to use a second array.
 For example, when we want to update elements of array _based on other elements of that array._
 
 Here is a specific example (permuting an array according to itself):
