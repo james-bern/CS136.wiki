@@ -9,10 +9,11 @@ class Element[] {
 }
 ```
 
-* ```int[] array = new int[16];``` creates a new array (in this case, of 16 ints)
+* ```int[] array = new int[16];``` creates and zero-initializes a new array (in this case, of 16 ints)
 * ```double[] array = { 42.0, 0.0, -1.0 };``` creates and initializes an array (in this case, of 3 doubles)
 * ```array[i] = foo;``` sets the i-th element of an array (in this case, to foo)
 * ```foo = array[i];``` gets the i-th element of an array (and, in this case, assigns it to foo)
+* ```System.out.println(Arrays.toString(array));``` prints an array
 
 ```c
 int[] array = { 3, 9, 81 };
@@ -23,7 +24,7 @@ int[] array = new int[8];
 for (int i = 0; i < array.length; ++i) {
     array[i] = i;
 }
-// { 0, 1, 2, 3, 4, 5, 6, 7, }
+System.out.println(Arrays.toString(array)); // { 0, 1, 2, 3, 4, 5, 6, 7, }
 ```
 
 ```c
@@ -37,7 +38,7 @@ for (int i = 0; i < array.length / 2; ++i) {
     array[j] = tmp;
 }
 
-// { 5, 4, 3, 2, 1, }
+System.out.println(Arrays.toString(array)); // { 5, 4, 3, 2, 1, }
 ```
 
 ## 🧵 String
