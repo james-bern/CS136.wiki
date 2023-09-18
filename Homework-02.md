@@ -71,7 +71,7 @@ int[] array = { 3, 0, 1, 2 };
 }
 ```
 
-Like the simple swap example from before, the solution is to use a temporary variable (in this case, I'll use an entire temporary _array_ aka a "work array.")
+Like the simple swap example from before, the solution is to use a temporary variable (in this case, I'll use an entire temporary _array_, sometimes called a "work array.")
 ```java
 int[] array = { 3, 0, 1, 2 };
 { // update
