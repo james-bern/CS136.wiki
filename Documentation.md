@@ -307,6 +307,21 @@ class Main extends App {
 # ✂️ Snippets
 **Some useful little things for you to copy and paste into your code.**
 ```java
+// returns random double in range [a, b)
+static double randomDouble(double a, double b) {
+    assert a < b;
+    return a + Math.random() * (b - a);
+}
+```
+```java 
+// returns random integer in range [a, b)
+// { a, a + 1, a + 2, ..., b - 1 }
+static int randomInt(int a, int b) {
+    assert a < b;
+    return (int) randomDouble(a, b);
+}
+```
+```java
 static int getIntFromUser() {
     Scanner scanner = new Scanner(System.in);
     while (!scanner.hasNextInt()) { scanner.nextLine(); }
