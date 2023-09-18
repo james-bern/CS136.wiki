@@ -91,6 +91,7 @@ int[] array = { 3, 0, 1, 2 };
                 * **Hint:** Print as below, where live cells are marked with an `'X'` and dead cells are marked with a `' '`.
                 * **Hint:** You will need to build up a `String`
             * Update the automaton according to Rule 22
+                * 🚨 **Note:** You will need to decide what you do with the cells with index `0` (far left) and index `array.length - 1` (far right); they are special! The cell with index `0` has no left neighbor; the cell with index `array.length - 1` has no right neighbor. ✨ I recommend not updating these cells at all; just leave them zero. Problem solved. 🙂👍
     * **Note:** All your code must be in the body of the function `simulate1DAutomaton`.
     * **Hint:** The first 16 generations should look like this.
         ```
