@@ -54,7 +54,7 @@ class Main {
              System.out.println("- Type 1 and press Enter to go back to sleep.");
              System.out.println("- Type 2 and press Enter to turn on the lights.");
             
-            int choice = Helpers.getIntFromUser();
+            int choice = getIntFromUser();
             if (choice == 1) {
                 System.out.println("You go to sleep. It is awesome.");
             } else if (choice == 2) {
@@ -63,11 +63,8 @@ class Main {
             }
         }
     }
-}
 
 
-
-class Helpers {
     // Returns the (first) integer the user typed.
     // Keeps waiting until the user types an int.
     static int getIntFromUser() {
