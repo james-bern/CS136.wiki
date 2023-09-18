@@ -329,6 +329,11 @@ static void sleepThenClearTerminal(int millisecondsToSleep) {
     }
 }
 ```
+```java
+boolean areApproximatelyEqual(double a, double b) {
+    return Math.abs(a - b) < 1e-5;
+}
+```
 
 # 🩺 DrJava
 
