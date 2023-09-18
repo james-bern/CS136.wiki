@@ -142,7 +142,7 @@ int[] array = { 3, 0, 1, 2 };
 * **Live demo** your code to Jim or a Grading TA in Lab.
     * 🚨 **You must do this in order to receive points.**
     * **If you are trying for an S, you must demo to Jim.**
-    * **Note:** Try to write your `main` so you can demo the entire Rubric by only pressing `Compile` and `Run` once. 
+    * **Note:** Try to write your `main` so you can demo everything you want to demo by only pressing `Compile` and `Run` once. 
     * **Demo Checklist**
         * Code doesn't print suuuper slow (this happens if they call `System.out.print` a bunch to print a generation instead of building a `String` and calling `System.out.println` once)
         * `(array.length / 2)` is used instead of `39` (they shouldn't have more magic numbers than they need)
