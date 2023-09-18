@@ -29,6 +29,9 @@ We can use this "swap" operation to reverse an array in-place.
 An algorithm being "in-place" means it doesn't use any big auxiliary data structures, like, for example, a second array of length $n$.
 ```java
 // reverse an array of integers in-place
+//
+// x x x x x x x x x x 
+// i ->     |     <- j
 for (int i = 0; i < array.length / 2; ++i) {
     int j = (array.length - 1) - i;
     int tmp = array[i];
