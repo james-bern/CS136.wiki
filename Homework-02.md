@@ -156,6 +156,7 @@ int[] array = { 3, 0, 1, 2 };
 ```java
 class Main {
     static void simulate1DAutomaton(int rule) {
+        assert (rule >= 0) && (rule < 256);
         // TODO
     }
 
