@@ -8,7 +8,7 @@ This naive solution does NOT work.
 ```java
 int a = 0;
 int b = 1;
-{ // INCORRECT swap BAD VERY BAD
+{ // BAD VERY BAD BROKEN swap
     a = b; // a stores 1
     b = a; // b stores 1
 }
@@ -56,7 +56,7 @@ Here is a specific example (permuting an array according to itself):
 This naive solution does NOT work.
 ``` java
 int[] array = { 3, 0, 1, 2 };
-{ // BAD WRONG update
+{ // BAD VERY BAD BROKEN update
     for (int i = 0; i < array.length; ++i) {
        array[i] = array[array[i]];
        // i = 0: array stores { 2, 0, 1, 2 }
@@ -67,7 +67,7 @@ int[] array = { 3, 0, 1, 2 };
 }
 ```
 
-Again, the solution is to use a temporary variable (in this case, I'll use a temporary _array_ aka a "work array.")
+Like with swapping two int's, the solution here is to use a temporary variable (in this case, I'll use an entire temporary _array_ aka a "work array.")
 ```java
 int[] array = { 3, 0, 1, 2 };
 { // update
