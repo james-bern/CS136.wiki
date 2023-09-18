@@ -38,7 +38,7 @@ for (int i = 0; i < array.length / 2; ++i) {
     array[j] = tmp;
 }
 
-// { 5, 4, 3, 2, 1, }
+System.out.println(Arrays.toString(array)); // { 5, 4, 3, 2, 1, }
 ```
 
 ## 🧵 String
