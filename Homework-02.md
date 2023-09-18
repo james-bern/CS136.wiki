@@ -109,11 +109,11 @@ int[] array = { 3, 0, 1, 2 };
         * For 32 generations...
             * Print the automaton using exactly one call to `System.out.println`
                 * **Hint:** Print as below, where live cells are marked with an `'X'` and dead cells are marked with a `' '`.
-                * **Hint:** You will need to build up a `String`
-            * Update the automaton according to Rule 22
-                * 🚨 **Note:** You will need to decide what you do with the cells with index `0` (far left) and index `array.length - 1` (far right); they are special! (The far left cell has no left neighbor; the far right cell has no right neighbor.) What should we do? ✨ I recommend not updating these cells at all; just leave them zero. Problem solved. 🙂👍
+                * **Hint:** You will need to build up a `String`. I recommend just using the `+` operator for `String`'s, though Java also has something called `StringBuilder` which you are welcome to use.
+            * Update the automaton according to Rule 22 (step one generation into the future)
+                * 🚨 **Note:** You will need to decide how to update the cells with index `0` (far left) and index `array.length - 1` (far right); they are special! (The far left cell has no left neighbor; the far right cell has no right neighbor.) What should we do? ✨ I recommend not updating these cells at all; just leave them zero. Problem solved. 🙂👍
     * **Note:** All your code must be in the body of the function `simulate1DAutomaton`.
-    * **Hint:** The first 16 generations should look like this.
+    * **Hint:** Given our starting state (just one live cell in the middle), the first 16 generations of Rule 22 should look something like this:
         ```
                                                X                                       
                                               XXX                                      
@@ -134,12 +134,13 @@ int[] array = { 3, 0, 1, 2 };
         ```
          
 * **To get an A:**
-    * Extend `simulate1DAutomaton` to simulate whatever `rule` the user inputs.
+    * Extend `simulate1DAutomaton` to simulate whatever `rule` the user inputs. Carefully check your output against the pictures from the reading.
     * **Hint:** You will need to consider `rule` in binary (recall binary representations of numbers from last week 🙂👍)
 
 * **To get an S:**
-    * Implement 2D Conway's Game of Life.
-        * **Hint:** See the Snippets sections of the Documentation for a function you'll need. 
+    * Implement Conway's Game of Life in 2D.
+        * **Hint:** See the Snippets sections of our Documentation for a function you'll need.
+        * **Hint:** See our lecture Slides for a short explanation of multi-dimensional arrays.
 
 # Submission Instructions
 * **Upload** your code file to GradeScope by the due date.
@@ -148,10 +149,10 @@ int[] array = { 3, 0, 1, 2 };
     * **If you are trying for an S, you must demo to Jim.**
     * **Note:** Try to write your `main` so you can demo everything you want to demo by only pressing `Compile` and `Run` once. 
     * **Demo Checklist**
-        * Code doesn't print suuuper slow (this happens if they call `System.out.print` a bunch to print a generation instead of building a `String` and calling `System.out.println` once)
-        * `(array.length / 2)` is used instead of `39` (they shouldn't have more magic numbers than they need)
-        * Rule 22 output looks correct
-        * Rules 0-4 match https://mathworld.wolfram.com/ElementaryCellularAutomaton.html
+        * Code doesn't print suuuper slow (this happens if the Student calls `System.out.print` a bunch to print a generation instead of building a `String` and calling `System.out.println` just once)
+        * `(array.length / 2)` is used instead of `39` (Student shouldn't use more magic numbers than they need to)
+        * Output of Rule 22 looks like the Triforce
+        * Outputs of Rules 0-4 match images from https://mathworld.wolfram.com/ElementaryCellularAutomaton.html
         
 
 
