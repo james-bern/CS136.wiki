@@ -31,7 +31,10 @@ An algorithm being "in-place" means it doesn't use any big auxiliary data struct
 // reverse an array of integers in-place
 //
 // x x x x x x x x x x 
-// i ->     |     <- j
+// i ->     ^     <- j
+//          |
+//          array.length / 2
+//
 for (int i = 0; i < array.length / 2; ++i) {
     int j = (array.length - 1) - i;
     int tmp = array[i];
