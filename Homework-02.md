@@ -55,6 +55,7 @@ Here is a specific example (permuting an array according to itself):
         * the $1^{st}$ element is $0$
         * the $2^{nd}$ element is $1$
     * Try working out what happens to $(2, 3, 0, 1)$? Did you get $(0, 1, 2, 3)$?
+    * Try working out what happens to $(0, 1, 2, 3)$? Did you get $(0, 1, 2, 3)$? 🤔
 
 This naive solution does NOT work.
 ``` java
