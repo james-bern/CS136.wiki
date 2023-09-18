@@ -25,7 +25,8 @@ int b = 1;
 }
 ```
 
-We can use this "swap" operation to reverse an array in-place (without using a big auxiliary data structure, for example, a second array). 
+We can use this "swap" operation to reverse an array in-place.
+An algorithm being "in-place" means it doesn't use any big auxiliary data structures, like, for example, a second array of length $n$.
 ```java
 // int[] array;
 for (int i = 0; i < array.length / 2; ++i) {
@@ -39,7 +40,7 @@ for (int i = 0; i < array.length / 2; ++i) {
 However, sometimes it can be really convenient to use a second array.
 For example, when we want to update elements of array _based on other elements of that array._
 
-Here is a concrete example (permuting an array according to itself):
+Here is a specific example (permuting an array according to itself):
 * Consider an array called `array` containing the integers $0, 1, 2, ..., (n - 1)$ all scrambled up.
 * We want to (simultaneously) replace `array[i]` with `array[array[i]]` for all $i$.
     * _E.g.,_ $(3, 0, 1, 2) \to (2, 3, 0, 1)$, since for the original array
