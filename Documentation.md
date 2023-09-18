@@ -9,7 +9,7 @@ class Element[] {
 }
 ```
 
-* ```int[] array = new int[16];``` creates a new array (in this case, of 16 ints)
+* ```int[] array = new int[16];``` creates and zero-initializes a new array (in this case, of 16 ints)
 * ```double[] array = { 42.0, 0.0, -1.0 };``` creates and initializes an array (in this case, of 3 doubles)
 * ```array[i] = foo;``` sets the i-th element of an array (in this case, to foo)
 * ```foo = array[i];``` gets the i-th element of an array (and, in this case, assigns it to foo)
