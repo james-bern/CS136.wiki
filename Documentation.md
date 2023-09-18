@@ -24,7 +24,7 @@ int[] array = new int[8];
 for (int i = 0; i < array.length; ++i) {
     array[i] = i;
 }
-// { 0, 1, 2, 3, 4, 5, 6, 7, }
+System.out.println(Arrays.toString(array)); // { 0, 1, 2, 3, 4, 5, 6, 7, }
 ```
 
 ```c
