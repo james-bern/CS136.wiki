@@ -307,15 +307,15 @@ class Main extends App {
 # ✂️ Snippets
 **Some useful little things for you to copy and paste into your code.**
 ```java
-// returns random double in range [a, b)
+// returns a random double in range [a, b)
 static double randomDouble(double a, double b) {
     assert a < b;
     return a + Math.random() * (b - a);
 }
 ```
 ```java 
-// returns random integer in range [a, b)
-// { a, a + 1, a + 2, ..., b - 1 }
+// returns a random integer in range [a, b)
+// NOTE: can return a; cannot return b
 static int randomInt(int a, int b) {
     assert a < b;
     return (int) randomDouble(a, b);
