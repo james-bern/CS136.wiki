@@ -169,14 +169,10 @@ class Main {
     public static void main(String[] arguments) {
         simulate1DAutomaton(22);
 
-        // simulate1DAutomaton(0);
-        // simulate1DAutomaton(1);
-        // simulate1DAutomaton(2);
-        // simulate1DAutomaton(3);
-        // simulate1DAutomaton(4);
-        // simulate1DAutomaton(5);
-
-        // for (int rule = 0; rule < 256; ++rule) { simulate1DAutomaton(rule); }
+        // for (int rule = 0; rule < 5; ++rule) {
+        //     System.out.println("\n----------------------------------- RULE " + rule + " -----------------------------------\n");
+        //     simulate1DAutomaton(rule);
+        // }
     }
 }
 ```
