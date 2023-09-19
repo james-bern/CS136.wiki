@@ -9,8 +9,8 @@ This naive solution does NOT work.
 int a = 0;
 int b = 1;
 { // BAD VERY BAD BROKEN swap
-    a = b; // a stores 1
-    b = a; // b stores 1
+    a = b; // a <- 1
+    b = a; // b <- 1
 }
 ```
 
@@ -19,9 +19,9 @@ The solution is to use a temporary variable.
 int a = 0;
 int b = 1;
 { // swap
-    int tmp = a; // tmp stores 0
-    a = b; // a stores 1
-    b = tmp; // b stores 0
+    int tmp = a; // tmp <- 0
+    a = b; // a <- 1
+    b = tmp; // b <- 0
 }
 ```
 
