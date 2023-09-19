@@ -138,7 +138,7 @@ int[] array = { 3, 0, 1, 2 };
     * 🚨 **Note:** To score points, you submission should NOT use a giant chained if-else if like this `if (... == 0) { ... } else if (... == 1) ... else if (... == 6) { ... } else`. Instead, you should be clever with binary numbers :)
         * 🚨 My A solution is actually only ~5 lines longer than my B solution. Think about it on paper first!!
     * **Hint:** You will need to consider `rule` in binary (recall binary representations of numbers from last week 🙂👍)
-    * **Hint:** You will probably also want to consider `curr[i - 1], curr[i], curr[i + 1]` as a number in binary as well :)
+    * **Hint:** You will probably also want to consider `curr[i - 1], curr[i], curr[i + 1]` ("the three cells neighboring a given cell" from Wolfram) as a three-digit number in binary. Ask questions in Help Hours if this is confusing! :)
 
 * **To get an S:**
     * Implement Conway's Game of Life in 2D.
