@@ -136,6 +136,7 @@ int[] array = { 3, 0, 1, 2 };
 * **To get an A:**
     * Extend `simulate1DAutomaton` to simulate whatever `rule` the user inputs. Carefully check your output against the pictures from the reading.
     * **Hint:** You will need to consider `rule` in binary (recall binary representations of numbers from last week 🙂👍)
+    * **Hint:** You will probably also want to consider `curr[i - 1], curr[i], curr[i + 1]` as a number in binary as well :)
 
 * **To get an S:**
     * Implement Conway's Game of Life in 2D.
