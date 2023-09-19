@@ -26,7 +26,7 @@ int b = 1;
 ```
 
 We can use this "swap" operation to reverse an array in-place.
-An algorithm being "in-place" means it doesn't use any big auxiliary data structures, like, for example, a second array of length $n$.
+**Note:** An algorithm being "in-place" means it doesn't use any big auxiliary data structures, like, for example, a second array of length $n$.
 ```java
 // reverse an array of integers in-place
 //
