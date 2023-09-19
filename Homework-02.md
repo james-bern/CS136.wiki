@@ -8,9 +8,9 @@ This naive solution does NOT work.
 ```java
 int a = 0;
 int b = 1;
-{ // INCORRECT swap BAD VERY BAD
-    a = b; // a stores 1
-    b = a; // b stores 1
+{ // BAD VERY BAD BROKEN swap
+    a = b; // a <- 1
+    b = a; // b <- 1
 }
 ```
 
@@ -19,15 +19,34 @@ The solution is to use a temporary variable.
 int a = 0;
 int b = 1;
 { // swap
-    int tmp = a; // tmp stores 0
-    a = b; // a stores 1
-    b = tmp; // b stores 0
+    int tmp = a; // tmp <- 0
+    a = b; // a <- 1
+    b = tmp; // b <- 0
+}
+```
+
+We can use this "swap" operation to reverse an array in-place.
+**Note:** An algorithm being "in-place" means it doesn't use any big auxiliary data structures, like, for example, a second array of length $n$.
+```java
+// reverse an array of integers in-place
+//
+// x x x x x x x x x x 
+// i ->     ^     <- j
+//          |
+//          array.length / 2
+//
+for (int i = 0; i < array.length / 2; ++i) {
+    int j = (array.length - 1) - i;
+    int tmp = array[i];
+    array[i] = array[j];
+    array[j] = tmp;
 }
 ```
 ## work array
-A related situation is when you want to update elements of array _based on other elements of that array._
+In-place algorithms are very cool, but, sometimes it can be really convenient to use a second array.
+For example, when we want to update elements of array _based on other elements of that array._
 
-Here is a concrete example (permuting an array according to itself):
+Here is a specific example (permuting an array according to itself):
 * Consider an array called `array` containing the integers $0, 1, 2, ..., (n - 1)$ all scrambled up.
 * We want to (simultaneously) replace `array[i]` with `array[array[i]]` for all $i$.
     * _E.g.,_ $(3, 0, 1, 2) \to (2, 3, 0, 1)$, since for the original array
@@ -36,11 +55,12 @@ Here is a concrete example (permuting an array according to itself):
         * the $1^{st}$ element is $0$
         * the $2^{nd}$ element is $1$
     * Try working out what happens to $(2, 3, 0, 1)$? Did you get $(0, 1, 2, 3)$?
+    * Try working out what happens to $(0, 1, 2, 3)$? Did you get $(0, 1, 2, 3)$? 🤔
 
 This naive solution does NOT work.
 ``` java
 int[] array = { 3, 0, 1, 2 };
-{ // BAD WRONG update
+{ // BAD VERY BAD BROKEN update
     for (int i = 0; i < array.length; ++i) {
        array[i] = array[array[i]];
        // i = 0: array stores { 2, 0, 1, 2 }
@@ -51,7 +71,7 @@ int[] array = { 3, 0, 1, 2 };
 }
 ```
 
-Again, the solution is to use a temporary variable (in this case, I'll use a temporary _array_ aka a "work array.")
+Like the simple swap example from before, the solution is to use a temporary variable (in this case, I'll use an entire temporary _array_, sometimes called a "work array.")
 ```java
 int[] array = { 3, 0, 1, 2 };
 { // update
@@ -83,16 +103,18 @@ int[] array = { 3, 0, 1, 2 };
 # Rubric
 * **To get a B:**
     * Simulate just `Rule 22`.
-        * Initialize an automaton as an array of 79`int`'s.
-            * The middlemost int should be '1'; all others should be '0'.
+        * To store the automaton's state, create a new array of 79`int`'s.
+            * Set the middlemost element to '1'; leave all the others elements be '0'.
             * **Hint:** You can prototype this part in the `Interactions` pane.
         * For 32 generations...
             * Print the automaton using exactly one call to `System.out.println`
                 * **Hint:** Print as below, where live cells are marked with an `'X'` and dead cells are marked with a `' '`.
-                * **Hint:** You will need to build up a `String`
-            * Update the automaton according to Rule 22
+                * **Hint:** You will need to build up a `String`. I recommend just using the `+` operator for `String`'s, though Java also has something called `StringBuilder` which you are welcome to use.
+            * Update the automaton according to Rule 22 (step one generation into the future)
+                * **Note:** I chose Rule 22 mostly because it is easy code up. :) You should need very little code to check it for a given cell.
+                * 🚨 **Note:** You will need to decide how to update the cells with index `0` (far left) and index `array.length - 1` (far right); they are special! (The far left cell has no left neighbor; the far right cell has no right neighbor.) What should we do? ✨ I recommend not updating these cells at all; just leave them zero. Problem solved. 🙂👍
     * **Note:** All your code must be in the body of the function `simulate1DAutomaton`.
-    * **Hint:** The first 16 generations should look like this.
+    * **Hint:** Given our starting state (just one live cell in the middle), the first 16 generations of Rule 22 should look something like this:
         ```
                                                X                                       
                                               XXX                                      
@@ -113,24 +135,29 @@ int[] array = { 3, 0, 1, 2 };
         ```
          
 * **To get an A:**
-    * Extend `simulate1DAutomaton` to simulate whatever `rule` the user inputs.
+    * Extend `simulate1DAutomaton` to simulate whatever `rule` is passed to the funtion. Carefully check your output against the pictures from the reading.
+    * 🚨 **Note:** To score points, you final submission should NOT use a giant chained if-else of the form `if (... == 0) { ... } else if (... == 1) ... else if (... == 6) { ... } else { ... }` 🙅‍♂️ Instead, use binary numbers to your advantage :)
+        * 🚨 My A solution is actually only ~5 lines longer than my B solution, though it took me a while to figure out. Think about this problem on paper/a board first! Work together!
     * **Hint:** You will need to consider `rule` in binary (recall binary representations of numbers from last week 🙂👍)
+    * **Hint:** You will probably also want to consider `curr[i - 1], curr[i], curr[i + 1]` ("the three cells neighboring a given cell" from Wolfram) as a three-digit number in binary. Ask questions in Help Hours if this is confusing! :)
 
 * **To get an S:**
-    * Implement 2D Conway's Game of Life.
-        * **Hint:** See the Snippets sections of the Documentation for a function you'll need. 
+    * Implement Conway's Game of Life in 2D.
+        * **Hint:** See the Snippets sections of our Documentation for a function you'll need.
+        * **Hint:** See our lecture Slides for a short explanation of multi-dimensional arrays.
 
 # Submission Instructions
 * **Upload** your code file to GradeScope by the due date.
 * **Live demo** your code to Jim or a Grading TA in Lab.
     * 🚨 **You must do this in order to receive points.**
     * **If you are trying for an S, you must demo to Jim.**
-    * **Note:** Write your `main` so you can demo the entire Rubric by only pressing `Compile` and `Run` once. 
+    * **Note:** Try to write your `main` so you can demo everything you want to demo by only pressing `Compile` and `Run` once. 
     * **Demo Checklist**
-        * Code doesn't print suuuper slow (this happens if they call `System.out.print` a bunch to print a generation instead of building a `String` and calling `System.out.println` once)
-        * `(array.length / 2)` is used instead of `39` (they shouldn't have more magic numbers than they need)
-        * Rule 22 output looks correct
-        * Rules 0-4 match https://mathworld.wolfram.com/ElementaryCellularAutomaton.html
+        * Code doesn't print suuuper slow (this happens if the Student calls `System.out.print` a bunch to print a generation instead of building a `String` and calling `System.out.println` just once)
+        * `(array.length / 2)` is used instead of `39` (Student shouldn't use more magic numbers than they need to)
+        * Output of Rule 22 looks like the Triforce
+        * Outputs of Rules 0-4 match images from https://mathworld.wolfram.com/ElementaryCellularAutomaton.html
+        * Code for handling arbitrary rules is very short (~10 lines). 20 is probably okay; 100 is not.
         
 
 
@@ -139,17 +166,17 @@ int[] array = { 3, 0, 1, 2 };
 ```java
 class Main {
     static void simulate1DAutomaton(int rule) {
+        assert (rule >= 0) && (rule < 256);
         // TODO
     }
 
     public static void main(String[] arguments) {
         simulate1DAutomaton(22);
-        // simulate1DAutomaton(0);
-        // simulate1DAutomaton(1);
-        // simulate1DAutomaton(2);
-        // simulate1DAutomaton(3);
-        // simulate1DAutomaton(4);
-        // simulate1DAutomaton(5);
+
+        // for (int rule = 0; rule < 5; ++rule) {
+        //     System.out.println("\n----------------------------------- RULE " + rule + " -----------------------------------\n");
+        //     simulate1DAutomaton(rule);
+        // }
     }
 }
 ```

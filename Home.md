@@ -10,7 +10,7 @@
 
 ### Links
 * [Documentation](https://github.com/james-bern/CS136/wiki/Documentation)
-* [Help Hours](https://docs.google.com/spreadsheets/d/1RMnAX-a_dZqIZU0KUKtYfLQkDUp_5aErHFWLoeoXJ4Y/edit?usp=sharing)
+* [Help Hours Google Sheet](https://docs.google.com/spreadsheets/d/1RMnAX-a_dZqIZU0KUKtYfLQkDUp_5aErHFWLoeoXJ4Y/edit?usp=sharing)
 * [Glow (Watch Lecture Videos)](https://williams.hosted.panopto.com/Panopto/Pages/Sessions/List.aspx?folderID=17bc744a-891a-4298-9ef0-b051012fba23)
 * [Gradescope (Upload Homework)](https://www.gradescope.com/courses/562860/assignments)
 * [Practice Exam](https://github.com/james-bern/CS136/wiki/Practice-Exam)
@@ -31,7 +31,7 @@
 | :--: |  --:   |  --:   |  --:    |  --:    | --                                                                                                                                | :--:                                                                   | :--:                                                            |
 |  0   |      🇺🇸|     🌞 |     🌞  | Sep 08 | [hello](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week00.pdf) | [Paging Dr. Java](https://github.com/james-bern/CS136/wiki/Tutorial-00) | [Text Adventure](https://github.com/james-bern/CS136/wiki/Homework-00) |
 |  1   |     11 |     13 |    14 |     15 | [built-in data types, operators, flow control, & scope](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week01.pdf) | [Practice Exam Problems](https://github.com/james-bern/CS136/wiki/Practice-Exam) | [FUNdaMENTALs](https://github.com/james-bern/CS136/wiki/Homework-01) |
-|  2   |     18 |     20 |    21 |     22 | [arrays & big O](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week02.pdf) | [More Practice Exam Problems](https://github.com/james-bern/CS136/wiki/Practice-Exam) | [Automata<br>(tentative)](https://github.com/james-bern/CS136/wiki/Homework-02) |
+|  2   |     18 |     20 |    21 |     22 | [arrays & big O](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week02.pdf) | [More Practice Exam Problems](https://github.com/james-bern/CS136/wiki/Practice-Exam) | [Automata](https://github.com/james-bern/CS136/wiki/Homework-02) |
 |  3   |     25 |     27 |    28 |     29 | [functions & classes](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week03.pdf) | [`class Automaton1D`](https://github.com/james-bern/CS136/wiki/Tutorial-03) | [Twin-Stick Shooter<br>(tentative)](https://github.com/james-bern/CS136/wiki/Homework-03) |
 |  4   | Oct 02 |     04 |    05 |  🏔 06 | [array list](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week04.pdf) | [`ToyArrayList`](https://github.com/james-bern/CS136/wiki/Tutorial-04) | [Flip Book<br>(tentative)](https://github.com/james-bern/CS136/wiki/Homework-04) |
 |  5   |      📚|  ✏️ 11 |   12 |  🏔 13 | [midterm review](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week05.pdf) | [Practice Midterm<br>(available now!)](https://github.com/james-bern/CS136/wiki/Practice-Exam) | ✏️[](https://github.com/james-bern/CS136/wiki/Homework-05) |
