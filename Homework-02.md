@@ -196,6 +196,7 @@ However, if we just want to implement a single rule, for example Rule 22, we can
 * **To get an A:**
     * Extend `simulate1DAutomaton` to simulate whatever `rule` is passed to the funtion. Carefully check your output against the pictures from the reading.
         * 🚨 **Note:** Try not use String's to do this part (you can still use them to print the automaton.) 🙂👍
+        * ✨ An elegant solution is to build an array of 8 int's at the very top of `simulate1DAutomaton`, perhaps something like `int[] binaryRepresentationOfRuleRightToLeft = new int[8];` Then, when you need to index into the binary number later, you can just index into this array! Wow! Go arrays! :D
     * 🚨 **Note:** To score points, you final submission should NOT use a giant chained if-else of the form `if (... == 0) { ... } else if (... == 1) ... else if (... == 6) { ... } else { ... }` 🙅‍♂️ Instead, use binary numbers to your advantage :)
         * 🚨 My A solution is actually only ~5 lines longer than my B solution, though it took me a while to figure out. Think about this problem on paper/a board first! Work together!
     * **Hint:** You will need to consider `rule` in binary (recall binary representations of numbers from last week 🙂👍)
