@@ -133,10 +133,11 @@ class HW01 {
     // NOTE: Hexadecimal works like this 0, ..., 9, A, ..., F
     //       A is 10, B is 11, ..., F is 15.
     // NOTE: do NOT have separate cases for 'A', 'B', 'C', 'D', 'E', and, 'F'
-    //       instead, have only two cases:
+    //       instead, have only three cases:
     //       - digit (character) in range ['0', '9']
     //       - digit (character) in range ['A', 'F']
-    // NOTE: should crash using an assert if hex is not a valid hex number
+    //       - any other digit (crash with an assert false;)
+    // NOTE: should crash using an assert false; if hex is not a valid hex number
     // NOTE: don't use recursion
     static int hexDigitSum(String hex) {
         int result = 0;
@@ -162,8 +163,6 @@ class HW01 {
         grade();
         // System.out.println(pythagoreanTheorem(3.0, 4.0));
     }
-
-
 
     // Runs some basic tests and estimates your grade.
     static void grade() {
