@@ -90,7 +90,7 @@ _If you hover your mouse over the code box below, a little button will appear in
 ```java
 import java.util.*;
 
-class Main {
+class HW01 {
     // returns the length of the hypotenuse of right triangle with legs of lengths a and b
     static double pythagoreanTheorem(double a, double b) {
         return 0.0;
@@ -143,31 +143,6 @@ class Main {
         System.out.println(Examples.numDigits(123456));
     }
 }
-
-
-
-class Examples {
-    static void printStringOneCharacterAtATimeForNoReason(String string) {
-        for (int i = 0; i < string.length(); ++i) {
-            char c = string.charAt(i);
-            System.out.print(c);
-        }
-        System.out.println();
-    }
-
-    static int numDigits(int n) {
-        assert n >= 0;
-
-        int result = 0;
-        while (n > 0) {
-            ++result;
-            n /= 10;
-        }
-        return result;
-    }
-}
-
-
 
 class Helpers {
     // Runs some basic tests and estimates your grade.
