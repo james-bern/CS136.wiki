@@ -218,7 +218,7 @@ However, if we just want to implement a single rule, for example Rule 22, we can
 ```java
 import java.util.*;
 
-class Main {
+class HW02 {
     static void simulate1DAutomaton(int rule) {
         assert (rule >= 0) && (rule < 256);
         // TODO
