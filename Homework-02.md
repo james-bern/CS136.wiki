@@ -172,7 +172,7 @@ However, if we just want to implement a single rule, for example Rule 22, we can
             * Update the automaton according to Rule 22 (step one generation into the future)
                 * **Note:** I chose Rule 22 mostly because it is easy code up. :) You should need very little code to check it for a given cell.
                 * 🚨 **Note:** You will need to decide how to update the cells with index `0` (far left) and index `array.length - 1` (far right); they are special! (The far left cell has no left neighbor; the far right cell has no right neighbor.) What should we do? ✨ I recommend not updating these cells at all; just leave them zero. Problem solved. 🙂👍
-    * **Note:** All your code must be in the body of the function `simulate1DAutomaton`.
+    * **Note:** All your code must be in the body of the function `simulate1DAutomaton` (or in, perhaps, a function called `int getBinaryDigit(int rule, int i);`
     * **Hint:** Given our starting state (just one live cell in the middle), the first 16 generations of Rule 22 should look something like this:
         ```
                                                X                                       
