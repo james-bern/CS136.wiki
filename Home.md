@@ -27,7 +27,7 @@
     * Lab Section 05: Thursday, from 1 - 2:30 pm
     * Lab Section 06: Thursday, from 2:30 - 4 pm
 
-| Week | 👨‍🏫 Mon    | 🧙+👩‍🔬 Wed    | 👨‍🔬 Thu     | 🦉✨ Fri     | Slides | Tutorial | Homework | Solutions (don't look before submitting your homework) |
+| Week | 👨‍🏫 Mon    | 🧙+👩‍🔬 Wed    | 👨‍🔬 Thu     | 🦉✨ Fri     | Slides | Tutorial | Homework | Solutions (don't look before you submit) |
 | :--: |  --:   |  --:   |  --:    |  --: | :--:  | :--: | :--: | :--: |
 |  0   |      🇺🇸|     🌞 |     🌞  | Sep 08 | [hello](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week00.pdf) | [Paging Dr. Java](https://github.com/james-bern/CS136/wiki/Tutorial-00) | [Text Adventure](https://github.com/james-bern/CS136/wiki/Homework-00) | [HW00.java](https://github.com/james-bern/CS136/wiki/Solution-00) |
 |  1   |     11 |     13 |    14 |     15 | [built-in data types, operators, flow control, & scope](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week01.pdf) | [Practice Exam Problems](https://github.com/james-bern/CS136/wiki/Practice-Exam) | [FUNdaMENTALs](https://github.com/james-bern/CS136/wiki/Homework-01) | [HW01.java](https://github.com/james-bern/CS136/wiki/Solution-01) |
