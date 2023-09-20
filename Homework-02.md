@@ -94,8 +94,22 @@ int[] array = { 3, 0, 1, 2 };
 }
 ```
 
-## Learn about how Wolfram's 1D automata work.
-* Read (skim) this article on [ElementaryCellularAutomaton](https://mathworld.wolfram.com/ElementaryCellularAutomaton.html).
+## Learn about how Wolfram's 1D Cellular Automata work.
+* a **1D cellular automaton** is a row of cells (think about little square-shaped animals all living next to each other)
+    * in any given **generation** (row), a cell is either **dead** (0) or **alive** (1)
+    * we **evolve** the current generation into the next generation by applying an update **rule**
+        * a rule tells us whether a given cell will be alive or dead in the next generation
+            * it does this by considering the current state of a cell and its left and right neighbors
+        * a rule is encoded as a number between 0 and 255 inclusive
+
+Here is an example of applying Rule 30:
+![By Cormullion - Own work, CC BY-SA 4.0, https://commons.wikimedia.org/w/index.php?curid=74536115](https://upload.wikimedia.org/wikipedia/commons/e/e2/One-d-cellular-automate-rule-30.gif)
+
+* Read the first two paragraphs of this [Wikipedia article](https://en.wikipedia.org/wiki/Elementary_cellular_automaton)
+* Read (skim) the Wolfram MathWorld article on [ElementaryCellularAutomaton](https://mathworld.wolfram.com/ElementaryCellularAutomaton.html).
+
+---
+
 * Try simulating Rule 22 on paper.
 
 ## [array Documentation](https://github.com/james-bern/CS136/wiki/Documentation#%F0%9F%85%B0%EF%B8%8F-array)
