@@ -46,7 +46,7 @@ _Please paste this code into a file named `HW00.java`._
 ```java
 import java.util.*;
 
-class Main {
+class HW00 {
     public static void main(String[] arguments) {
         System.out.println("Welcome to CS136!");
         while (true) {
