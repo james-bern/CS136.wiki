@@ -195,7 +195,7 @@ However, if we just want to implement a single rule, for example Rule 22, we can
          
 * **To get an A:**
     * Extend `simulate1DAutomaton` to simulate whatever `rule` is passed to the funtion. Carefully check your output against the pictures from the reading.
-        * 🚨 **Note:** Do not use String's to do anything except printing. 🙂👍
+        * 🚨 **Note:** Try not use String's to do this part (you can still use them to print the automaton.) 🙂👍
     * 🚨 **Note:** To score points, you final submission should NOT use a giant chained if-else of the form `if (... == 0) { ... } else if (... == 1) ... else if (... == 6) { ... } else { ... }` 🙅‍♂️ Instead, use binary numbers to your advantage :)
         * 🚨 My A solution is actually only ~5 lines longer than my B solution, though it took me a while to figure out. Think about this problem on paper/a board first! Work together!
     * **Hint:** You will need to consider `rule` in binary (recall binary representations of numbers from last week 🙂👍)
