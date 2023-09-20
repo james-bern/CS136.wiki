@@ -159,13 +159,12 @@ class HW01 {
     }
 
     public static void main(String[] arguments) {
-        Helpers.grade();
+        grade();
         // System.out.println(pythagoreanTheorem(3.0, 4.0));
-        System.out.println(Examples.numDigits(123456));
     }
-}
 
-class Helpers {
+
+
     // Runs some basic tests and estimates your grade.
     static void grade() {
         GRADER_BEGIN_PROBLEM("pythagoreanTheorem");
