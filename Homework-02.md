@@ -141,8 +141,8 @@ This happens to be $0,$ meaning that the cell will be dead in the next generatio
     0       // next generation
 ```
 
-The approach described above works for any rule.
-However, if we just want to implement a single rule, for example Rule 22, we can sometimes take a shortcut.
+**Note:** The approach described above works for any rule.
+✨ However, if we just want to implement a single rule, for example Rule 22, we can sometimes take a shortcut.
 
 Here is a [shortcut](https://conwaylife.com/wiki/OCA:Rule_22) for Rule 22.
 
