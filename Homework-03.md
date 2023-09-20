@@ -195,7 +195,7 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
 ## [Cow.java](https://raw.githubusercontent.com/james-bern/CS136/main/Cow.java)
 ## HW03.java
 ```java
-class TurretGame extends App {
+class HW03 extends App {
     
     static class Player {
         Vector2 position;
@@ -303,7 +303,7 @@ class TurretGame extends App {
     }
     
     public static void main(String[] arguments) {
-        App app = new TurretGame();
+        App app = new HW03();
         app.setWindowBackgroundColor(0.0, 0.0, 0.0);
         app.setWindowSizeInWorldUnits(128.0, 128.0);
         app.setWindowCenterInWorldUnits(0.0, 0.0);
