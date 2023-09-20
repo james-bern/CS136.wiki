@@ -166,7 +166,7 @@ However, if we just want to implement a single rule, for example Rule 22, we can
             * Set the middlemost element to '1'; leave all the others elements be '0'.
             * **Hint:** You can prototype this part in the `Interactions` pane.
         * For 32 generations...
-            * Print the automaton using exactly one call to `System.out.println`
+            * Print each generation (row) of the automaton using exactly one call to `System.out.println`
                 * **Hint:** Print as below, where live cells are marked with an `'X'` and dead cells are marked with a `' '`.
                 * **Hint:** You will need to build up a `String`. I recommend just using the `+` operator for `String`'s, though Java also has something called `StringBuilder` which you are welcome to use.
             * Update the automaton according to Rule 22 (step one generation into the future)
@@ -195,6 +195,7 @@ However, if we just want to implement a single rule, for example Rule 22, we can
          
 * **To get an A:**
     * Extend `simulate1DAutomaton` to simulate whatever `rule` is passed to the funtion. Carefully check your output against the pictures from the reading.
+        * 🚨 **Note:** Do not use String's to do anything except printing. 🙂👍
     * 🚨 **Note:** To score points, you final submission should NOT use a giant chained if-else of the form `if (... == 0) { ... } else if (... == 1) ... else if (... == 6) { ... } else { ... }` 🙅‍♂️ Instead, use binary numbers to your advantage :)
         * 🚨 My A solution is actually only ~5 lines longer than my B solution, though it took me a while to figure out. Think about this problem on paper/a board first! Work together!
     * **Hint:** You will need to consider `rule` in binary (recall binary representations of numbers from last week 🙂👍)
@@ -212,7 +213,7 @@ However, if we just want to implement a single rule, for example Rule 22, we can
     * **If you are trying for an S, you must demo to Jim.**
     * **Note:** Try to write your `main` so you can demo everything you want to demo by only pressing `Compile` and `Run` once. 
     * **Demo Checklist**
-        * Code doesn't print suuuper slow (this happens if the Student calls `System.out.print` a bunch to print a generation instead of building a `String` and calling `System.out.println` just once)
+        * Code doesn't print suuuper slow (this happens if the Student calls `System.out.print` a bunch to print a generation (row) instead of building a `String` and calling `System.out.println` just once)
         * `(array.length / 2)` is used instead of `39` (Student shouldn't use more magic numbers than they need to)
         * Output of Rule 22 looks like the Triforce
         * Outputs of Rules 0-4 match images from https://mathworld.wolfram.com/ElementaryCellularAutomaton.html
