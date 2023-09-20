@@ -129,7 +129,14 @@ In this example, we're applying Rule 30.
 
 Written as $8$-digit binary number, $30 = 00011110_2$.
 
-To find out what happens to the 1st cell, we read out the $6$-th digit of $00011110_2$
+To find out what happens to the 1st cell, we read out the $6$-th digit of the binary representation of the rule $00011110_2$ (🚨 we are indexing from right-to-left)
+
+```
+ |
+ v
+00011110 binaryRepresentationOfRule
+```
+
 This happens to be $0,$ meaning that the cell will be dead in the next generation. ☹️
 
 ```
