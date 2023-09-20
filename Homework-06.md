@@ -396,7 +396,7 @@ stack + map {pythag=[dup, mul, exch, dup, mul, add, sqrt]}
 ```java
 import java.util.*;
 
-class Main {
+class HW06 {
     static class Token {
         int type;
         private boolean           _valueIfTypeBoolean;
