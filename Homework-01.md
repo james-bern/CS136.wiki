@@ -59,7 +59,6 @@
 
 ## Example Programs
 ```java
-class Examples {
     static void printStringOneCharacterAtATimeForNoReason(String string) {
         for (int i = 0; i < string.length(); ++i) {
             char c = string.charAt(i);
@@ -78,7 +77,6 @@ class Examples {
         }
         return result;
     }
-}
 ```
 
 
