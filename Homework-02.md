@@ -95,7 +95,7 @@ int[] array = { 3, 0, 1, 2 };
 ```
 
 ## Learn about how 1D Elementary Cellular Automata work.
-* a **1D elementary cellular automaton** is a row of cells (think about little square-shaped animals all living next to each other)
+* a **1D elementary cellular automaton** is a row of cells (think about little square-shaped animals living next to each other)
     * in any given **generation** (row), a cell is either **dead** (0; white) or **alive** (1; black)
     * we **evolve** the current generation into the next generation by applying an update **rule**
         * a rule tells us whether a given cell will be dead or alive in the next generation
@@ -115,12 +115,12 @@ Let's look at the update of just the 1st cell; here is the situation:
     - The 1st cell's right neighbor (the 2nd cell) is currently dead ($0$).
 
 ```
-   110
+   110      // current generation
     |
  Rule 30
     |
     v
-    ?
+    ?       // next generation
 ```
 
 Interpreted as a $3$-digit binary number, the state of "the three cells neighboring [the first cell]" is $110_2 = (1 * 4) + (1 * 2) + (0 * 1) = 6.$ (The subscript $2$ in $110_2$ just means "this number is written in binary".)
@@ -133,12 +133,12 @@ To find out what happens to the 1st cell, we read out the $6$-th digit of $00011
 This happens to be $0,$ meaning that the cell will be dead in the next generation. ☹️
 
 ```
-   110
+   110      // current generation
     |
  Rule 30
     |
     v
-    0
+    0       // next generation
 ```
 
 The approach described above works for any rule.
