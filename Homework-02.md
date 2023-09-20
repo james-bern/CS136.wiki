@@ -154,7 +154,7 @@ However, if we just want to implement a single rule, for example Rule 22, we can
 
 # Rubric
 * **To get a B:**
-    * Simulate just `Rule 22`. (🚨 I highly recommend getting the trick for Rule 22 working before trying to implement the general case!)
+    * Simulate just `Rule 22`. (🚨 I highly recommend getting the shortcut for just Rule 22 working before trying to implement code that works for any rule!--See the reading for a link to the hint.)
         * To store the automaton's state, create a new array of 79`int`'s.
             * Set the middlemost element to '1'; leave all the others elements be '0'.
             * **Hint:** You can prototype this part in the `Interactions` pane.
