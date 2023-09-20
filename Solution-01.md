@@ -1,7 +1,7 @@
 ```java
 import java.util.*;
 
-class Main {
+class HW01 {
     // returns the length of the hypotenuse of right triangle with legs of lengths a and b
     static double pythagoreanTheorem(double a, double b) {
         return Math.sqrt(a * a + b * b);
