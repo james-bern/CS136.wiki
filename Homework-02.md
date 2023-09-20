@@ -94,16 +94,48 @@ int[] array = { 3, 0, 1, 2 };
 }
 ```
 
-## Learn about how Wolfram's 1D Cellular Automata work.
-* a **1D cellular automaton** is a row of cells (think about little square-shaped animals all living next to each other)
-    * in any given **generation** (row), a cell is either **dead** (0) or **alive** (1)
+## Learn about how 1D Elementary Cellular Automata work.
+* a **1D elementary cellular automaton** is a row of cells (think about little square-shaped animals all living next to each other)
+    * in any given **generation** (row), a cell is either **dead** (0; white) or **alive** (1; black)
     * we **evolve** the current generation into the next generation by applying an update **rule**
-        * a rule tells us whether a given cell will be alive or dead in the next generation
+        * a rule tells us whether a given cell will be dead or alive in the next generation
             * it does this by considering the current state of a cell and its left and right neighbors
         * a rule is encoded as a number between 0 and 255 inclusive
 
 Here is an example of applying Rule 30:
 ![By Cormullion - Own work, CC BY-SA 4.0, https://commons.wikimedia.org/w/index.php?curid=74536115](https://upload.wikimedia.org/wikipedia/commons/e/e2/One-d-cellular-automate-rule-30.gif)
+
+Let's look at what happens to the first (not zeroth) cell in depth.
+- The first cell's left neighbor (zeroth cell) is currently alive.
+- The first cell is currently alive.
+- The first cell's right neighbor (second cell) is currently dead.
+
+```
+110
+ |
+ Rule 30
+ |
+ v
+ ?
+```
+
+Interpreted as a $3$-digit binary number, the state of "the three cells neighboring [the first cell]" is $110_2 = (1 * 4) + (1 * 2) + (0 * 1) = 6.$ (The subscript $2$ in $110_2$ just means "this number is written in binary".)
+
+In this example, we'll apply Rule 30.
+
+If we express $30$ as an $8$-digit binary, we get $30 = 00011110_2$.
+
+The state of the first cell in the next generation is the $6$-th digit of $00011110_2$.
+This happens to be $0,$ meaning the cell dies. ☹️
+
+```
+110
+ |
+ Rule 30
+ |
+ v
+ 0
+```
 
 * Read the first two paragraphs of this [Wikipedia article](https://en.wikipedia.org/wiki/Elementary_cellular_automaton)
 * Read (skim) the Wolfram MathWorld article on [ElementaryCellularAutomaton](https://mathworld.wolfram.com/ElementaryCellularAutomaton.html).
