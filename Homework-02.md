@@ -209,7 +209,7 @@ However, if we just want to implement a single rule, for example Rule 22, we can
         * `(array.length / 2)` is used instead of `39` (Student shouldn't use more magic numbers than they need to)
         * Output of Rule 22 looks like the Triforce
         * Outputs of Rules 0-4 match images from https://mathworld.wolfram.com/ElementaryCellularAutomaton.html
-        * Code for handling arbitrary rules is very short (~10 lines). 20 is probably okay; 100 is not.
+        * Code for handling arbitrary rules is very short (~10 lines). 20 is probably okay; 100 is probably not.
         
 
 
