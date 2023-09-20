@@ -322,7 +322,7 @@ Starter code is actually optional this week. It is totally valid if you would pr
 import java.util.*;
 import java.nio.file.*;
 
-class Main {
+class HW07 {
     static HashMap<String, HashMap<Character, Integer>> buildFrequencyTables(String sourceText, int windowLength) {
         HashMap<String, HashMap<Character, Integer>> result = new HashMap<>();
         // TODO
@@ -357,9 +357,9 @@ class Main {
         String generatedText = generateText(windowLength, frequencyTables, seed, numberOfCharactersToGenerate);
         System.out.println(generatedText);
     }
-}
 
-class Helpers {
+    // HELPERS ///////////////////////////////////////////////////////////
+
     // return a random int in range [0, upperBoundExclusive)
     // e.g., getRandomInt(10) returns a random number from { 0, 1, 2, 3, 4, 5, 6, 7, 8, 9 }
     // NOTE: behavior will be the same each time you run your program
