@@ -57,8 +57,29 @@
             * `  1 % 2` returns `1` $\to$ `//   1111011`
             * `  1 / 2` returns `0`
 
+## Example Programs
+```java
+class Examples {
+    static void printStringOneCharacterAtATimeForNoReason(String string) {
+        for (int i = 0; i < string.length(); ++i) {
+            char c = string.charAt(i);
+            System.out.print(c);
+        }
+        System.out.println();
+    }
 
+    static int numDigits(int n) {
+        assert n >= 0;
 
+        int result = 0;
+        while (n > 0) {
+            ++result;
+            n /= 10;
+        }
+        return result;
+    }
+}
+```
 
 
 # Rubric
