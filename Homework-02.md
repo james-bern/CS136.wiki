@@ -102,53 +102,59 @@ int[] array = { 3, 0, 1, 2 };
             * it does this by considering the current state of a cell and its left and right neighbors
         * a rule is encoded as a number between 0 and 255 inclusive
 
-Here is an example of applying Rule 30:
+### Example of updating with Rule 30
+
+*By Cormullion - Own work, CC BY-SA 4.0, https://commons.wikimedia.org/w/index.php?curid=74536115*
+
 ![By Cormullion - Own work, CC BY-SA 4.0, https://commons.wikimedia.org/w/index.php?curid=74536115](https://upload.wikimedia.org/wikipedia/commons/e/e2/One-d-cellular-automate-rule-30.gif)
 
-Let's look at what happens to the first (not zeroth) cell in depth.
-- The first cell's left neighbor (zeroth cell) is currently alive.
-- The first cell is currently alive.
-- The first cell's right neighbor (second cell) is currently dead.
+Let's look at the update of just the 1st cell; here is the situation:
+- The state of "the three cells neighboring [the first cell]" is $110$
+    - The 1st cell's left neighbor (the 0th cell) is currently alive ($1$).
+    - The 1st cell is currently alive ($1$).
+    - The 1st cell's right neighbor (the 2nd cell) is currently dead ($0$).
 
 ```
-110
- |
+   110
+    |
  Rule 30
- |
- v
- ?
+    |
+    v
+    ?
 ```
 
 Interpreted as a $3$-digit binary number, the state of "the three cells neighboring [the first cell]" is $110_2 = (1 * 4) + (1 * 2) + (0 * 1) = 6.$ (The subscript $2$ in $110_2$ just means "this number is written in binary".)
 
-In this example, we'll apply Rule 30.
+In this example, we're applying Rule 30.
 
-If we express $30$ as an $8$-digit binary, we get $30 = 00011110_2$.
+Written as $8$-digit binary number, $30 = 00011110_2$.
 
-The state of the first cell in the next generation is the $6$-th digit of $00011110_2$.
-This happens to be $0,$ meaning the cell dies. ☹️
+To find out what happens to the 1st cell, we read out the $6$-th digit of $00011110_2$
+This happens to be $0,$ meaning that the cell will be dead in the next generation. ☹️
 
 ```
-110
- |
+   110
+    |
  Rule 30
- |
- v
- 0
+    |
+    v
+    0
 ```
 
+The approach described above works for any rule.
+However, if we just want to implement a single rule, for example Rule 22, we can sometimes take shortcuts that make our lives much simpler.
+
+Here is a [trick](https://conwaylife.com/wiki/OCA:Rule_22) for Rule 22.
+
+### Additional Reading
 * Read the first two paragraphs of this [Wikipedia article](https://en.wikipedia.org/wiki/Elementary_cellular_automaton)
 * Read (skim) the Wolfram MathWorld article on [ElementaryCellularAutomaton](https://mathworld.wolfram.com/ElementaryCellularAutomaton.html).
-
----
-
 * Try simulating Rule 22 on paper.
-
-## [array Documentation](https://github.com/james-bern/CS136/wiki/Documentation#%F0%9F%85%B0%EF%B8%8F-array)
+* [array Documentation](https://github.com/james-bern/CS136/wiki/Documentation#%F0%9F%85%B0%EF%B8%8F-array)
 
 # Rubric
 * **To get a B:**
-    * Simulate just `Rule 22`.
+    * Simulate just `Rule 22`. (🚨 I highly recommend getting the trick for Rule 22 working before trying to implement the general case!)
         * To store the automaton's state, create a new array of 79`int`'s.
             * Set the middlemost element to '1'; leave all the others elements be '0'.
             * **Hint:** You can prototype this part in the `Interactions` pane.
