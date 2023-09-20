@@ -59,24 +59,25 @@
 
 ## Example Programs
 ```java
-    static void printStringOneCharacterAtATimeForNoReason(String string) {
-        for (int i = 0; i < string.length(); ++i) {
-            char c = string.charAt(i);
-            System.out.print(c);
-        }
-        System.out.println();
+static void printStringOneCharacterAtATimeForNoReason(String string) {
+    for (int i = 0; i < string.length(); ++i) {
+        char c = string.charAt(i);
+        System.out.print(c);
     }
-
-    static int numDigits(int n) {
-        assert n >= 0;
-
-        int result = 0;
-        while (n > 0) {
-            ++result;
-            n /= 10;
-        }
-        return result;
+    System.out.println();
+}
+```
+```java
+static int numDigits(int n) {
+    assert n >= 0;
+    
+    int result = 0;
+    while (n > 0) {
+        ++result;
+        n /= 10;
     }
+    return result;
+}
 ```
 
 
