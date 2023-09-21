@@ -1,4 +1,4 @@
-### I recommend working in order from 🟢 to 🟦 to ♦️.
+**I recommend working in order from 🟢 to 🟦 to ♦️.**
 
 ```java
 import java.util.*;
