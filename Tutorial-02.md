@@ -1,6 +1,4 @@
-<img width="256" alt="image" src="https://github.com/james-bern/CS136/assets/5091875/9e459f30-f948-438e-aa19-416de8f4e565">
-
-### I recommend working from 🟢 to 🟦 to ♦️.
+### I recommend working in order from 🟢 to 🟦 to ♦️.
 
 ```java
 import java.util.*;
