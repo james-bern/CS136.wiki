@@ -208,7 +208,7 @@ However, if we just want to implement a single rule, for example Rule 22, we can
 
 * **To get an S:**
     * Implement Conway's Game of Life in 2D.
-        * **Hint:** See the Snippets sections of our Documentation for a function you'll need.
+        * **Hint:** See the Snippets sections of our Documentation for a function you'll need called `sleepThenClearTerminal`.
         * **Hint:** See our lecture Slides for a short explanation of multi-dimensional arrays.
 
 # Submission Instructions
