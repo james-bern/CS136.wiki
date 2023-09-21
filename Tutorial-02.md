@@ -4,7 +4,6 @@
 import java.util.*;
 
 class Tut02 {
-    
     // // Difficulty: ()
     // ({ 5, 4, 7, 0, 0, 7 }, 7) -> 2
     // return -1 if value not found
