@@ -151,7 +151,9 @@ This happens to be $0,$ meaning that the cell will be dead in the next generatio
 **Note:** The approach described above works for any rule.
 However, if we just want to implement a single rule, for example Rule 22, we can sometimes take a shortcut.
 
-✨ Here is a [hint for a shortcut for Rule 22](https://conwaylife.com/wiki/OCA:Rule_22).
+* ✨ Here is a [hint for a shortcut for Rule 22](https://conwaylife.com/wiki/OCA:Rule_22).
+    * Here is a hint for the hint: `+`
+
 
 ### Additional Reading
 * Read the first two paragraphs of this [Wikipedia article](https://en.wikipedia.org/wiki/Elementary_cellular_automaton)
