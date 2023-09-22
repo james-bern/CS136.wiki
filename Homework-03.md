@@ -138,10 +138,8 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
 # Rubric
 * **To get an A:**
     * Turn the starter code into a twin-stick shooter.
-        * Make the game have two turrets instead of one. They should both fire at the player.
-            * **Note (See 🚨 Below):** Store the Turret's in a `Turret[] turrets;`
-        * Hold `I`, `J`, `K`, or `L` to make the player fire bullets up, left, down, or right once every 8 frames. These "player bullets" should be the same color as the player.
-            * **Note (See 🚨 Below):** The player's Bullet's should be added to the same array as the Bullet's fired by the turrets.
+        * Make the game have two turrets instead of one. They should both fire at the player. Use an array!
+        * Hold `I`, `J`, `K`, or `L` to make the player fire bullets up, left, down, or right once every 8 frames. These "player bullets" should be the same color as the player. The should be added to the same `bullets` array as the turrets' Bullet's.
         * If the player gets hit by a turret bullet, the game should reset.
             * Just call `reset();` 🙂👍 
         * If the turret gets hit by a player bullet, that bullet should disappear.
