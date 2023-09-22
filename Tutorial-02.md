@@ -28,7 +28,7 @@ class Tut02 {
         {
             System.out.print("(): ");
             int[] array = { 5, 4, 7, 0, 0, 7 };
-            System.out.println(findFirstIndexOf(array, 7));
+            System.out.println(findIndexOfFirstOccurrence(array, 7));
         }
         
         {
