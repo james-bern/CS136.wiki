@@ -129,7 +129,14 @@ In this example, we're applying Rule 30.
 
 Written as $8$-digit binary number, $30 = 00011110_2$.
 
-To find out what happens to the 1st cell, we read out the $6$-th digit of $00011110_2$
+To find out what happens to the 1st cell, we read out the $6$-th digit of the binary representation of the rule $00011110_2$ (🚨 **Note:** Like in the last homework, we index into the digits of a binary number from right-to-left)
+
+```
+ |
+ v
+00011110 binaryRepresentationOfRule
+```
+
 This happens to be $0,$ meaning that the cell will be dead in the next generation. ☹️
 
 ```
@@ -144,7 +151,9 @@ This happens to be $0,$ meaning that the cell will be dead in the next generatio
 **Note:** The approach described above works for any rule.
 However, if we just want to implement a single rule, for example Rule 22, we can sometimes take a shortcut.
 
-✨ Here is a [shortcut](https://conwaylife.com/wiki/OCA:Rule_22) for Rule 22.
+* ✨ Here is a [hint for a shortcut for Rule 22](https://conwaylife.com/wiki/OCA:Rule_22).
+    * Here is a hint for the hint: `+`
+
 
 ### Additional Reading
 * Read the first two paragraphs of this [Wikipedia article](https://en.wikipedia.org/wiki/Elementary_cellular_automaton)
@@ -154,18 +163,20 @@ However, if we just want to implement a single rule, for example Rule 22, we can
 
 # Rubric
 * **To get a B:**
-    * Simulate just `Rule 22`. (🚨 I highly recommend getting the trick for Rule 22 working before trying to implement the general case!)
+    * Simulate just `Rule 22`. (🚨 I highly recommend getting the shortcut for just Rule 22 working before trying to implement code that works for any rule!--See the reading for a link to the hint.)
+        * ✨ Here is a [hint for a shortcut for Rule 22](https://conwaylife.com/wiki/OCA:Rule_22).
+            * Here is a hint for the hint: `+`
         * To store the automaton's state, create a new array of 79`int`'s.
             * Set the middlemost element to '1'; leave all the others elements be '0'.
             * **Hint:** You can prototype this part in the `Interactions` pane.
         * For 32 generations...
-            * Print the automaton using exactly one call to `System.out.println`
+            * Print each generation (row) of the automaton using exactly one call to `System.out.println`
                 * **Hint:** Print as below, where live cells are marked with an `'X'` and dead cells are marked with a `' '`.
                 * **Hint:** You will need to build up a `String`. I recommend just using the `+` operator for `String`'s, though Java also has something called `StringBuilder` which you are welcome to use.
             * Update the automaton according to Rule 22 (step one generation into the future)
                 * **Note:** I chose Rule 22 mostly because it is easy code up. :) You should need very little code to check it for a given cell.
                 * 🚨 **Note:** You will need to decide how to update the cells with index `0` (far left) and index `array.length - 1` (far right); they are special! (The far left cell has no left neighbor; the far right cell has no right neighbor.) What should we do? ✨ I recommend not updating these cells at all; just leave them zero. Problem solved. 🙂👍
-    * **Note:** All your code must be in the body of the function `simulate1DAutomaton`.
+    * **Note:** All your code must be in the body of the function `simulate1DAutomaton` (or in, perhaps, a function called `int getBinaryDigit(int rule, int i);`
     * **Hint:** Given our starting state (just one live cell in the middle), the first 16 generations of Rule 22 should look something like this:
         ```
                                                X                                       
@@ -188,6 +199,8 @@ However, if we just want to implement a single rule, for example Rule 22, we can
          
 * **To get an A:**
     * Extend `simulate1DAutomaton` to simulate whatever `rule` is passed to the funtion. Carefully check your output against the pictures from the reading.
+        * 🚨 **Note:** Try not use String's to do this part (you can still use them to print the automaton.) 🙂👍
+        * ✨ An elegant solution is to build an array of 8 int's at the very top of `simulate1DAutomaton`, perhaps something like `int[] binaryRepresentationOfRuleRightToLeft = new int[8];` Then, when you need to index into the binary number later, you can just index into this array! Wow! Go arrays! :D
     * 🚨 **Note:** To score points, you final submission should NOT use a giant chained if-else of the form `if (... == 0) { ... } else if (... == 1) ... else if (... == 6) { ... } else { ... }` 🙅‍♂️ Instead, use binary numbers to your advantage :)
         * 🚨 My A solution is actually only ~5 lines longer than my B solution, though it took me a while to figure out. Think about this problem on paper/a board first! Work together!
     * **Hint:** You will need to consider `rule` in binary (recall binary representations of numbers from last week 🙂👍)
@@ -195,7 +208,7 @@ However, if we just want to implement a single rule, for example Rule 22, we can
 
 * **To get an S:**
     * Implement Conway's Game of Life in 2D.
-        * **Hint:** See the Snippets sections of our Documentation for a function you'll need.
+        * **Hint:** See the Snippets sections of our Documentation for a function you'll need called `sleepThenClearTerminal`.
         * **Hint:** See our lecture Slides for a short explanation of multi-dimensional arrays.
 
 # Submission Instructions
@@ -205,18 +218,20 @@ However, if we just want to implement a single rule, for example Rule 22, we can
     * **If you are trying for an S, you must demo to Jim.**
     * **Note:** Try to write your `main` so you can demo everything you want to demo by only pressing `Compile` and `Run` once. 
     * **Demo Checklist**
-        * Code doesn't print suuuper slow (this happens if the Student calls `System.out.print` a bunch to print a generation instead of building a `String` and calling `System.out.println` just once)
+        * Code doesn't print suuuper slow (this happens if the Student calls `System.out.print` a bunch to print a generation (row) instead of building a `String` and calling `System.out.println` just once)
         * `(array.length / 2)` is used instead of `39` (Student shouldn't use more magic numbers than they need to)
         * Output of Rule 22 looks like the Triforce
         * Outputs of Rules 0-4 match images from https://mathworld.wolfram.com/ElementaryCellularAutomaton.html
-        * Code for handling arbitrary rules is very short (~10 lines). 20 is probably okay; 100 is not.
+        * Code for handling arbitrary rules is very short (~10 lines). 20 is probably okay; 100 is probably not.
         
 
 
 # Starter Code
 
 ```java
-class Main {
+import java.util.*;
+
+class HW02 {
     static void simulate1DAutomaton(int rule) {
         assert (rule >= 0) && (rule < 256);
         // TODO

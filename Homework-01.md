@@ -57,8 +57,28 @@
             * `  1 % 2` returns `1` $\to$ `//   1111011`
             * `  1 / 2` returns `0`
 
-
-
+## Example Programs
+```java
+static void printStringOneCharacterAtATimeForNoReason(String string) {
+    for (int i = 0; i < string.length(); ++i) {
+        char c = string.charAt(i);
+        System.out.print(c);
+    }
+    System.out.println();
+}
+```
+```java
+static int numDigits(int n) {
+    assert n >= 0;
+    
+    int result = 0;
+    while (n > 0) {
+        ++result;
+        n /= 10;
+    }
+    return result;
+}
+```
 
 
 # Rubric
@@ -90,7 +110,7 @@ _If you hover your mouse over the code box below, a little button will appear in
 ```java
 import java.util.*;
 
-class Main {
+class HW01 {
     // returns the length of the hypotenuse of right triangle with legs of lengths a and b
     static double pythagoreanTheorem(double a, double b) {
         return 0.0;
@@ -112,10 +132,11 @@ class Main {
     // NOTE: Hexadecimal works like this 0, ..., 9, A, ..., F
     //       A is 10, B is 11, ..., F is 15.
     // NOTE: do NOT have separate cases for 'A', 'B', 'C', 'D', 'E', and, 'F'
-    //       instead, have only two cases:
+    //       instead, have only three cases:
     //       - digit (character) in range ['0', '9']
     //       - digit (character) in range ['A', 'F']
-    // NOTE: should crash using an assert if hex is not a valid hex number
+    //       - any other digit (crash with an assert false;)
+    // NOTE: should crash using an assert false; if hex is not a valid hex number
     // NOTE: don't use recursion
     static int hexDigitSum(String hex) {
         int result = 0;
@@ -138,38 +159,10 @@ class Main {
     }
 
     public static void main(String[] arguments) {
-        Helpers.grade();
+        grade();
         // System.out.println(pythagoreanTheorem(3.0, 4.0));
-        System.out.println(Examples.numDigits(123456));
-    }
-}
-
-
-
-class Examples {
-    static void printStringOneCharacterAtATimeForNoReason(String string) {
-        for (int i = 0; i < string.length(); ++i) {
-            char c = string.charAt(i);
-            System.out.print(c);
-        }
-        System.out.println();
     }
 
-    static int numDigits(int n) {
-        assert n >= 0;
-
-        int result = 0;
-        while (n > 0) {
-            ++result;
-            n /= 10;
-        }
-        return result;
-    }
-}
-
-
-
-class Helpers {
     // Runs some basic tests and estimates your grade.
     static void grade() {
         GRADER_BEGIN_PROBLEM("pythagoreanTheorem");

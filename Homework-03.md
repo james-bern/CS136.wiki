@@ -138,13 +138,32 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
 # Rubric
 * **To get an A:**
     * Turn the starter code into a twin-stick shooter.
-        * Make the game have two turrets instead of one. They should both fire at the player.
-        * Hold `I`, `J`, `K`, or `L` to make the player fire bullets up, left, down, or right once every 8 frames. These "player bullets" should be the same color as the player.
+        * Make the game have two turrets instead of one. They should both fire at the player. Use an array!
+        * Hold `I`, `J`, `K`, or `L` to make the player fire bullets up, left, down, or right once every 8 frames. These "player bullets" should be the same color as the player. The should be added to the same `bullets` array as the turrets' Bullet's.
         * If the player gets hit by a turret bullet, the game should reset.
             * Just call `reset();` 🙂👍 
         * If the turret gets hit by a player bullet, that bullet should disappear.
             * You can just set `bullet.alive = false;` 🙂👍       
-        * (optional) Turrets have health and die after getting hit a few times.
+        * Turrets have health and die after getting hit a few times.
+    * 🚨 The code should avoid repetition by creating functions and using arrays and for-loops.
+        * The turrets should be stored using something like `Turret[] turrets;`.
+            * The turret array should be initialized in `setup` using something like `turrets = new Turret[2];`
+            * The turret array should be iterated over in `loop` using something like this:
+                ```java
+                for (int turretIndex = 0; turretIndex < turrets.length; ++turretIndex) {
+                    Turret turret = turrets[turretIndex];
+                    ...
+                }
+                ```
+                * If the student is already familiar with for-each loops, they are welcome to use something like this instead:
+                    ```java
+                    for (Turret turret : turrets) {
+                        ...
+                    }
+                    ```
+        * Both the turrets and the player should fire bullets using a function something like `void fireBullet(...) { ... }`, which will need to take the bullet's type (`Bullet.TYPE_PLAYER` or `BULLET.TYPE_TURRET`) as one of its arguments.
+        * The circle-circle intersection math should be in exactly one place in the code.
+            * Perhaps inside a function like `boolean circleCircleIntersection(...) { ...}`; perhaps not.
 
 * **To get an S:**
     * Implement everything above including the optional parts.
@@ -165,24 +184,7 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
     * **Demo Checklist**
         * The player should be able to shoot.
         * The code should have a `Player` instance variable something like `int framesSinceFired;` that they update appropriately to make the player fire once every 8 frames.
-        * The code should avoid repetition by creating functions and using arrays and for-loops.
-            * The turrets should be stored using something like `Turret[] turrets;`.
-                * The turret array should be initialized in `setup` using something like `turrets = new Turret[2];`
-                * The turret array should be iterated over in `loop` using something like this:
-                    ```java
-                    for (int turretIndex = 0; turretIndex < turrets.length; ++turretIndex) {
-                        Turret turret = turrets[turretIndex];
-                        ...
-                    }
-                    ```
-                    * If the student is already familiar with for-each loops, they are welcome to use something like this instead:
-                        ```java
-                        for (Turret turret : turrets) {
-                            ...
-                        }
-            * Both the turrets and the player should fire bullets using a function something like `void fireBullet(...) { ... }`, which will need to take the bullet's type (`Bullet.TYPE_PLAYER` or `BULLET.TYPE_TURRET`) as one of its arguments.
-            * The circle-circle intersection math should be in exactly one place in the code.
-                * Perhaps inside a function like `boolean circleCircleIntersection(...) { ...}`; perhaps not.
+
 
 
 # Starter Code
@@ -195,7 +197,7 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
 ## [Cow.java](https://raw.githubusercontent.com/james-bern/CS136/main/Cow.java)
 ## HW03.java
 ```java
-class TurretGame extends App {
+class HW03 extends App {
     
     static class Player {
         Vector2 position;
@@ -303,7 +305,7 @@ class TurretGame extends App {
     }
     
     public static void main(String[] arguments) {
-        App app = new TurretGame();
+        App app = new HW03();
         app.setWindowBackgroundColor(0.0, 0.0, 0.0);
         app.setWindowSizeInWorldUnits(128.0, 128.0);
         app.setWindowCenterInWorldUnits(0.0, 0.0);
