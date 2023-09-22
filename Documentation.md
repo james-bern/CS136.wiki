@@ -13,7 +13,7 @@ class Element[] {
 * ```double[] array = { 42.0, 0.0, -1.0 };``` creates and initializes an array (in this case, of 3 doubles)
 * ```array[i] = foo;``` sets the i-th element of an array (in this case, to foo)
 * ```foo = array[i];``` gets the i-th element of an array (and, in this case, assigns it to foo)
-* ```System.out.println(Arrays.toString(array));``` prints an array
+* 🚨 ```System.out.println(Arrays.toString(array));``` prints an array
 
 ```c
 int[] array = { 3, 9, 81 };
