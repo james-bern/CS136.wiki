@@ -145,7 +145,7 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
         * If the turret gets hit by a player bullet, that bullet should disappear.
             * You can just set `bullet.alive = false;` 🙂👍       
         * Turrets have health and die after getting hit a few times.
-    * 🚨 **Note:** The code should avoid repetition by creating functions and using arrays and for-loops.
+    * 🚨 The code should avoid repetition by creating functions and using arrays and for-loops.
         * The turrets should be stored using something like `Turret[] turrets;`.
             * The turret array should be initialized in `setup` using something like `turrets = new Turret[2];`
             * The turret array should be iterated over in `loop` using something like this:
