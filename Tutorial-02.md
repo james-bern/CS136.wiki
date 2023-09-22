@@ -20,6 +20,7 @@ class Tut02 {
     // // Difficulty: <>
     // { { 1, 3 }, { 2, 4, 5, 7 }, { 0, 5 } } -> { 0, 1, 2, 3, 4, 5, 5, 7 }
     // result must still be sorted
+    // you shouldn't have to call a sorting function
     static int[] mergeArrayOfSortedArrays(int[][] arrays) {
         return null;
     }
