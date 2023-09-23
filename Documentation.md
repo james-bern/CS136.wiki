@@ -89,6 +89,9 @@ class Math {
 
     static int max(int x, int y); // returns the larger of x and y
     static double max(double x, double y);
+
+    static double pow(double x, double y); // returns the result of x^y
+    // note: to square x, x*x also works!
 }
 ```
 ```java
