@@ -206,6 +206,10 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
 ## [Cow.java](https://raw.githubusercontent.com/james-bern/CS136/main/Cow.java)
 ## HW03.java
 ```java
+// NOTE: Read and compile and run and understand this file before you start working!
+
+import java.util.*;
+
 class HW03 extends App {
     // NOTE: please ignore this particular use of the keyword static
     // (static nested class); it is NOT what we talked about in lecture
