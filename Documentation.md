@@ -228,8 +228,6 @@ class Vector3 {
 }
 ```
 
-## 
-
 ## 🎨 App
 **An "app" featuring setup/reset, loop, keyboard input, mouse input, and some simple graphics. Internally, this is just a wrapper around Swing.**
 
