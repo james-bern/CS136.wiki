@@ -18,17 +18,14 @@ class Vector2 {
     }
 
     // // CONSTRUCTORS
-
     // Option A: default constructor (instance variables cleared to zero automatically)
-    // Vector2() { }
-
+    Vector2() {}
     // Option B: specify x and y separately
     Vector2(double x, double y) {
         this.x = x;
         this.y = y;
     }
-
-    // Option C: copy x and y from some other Vector2 instance/object
+    // Option C: copy constructor (copy x and y from some other Vector2 instance/object)
     Vector2(Vector2 other) {
         this.x = other.x; 
         this.y = other.x;
@@ -36,12 +33,10 @@ class Vector2 {
 
 
     // // INSTANCE METHODS (called on an instance of the Vector2 class)
-
     // this + other
     Vector2 add(Vector2 other) {
         return new Vector2(this.x + other.x, this.y + other.y);
     }
-
     // this - other
     Vector2 minus(Vector2 other) {
         return new Vector2(this.x - other.x, this.y - other.y);
@@ -49,7 +44,6 @@ class Vector2 {
 
 
     // // STATIC METHODS (NOT called on an instance of the Vector2 class)
-
     // distance between points a and b
     static Vector2 distanceBetween(Vector2 a, Vector2 b) {
         Vector2 v = b.minus(a);
