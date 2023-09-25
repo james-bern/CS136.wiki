@@ -12,6 +12,8 @@
         * `ArrayList<Vector2> stroke = new ArrayList<>();` is a list of points, which could store a single stroke of a drawing.
         * `ArrayList<ArrayList<Vector2>> drawing = new ArrayList<>();` is a list of lists of points, which could store an entire drawing.
         * `ArrayList<ArrayList<ArrayList<Vector2>>> flipbook = new ArrayList<>();` is a list of lists of lists of points, which could store an entire animation.
+        * `ArrayList<ArrayList<ArrayList<ArrayList<Vector2>>>> library = new ArrayList<>();` is a list of lists of lists of lists of points, which could store a whole library of animations
+
 # Rubric
 * **To get a B:**
     * Create a drawing app similar to Microsoft Paint (just the pencil tool).
