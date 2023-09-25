@@ -27,9 +27,12 @@
 
 * **To get an A:**
     * ✅ Create a frame by frame animation (flip-book) app.
-        * ✅ Press `S` to create a new frame of animation after the current one, and go to it.
+        * ✅ Press `S` to create a new frame of animation immediately after the current one, and go to it.
+            * 🚨 After pressing `S`, the user should see a blank canvas again.
         * ✅ Press `P` to play (and pause, if you press it again) the whole animation.
         * ✅ When paused, press '.' to go to the next from and press ',' to go to the previous frame.
+            * 🚨 Pressing `S` and then ',' should create a new frame and then take the user back to the frame they were just on.
+
 
 * **To get an S:**
     * ✅ Implement [onion skinning](https://en.wikipedia.org/wiki/Onion_skinning). The user should be able to see, for example, the next few frames and the previous few frames. Here is some [inspiration](https://helpx.adobe.com/content/dam/help/en/animate/using/frame-by-frame-animation/jcr_content/main-pars/image_2032066213/Onion_skin_frames.PNG.img.PNG).
