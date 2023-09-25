@@ -235,8 +235,7 @@ class HW03 extends App {
     Turret turret;
     
     // bullets is a big, fixed-size array of Bullet objects (slots)
-    // initially all bullets are "dead," i.e. not updated or drawn
-    // think of dead bullets as empty slots in the bullets array
+    // initially all bullets are "not live" ("dead"), meaning they are not updated or drawn
     Bullet[] bullets;
     
     ////////////////////////////////////////////////////////////////////////////
