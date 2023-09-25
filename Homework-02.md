@@ -197,7 +197,7 @@ However, if we just want to implement a single rule, for example [Rule 22](https
         * ✅ The outputs of Rules 0-4 match images from https://mathworld.wolfram.com/ElementaryCellularAutomaton.html
             * Because of how we handle the boundaries, some of the other pictures may not match. Do no fret. Just check 0-4 and 22 visually.
         * ✨ The README is your friend.
-        * 🚨 Do NOT String's to do anything besides print the automaton. (For example, do NOT call `getInBinary` from the last homework.
+        * 🚨 Do NOT use String's to do anything besides print the automaton. (I.e., do NOT call `getInBinary` from the last homework and then do a bunch of conversions.)
         * 🚨 To score points, you final submission should NOT use a giant chained if-else of the form `if (... == 0) { ... } else if (... == 1) ... else if (... == 6) { ... } else { ... }` 🙅‍♂️ Instead, use binary numbers to your advantage :)
         * ✨ There are many approaches to this problem, but I recommend using an array. The sample solution builds an array of 8 int`s at the very top of `simulate1DAutomaton` called `int[] binaryRepresentationOfRuleRightToLeft = new int[8];` To index into the binary number later, you can just index into this array! Wow! :D
 
