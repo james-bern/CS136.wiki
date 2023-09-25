@@ -11,35 +11,30 @@
     * For example...
         * `ArrayList<Vector2> stroke = new ArrayList<>();` is a list of points, which could store a single stroke of a drawing.
         * `ArrayList<ArrayList<Vector2>> drawing = new ArrayList<>();` is a list of lists of points, which could store an entire drawing ( a list of strokes).
-        * `ArrayList<ArrayList<ArrayList<Vector2>>> flipbook = new ArrayList<>();` is a list of lists of lists of points, which could store an entire animation (a list of drawings).
-        * `ArrayList<ArrayList<ArrayList<ArrayList<Vector2>>>> portfolio = new ArrayList<>();` is a list of lists of lists of lists of points, which could store a whole animation portfolio (a list of animations)
+        * `ArrayList<ArrayList<ArrayList<Vector2>>> animation = new ArrayList<>();` is a list of lists of lists of points, which could store an entire animation (a list of drawings).
 
-# Rubric
+# Specification
 * **To get a B:**
-    * Create a drawing app similar to Microsoft Paint (just the pencil tool).
-        * Click and drag to draw strokes (line strips).
-        * (optional) Press `X` to flip your drawing horizontally.
-        * (optional) Press `Y` to flip your drawing vertically.
-    * **Note:** You may use whatever array list implementation you like (*e.g.,* java.util's `ArrayList<ElementType>` or our `ToyArrayList<ElementType>`)
-    * **Hint:** You may find it useful to understand this snippet.
-        ```java
-        for (int i = 0; i < array.length - 1; ++i) {
-            int j = i + 1;
-            ...
-        }
-        ```
+    * ✅ Create a drawing app similar to Microsoft Paint (just the pencil tool).
+        * ✅ Click and drag to create strokes (line strips).
+            * 🚨 The strokes must be stored in an `ArrayList<ArrayList<Vector2>> drawing;`
+            * ✨ I recommend first making a program that can draw one stroke (using an `ArrayList<Vector2> stroke;`) before making a program that can draw multiple strokes.
+            * ✨ To draw a stroke, use a for loop with `drawLine(...)` inside of it.
+    * ✅ Add a couple fun features
+        * ✅ Press `X` to flip your drawing horizontally.
+        * ✅ Press `Y` to flip your drawing vertically.
 
 
 * **To get an A:**
-    * Create a frame by frame animation (flip-book) app.
-        * Press `S` to save a frame of animation (a single drawing).
-        * Press `P` to play back the whole animation (the flip-book).
-        * (optional) Implement basic [onion skinning](https://en.wikipedia.org/wiki/Onion_skinning).
-        * (optional) Let the user scrub through the frames with the `,` and `.` keys (`,` for previous frame, `.` for next frame). 
+    * ✅ Create a frame by frame animation (flip-book) app.
+        * ✅ Press `S` to create a new frame of animation after the current one, and go to it.
+        * ✅ Press `P` to play (and pause, if you press it again) the whole animation.
+        * ✅ When paused, press '.' to go to the next from and press ',' to go to the previous frame.
 
 * **To get an S:**
-    * Implement everything above including the optional parts.
-    * Add at least one other (significant) feature of your own choosing. Recommendation: The ability to make multiple different animations (you're gonna need another list) 🙂
+    * ✅ Implement [onion skinning](https://en.wikipedia.org/wiki/Onion_skinning). The user should be able to see, for example, the next few frames and the previous few frames. Here is some [inspiration](https://helpx.adobe.com/content/dam/help/en/animate/using/frame-by-frame-animation/jcr_content/main-pars/image_2032066213/Onion_skin_frames.PNG.img.PNG).
+        * ✅ Treat the list as circular. You can use `Math.floorMod(a, b)`, which is like `a % b` but works the way you want for negative numbers.
+    * ✅ Add at least one other (significant) feature of your own choosing. Recommendation: The ability to make multiple different animations (you're gonna need another list) 🙂
 
 # Submission Instructions
 * **Upload** your code file to GradeScope by the due date.
