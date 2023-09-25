@@ -3,7 +3,7 @@
 # README (Before Lab)
 
 ## Vector2
-* i wrote a class called [`Vector2`](https://github.com/james-bern/CS136/wiki/Documentation#-vector2-vector3), which represents a 2D mathematical vector (or point)
+* i wrote a class called [`Vector2`](https://github.com/james-bern/CS136/wiki/Documentation#-vector2-vector3), which can be used to represent a 2D mathematical point or vector
    * *e.g.,* in high-school geometry, $(0.0, 0.0)^T$ was the origin of the plane, and $(1.0, 0.0)^T$ was the $x$-axis
 * here is a simplified version of the class:
 ```java
