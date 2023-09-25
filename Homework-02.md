@@ -115,7 +115,7 @@ Let's look at the update of just the 1st cell; here is the situation:
     - The 1st cell's right neighbor (the 2nd cell) is currently dead ($0$).
 
 ```
-   110      // current generation
+...110...   // current generation
     |
  Rule 30
     |
@@ -142,7 +142,7 @@ To find out what happens to the 1st cell, we read out the $6$-th digit of the 8-
 The 6th digit happens to be $0,$ meaning that the 1st cell will be dead in the next generation. ☹️
 
 ```
-   110      // current generation
+...110...   // current generation
     |
  Rule 30
     |
