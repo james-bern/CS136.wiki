@@ -199,9 +199,9 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
 ## HW03.java
 ```java
 class HW03 extends App {
-    
-    // NOTE: please ignore this particular use of the keyword static (static nested class)
-    // it is NOT what we talked about in lecture
+    // NOTE: please ignore this particular use of the keyword static
+    // (static nested class); it is NOT what we talked about in lecture
+    // feel free to delete this comment after you finish reading it
     static class Player {
         Vector2 position;
         double radius;
@@ -236,7 +236,8 @@ class HW03 extends App {
     // TODO: Turret[] turrets;
     
     // bullets is a big, fixed-size array of Bullet objects (slots)
-    // initially all bullets are "not live" ("dead"), meaning they are not updated or drawn
+    // initially all Bullet objects are "not live" ("dead"),
+    // which means they are not being updated or drawn
     Bullet[] bullets;
     
     ////////////////////////////////////////////////////////////////////////////
@@ -277,7 +278,7 @@ class HW03 extends App {
             // fire bullet
             for (int bulletIndex = 0; bulletIndex < bullets.length; ++bulletIndex) {
                 Bullet bullet = bullets[bulletIndex];
-                if (!bullet.alive) { // write to first empty ("dead") slot in bullets array
+                if (!bullet.alive) { // write to first unused ("dead") slot in bullets array
                     bullet.position = turret.position;
                     bullet.velocity = Vector2.directionVectorFrom(turret.position, player.position);
                     bullets[bulletIndex].radius = 2.0;
@@ -298,7 +299,7 @@ class HW03 extends App {
             
             if (!bullet.alive) { continue; } // skip dead bullets
             
-            // kill bullets that are too old (they're probably off-screen)
+            // kill bullets that are too old (they're probably off-screen anyway)
             if (bullet.age++ > 128) {
                 bullet.alive = false;
             }
