@@ -174,9 +174,9 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
 
         
 * **To get an S:**
-    * Implement everything above.
-    * Make the game good. 🙂
-        * Some ideas...
+    * ✅ Implement everything above.
+    * ✅ Make the game good. 🙂
+        * ✨ Some ideas...
             * When turret gets hit it should flash different colors.
             * More weapons.
             * Particle effects.
