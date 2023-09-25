@@ -105,7 +105,7 @@ d\text{ is the distance between point }\mathbf{a}\text{ to point }\mathbf{b}}
 ```java
 Vector2 a = new Vector2(1.0, 2.0);
 Vector2 b = new Vector2(3.0, 4.0);
-double c = Vector2.distanceBetween(a, b);
+double d = Vector2.distanceBetween(a, b);
 ```
 
 ## Java Memory Model
