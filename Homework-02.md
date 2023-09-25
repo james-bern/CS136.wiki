@@ -164,20 +164,19 @@ However, if we just want to implement a single rule, for example Rule 22, we can
 # Rubric
 * **To get a B:**
     * Simulate just `Rule 22`. (🚨 I highly recommend getting the shortcut for just Rule 22 working before trying to implement code that works for any rule!--See the reading for a link to the hint.)
-        * ✨ Here is a [hint for a shortcut for Rule 22](https://conwaylife.com/wiki/OCA:Rule_22).
-            * Here is a hint for the hint: `+`
         * To store the automaton's state, create a new array of 79`int`'s.
             * Set the middlemost element to '1'; leave all the others elements be '0'.
             * **Hint:** You can prototype this part in the `Interactions` pane.
         * For 32 generations...
-            * Print each generation (row) of the automaton using exactly one call to `System.out.println`
-                * **Hint:** Print as below, where live cells are marked with an `'X'` and dead cells are marked with a `' '`.
-                * **Hint:** You will need to build up a `String`. I recommend just using the `+` operator for `String`'s, though Java also has something called `StringBuilder` which you are welcome to use.
+            * Print each generation (row) of the automaton using exactly one call to `System.out.println` (you will call `System.out.println` 32 times as you simulate the automaton, once for each generation/row)
+                * Print as below, where live cells are marked with an `'X'` and dead cells are marked with a `' '`.
+                * You will need to build up a `String`. I recommend just using the `+` operator for `String`'s, though Java also has something called `StringBuilder` which you are welcome to use.
             * Update the automaton according to Rule 22 (step one generation into the future)
-                * **Note:** I chose Rule 22 mostly because it is easy code up. :) You should need very little code to check it for a given cell.
-                * 🚨 **Note:** You will need to decide how to update the cells with index `0` (far left) and index `array.length - 1` (far right); they are special! (The far left cell has no left neighbor; the far right cell has no right neighbor.) What should we do? ✨ I recommend not updating these cells at all; just leave them zero. Problem solved. 🙂👍
-    * **Note:** All your code must be in the body of the function `simulate1DAutomaton` (or in, perhaps, a function called `int getBinaryDigit(int rule, int i);`
-    * **Hint:** Given our starting state (just one live cell in the middle), the first 16 generations of Rule 22 should look something like this:
+                * ✨ I chose Rule 22 mostly because it is easy code up. :) You should need very little code to check it for a given cell. Here is a [hint for a shortcut for Rule 22](https://conwaylife.com/wiki/OCA:Rule_22).
+                    * Here is a hint for the hint: `+`
+                * 🚨 You will need to decide how to update the cells with index `0` (far left) and index `array.length - 1` (far right); they are special! (The far left cell has no left neighbor; the far right cell has no right neighbor.) What should we do? ✨ I recommend not updating these cells at all; just leave them zero. Problem solved. 🙂👍
+        * 🚨 I recommend against writing any additional functions for this homework. If you really feel like you *need* a function, you can use one. 🙂👍
+        * ✨ Given our starting state (just one live cell in the middle), the first 16 generations of Rule 22 should look something like this:
         ```
                                                X                                       
                                               XXX                                      
