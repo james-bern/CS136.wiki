@@ -30,8 +30,8 @@
         * ✅ Press `S` to create a new frame of animation immediately after the current one, and go to it.
             * 🚨 After pressing `S`, the user should see a blank canvas again.
         * ✅ Press `P` to play (and pause, if you press it again) the whole animation.
-        * ✅ When paused, press '.' to go to the next from and press ',' to go to the previous frame.
-            * 🚨 Pressing `S` and then ',' should create a new frame and then take the user back to the frame they were just on.
+        * ✅ When paused, press `.` (period) to go to the next from and press `,` (comma) to go to the previous frame.
+            * 🚨 Pressing `S` and then `,` (comma) should create a new frame and then take the user back to the frame they were just drawing.
 
 
 * **To get an S:**
