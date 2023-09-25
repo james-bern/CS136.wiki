@@ -159,7 +159,7 @@ However, if we just want to implement a single rule, for example [Rule 22](https
 * Try simulating Rule 22 on paper.
 * [array Documentation](https://github.com/james-bern/CS136/wiki/Documentation#%F0%9F%85%B0%EF%B8%8F-array)
 
-# Rubric
+# Specification
 * **To get a B:**
     * ✅ Simulate just `Rule 22`.
         * ✅ To store the automaton's state, create a new array of 79`int`'s.
