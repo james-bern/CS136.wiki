@@ -174,7 +174,7 @@ However, if we just want to implement a single rule, for example [Rule 22](https
                     * ✨ Here is a hint for the hint: `+`
                 * 🚨 You will need to decide how to update the cells with index `0` (far left) and index `array.length - 1` (far right); they are special! (The far left cell has no left neighbor; the far right cell has no right neighbor.) What should we do? ✨ I recommend not updating these cells at all; just leave them zero. Problem solved. 🙂👍
         * 🚨 I recommend NOT writing any additional functions for this homework. If you really feel like you absolutely *need* a function, you can use one. 🙂👍
-        * ✅ Given our starting state (just one live cell in the middle), the first 16 generations of Rule 22 must look something like this:
+        * 👀 Given our starting state (just one live cell in the middle), the first 16 generations of Rule 22 must look something like this:
         ```
                                                X                                       
                                               XXX                                      
@@ -196,7 +196,7 @@ However, if we just want to implement a single rule, for example [Rule 22](https
          
 * **To get an A:**
     * ✅ Extend `simulate1DAutomaton` to simulate whatever `rule` is passed to the funtion. Carefully check your output against the pictures from the reading.
-        * ✅ The outputs of Rules 0-4 match images from https://mathworld.wolfram.com/ElementaryCellularAutomaton.html
+        * 👀 The outputs of Rules 0-4 match images from https://mathworld.wolfram.com/ElementaryCellularAutomaton.html
             * Because of how we handle the boundaries, some of the other pictures may not match. Do no fret. Just check 0-4 and 22 visually.
         * ✨ The README is your friend.
         * 🚨 Do NOT use String's to do anything besides print the automaton. (I.e., do NOT call `getInBinary` from the last homework and then do a bunch of conversions.)
