@@ -81,11 +81,12 @@ static int numDigits(int n) {
 ```
 
 
-# Rubric
+# Specification
 * **To get an A:**
     * Implement all functions.
-    * **Hint:** There are example programs in the `Examples` class!
     * 🚨 **Note:** All problems should be solved using techniques like the ones we talked about in the class and on the homework. I.e., magical Java one-liners like `Integer.toBinaryString(int decimal)` will typically not score points (even if the autograder is happy). If in any doubt, ask!
+    * You aren't allowed to modify `grade()` of the comment that it generates, but you can (and should!) write your own tests directly in `main`.
+
 * **To get an S:**
     * Do everything above.
     * Make a Project Euler account, and solve [https://projecteuler.net/problem=14](https://projecteuler.net/problem=14) (actually submit it on Project Euler). Once you are successful, include a the answer in a comment at the top of your code file. **Note:** If you have already done this problem, do any other problem instead.
@@ -94,7 +95,6 @@ static int numDigits(int n) {
 # Submission Instructions
 * **Run `grade()`** (you can do this whenever you want, as many times as you want), copy the comment it generates, and paste the comment at the top of your code file.
     * 🚨 **You must do this in order to receive points.**
-    * You aren't allowed to modify `grade()` of the comment that it generates, but you can (and should!) write your own tests directly in `main`.
 * **Upload** your code file to GradeScope by the due date.
 
 # Starter Code
