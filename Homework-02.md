@@ -129,7 +129,9 @@ In this example, we're applying Rule 30.
 
 Written as $8$-digit binary number, $30 = 00011110_2$.
 
-To find out what happens to the 1st cell, we read out the $6$-th digit of the binary representation of the rule $00011110_2$ (🚨 **Note:** Like in the last homework, we index into the digits of a binary number from right-to-left)
+To find out what happens to the 1st cell, we read out the $6$-th digit of the 8-digit binary representation of the rule $00011110_2$
+
+(🚨 **Note:** Like in the last homework, we index into the digits of this binary number from right-to-left)
 
 ```
  |
