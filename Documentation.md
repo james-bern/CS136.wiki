@@ -90,8 +90,17 @@ class Math {
     static int max(int x, int y); // returns the larger of x and y
     static double max(double x, double y);
 
-    static double pow(double x, double y); // returns the result of x^y
-    // note: to square x, x*x also works!
+    // NOTE: if you just want to square a number, use `x * x`
+    static double pow(double x, double y); // returns the result of x ^ y
+
+    // // returns (((x % y) + y) % y), which is (x % y) but does what you want for negative x
+    // floorMod( 2, 3) -> 2
+    // floorMod( 1, 3) -> 1
+    // floorMod( 0, 3) -> 0
+    // floorMod(-1, 3) -> 2
+    // floorMod(-2, 3) -> 1
+    // floorMod(-3, 3) -> 0
+    static int floorMod(int x, int y); 
 }
 ```
 ```java
