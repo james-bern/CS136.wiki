@@ -249,9 +249,9 @@ class App {
 
     // input
     Vector2 mousePosition;
-    boolean mousePressed = false;
-    boolean mouseHeld = false;
-    boolean mouseReleased = false;
+    boolean mousePressed;
+    boolean mouseHeld;
+    boolean mouseReleased;
     boolean keyHeld(int key);
     boolean keyPressed(int key);
     boolean keyReleased(int key);
