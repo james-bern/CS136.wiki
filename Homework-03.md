@@ -163,6 +163,14 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
        * 🚨 The circle-circle intersection math must show up in exactly one place in the code (NOT two places).
            * ✨ Perhaps inside a function like `boolean circleCircleIntersection(...) { ...}`; perhaps not.   
        * ✅ (Not required for B) Turrets have health and die after getting hit a few times.
+   * ✅ Clean up your code.
+       * 🚨 Delete commented out code.
+           * 🚨 I should NOT see `Turret turret;` still in your code when you submit it. 😬
+       * 🚨 Make sure variable names are reasonable and consistent.
+       * 🚨 Make sure indentation is reasonable and consistent.
+
+
+
 
         
 * **To get an S:**
