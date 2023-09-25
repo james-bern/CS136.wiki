@@ -19,7 +19,7 @@ class Main {
 ```
 🧪 Don't just take my word for it! Try actually running the above code!
 
-# Rubric
+# Specification
 * **To get an A:**
     * Extend the starter code so that it tells the player how many days they have been in the room when they wake up. Each time they go to sleep, this number should increase by one.
     * Extend the starter code to make the game a bit more fun and tell us something unique about you (_e.g._, that you like to cook; that you don't like the number three; or that your favorite color is clear) 🙂👍
