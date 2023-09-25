@@ -53,10 +53,10 @@
 ## [Cow.java](https://raw.githubusercontent.com/james-bern/CS136/main/Cow.java)
 ## HW04.java
 ```java
-import java.util.*;
-
 // NOTE: Once you understand how this starter code works,
 //       you will want to delete/change most of it. :)
+
+import java.util.*;
 
 class HW04 extends App {
     
