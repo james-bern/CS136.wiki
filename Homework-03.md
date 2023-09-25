@@ -200,6 +200,8 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
 ```java
 class HW03 extends App {
     
+    // NOTE: please ignore this particular use of the keyword static (static nested class)
+    // it is very technical and Java-specific and NOT what we talked about in lecture
     static class Player {
         Vector2 position;
         double radius;
