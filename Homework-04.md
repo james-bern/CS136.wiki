@@ -35,9 +35,9 @@
 
 
 * **To get an S:**
-    * ✅ Implement [onion skinning](https://en.wikipedia.org/wiki/Onion_skinning). The user should be able to see, for example, the next few frames and the previous few frames. Here is some [inspiration](https://helpx.adobe.com/content/dam/help/en/animate/using/frame-by-frame-animation/jcr_content/main-pars/image_2032066213/Onion_skin_frames.PNG.img.PNG).
+    * ✅ Implement [onion skinning](https://en.wikipedia.org/wiki/Onion_skinning). The user should be able to see the next few frames and the previous few frames. Try to color your onion skinning like [this](https://helpx.adobe.com/content/dam/help/en/animate/using/frame-by-frame-animation/jcr_content/main-pars/image_2032066213/Onion_skin_frames.PNG.img.PNG).
         * ✅ Treat the list as circular. You can use `Math.floorMod(x, y)`, which is like `x % y` but works the way you want for negative numbers.
-    * ✅ Add at least one other (significant) feature of your own choosing. Recommendation: The ability to make multiple different animations (you're gonna need another list) 🙂
+    * ✅ Add at least one other (significant) feature of your own choosing. 🙂
 
 # Submission Instructions
 * **Upload** your code file to GradeScope by the due date.
