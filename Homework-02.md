@@ -139,7 +139,7 @@ To find out what happens to the 1st cell, we read out the $6$-th digit of the 8-
 00011110 binaryRepresentationOfRule
 ```
 
-This happens to be $0,$ meaning that the cell will be dead in the next generation. ☹️
+The 6th digit happens to be $0,$ meaning that the 1st cell will be dead in the next generation. ☹️
 
 ```
    110      // current generation
