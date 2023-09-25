@@ -139,29 +139,29 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
 
 # Rubric
 * **To get an A:**
-    * Turn the starter code into a twin-stick shooter.
-        * ✅ Make the game have two turrets instead of one. They should both fire at the player. Use an array!
-            * 🚨 The turrets should be stored using something like `Turret[] turrets;`.
-                * 🚨 The turret array should be initialized in `setup` using something like `turrets = new Turret[2];`
-                * 🚨 The turret array should be iterated over in `loop` using a for loop, something like this:
-                    ```java
-                    for (int turretIndex = 0; turretIndex < turrets.length; ++turretIndex) {
-                        Turret turret = turrets[turretIndex];
-                        ...
-                    }
-                    ```
-        * ✅ Hold `I`, `J`, `K`, or `L` to make the player fire bullets up, left, down, or right once every 8 frames. These "player bullets" should be the same color as the player.
-            * 🚨 Both the turrets and the player should fire bullets using a function something like `void fireBullet(...) { ... }`, which will need to take the bullet's type (`Bullet.TYPE_PLAYER` or `BULLET.TYPE_TURRET`) as one of its arguments.
-                * 🚨 All fired bullets should be written the same `bullets` array I gave you in the starter code.
-            * 🚨 `Player` should have instance variable something like `int framesSinceFired;` that is updated appropriately to make the player fire once every 8 frames.
-        * ✅ Collision detection
-            * ✅ If the player gets hit by a turret bullet, the game should reset.
-                * Just call `reset();` 🙂👍 
-            * ✅ If the turret gets hit by a player bullet, that bullet should disappear.
-                * You can just set `bullet.alive = false;` 🙂👍    
-            * 🚨 The circle-circle intersection math should show up in exactly one place in the code.
-                * Perhaps inside a function like `boolean circleCircleIntersection(...) { ...}`; perhaps not.   
-            * ✅ (Not required for B) Turrets have health and die after getting hit a few times.
+   * ✅ Make the game have two turrets instead of one. They should both fire at the player. Use an array!
+       * 🚨 The turrets should be stored using something like `Turret[] turrets;`.
+           * 🚨 The turret array should be initialized in `setup` using something like `turrets = new Turret[2];`
+           * 🚨 The turret array should be iterated over in `loop` using a for loop, something like this:
+               ```java
+               for (int turretIndex = 0; turretIndex < turrets.length; ++turretIndex) {
+                   Turret turret = turrets[turretIndex];
+                   ...
+               }
+               ```
+   * ✅ Hold `I`, `J`, `K`, or `L` to make the player fire bullets up, left, down, or right once every 8 frames. These "player bullets" should be the same color as the player.
+       * 🚨 Both the turrets and the player should fire bullets using a function something like `void fireBullet(...) { ... }`, which will need to take the bullet's type (`Bullet.TYPE_PLAYER` or `BULLET.TYPE_TURRET`) as one of its arguments.
+           * 🚨 All fired bullets should be written the same `bullets` array I gave you in the starter code.
+       * 🚨 `Player` should have instance variable something like `int framesSinceFired;` that is updated appropriately to make the player fire once every 8 frames.
+   * ✅ Collision detection
+       * ✅ If the player gets hit by a turret bullet, the game should reset.
+           * Just call `reset();` 🙂👍 
+       * ✅ If the turret gets hit by a player bullet, that bullet should disappear.
+           * You can just set `bullet.alive = false;` 🙂👍    
+       * 🚨 The circle-circle intersection math should show up in exactly one place in the code.
+           * Perhaps inside a function like `boolean circleCircleIntersection(...) { ...}`; perhaps not.   
+       * ✅ (Not required for B) Turrets have health and die after getting hit a few times.
+
         
 * **To get an S:**
     * Implement everything above including the optional parts.
