@@ -384,7 +384,9 @@ autocmd VimEnter *.* silent!
             \ | wincmd n
             \ | wincmd j 
 
-" map Control + Enter to compile and run
+" " map Control + Enter to compile and run
+" FileName.java must have class FileName, which must have the main method you want to run
+" Cow.java must be in the same directory
 "https://stackoverflow.com/questions/6411979/compiling-java-code-in-vim-more-efficiently
 map <C-Enter> :call CompileAndRun()<CR>
 imap <C-Enter> <Esc><C-Enter>
