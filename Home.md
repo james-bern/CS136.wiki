@@ -28,7 +28,7 @@
     * Lab Section 06: Thursday, from 2:30 - 4 pm
 
 | Week | 👨‍🏫 Mon    | 🧙+👩‍🔬 Wed    | 👨‍🔬 Thu     | 🦉✨ Fri     | Slides | Tutorial | Homework | HW Solutions |
-| :--: |  --:   |  --:   |  --:    |  --: | :--:  | :--: |  :--: | :--: | :--: |
+| :--: |  --:   |  --:   |  --:    |  --: | :--:  | :--: |  :--: | :--: |
 |  0   |      🇺🇸|     🌞 |     🌞  | Sep 08 | [hello](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week00.pdf) | [Paging Dr. Java](https://github.com/james-bern/CS136/wiki/Tutorial-00) |  | [Text Adventure](https://github.com/james-bern/CS136/wiki/Homework-00) | [HW00.java](https://github.com/james-bern/CS136/wiki/Solution-00) |
 |  1   |     11 |     13 |    14 |     15 | [built-in data types, operators, flow control, & scope](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week01.pdf) | [Practice Exam Problems](https://github.com/james-bern/CS136/wiki/Practice-Exam) | [FUNdaMENTALs](https://github.com/james-bern/CS136/wiki/Homework-01) | [HW01.java](https://github.com/james-bern/CS136/wiki/Solution-01) |
 |  2   |     18 |     20 |    21 |     22 | [arrays](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week02.pdf) | [Array Tutorial](https://github.com/james-bern/CS136/wiki/Tutorial-02) | [Automata](https://github.com/james-bern/CS136/wiki/Homework-02) | |
@@ -43,7 +43,7 @@
 | 11   |     20 |     🦃|      🦃|     🦃| [heap sort and/or radix sort](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week11.pdf) | 🦃[](https://github.com/james-bern/CS136/wiki/Tutorial-11) | 🦃[](https://github.com/james-bern/CS136/wiki/Homework-11) | |
 | 12   |     27 |     29 |    30 |     01 | [recursion & dynamic programing](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week12.pdf) | [Subset Sum](https://github.com/james-bern/CS136/wiki/Tutorial-12) | [Recursion<br>(tentative)](https://github.com/james-bern/CS136/wiki/Homework-12) | |
 | 13   | Dec 04 |     06 |    07 |     08 | [advanced Java](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week13.pdf) | [???](https://github.com/james-bern/CS136/wiki/Tutorial-13) | [Game<br>(tentative)](https://github.com/james-bern/CS136/wiki/Homework-13) | |
-| | | | | | | [Practice Final<br>(available now!)](https://github.com/james-bern/CS136/wiki/Practice-Exam) |
+| | | | | | | [Practice Final<br>(available now!)](https://github.com/james-bern/CS136/wiki/Practice-Exam) | |
 
 * 👨‍🏫 Lecture (I'll introduce the major facts for the week)
 * 🧙 Tutorial (Bring your laptop; we'll code together in groups)
