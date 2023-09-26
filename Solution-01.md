@@ -36,6 +36,7 @@ class HW01 {
     //       instead, have only two cases:
     //       - digit (character) in range ['0', '9']
     //       - digit (character) in range ['A', 'F']
+    //       - (Optional) any other digit -- print an error and return -1
     // NOTE: should crash using an assert if hex is not a valid hex number
     // NOTE: don't use recursion
     static int hexDigitSum(String hex) {
@@ -74,46 +75,46 @@ class HW01 {
     }
 
     public static void main(String[] arguments) {
-        Helpers.grade();
+        grade();
     }
 
     // Runs some basic tests and estimates your grade.
     static void grade() {
         GRADER_BEGIN_PROBLEM("pythagoreanTheorem");
-        try { GRADER_ASSERT(Helpers._areApproximatelyEqual(Main.pythagoreanTheorem(3.0, 4.0), 5.0)); } catch (Exception exception) { GRADER_HANDLE_EXCEPTION(); }
-        try { GRADER_ASSERT(Helpers._areApproximatelyEqual(Main.pythagoreanTheorem(1.0, 1.0), Math.sqrt(2))); } catch (Exception exception) { GRADER_HANDLE_EXCEPTION(); }
+        try { GRADER_ASSERT(_areApproximatelyEqual(pythagoreanTheorem(3.0, 4.0), 5.0)); } catch (Exception exception) { GRADER_HANDLE_EXCEPTION(); }
+        try { GRADER_ASSERT(_areApproximatelyEqual(pythagoreanTheorem(1.0, 1.0), Math.sqrt(2))); } catch (Exception exception) { GRADER_HANDLE_EXCEPTION(); }
 
         GRADER_BEGIN_PROBLEM("isPrime");
-        try { GRADER_ASSERT(Main.isPrime(-3) == false); } catch (Exception exception) { GRADER_HANDLE_EXCEPTION(); }
-        try { GRADER_ASSERT(Main.isPrime(0) == false); } catch (Exception exception) { GRADER_HANDLE_EXCEPTION(); }
-        try { GRADER_ASSERT(Main.isPrime(1) == false); } catch (Exception exception) { GRADER_HANDLE_EXCEPTION(); }
-        try { GRADER_ASSERT(Main.isPrime(2) == true); } catch (Exception exception) { GRADER_HANDLE_EXCEPTION(); }
-        try { GRADER_ASSERT(Main.isPrime(7) == true); } catch (Exception exception) { GRADER_HANDLE_EXCEPTION(); }
-        try { GRADER_ASSERT(Main.isPrime(37) == true); } catch (Exception exception) { GRADER_HANDLE_EXCEPTION(); }
-        try { GRADER_ASSERT(Main.isPrime(55) == false); } catch (Exception exception) { GRADER_HANDLE_EXCEPTION(); }
+        try { GRADER_ASSERT(isPrime(-3) == false); } catch (Exception exception) { GRADER_HANDLE_EXCEPTION(); }
+        try { GRADER_ASSERT(isPrime(0) == false); } catch (Exception exception) { GRADER_HANDLE_EXCEPTION(); }
+        try { GRADER_ASSERT(isPrime(1) == false); } catch (Exception exception) { GRADER_HANDLE_EXCEPTION(); }
+        try { GRADER_ASSERT(isPrime(2) == true); } catch (Exception exception) { GRADER_HANDLE_EXCEPTION(); }
+        try { GRADER_ASSERT(isPrime(7) == true); } catch (Exception exception) { GRADER_HANDLE_EXCEPTION(); }
+        try { GRADER_ASSERT(isPrime(37) == true); } catch (Exception exception) { GRADER_HANDLE_EXCEPTION(); }
+        try { GRADER_ASSERT(isPrime(55) == false); } catch (Exception exception) { GRADER_HANDLE_EXCEPTION(); }
 
         GRADER_BEGIN_PROBLEM("digitSum");
-        try { GRADER_ASSERT(Main.digitSum(0) == 0); } catch (Exception exception) { GRADER_HANDLE_EXCEPTION(); }
-        try { GRADER_ASSERT(Main.digitSum(22) == 4); } catch (Exception exception) { GRADER_HANDLE_EXCEPTION(); }
-        try { GRADER_ASSERT(Main.digitSum(123) == 6); } catch (Exception exception) { GRADER_HANDLE_EXCEPTION(); }
-        try { GRADER_ASSERT(Main.digitSum(7770) == 21); } catch (Exception exception) { GRADER_HANDLE_EXCEPTION(); }
+        try { GRADER_ASSERT(digitSum(0) == 0); } catch (Exception exception) { GRADER_HANDLE_EXCEPTION(); }
+        try { GRADER_ASSERT(digitSum(22) == 4); } catch (Exception exception) { GRADER_HANDLE_EXCEPTION(); }
+        try { GRADER_ASSERT(digitSum(123) == 6); } catch (Exception exception) { GRADER_HANDLE_EXCEPTION(); }
+        try { GRADER_ASSERT(digitSum(7770) == 21); } catch (Exception exception) { GRADER_HANDLE_EXCEPTION(); }
 
         GRADER_BEGIN_PROBLEM("hexDigitSum");
-        try { GRADER_ASSERT(Main.hexDigitSum("") == 0); } catch (Exception exception) { GRADER_HANDLE_EXCEPTION(); }
-        try { GRADER_ASSERT(Main.hexDigitSum("22") == 4); } catch (Exception exception) { GRADER_HANDLE_EXCEPTION(); }
-        try { GRADER_ASSERT(Main.hexDigitSum("F1") == 16); } catch (Exception exception) { GRADER_HANDLE_EXCEPTION(); }
-        try { GRADER_ASSERT(Main.hexDigitSum("AB23") == 26); } catch (Exception exception) { GRADER_HANDLE_EXCEPTION(); }
-        try { try { Main.hexDigitSum("XXX"); GRADER_ASSERT(false); } catch (Exception exception) { GRADER_HANDLE_EXCEPTION(); } } catch (Error error) { _GRADER_HANDLE_ERROR(); }
+        try { GRADER_ASSERT(hexDigitSum("") == 0); } catch (Exception exception) { GRADER_HANDLE_EXCEPTION(); }
+        try { GRADER_ASSERT(hexDigitSum("22") == 4); } catch (Exception exception) { GRADER_HANDLE_EXCEPTION(); }
+        try { GRADER_ASSERT(hexDigitSum("F1") == 16); } catch (Exception exception) { GRADER_HANDLE_EXCEPTION(); }
+        try { GRADER_ASSERT(hexDigitSum("AB23") == 26); } catch (Exception exception) { GRADER_HANDLE_EXCEPTION(); }
+        try { try { hexDigitSum("XXX"); GRADER_ASSERT(false); } catch (Exception exception) { GRADER_HANDLE_EXCEPTION(); } } catch (Error error) { _GRADER_HANDLE_ERROR(); }
 
         GRADER_BEGIN_PROBLEM("getInBinary");
-        try { try { Main.getInBinary(-1); GRADER_ASSERT(false); } catch (Exception exception) { GRADER_HANDLE_EXCEPTION(); } } catch (Error error) { _GRADER_HANDLE_ERROR(); }
-        try { GRADER_ASSERT(Main.getInBinary(0).equals(  "0")); } catch (Exception exception) { GRADER_HANDLE_EXCEPTION(); }
-        try { GRADER_ASSERT(Main.getInBinary(0).equals(  "0")); } catch (Exception exception) { GRADER_HANDLE_EXCEPTION(); }
-        try { GRADER_ASSERT(Main.getInBinary(1).equals(  "1")); } catch (Exception exception) { GRADER_HANDLE_EXCEPTION(); }
-        try { GRADER_ASSERT(Main.getInBinary(2).equals( "10")); } catch (Exception exception) { GRADER_HANDLE_EXCEPTION(); }
-        try { GRADER_ASSERT(Main.getInBinary(3).equals( "11")); } catch (Exception exception) { GRADER_HANDLE_EXCEPTION(); }
-        try { GRADER_ASSERT(Main.getInBinary(4).equals("100")); } catch (Exception exception) { GRADER_HANDLE_EXCEPTION(); }
-        try { GRADER_ASSERT(Main.getInBinary(25743).equals("110010010001111")); } catch (Exception exception) { GRADER_HANDLE_EXCEPTION(); }
+        try { try { getInBinary(-1); GRADER_ASSERT(false); } catch (Exception exception) { GRADER_HANDLE_EXCEPTION(); } } catch (Error error) { _GRADER_HANDLE_ERROR(); }
+        try { GRADER_ASSERT(getInBinary(0).equals(  "0")); } catch (Exception exception) { GRADER_HANDLE_EXCEPTION(); }
+        try { GRADER_ASSERT(getInBinary(0).equals(  "0")); } catch (Exception exception) { GRADER_HANDLE_EXCEPTION(); }
+        try { GRADER_ASSERT(getInBinary(1).equals(  "1")); } catch (Exception exception) { GRADER_HANDLE_EXCEPTION(); }
+        try { GRADER_ASSERT(getInBinary(2).equals( "10")); } catch (Exception exception) { GRADER_HANDLE_EXCEPTION(); }
+        try { GRADER_ASSERT(getInBinary(3).equals( "11")); } catch (Exception exception) { GRADER_HANDLE_EXCEPTION(); }
+        try { GRADER_ASSERT(getInBinary(4).equals("100")); } catch (Exception exception) { GRADER_HANDLE_EXCEPTION(); }
+        try { GRADER_ASSERT(getInBinary(25743).equals("110010010001111")); } catch (Exception exception) { GRADER_HANDLE_EXCEPTION(); }
 
         GRADER_FINISH_GRADING();
     }
@@ -152,7 +153,7 @@ class HW01 {
             graderPassedProblemNames = new ArrayList<>();
             graderFailedProblemNames = new ArrayList<>();
             System.out.println("/**");
-            System.out.println(" * Helpers.grade()");
+            System.out.println(" * grade()");
             System.out.println(" * + means test passed (function produced correct result OR tripped assert)");
             System.out.println(" * - means test failed (function produced incorrect result OF failed to trip assert)");
             System.out.println(" * x means function crashed (in a way that it wasn't supposed to)");
