@@ -107,6 +107,7 @@ class Tut02 {
             }
             result = new int[resultLength];
         }
+
         int resultIndex = 0;
         while (resultIndex < result.length) {
             // copy the smallest of the next elements into result
