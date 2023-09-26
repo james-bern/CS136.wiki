@@ -375,7 +375,7 @@ static void sleepThenClearTerminal(int millisecondsToSleep) {
 # ❤️‍🔥 Vim
 **To use Vim as a Java IDE (still use DrJava for Debugger), put this in your .vimrc**
 
-```
+```vim
 " set up windows for terminal on top and quickfix on right 
 autocmd VimEnter *.* silent!
             \ | vertical copen 
