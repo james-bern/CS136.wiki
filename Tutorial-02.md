@@ -124,7 +124,7 @@ class Tut02 {
             }
             assert minOuterIndex != -1;
             result[resultIndex++] = minValue;
-            ++(nextInnerIndices[minOuterIndex]);
+            ++nextInnerIndices[minOuterIndex];
         }
         return result;
     }
