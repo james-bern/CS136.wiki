@@ -200,7 +200,7 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
 1. Create a folder called `HW03`
 1. Create a new file in that folder called `Cow.java` and copy and paste the contents of [Cow.java](https://github.com/james-bern/CS136/blob/main/Cow.java) inside
     * Click link above
-    * Click icon with the two squares at the top right of the file
+    * Click icon with the two squares at the top right of the file to copy it
 1. Create a new file in that folder called `HW03.java` and copy and paste the starter code below inside
 1. Open both `Cow.java` and `HW03.java` in DrJava
 1. Click on `HW03.java`
