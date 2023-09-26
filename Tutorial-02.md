@@ -50,4 +50,4 @@ class Tut02 {
 }
 ```
 
-# Solution
+# Solutions
