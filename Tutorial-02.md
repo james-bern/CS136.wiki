@@ -82,7 +82,6 @@ class Tut02 {
             result = new int[resultLength];
         }
 
-        // copy elements that do not equal value into result
         int resultIndex = 0;
         for (int i = 0; i < array.length; ++i) {
             if (array[i] != value) {
