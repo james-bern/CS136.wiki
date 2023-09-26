@@ -372,6 +372,36 @@ static void sleepThenClearTerminal(int millisecondsToSleep) {
 ```
 
 
+# ❤️‍🔥 Vim
+**To use Vim as a Java IDE (still use DrJava for Debugger), put this in your .vimrc**
+
+```
+" set up windows for terminal on top and quickfix on right 
+autocmd VimEnter *.* silent!
+            \ | vertical copen 
+            \ | wincmd L 
+            \ | wincmd h 
+            \ | wincmd n
+            \ | wincmd j 
+
+" map Control + Enter to compile and run
+"https://stackoverflow.com/questions/6411979/compiling-java-code-in-vim-more-efficiently
+map <C-Enter> :call CompileAndRun()<CR>
+imap <C-Enter> <Esc><C-Enter>
+func! CompileAndRun()
+exec "w"
+if &filetype == 'java'
+silent exec "! rm *.class"
+silent exec "set makeprg=javac"
+silent exec "make! % Cow.java"
+exec "let className = expand('%:r')"
+wincmd k
+exec "terminal! ++curwin java -Djava.compiler=NONE -ea " . className
+wincmd j
+endif
+endfunc
+```
+
 
 
 # 🩺 DrJava
