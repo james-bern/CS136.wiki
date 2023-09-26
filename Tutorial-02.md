@@ -72,13 +72,15 @@ class Tut02 {
     // ({ 1, 3, 3, 2, 3, 4 }, 3) -> { 1, 2, 4 }
     // you should NOT have to use any fancy array functions; just new int[] and for loops
     static int[] removeAllOccurences(int[] array, int value) {
-        int resultLength = 0;
-        for (int i = 0; i < array.length; ++i) {
-            if (array[i] != value) {
-                ++resultLength;
+        int[] result; {
+            int resultLength = 0;
+            for (int i = 0; i < array.length; ++i) {
+                if (array[i] != value) {
+                    ++resultLength;
+                }
             }
+            result = new int[resultLength];
         }
-        int[] result = new int[resultLength];
 
         // copy elements that do not equal value into result
         int resultIndex = 0;
