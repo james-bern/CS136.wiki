@@ -72,6 +72,12 @@ System.out.println("You have been asleep for " + numberOfDaysInRoom + " days.");
 # 🧮 java.lang.*
 **Some useful math-y stuff.**
 ```java
+class Integer {
+    static final int MAX_VALUE;
+    static final int MIN_VALUE;
+}
+```
+```java
 class Double {
     static final double POSITIVE_INFINITY;
     static final double NEGATIVE_INFINITY;
