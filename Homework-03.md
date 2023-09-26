@@ -198,12 +198,11 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
 
 # Starter Code
 1. Create a folder called `HW03`
-1. Download `Cow.java` into that folder
-1. Create a new file in that folder called `HW03.java` and copy and paste the starter code inside
+1. Create a new file in that folder called `HW03.java` and copy and paste the contents of [Cow.java](https://github.com/james-bern/CS136/blob/main/Cow.java) inside
+1. Create a new file in that folder called `HW03.java` and copy and paste the starter code below inside
 1. Open both `Cow.java` and `HW03.java` in DrJava
 1. Click on `HW03.java`
 1. `Compile` and `Run`
-## [Cow.java](https://raw.githubusercontent.com/james-bern/CS136/main/Cow.java)
 ## HW03.java
 ```java
 // NOTE: Read and compile and run and understand this file before you start working!
