@@ -72,6 +72,12 @@ System.out.println("You have been asleep for " + numberOfDaysInRoom + " days.");
 # 🧮 java.lang.*
 **Some useful math-y stuff.**
 ```java
+class Integer {
+    static final int MAX_VALUE;
+    static final int MIN_VALUE;
+}
+```
+```java
 class Double {
     static final double POSITIVE_INFINITY;
     static final double NEGATIVE_INFINITY;
@@ -90,8 +96,17 @@ class Math {
     static int max(int x, int y); // returns the larger of x and y
     static double max(double x, double y);
 
-    static double pow(double x, double y); // returns the result of x^y
-    // note: to square x, x*x also works!
+    // NOTE: if you just want to square a number, use `x * x`
+    static double pow(double x, double y); // returns the result of x ^ y
+
+    // // returns (((x % y) + y) % y), which is (x % y) but does what you want for negative x
+    // floorMod( 2, 3) -> 2
+    // floorMod( 1, 3) -> 1
+    // floorMod( 0, 3) -> 0
+    // floorMod(-1, 3) -> 2
+    // floorMod(-2, 3) -> 1
+    // floorMod(-3, 3) -> 0
+    static int floorMod(int x, int y); 
 }
 ```
 ```java
@@ -228,8 +243,6 @@ class Vector3 {
 }
 ```
 
-## 
-
 ## 🎨 App
 **An "app" featuring setup/reset, loop, keyboard input, mouse input, and some simple graphics. Internally, this is just a wrapper around Swing.**
 
@@ -251,9 +264,9 @@ class App {
 
     // input
     Vector2 mousePosition;
-    boolean mousePressed = false;
-    boolean mouseHeld = false;
-    boolean mouseReleased = false;
+    boolean mousePressed;
+    boolean mouseHeld;
+    boolean mouseReleased;
     boolean keyHeld(int key);
     boolean keyPressed(int key);
     boolean keyReleased(int key);
@@ -276,7 +289,7 @@ class App {
 ```
 
 ```java
-class Main extends App {
+class AppExample extends App {
     Vector2 chaserPosition;
     double time;
 
@@ -296,7 +309,7 @@ class Main extends App {
     }
 
     public static void main(String[] arguments) {
-        App app = new Main();
+        App app = new AppExample();
         app.setWindowBackgroundColor(Vector3.black);
         app.setWindowSizeInWorldUnits(64.0, 64.0);
         app.setWindowCenterInWorldUnits(0.0, 0.0);
@@ -330,7 +343,12 @@ static int getIntFromUser() {
     while (!scanner.hasNextInt()) { scanner.nextLine(); }
     return scanner.nextInt();
 }
-````
+```
+```java
+// linearly interpolate between a and b
+static double lerp(double t, double a, double b) {
+    return (1.0 - t) * a + t * b;
+}
 ```java
 static boolean areApproximatelyEqual(double a, double b) {
     return Math.abs(a - b) < 1e-5;
@@ -359,6 +377,38 @@ static void sleepThenClearTerminal(int millisecondsToSleep) {
 }
 ```
 
+
+# ❤️‍🔥 Vim
+**To use Vim as a Java IDE (still use DrJava for Debugger), put this in your .vimrc**
+
+```vim
+" set up windows for terminal on top and quickfix on right 
+autocmd VimEnter *.* silent!
+            \ | vertical copen 
+            \ | wincmd L 
+            \ | wincmd h 
+            \ | wincmd n
+            \ | wincmd j 
+
+" " map Control + Enter to compile and run
+" FileName.java must have class FileName, which must have the main method you want to run
+" Cow.java must be in the same directory
+"https://stackoverflow.com/questions/6411979/compiling-java-code-in-vim-more-efficiently
+map <C-Enter> :call CompileAndRun()<CR>
+imap <C-Enter> <Esc><C-Enter>
+func! CompileAndRun()
+exec "w"
+if &filetype == 'java'
+silent exec "! rm *.class"
+silent exec "set makeprg=javac"
+silent exec "make! % Cow.java"
+exec "let className = expand('%:r')"
+wincmd k
+exec "terminal! ++curwin java -Djava.compiler=NONE -ea " . className
+wincmd j
+endif
+endfunc
+```
 
 
 

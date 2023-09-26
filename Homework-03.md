@@ -3,7 +3,7 @@
 # README (Before Lab)
 
 ## Vector2
-* i wrote a class caleed [`Vector2`](https://github.com/james-bern/CS136/wiki/Documentation#-vector2-vector3), which represents a 2D mathematical vector (or point)
+* i wrote a class called [`Vector2`](https://github.com/james-bern/CS136/wiki/Documentation#-vector2-vector3), which can be used to represent a 2D mathematical point or vector
    * *e.g.,* in high-school geometry, $(0.0, 0.0)^T$ was the origin of the plane, and $(1.0, 0.0)^T$ was the $x$-axis
 * here is a simplified version of the class:
 ```java
@@ -19,17 +19,18 @@ class Vector2 {
 
     // // CONSTRUCTORS
     // Option A: default constructor (instance variables cleared to zero automatically)
-    Vector2() { }
+    Vector2() {}
     // Option B: specify x and y separately
     Vector2(double x, double y) {
         this.x = x;
         this.y = y;
     }
-    // Option C: copy x and y from some other Vector2 instance/object
+    // Option C: copy constructor (copy x and y from some other Vector2 instance/object)
     Vector2(Vector2 other) {
         this.x = other.x; 
         this.y = other.x;
     }
+
 
     // // INSTANCE METHODS (called on an instance of the Vector2 class)
     // this + other
@@ -40,6 +41,7 @@ class Vector2 {
     Vector2 minus(Vector2 other) {
         return new Vector2(this.x - other.x, this.y - other.y);
     }
+
 
     // // STATIC METHODS (NOT called on an instance of the Vector2 class)
     // distance between points a and b
@@ -97,7 +99,7 @@ d\text{ is the distance between point }\mathbf{a}\text{ to point }\mathbf{b}}
 ```java
 Vector2 a = new Vector2(1.0, 2.0);
 Vector2 b = new Vector2(3.0, 4.0);
-double c = Vector2.distanceBetween(a, b);
+double d = Vector2.distanceBetween(a, b);
 ```
 
 ## Java Memory Model
@@ -135,45 +137,54 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
 
 ## Skim the [Documentation](https://github.com/james-bern/CS136/wiki/Documentation#-vector2-vector3) for `Vector2`, `Vector3`, and `App`
 
-# Rubric
+# Specification
 * **To get an A:**
-    * Turn the starter code into a twin-stick shooter.
-        * Make the game have two turrets instead of one. They should both fire at the player. Use an array!
-        * Hold `I`, `J`, `K`, or `L` to make the player fire bullets up, left, down, or right once every 8 frames. These "player bullets" should be the same color as the player. The should be added to the same `bullets` array as the turrets' Bullet's.
-        * If the player gets hit by a turret bullet, the game should reset.
-            * Just call `reset();` 🙂👍 
-        * If the turret gets hit by a player bullet, that bullet should disappear.
-            * You can just set `bullet.alive = false;` 🙂👍       
-        * Turrets have health and die after getting hit a few times.
-    * 🚨 The code should avoid repetition by creating functions and using arrays and for-loops.
-        * The turrets should be stored using something like `Turret[] turrets;`.
-            * The turret array should be initialized in `setup` using something like `turrets = new Turret[2];`
-            * The turret array should be iterated over in `loop` using something like this:
-                ```java
-                for (int turretIndex = 0; turretIndex < turrets.length; ++turretIndex) {
-                    Turret turret = turrets[turretIndex];
-                    ...
-                }
-                ```
-                * If the student is already familiar with for-each loops, they are welcome to use something like this instead:
-                    ```java
-                    for (Turret turret : turrets) {
-                        ...
-                    }
-                    ```
-        * Both the turrets and the player should fire bullets using a function something like `void fireBullet(...) { ... }`, which will need to take the bullet's type (`Bullet.TYPE_PLAYER` or `BULLET.TYPE_TURRET`) as one of its arguments.
-        * The circle-circle intersection math should be in exactly one place in the code.
-            * Perhaps inside a function like `boolean circleCircleIntersection(...) { ...}`; perhaps not.
+   * ✅ Make the game have two turrets instead of one.
+       * ✅ Both turrets must fire at the player.
+       * 🚨 The turrets must be stored in an array like `Turret[] turrets;`.
+           * 🚨 The turret array must be initialized in `setup` using something like `turrets = new Turret[2];`
+           * 🚨 The turret array must be iterated over in `loop` using a for loop, something like
+               ```java
+               for (int turretIndex = 0; turretIndex < turrets.length; ++turretIndex) {
+                   Turret turret = turrets[turretIndex];
+                   ...
+               }
+               ```
+   * ✅ Hold `I`, `J`, `K`, or `L` to make the player fire bullets up, left, down, or right once every 8 frames.
+       * ✅ These "player bullets" must be the same color as the player.
+       * 🚨 Both the turrets and the player should fire bullets using a single function something like `void fireBullet(...) { ... }`, which will need to take the bullet's type (`Bullet.TYPE_PLAYER` or `BULLET.TYPE_TURRET`) as one of its arguments.
+           * 🚨 All fired bullets must be written the same `bullets` array I gave you in the starter code.
+       * 🚨 `Player` must have instance variable something like `int framesSinceFired;` that is updated appropriately to make the player fire once every 8 frames.
+   * ✅ Implement circle-circle collision detection.
+       * ✅ If the player gets hit by a turret bullet, the game must reset.
+           * ✨ Just call `reset();` 🙂👍 
+       * ✅ If the turret gets hit by a player bullet, that bullet must disappear.
+           * You can just set `bullet.alive = false;` 🙂👍    
+       * 🚨 The circle-circle intersection math must show up in exactly one place in the code (NOT two places).
+           * ✨ Perhaps inside a function like `boolean circleCircleIntersection(...) { ...}`; perhaps not.   
+       * ✅ (Not required for B) Turrets have health and die after getting hit a few times.
+   * ✅ Clean up your code.
+       * 🚨 Delete commented out code.
+           * 🚨 I should NOT see `Turret turret;` still in your code when you submit it. 😬
+       * 🚨 Make sure variable names are reasonable and consistent.
+       * 🚨 Make sure indentation is reasonable and consistent.
 
+
+
+
+        
 * **To get an S:**
-    * Implement everything above including the optional parts.
-    * Make the game good. 🙂
-        * Some ideas...
-            * When turret gets hit it should flash a different colors.
+    * ✅ Implement everything above.
+    * ✅ Make the game good. 🙂
+        * ✨ Some ideas...
+            * When turret gets hit it should flash different colors.
             * More weapons.
             * Particle effects.
             * Make the turret chase you around.
-            * More enemies.
+            * Turrets that shoot turrets.
+            * You have a pet.
+            * Turrets have health bars.
+            * You can dive roll like in enter the gungeon.
             * ???
 
 # Submission Instructions
@@ -181,9 +192,7 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
 * **Live demo** your code to Jim or a Grading TA in Lab.
     * 🚨 **You must do this in order to receive points.**
     * **If you are trying for an S, you must demo to Jim.**
-    * **Demo Checklist**
-        * The player should be able to shoot.
-        * The code should have a `Player` instance variable something like `int framesSinceFired;` that they update appropriately to make the player fire once every 8 frames.
+
 
 
 
@@ -197,8 +206,14 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
 ## [Cow.java](https://raw.githubusercontent.com/james-bern/CS136/main/Cow.java)
 ## HW03.java
 ```java
+// NOTE: Read and compile and run and understand this file before you start working!
+
+import java.util.*;
+
 class HW03 extends App {
-    
+    // NOTE: please ignore this particular use of the keyword static
+    // (static nested class); it is NOT what we talked about in lecture
+    // feel free to delete this comment after you finish reading it
     static class Player {
         Vector2 position;
         double radius;
@@ -230,12 +245,17 @@ class HW03 extends App {
     Player player;
     
     Turret turret;
+    // TODO: Turret[] turrets;
     
     // bullets is a big, fixed-size array of Bullet objects (slots)
-    // initially all bullets are "dead," i.e. not updated or drawn
-    // think of dead bullets as empty slots in the bullets array
+    // initially all Bullet objects are "not live" ("dead"),
+    // which means they are not being updated or drawn
     Bullet[] bullets;
     
+    ////////////////////////////////////////////////////////////////////////////
+
+    // TODO: void fireBullet(...) { ... }
+
     ////////////////////////////////////////////////////////////////////////////
     
     void setup() {
@@ -270,7 +290,7 @@ class HW03 extends App {
             // fire bullet
             for (int bulletIndex = 0; bulletIndex < bullets.length; ++bulletIndex) {
                 Bullet bullet = bullets[bulletIndex];
-                if (!bullet.alive) { // write to first empty ("dead") slot in bullets array
+                if (!bullet.alive) { // write to first unused ("dead") slot in bullets array
                     bullet.position = turret.position;
                     bullet.velocity = Vector2.directionVectorFrom(turret.position, player.position);
                     bullets[bulletIndex].radius = 2.0;
@@ -291,7 +311,7 @@ class HW03 extends App {
             
             if (!bullet.alive) { continue; } // skip dead bullets
             
-            // kill bullets that are too old (they're probably off-screen)
+            // kill bullets that are too old (they're probably off-screen anyway)
             if (bullet.age++ > 128) {
                 bullet.alive = false;
             }
