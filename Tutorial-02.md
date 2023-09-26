@@ -1,3 +1,5 @@
+# Problems
+
 **I recommend working in order from 🟢 to 🟦 to ♦️.**
 
 ```java
@@ -47,3 +49,5 @@ class Tut02 {
     }
 }
 ```
+
+# Solution
