@@ -229,17 +229,17 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
                void loop() {
                    // player
                    ...
-                   if (keyPressed('I')) { fireBullet(...); }
-                   if (keyPressed('J')) { fireBullet(...); }
-                   if (keyPressed('K')) { fireBullet(...); }
-                   if (keyPressed('L')) { fireBullet(...); }
+                   if (keyPressed('I')) { fireBullet(player.position, ...); }
+                   if (keyPressed('J')) { fireBullet(player.position, ...); }
+                   if (keyPressed('K')) { fireBullet(player.position, ...); }
+                   if (keyPressed('L')) { fireBullet(player.position, ...); }
 
                    // turrets
                    for (int turretIndex = 0; turretIndex < turrets.length; ++turretIndex) {
                        Turret turret = turrets[turretIndex];
                        if (turret.framesSinceFired++ == 32) {
                           turret.framesSinceFired = 0;
-                          fireBullet(...);
+                          fireBullet(turret.position, ...);
                        }
                        drawCircle(turret.position, turret.radius, Vector3.red); 
                    }
