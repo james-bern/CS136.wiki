@@ -356,7 +356,7 @@ class HW03 extends App {
 
     ////////////////////////////////////////////////////////////////////////////
     
-    void setup() {
+    void setup() { // called once at the beginning of the game
         player = new Player();
         player.position = new Vector2(0.0, -40.0);
         player.radius = 4.0;
@@ -373,7 +373,7 @@ class HW03 extends App {
         }
     }
     
-    void loop() {
+    void loop() { // called over and over, once per frame
         // player
         if (keyHeld('W')) { player.position.y += 1.0; }
         if (keyHeld('A')) { player.position.x -= 1.0; }
