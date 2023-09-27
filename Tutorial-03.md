@@ -8,7 +8,7 @@ If all went well, you ended up with "an extremely straightforward series of thin
 Perhaps you had some comments like `// initialize`, `// update`, and `// draw`.
 Or, perhaps your code was so straightforward you that didn't feel any comments were necessary at all. 🤷‍♂️
 
-(Or, perhaps your code was a bit of a mess. Uh oh 🍝)
+(Or, perhaps your code was a bit of a mess. Uh oh 🍝 oh.)
 
 ## Write the Usage Code first.
 
