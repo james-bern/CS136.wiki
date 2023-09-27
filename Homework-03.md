@@ -183,6 +183,9 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
                    for (int turretIndex = 0; turretIndex < turrets.length; ++turretIndex) {
                        Turret turret = turrets[turretIndex];
                        if (turret.framesSinceFired++ == 16) {
+                          turret.framesSinceFired = 0;
+
+                          // fire bullet
                           ...
                        }
                        drawCircle(turret.position, turret.radius, Vector3.red); 
@@ -192,14 +195,42 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
            ```
        * ✅ Both turrets must fire at the player.
        * 🚨 The turrets must be stored in an array like `Turret[] turrets;`. 
-           * 🚨 The turret array must be initialized in `setup` using a for loop to avoid repeating code, something like
+           * 🚨 The turret array must be initialized in `setup` using a for loop to avoid repeating code.
                * Some of the initialization (like position) won't make sense to put in the for loop. That's okay, you can put those things after the for loop. Just try to avoid massive repetition.
-           * 🚨 The turret array must be updated in `loop` using a for loop to avoid repeating code, something like
-   * ✅ Hold `I`, `J`, `K`, or `L` to make the player fire bullets up, left, down, or right once every 8 frames.
+           * 🚨 The turret array must be updated in `loop` using a for loop to avoid repeating code.
+   * ✅ Press `I`, `J`, `K`, or `L` to make the player fire a bullets up, left, down, or right.
+       * ✨ **AFTER** (NOTE: Some code left out for clarity; It is still actually there!)
+           ```java
+           class HW03 {
+               // You will need to "write" this function (mostly by moving the code under the `// fire bullet` comment inside. :)
+               void fireBullet(...) {
+                   ...
+               }
+               
+               void setup() {
+                   ...
+               }
+
+               void loop() {
+                   if (keyPressed('I')) { fireBullet(...); }
+                   if (keyPressed('J')) { fireBullet(...); }
+                   if (keyPressed('K')) { fireBullet(...); }
+                   if (keyPressed('L')) { fireBullet(...); }
+
+                   for (int turretIndex = 0; turretIndex < turrets.length; ++turretIndex) {
+                       Turret turret = turrets[turretIndex];
+                       if (turret.framesSinceFired++ == 16) {
+                          turret.framesSinceFired = 0;
+                          fireBullet(...);
+                       }
+                       drawCircle(turret.position, turret.radius, Vector3.red); 
+                   }
+               }
+           }
+           ```
        * ✅ These "player bullets" must be the same color as the player.
-       * 🚨 Both the turrets and the player should fire bullets using a single function something like `void fireBullet(...) { ... }`, which will need to take the bullet's type (`Bullet.TYPE_PLAYER` or `BULLET.TYPE_TURRET`) as one of its arguments.
-           * 🚨 All fired bullets must be written to the same `bullets` array I gave you in the starter code.
-       * 🚨 `Player` must have instance variable something like `int framesSinceFired;` that is updated appropriately to make the player fire once every 8 frames.
+       * 🚨 Both the turrets and the player should fire bullets using a single function something like `void fireBullet(...) { ... }`, which will need to take the bullet's type (`Bullet.TYPE_PLAYER` or `BULLET.TYPE_TURRET`) as one of its arguments. It will also need to take position and velocity.
+           * 🚨 All fired bullets must be written to the same `bullets` array that was provided in the starter code.
 
 * **To get an A:**
    * ✅ Implement circle-circle collision detection.
