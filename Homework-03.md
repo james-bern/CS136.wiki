@@ -152,8 +152,8 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
                    turrets[turretIndex] = new Turret();
 
                    // initialize
-                   Turret turret = turrets[turretIndex];
-                   turret.radius = 8.0;
+                   Turret turret = turrets[turretIndex]; // this is just for convenience
+                   turret.radius = 8.0;                  // turrets[turretIndex].radius = 8.0; also valid
                    ...
                }
                ...
