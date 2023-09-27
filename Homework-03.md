@@ -197,9 +197,9 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
            }
            ```
        * 🚨 The turrets must be stored in an array like `Turret[] turrets;`. 
-           * 🚨 The turret array must be initialized in `setup` using a for loop to avoid repeating code.
+           * 🚨 The turret array must be initialized in `setup()` using a for loop to avoid repeating code.
                * Some of the initialization (like position) won't make sense to put in the for loop. That's okay, you can put those things after the for loop. Just try to avoid massive repetition.
-           * 🚨 The turret array must be updated in `loop` using a for loop to avoid repeating code.
+           * 🚨 The turret array must be updated in `loop()` using a for loop to avoid repeating code.
    * ✅ Press `I`, `J`, `K`, or `L` to make the player fire a bullets up, left, down, or right.
        * ✨ **AFTER** (NOTE: Some code left out for clarity; It is still actually there!)
            ```java
