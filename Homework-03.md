@@ -150,6 +150,7 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
 
                    void setup() {
                        turret = new Turret();
+                       turret.color = Vector3.red;
                        ...
                        turret.position = new Vector2(-40.0, 0.0);
                    }
@@ -172,6 +173,8 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
                        turrets = new Turret[2];
                        for (int turretIndex = 0; turretIndex < turrets.length; ++turretIndex) {
                            turrets[turretIndex] = new Turret();
+                           Turret turret = turrets[turretIndex];
+                           turret.color = Vector3.red;
                            ...
                        }
                        turrets[0].position = new Vector2(-40.0, 0.0);
