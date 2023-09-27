@@ -206,8 +206,8 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
            class HW03 {
                // You will need to write this function yourself
                // (Mostly by moving the code under the `// fire bullet` comment inside. :)
-               void fireBullet(...) {
-                   ... // move SO MUCH CODE here
+               void fireBullet(...) { // You have to decide what arguments this function should take
+                   ... // move SO MUCH CODE here and "hook it up" to the arguments
                }
                
                void setup() {
