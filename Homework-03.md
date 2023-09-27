@@ -266,7 +266,7 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
            * 🚨 Dead turrets should not collide with bullets.
    * ✅ Clean up your code.
        * 🚨 Delete commented out code.
-           * 🚨 I should NOT see `Turret turret;` still in your code when you submit it. 😬
+           * 🚨 There should NOT be the line `Turret turret;` still in your code when you submit it. 😬
        * 🚨 Make sure variable names are reasonable and consistent.
        * 🚨 Make sure indentation is reasonable and consistent.
 
