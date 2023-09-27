@@ -194,29 +194,8 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
        * 🚨 The turrets must be stored in an array like `Turret[] turrets;`. 
 
            * 🚨 The turret array must be initialized in `setup` using a for loop to avoid repeating code, something like
-               ```java
-               turrets = new Turret[2];
-               for (int turretIndex = 0; turretIndex < turrets.length; ++turretIndex) {
-                   // create
-                   turrets[turretIndex] = new Turret();
-
-                   // initialize
-                   Turret turret = turrets[turretIndex]; // Convenience variable so you can type turret.position instead of turrets[turretIndex].position
-                   turret.radius = 8.0;
-                   turret.color = Vector3.red;
-                   ...
-               }
-               turrets[0].position = new Vector2(-40.0, 0.0);
-               turrets[1].position = new Vector2( 40.0, 0.0);
-               ```
                * Some of the initialization (like position) won't make sense to put in the for loop. That's okay, you can put those things after the for loop. Just try to avoid massive repetition.
            * 🚨 The turret array must be updated in `loop` using a for loop to avoid repeating code, something like
-               ```java
-               for (int turretIndex = 0; turretIndex < turrets.length; ++turretIndex) {
-                   Turret turret = turrets[turretIndex]; // Convenience variable so you can type turret.position instead of turrets[turretIndex].position
-                   ...
-               }
-               ```
    * ✅ Hold `I`, `J`, `K`, or `L` to make the player fire bullets up, left, down, or right once every 8 frames.
        * ✅ These "player bullets" must be the same color as the player.
        * 🚨 Both the turrets and the player should fire bullets using a single function something like `void fireBullet(...) { ... }`, which will need to take the bullet's type (`Bullet.TYPE_PLAYER` or `BULLET.TYPE_TURRET`) as one of its arguments.
