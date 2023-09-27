@@ -204,8 +204,19 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
        * ✨ **AFTER** (NOTE: Some code left out for clarity; It is still actually there!)
            ```java
            class HW03 {
-               void fireBullet(...) { // You have to decide what arguments this function should take
-                   ... // move SO MUCH CODE here and "hook it up" to the arguments
+               // You have to decide what arguments this function should take
+               // Start by moving the code marked SO MUCH CODE here
+               // Then "hook it up" to the arguments
+               void fireBullet(Vector2 position, ...) {
+                   for (int bulletIndex = 0; bulletIndex < bullets.length; ++bulletIndex) {
+                       Bullet bullet = bullets[bulletIndex];
+                       if (!bullet.alive) { // write to first empty ("dead") slot in bullets array
+                           bullet.position = position;
+                           ...
+
+                           break;
+                       }
+                   } 
                }
                
                void setup() {
