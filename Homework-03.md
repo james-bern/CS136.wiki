@@ -154,6 +154,7 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
                    // initialize
                    Turret turret = turrets[turretIndex]; // this is just for convenience
                    turret.radius = 8.0;                  // turrets[turretIndex].radius = 8.0; also valid
+                   turret.color = Vector3.red;           // turrets[turretIndex].color = Vector3.red; also valid
                    ...
                }
                turrets[0].position = new Vector2(-40.0, 0.0);
