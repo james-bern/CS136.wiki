@@ -184,7 +184,7 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
 
                void loop() {
                    for (int turretIndex = 0; turretIndex < turrets.length; ++turretIndex) {
-                       Turret turret = turrets[turretIndex]; // Convenience variable so we can type framesSinceFired instead of turrets[turretIndex].framesSinceFired
+                       Turret turret = turrets[turretIndex]; // Convenience variable so we can type turret.framesSinceFired instead of turrets[turretIndex].framesSinceFired
                        if (turret.framesSinceFired++ == 16) {
                           turret.framesSinceFired = 0;
 
