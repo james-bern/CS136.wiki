@@ -156,7 +156,10 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
 
                void loop() {
                    if (turret.framesSinceFired++ == 16) {
-                       ...
+                       turret.framesSinceFired = 0;
+
+                       // fire bullet
+                       ... // SO MUCH CODE
                    }
                    drawCircle(turret.position, turret.radius, Vector3.red);
                }
