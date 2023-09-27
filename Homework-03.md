@@ -189,11 +189,11 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
 
 
    * ✅ (Optional but Recommended) After you've finished the for loop version of initializing the turrets, you can write a (non-default) constructor `Turret(Vector2 position)` which sets its position to the argument `position` and also sets its radius, color, etc. to default values (the stuff that used to be in the body of the loop). Once you do this, you can get rid of the for loop, and your code will look like something this
-    ```java
-    turrets = new Turret[2];
-    turrets[0] = new Turret(new Vector2(-40.0, 0.0)); // assuming your constructor takes the position
-    turrets[1] = new Turret(new Vector2( 40.0, 0.0)); // assuming your constructor takes the position
-    ```
+       ```java
+       turrets = new Turret[2];
+       turrets[0] = new Turret(new Vector2(-40.0, 0.0)); // assuming your constructor takes the position
+       turrets[1] = new Turret(new Vector2( 40.0, 0.0)); // assuming your constructor takes the position
+       ```
 
 
 
