@@ -143,7 +143,62 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
 * **To get an A:**
    * ✅ Make the game have two turrets instead of one.
        * ✅ Both turrets must fire at the player.
+           * ✨ You will change the code from this
+               ```
+               class HW03 {
+                   Turret turret;
+
+                   void setup() {
+                       ...
+
+                       turret = new Turret();
+                       ...
+                       turret.position = new Vector2(-40.0, 0.0);
+
+                       ...
+                   }
+                  
+                   void loop() {
+                       ...
+
+                       if (turret.framesSinceFired++ == 16) {
+                           ...
+                       }
+                       drawCircle(turret.position, turret.radius, Vector3.red);
+
+                       ...
+                   }
+               }
+               ```
+               to this
+               ```
+               class HW03 {
+                   Turret[] turrets;
+               
+                   void update() {
+                       ...
+
+                       turrets = new Turret[2];
+                       for (int turretIndex = 0; turretIndex < turrets.length; ++turretIndex) {
+                           turrets[turretIndex] = new Turret();
+                           ...
+                       }
+                       turrets[0].position = new Vector2(-40.0, 0.0);
+                       turrets[1].position = new Vector2( 40.0, 0.0);
+
+                       ...
+                   }
+                  
+                   void loop() {
+                       for (int turretIndex = 0; turretIndex < turrets.length; ++turretIndex) {
+                           Turret turret = turrets[turretIndex];
+                           ...
+                       }
+                   }
+               }
+               ```
        * 🚨 The turrets must be stored in an array like `Turret[] turrets;`. 
+
            * 🚨 The turret array must be initialized in `setup` using a for loop to avoid repeating code, something like
                ```java
                turrets = new Turret[2];
