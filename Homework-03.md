@@ -141,7 +141,7 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
 
 # Specification
 * **To get a B:**
-   * ✅ Make the game have two turrets instead of one.
+   * ✅ Make the game have two turrets firing at the player instead of one.
        * ✨ **BEFORE** (NOTE: Non-turret code left out for clarity; It is still actually there!)
            ```java
            class HW03 {
@@ -196,7 +196,6 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
                }
            }
            ```
-       * ✅ Both turrets must fire at the player.
        * 🚨 The turrets must be stored in an array like `Turret[] turrets;`. 
            * 🚨 The turret array must be initialized in `setup` using a for loop to avoid repeating code.
                * Some of the initialization (like position) won't make sense to put in the for loop. That's okay, you can put those things after the for loop. Just try to avoid massive repetition.
