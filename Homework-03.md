@@ -206,6 +206,8 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
        * ✨ **AFTER** (NOTE: Some code left out for clarity; It is still actually there!)
            ```java
            class HW03 {
+               ...
+
                // First, decide what arguments this function should take.
                // Then, move the code marked SO MUCH CODE (everything under `// fire bullet`) into the body of this function.
                // Then, "hook it up" to the arguments to the arguments you chose.
