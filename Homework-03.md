@@ -209,9 +209,9 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
                    turrets[turretIndex] = new Turret();
 
                    // initialize
-                   Turret turret = turrets[turretIndex]; // this is just for convenience
-                   turret.radius = 8.0;                  // turrets[turretIndex].radius = 8.0; also valid
-                   turret.color = Vector3.red;           // turrets[turretIndex].color = Vector3.red; also valid
+                   Turret turret = turrets[turretIndex]; // Convenience variable so you can type turret.position instead of turrets[turretIndex].position
+                   turret.radius = 8.0;
+                   turret.color = Vector3.red;
                    ...
                }
                turrets[0].position = new Vector2(-40.0, 0.0);
@@ -221,7 +221,7 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
            * 🚨 The turret array must be updated in `loop` using a for loop to avoid repeating code, something like
                ```java
                for (int turretIndex = 0; turretIndex < turrets.length; ++turretIndex) {
-                   Turret turret = turrets[turretIndex];
+                   Turret turret = turrets[turretIndex]; // Convenience variable so you can type turret.position instead of turrets[turretIndex].position
                    ...
                }
                ```
