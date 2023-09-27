@@ -151,7 +151,7 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
                    turret = new Turret();
                    turret.color = Vector3.red;
                    ...
-                   turret.position = new Vector2(-40.0, 0.0);
+                   turret.position = new Vector2(0.0, 0.0);
                }
 
                void loop() {
