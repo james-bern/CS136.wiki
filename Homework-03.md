@@ -202,8 +202,6 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
        * ✨ **AFTER** (NOTE: Some code left out for clarity; It is still actually there!)
            ```java
            class HW03 {
-               ...
-
                // You will need to write this function yourself
                // (Mostly by moving the code under the `// fire bullet` comment inside. :)
                void fireBullet(...) {
