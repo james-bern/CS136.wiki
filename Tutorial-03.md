@@ -228,5 +228,5 @@ class Automaton1D {
 }
 ```
 
-# (Optional) Additional Reading
+# Additional Reading
 - https://caseymuratori.com/blog_0015
