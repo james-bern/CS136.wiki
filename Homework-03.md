@@ -142,55 +142,55 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
 # Specification
 * **To get a B:**
    * ✅ Make the game have two turrets instead of one.
-       * ✅ Both turrets must fire at the player.
-           * ✨ **BEFORE** (NOTE: Non-turret code left out for clarity; It is still actually there!)
-               ```java
-               class HW03 {
-                   Turret turret;
+       * ✨ **BEFORE** (NOTE: Non-turret code left out for clarity; It is still actually there!)
+           ```java
+           class HW03 {
+               Turret turret;
 
-                   void setup() {
-                       turret = new Turret();
+               void setup() {
+                   turret = new Turret();
+                   turret.color = Vector3.red;
+                   ...
+                   turret.position = new Vector2(-40.0, 0.0);
+               }
+
+               void loop() {
+                   if (turret.framesSinceFired++ == 16) {
+                       ...
+                   }
+                   drawCircle(turret.position, turret.radius, Vector3.red);
+               }
+           }
+           ```
+       * ✨ **AFTER** (NOTE: Non-turret code left out for clarity; It is still actually there!)
+           ```java
+           class HW03 {
+               Turret[] turrets;
+               
+               void setup() {
+                   turrets = new Turret[2];
+                   for (int turretIndex = 0; turretIndex < turrets.length; ++turretIndex) {
+                       turrets[turretIndex] = new Turret();
+                       Turret turret = turrets[turretIndex];
                        turret.color = Vector3.red;
                        ...
-                       turret.position = new Vector2(-40.0, 0.0);
                    }
-                  
-                   void loop() {
+                   turrets[0].position = new Vector2(-40.0, 0.0);
+                   turrets[1].position = new Vector2( 40.0, 0.0);
+               }
+
+               void loop() {
+                   for (int turretIndex = 0; turretIndex < turrets.length; ++turretIndex) {
+                       Turret turret = turrets[turretIndex];
                        if (turret.framesSinceFired++ == 16) {
-                           ...
+                          ...
                        }
-                       drawCircle(turret.position, turret.radius, Vector3.red);
+                       drawCircle(turret.position, turret.radius, Vector3.red); 
                    }
                }
-               ```
-            * ✨ **AFTER** (NOTE: Non-turret code left out for clarity; It is still actually there!)
-               ```java
-               class HW03 {
-                   Turret[] turrets;
-               
-                   void setup() {
-                       turrets = new Turret[2];
-                       for (int turretIndex = 0; turretIndex < turrets.length; ++turretIndex) {
-                           turrets[turretIndex] = new Turret();
-                           Turret turret = turrets[turretIndex];
-                           turret.color = Vector3.red;
-                           ...
-                       }
-                       turrets[0].position = new Vector2(-40.0, 0.0);
-                       turrets[1].position = new Vector2( 40.0, 0.0);
-                   }
-                  
-                   void loop() {
-                       for (int turretIndex = 0; turretIndex < turrets.length; ++turretIndex) {
-                           Turret turret = turrets[turretIndex];
-                           if (turret.framesSinceFired++ == 16) {
-                              ...
-                           }
-                           drawCircle(turret.position, turret.radius, Vector3.red); 
-                       }
-                   }
-               }
-               ```
+           }
+           ```
+       * ✅ Both turrets must fire at the player.
        * 🚨 The turrets must be stored in an array like `Turret[] turrets;`. 
            * 🚨 The turret array must be initialized in `setup` using a for loop to avoid repeating code, something like
                * Some of the initialization (like position) won't make sense to put in the for loop. That's okay, you can put those things after the for loop. Just try to avoid massive repetition.
