@@ -166,7 +166,6 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
                ✨ **AFTER** (NOTE: Non-turret code left out for clarity; It is still actually there!)
                ```java
                class HW03 {
-                   ...
                    Turret[] turrets;
                
                    void setup() {
