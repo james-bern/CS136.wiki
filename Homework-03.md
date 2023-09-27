@@ -148,13 +148,17 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
                ```java
                turrets = new Turret[2];
                for (int turretIndex = 0; turretIndex < turrets.length; ++turretIndex) {
+                   // create
                    turrets[turretIndex] = new Turret();
+
+                   // initialize
                    Turret turret = turrets[turretIndex];
                    turret.radius = 8.0;
                    ...
                }
+               ...
                ```
-               * You won't be able to put some things in the 
+               * Some of the initialization (like positions) won't fit in the for loop. That's okay, just try to avoid massive repetition.
            * 🚨 The turret array must be iterated over in `loop` using a for loop, something like
                ```java
                for (int turretIndex = 0; turretIndex < turrets.length; ++turretIndex) {
