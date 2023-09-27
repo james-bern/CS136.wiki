@@ -144,7 +144,7 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
    * ✅ Make the game have two turrets instead of one.
        * ✅ Both turrets must fire at the player.
            * ✨ You will change the code from this
-               ```
+               ```java
                class HW03 {
                    Turret turret;
 
@@ -171,7 +171,7 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
                }
                ```
                to this
-               ```
+               ```java
                class HW03 {
                    Turret[] turrets;
                
