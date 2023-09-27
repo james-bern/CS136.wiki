@@ -202,7 +202,10 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
        * ✨ **AFTER** (NOTE: Some code left out for clarity; It is still actually there!)
            ```java
            class HW03 {
-               // You will need to "write" this function (mostly by moving the code under the `// fire bullet` comment inside. :)
+               ...
+
+               // You will need to write this function yourself
+               // (Mostly by moving the code under the `// fire bullet` comment inside. :)
                void fireBullet(...) {
                    ...
                }
@@ -212,11 +215,14 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
                }
 
                void loop() {
+                   // player
+                   ...
                    if (keyPressed('I')) { fireBullet(...); }
                    if (keyPressed('J')) { fireBullet(...); }
                    if (keyPressed('K')) { fireBullet(...); }
                    if (keyPressed('L')) { fireBullet(...); }
 
+                   // turrets
                    for (int turretIndex = 0; turretIndex < turrets.length; ++turretIndex) {
                        Turret turret = turrets[turretIndex];
                        if (turret.framesSinceFired++ == 16) {
@@ -225,6 +231,9 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
                        }
                        drawCircle(turret.position, turret.radius, Vector3.red); 
                    }
+
+                   // bullets
+                   ...
                }
            }
            ```
