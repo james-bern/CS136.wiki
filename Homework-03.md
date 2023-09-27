@@ -204,9 +204,10 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
        * ✨ **AFTER** (NOTE: Some code left out for clarity; It is still actually there!)
            ```java
            class HW03 {
-               // You have to decide what arguments this function should take
-               // Start by moving the code marked SO MUCH CODE here
-               // Then "hook it up" to the arguments
+               // First, decide what arguments this function should take.
+               // Then, move the code marked SO MUCH CODE into the body of this function.
+               // Then, "hook it up" to the arguments to the arguments you chose.
+               // - One of your arguments will be position; I have shown how to handle this argument.
                void fireBullet(Vector2 position, ...) {
                    for (int bulletIndex = 0; bulletIndex < bullets.length; ++bulletIndex) {
                        Bullet bullet = bullets[bulletIndex];
