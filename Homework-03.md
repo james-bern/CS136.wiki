@@ -157,7 +157,7 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
                }
 
                void loop() {
-                   if (turret.framesSinceFired++ == 16) {
+                   if (turret.framesSinceFired++ == 32) {
                        turret.framesSinceFired = 0;
 
                        // fire bullet
@@ -187,7 +187,7 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
                void loop() {
                    for (int turretIndex = 0; turretIndex < turrets.length; ++turretIndex) {
                        Turret turret = turrets[turretIndex]; // Convenience variable so we can type turret.framesSinceFired instead of turrets[turretIndex].framesSinceFired
-                       if (turret.framesSinceFired++ == 16) {
+                       if (turret.framesSinceFired++ == 32) {
                           turret.framesSinceFired = 0;
 
                           // fire bullet
@@ -237,7 +237,7 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
                    // turrets
                    for (int turretIndex = 0; turretIndex < turrets.length; ++turretIndex) {
                        Turret turret = turrets[turretIndex];
-                       if (turret.framesSinceFired++ == 16) {
+                       if (turret.framesSinceFired++ == 32) {
                           turret.framesSinceFired = 0;
                           fireBullet(...);
                        }
@@ -394,7 +394,7 @@ class HW03 extends App {
         drawCircle(player.position, player.radius, Vector3.cyan);
         
         // turret
-        if (turret.framesSinceFired++ == 16) {
+        if (turret.framesSinceFired++ == 32) {
             turret.framesSinceFired = 0;
             
             // fire bullet
