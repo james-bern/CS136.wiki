@@ -171,7 +171,7 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
                    turrets = new Turret[2];
                    for (int turretIndex = 0; turretIndex < turrets.length; ++turretIndex) {
                        turrets[turretIndex] = new Turret();
-                       Turret turret = turrets[turretIndex];
+                       Turret turret = turrets[turretIndex]; // Convenience variable so we can type turret.color instead of turrets[turretIndex].color
                        turret.color = Vector3.red;
                        ...
                    }
@@ -181,7 +181,7 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
 
                void loop() {
                    for (int turretIndex = 0; turretIndex < turrets.length; ++turretIndex) {
-                       Turret turret = turrets[turretIndex];
+                       Turret turret = turrets[turretIndex]; // Convenience variable so we can type framesSinceFired instead of turrets[turretIndex].framesSinceFired
                        if (turret.framesSinceFired++ == 16) {
                           turret.framesSinceFired = 0;
 
