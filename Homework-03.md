@@ -140,7 +140,7 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
 ## Skim the [Documentation](https://github.com/james-bern/CS136/wiki/Documentation#-vector2-vector3) for `Vector2`, `Vector3`, and `App`
 
 # Specification
-* **To get an A:**
+* **To get a B:**
    * ✅ Make the game have two turrets instead of one.
        * ✅ Both turrets must fire at the player.
            * ✨ **BEFORE** (NOTE: Non-turret code left out for clarity; It is still actually there!)
@@ -192,7 +192,6 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
                }
                ```
        * 🚨 The turrets must be stored in an array like `Turret[] turrets;`. 
-
            * 🚨 The turret array must be initialized in `setup` using a for loop to avoid repeating code, something like
                * Some of the initialization (like position) won't make sense to put in the for loop. That's okay, you can put those things after the for loop. Just try to avoid massive repetition.
            * 🚨 The turret array must be updated in `loop` using a for loop to avoid repeating code, something like
@@ -201,6 +200,8 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
        * 🚨 Both the turrets and the player should fire bullets using a single function something like `void fireBullet(...) { ... }`, which will need to take the bullet's type (`Bullet.TYPE_PLAYER` or `BULLET.TYPE_TURRET`) as one of its arguments.
            * 🚨 All fired bullets must be written to the same `bullets` array I gave you in the starter code.
        * 🚨 `Player` must have instance variable something like `int framesSinceFired;` that is updated appropriately to make the player fire once every 8 frames.
+
+* **To get an A:**
    * ✅ Implement circle-circle collision detection.
        * ✅ If the player gets hit by a turret bullet, the game must reset.
            * ✨ Just call `reset();` 🙂👍 
@@ -208,7 +209,9 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
            * You can just set `bullet.alive = false;` 🙂👍    
        * 🚨 The circle-circle intersection math must show up in exactly one place in the code (NOT two places).
            * ✨ Perhaps inside a function like `boolean circleCircleIntersection(...) { ...}`; perhaps not.   
-       * ✅ (Not required for B) Turrets have health and die after getting hit a few times.
+       * ✅ Turrets have health and die after getting hit a few times.
+           * 🚨 Dead turrets should not be drawn.
+           * 🚨 Dead turrets should not collide with bullets.
    * ✅ Clean up your code.
        * 🚨 Delete commented out code.
            * 🚨 I should NOT see `Turret turret;` still in your code when you submit it. 😬
