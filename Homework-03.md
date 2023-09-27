@@ -144,7 +144,17 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
    * ✅ Make the game have two turrets instead of one.
        * ✅ Both turrets must fire at the player.
        * 🚨 The turrets must be stored in an array like `Turret[] turrets;`.
-           * 🚨 The turret array must be initialized in `setup` using something like `turrets = new Turret[2];`
+           * 🚨 The turret array must be initialized in `setup` using something like
+               ```java
+               turrets = new Turret[2];
+               for (int turretIndex = 0; turretIndex < turrets.length; ++turretIndex) {
+                   turrets[turretIndex] = new Turret();
+                   Turret turret = turrets[turretIndex];
+                   turret.radius = 8.0;
+                   ...
+               }
+               ```
+               * You won't be able to put some things in the 
            * 🚨 The turret array must be iterated over in `loop` using a for loop, something like
                ```java
                for (int turretIndex = 0; turretIndex < turrets.length; ++turretIndex) {
@@ -155,7 +165,7 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
    * ✅ Hold `I`, `J`, `K`, or `L` to make the player fire bullets up, left, down, or right once every 8 frames.
        * ✅ These "player bullets" must be the same color as the player.
        * 🚨 Both the turrets and the player should fire bullets using a single function something like `void fireBullet(...) { ... }`, which will need to take the bullet's type (`Bullet.TYPE_PLAYER` or `BULLET.TYPE_TURRET`) as one of its arguments.
-           * 🚨 All fired bullets must be written the same `bullets` array I gave you in the starter code.
+           * 🚨 All fired bullets must be written to the same `bullets` array I gave you in the starter code.
        * 🚨 `Player` must have instance variable something like `int framesSinceFired;` that is updated appropriately to make the player fire once every 8 frames.
    * ✅ Implement circle-circle collision detection.
        * ✅ If the player gets hit by a turret bullet, the game must reset.
