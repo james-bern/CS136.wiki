@@ -209,7 +209,8 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
                // First, decide what arguments this function should take.
                // Then, move the code marked SO MUCH CODE (everything under `// fire bullet`) into the body of this function.
                // Then, "hook it up" to the arguments (`bullet.position = position;`, etc.).
-               // NOTE: I am showing how `position` would be done below. You have to do the other arguments yourself.
+               // NOTE: I show how `position` would be done below.
+               //       You will have to figure out the other arguments yourself.
                void fireBullet(Vector2 position, ...) {
                    for (int bulletIndex = 0; bulletIndex < bullets.length; ++bulletIndex) {
                        Bullet bullet = bullets[bulletIndex];
