@@ -8,9 +8,11 @@ If all went well, you ended up with "an extremely straightforward series of thin
 Perhaps you had some comments like `// initialize`, `// update`, and `// draw`.
 Or, perhaps your code was so straightforward you that didn't feel any comments were necessary at all. 🤷‍♂️
 
+(Or, perhaps your code was a bit of a mess. Uh oh 🍝 oh.)
+
 ## Write the Usage Code first.
 
-That code worked great, but  now let's imagine we want to simulate multiple automata, one named Paul and one named Carl.
+That code worked great, but  now let's imagine we want to simulate multiple automata using Rule 22, one named Paul and one named Carl.
 Carl and Paul have different lengths, and we need to simulate them for a different number of generations.
 One way to solve this problem is by copy and pasting the code we wrote before.
 
@@ -226,5 +228,5 @@ class Automaton1D {
 }
 ```
 
-# (Optional) Additional Reading
+# Additional Reading
 - https://caseymuratori.com/blog_0015

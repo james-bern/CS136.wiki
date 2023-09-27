@@ -66,7 +66,7 @@ class HW00 {
 
 
     // Returns the (first) integer the user typed.
-    // Keeps waiting until the user types an int.
+    // Keeps waiting until the user types an int and presses Enter.
     static int getIntFromUser() {
         Scanner scanner = new Scanner(System.in);
         while (!scanner.hasNextInt()) { scanner.nextLine(); }
