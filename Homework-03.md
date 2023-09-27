@@ -168,7 +168,7 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
                    ...
                    Turret[] turrets;
                
-                   void update() {
+                   void setup() {
                        turrets = new Turret[2];
                        for (int turretIndex = 0; turretIndex < turrets.length; ++turretIndex) {
                            turrets[turretIndex] = new Turret();
@@ -181,7 +181,10 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
                    void loop() {
                        for (int turretIndex = 0; turretIndex < turrets.length; ++turretIndex) {
                            Turret turret = turrets[turretIndex];
-                           ...
+                           if (turret.framesSinceFired++ == 16) {
+                              ...
+                           }
+                           drawCircle(turret.position, turret.radius, Vector3.red); 
                        }
                    }
                }
