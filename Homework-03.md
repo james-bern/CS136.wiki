@@ -144,7 +144,7 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
    * ✅ Make the game have two turrets instead of one.
        * ✅ Both turrets must fire at the player.
        * 🚨 The turrets must be stored in an array like `Turret[] turrets;`.
-           * 🚨 The turret array must be initialized in `setup` using something like
+           * 🚨 The turret array must be initialized in `setup` using a for loop, something like
                ```java
                turrets = new Turret[2];
                for (int turretIndex = 0; turretIndex < turrets.length; ++turretIndex) {
@@ -159,7 +159,7 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
                ...
                ```
                * Some of the initialization (like position) won't make sense to put in the for loop. That's okay, you can put those things after the for loop. Just try to avoid massive repetition.
-           * 🚨 The turret array must be iterated over in `loop` using a for loop, something like
+           * 🚨 The turret array must be updated in loop using a for loop, something like
                ```java
                for (int turretIndex = 0; turretIndex < turrets.length; ++turretIndex) {
                    Turret turret = turrets[turretIndex];
