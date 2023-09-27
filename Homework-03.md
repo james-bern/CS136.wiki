@@ -250,7 +250,7 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
                }
            }
            ```
-       * 🚨 Both the turrets and the player should fire bullets using a single function something like `void fireBullet(...) { ... }`, which will need to take the bullet's type (`Bullet.TYPE_PLAYER` or `BULLET.TYPE_TURRET`) as one of its arguments. It will also need to take position and velocity.
+       * 🚨 Both the turrets and the player should fire bullets using a single function something like `void fireBullet(...) { ... }`, which will need to take the bullet's type (`Bullet.TYPE_PLAYER` or `BULLET.TYPE_TURRET`) as one of its arguments. It will also need to take the bullet's position and velocity.
            * 🚨 All fired bullets must be written to the same `bullets` array that was provided in the starter code.
        * ✅ These "player bullets" must be the same color as the player.
 
