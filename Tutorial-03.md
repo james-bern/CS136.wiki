@@ -12,7 +12,7 @@ Or, perhaps your code was so straightforward you that didn't feel any comments w
 
 ## Write the Usage Code first.
 
-That code worked great, but  now let's imagine we want to simulate multiple automata, one named Paul and one named Carl.
+That code worked great, but  now let's imagine we want to simulate multiple automata using Rule 22, one named Paul and one named Carl.
 Carl and Paul have different lengths, and we need to simulate them for a different number of generations.
 One way to solve this problem is by copy and pasting the code we wrote before.
 
