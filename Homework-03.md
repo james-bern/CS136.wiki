@@ -160,13 +160,12 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
                turrets[1].position = new Vector2( 40.0, 0.0);
                ```
                * Some of the initialization (like position) won't make sense to put in the for loop. That's okay, you can put those things after the for loop. Just try to avoid massive repetition.
-               * (Optional) If you would like, you can write a (non-default) constructor for you `Turret` class a constructor which sets the radius, color, etc. You might call it like this
-               ```java
-               turrets = new Turret[2];
-               turrets[0] = new Turret(new Vector2(-40.0, 0.0)); // assuming your constructor takes the position
-               turrets[1] = new Turret(new Vector2( 40.0, 0.0)); // assuming your constructor takes the position
-
-               ```
+               * (Optional) If you would like, you can write a (non-default) constructor `Turret(Vector2 position)` which also sets its radius, color, etc. to default values. You might call it like this
+                   ```java
+                   turrets = new Turret[2];
+                   turrets[0] = new Turret(new Vector2(-40.0, 0.0)); // assuming your constructor takes the position
+                   turrets[1] = new Turret(new Vector2( 40.0, 0.0)); // assuming your constructor takes the position
+                   ```
            * 🚨 The turret array must be updated in loop using a for loop, something like
                ```java
                for (int turretIndex = 0; turretIndex < turrets.length; ++turretIndex) {
