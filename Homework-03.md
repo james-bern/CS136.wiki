@@ -146,6 +146,7 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
            * ✨ **BEFORE**
                ```java
                class HW03 {
+                   ...
                    Turret turret;
 
                    void setup() {
@@ -173,6 +174,7 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
                ✨ **AFTER**
                ```java
                class HW03 {
+                   ...
                    Turret[] turrets;
                
                    void update() {
