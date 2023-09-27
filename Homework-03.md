@@ -158,7 +158,7 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
                }
                ...
                ```
-               * Some of the initialization (like positions) won't fit in the for loop. That's okay, just try to avoid massive repetition.
+               * Some of the initialization (like position) won't make sense to put in the for loop. That's okay, you can put those things after the for loop. Just try to avoid massive repetition.
            * 🚨 The turret array must be iterated over in `loop` using a for loop, something like
                ```java
                for (int turretIndex = 0; turretIndex < turrets.length; ++turretIndex) {
