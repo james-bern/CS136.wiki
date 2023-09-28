@@ -125,25 +125,22 @@ class ArrayList<ElementType> {
     void add(ElementType element); // add element to the end of the list
     void add(int index, ElementType element); // insert element into the list at index
     ElementType get(int index); // get element at index
-    void removeElementAt(int index); // remove element by index
-    boolean removeElement(ElementType element); // remove element by value
+    void remove(int index); // remove element by index
 }
 ```
 
-```c
-ArrayList<Integer> list = new ArrayList<>();
+```java
+ArrayList<String> list = new ArrayList<>();
 System.out.println(list); // []
-list.add(7);
-list.add(9);
-System.out.println(list); // [7, 9]
-list.add(1, 8);
-System.out.println(list); // [7, 8, 9]
+list.add("Hello");
+list.add("World");
+System.out.println(list); // [Hello, World]
+list.add(1, "Cruel");
+System.out.println(list); // [Hello, Cruel, World]
 System.out.println(list.size()); // 3
-System.out.println(list.get(1)); // 8
-list.removeElement(9); // NOTE: more rarely used
-System.out.println(list); // [7, 8]
-list.removeElementAt(0);
-System.out.println(list); // [8]
+System.out.println(list.get(1)); // Cruel
+list.remove(0);
+System.out.println(list); // [Cruel, World]
 ```
 
 ## 🗺️ HashMap
