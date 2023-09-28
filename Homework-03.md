@@ -172,7 +172,7 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
            class HW03 {
                Turret[] turrets;
                
-               void setup() {
+               void setup() { // called once at the beginning of the game
                    turrets = new Turret[2];
                    for (int turretIndex = 0; turretIndex < turrets.length; ++turretIndex) {
                        turrets[turretIndex] = new Turret();
@@ -184,7 +184,7 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
                    turrets[1].position = new Vector2( 40.0, 0.0);
                }
 
-               void loop() {
+               void loop() { // called over and over, once per frame
                    for (int turretIndex = 0; turretIndex < turrets.length; ++turretIndex) {
                        Turret turret = turrets[turretIndex]; // Convenience variable/reference so we can type turret.framesSinceFired instead of turrets[turretIndex].framesSinceFired
                        if (turret.framesSinceFired++ == 32) {
@@ -223,11 +223,11 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
                    } 
                }
                
-               void setup() {
+               void setup() { // called once at the beginning of the game
                    ...
                }
 
-               void loop() {
+               void loop() { // called over and over, once per frame
                    // player
                    ...
                    if (keyPressed('I')) { fireBullet(player.position, ...); }
