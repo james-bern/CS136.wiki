@@ -163,7 +163,7 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
                        // fire bullet
                        ... // SO MUCH CODE
                    }
-                   drawCircle(turret.position, turret.radius, Vector3.red);
+                   drawCircle(turret.position, turret.radius, turret.color);
                }
            }
            ```
@@ -193,7 +193,7 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
                           // fire bullet
                           ... // SO MUCH CODE
                        }
-                       drawCircle(turret.position, turret.radius, Vector3.red); 
+                       drawCircle(turret.position, turret.radius, turret.color); 
                    }
                }
            }
@@ -242,7 +242,7 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
                           turret.framesSinceFired = 0;
                           fireBullet(turret.position, ...);
                        }
-                       drawCircle(turret.position, turret.radius, Vector3.red); 
+                       drawCircle(turret.position, turret.radius, turret.color); 
                    }
 
                    // bullets
@@ -392,7 +392,7 @@ class HW03 extends App {
         if (keyHeld('A')) { player.position.x -= 1.0; }
         if (keyHeld('S')) { player.position.y -= 1.0; }
         if (keyHeld('D')) { player.position.x += 1.0; }
-        drawCircle(player.position, player.radius, Vector3.cyan);
+        drawCircle(player.position, player.radius, player.color);
         
         // turret
         if (turret.framesSinceFired++ == 32) {
@@ -414,7 +414,7 @@ class HW03 extends App {
                 }
             }
         }
-        drawCircle(turret.position, turret.radius, Vector3.red);
+        drawCircle(turret.position, turret.radius, turret.color);
         
         // bullets
         for (int bulletIndex = 0; bulletIndex < bullets.length; ++bulletIndex) {
