@@ -131,17 +131,17 @@ class ArrayList<ElementType> {
 ```
 
 ```c
-ArrayList<Integer> arrayList = new ArrayList<Integer>();
-arrayList.add(7); // [7]
-arrayList.add(9); // [7, 9]
-arrayList.add(1, 8); // [7, 8, 9]
-System.out.println(arrayList); // [7, 8, 9]
-System.out.println(arrayList.size()); // 3
-System.out.println(arrayList.get(1)); // 8
+ArrayList<Integer> list = new ArrayList<>();
+list.add(7); // [7]
+list.add(9); // [7, 9]
+list.add(1, 8); // [7, 8, 9]
+System.out.println(list); // [7, 8, 9]
+System.out.println(list.size()); // 3
+System.out.println(list.get(1)); // 8
 arrayList.removeElement(9);
-System.out.println(arrayList); // [7, 8]
+System.out.println(list); // [7, 8]
 arrayList.removeElementAt(0);
-System.out.println(arrayList); // [8]
+System.out.println(list); // [8]
 ```
 
 ## 🗺️ HashMap
