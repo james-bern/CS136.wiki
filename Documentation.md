@@ -4,7 +4,7 @@
 ## 🅰️ array
 **A fixed-size sequence of elements of the same type.** 
 ```c
-class Element[] {
+class ElementType[] {
     final int length;
 }
 ```
@@ -120,13 +120,13 @@ double foo = Math.sqrt(9.0); // 3.0
 ## 💪 ArrayList
 **An automatically-expanding array, aka a stretchy buffer, dynamic array, vector, ... Internally, this is an array.**
 ```java
-class ArrayList<Element> {
+class ArrayList<ElementType> {
     int size(); // number of elements in the list
-    void add(Element element); // add element to the end of the list
-    void add(int index, Element element); // insert element into the list at index
-    Element get(int index); // get element at index
+    void add(ElementType element); // add element to the end of the list
+    void add(int index, ElementType element); // insert element into the list at index
+    ElementType get(int index); // get element at index
     void removeElementAt(int index); // remove element by index
-    boolean removeElement(Element element); // remove element by value
+    boolean removeElement(ElementType element); // remove element by value
 }
 ```
 
