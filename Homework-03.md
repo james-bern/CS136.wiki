@@ -371,13 +371,13 @@ class HW03 extends App {
     
     void setup() { // called once at the beginning of the game
         player = new Player();
-        player.position = new Vector2(0.0, -40.0);
-        player.radius = 4.0;
         player.color = Vector3.cyan;
+        player.radius = 4.0;
+        player.position = new Vector2(0.0, -40.0);
         
         turret = new Turret();
-        turret.radius = 8.0;
         turret.color = Vector3.red;
+        turret.radius = 8.0;
         turret.position = new Vector2(0.0, 0.0);
         
         bullets = new Bullet[256];
