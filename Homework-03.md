@@ -376,9 +376,9 @@ class HW03 extends App {
         player.color = Vector3.cyan;
         
         turret = new Turret();
-        turret.position = new Vector2(0.0, 0.0);
         turret.radius = 8.0;
         turret.color = Vector3.red;
+        turret.position = new Vector2(0.0, 0.0);
         
         bullets = new Bullet[256];
         for (int bulletIndex = 0; bulletIndex < bullets.length; ++bulletIndex) {
