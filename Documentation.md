@@ -131,16 +131,18 @@ class ArrayList<ElementType> {
 ```
 
 ```c
-ArrayList<Integer> list = new ArrayList<>(); // []
-list.add(7); // [7]
-list.add(9); // [7, 9]
-list.add(1, 8); // [7, 8, 9]
+ArrayList<Integer> list = new ArrayList<>();
+System.out.println(list); // []
+list.add(7);
+list.add(9);
+System.out.println(list); // [7, 9]
+list.add(1, 8);
 System.out.println(list); // [7, 8, 9]
 System.out.println(list.size()); // 3
 System.out.println(list.get(1)); // 8
-arrayList.removeElement(9);
+list.removeElement(9); // NOTE: more rarely used
 System.out.println(list); // [7, 8]
-arrayList.removeElementAt(0);
+list.removeElementAt(0);
 System.out.println(list); // [8]
 ```
 
