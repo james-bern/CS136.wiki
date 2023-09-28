@@ -326,23 +326,23 @@ class HW03 extends App {
     // (static nested class); it is NOT what we talked about in lecture
     // feel free to delete this comment after you finish reading it
     static class Player {
-        Vector2 position;
-        double radius;
         Vector3 color;
+        double radius;
+        Vector2 position;
     }
     
     static class Turret {
-        Vector2 position;
-        double radius;
         Vector3 color;
+        double radius;
+        Vector2 position;
         int framesSinceFired;
     }
     
     static class Bullet {
+        Vector3 color;
+        double radius;
         Vector2 position;
         Vector2 velocity;
-        double radius;
-        Vector3 color;
         boolean alive;
         int age;
         int type;
