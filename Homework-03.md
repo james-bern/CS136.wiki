@@ -140,7 +140,7 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
 ## Skim the [Documentation](https://github.com/james-bern/CS136/wiki/Documentation#-vector2-vector3) for `Vector2`, `Vector3`, and `App`
 
 # Specification
-* **First, read through the Starter Code very carefully, and play the game. Figure out how the game works.**
+* **First, read through the Starter Code very carefully, and play the game. Figure out how the game works by poking around, making small changes to the code (for example, `red -> green`) and seeing what happens.**
     * **This could easily take 1-2 hours.**
 * **To get a B:**
    * ✅ Make the game have two turrets firing at the player instead of one.
