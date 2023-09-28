@@ -131,7 +131,7 @@ class ArrayList<ElementType> {
 ```
 
 ```c
-ArrayList<Integer> list = new ArrayList<>();
+ArrayList<Integer> list = new ArrayList<>(); // []
 list.add(7); // [7]
 list.add(9); // [7, 9]
 list.add(1, 8); // [7, 8, 9]
