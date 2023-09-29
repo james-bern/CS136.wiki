@@ -215,7 +215,7 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
                    for (int bulletIndex = 0; bulletIndex < bullets.length; ++bulletIndex) {
                        Bullet bullet = bullets[bulletIndex];
                        if (!bullet.alive) { // write to first empty ("dead") slot in bullets array
-                           bullet.position = position;
+                           bullet.position = new Vector2(position);
                            ...
 
                            break;
@@ -403,7 +403,7 @@ class HW03 extends App {
             for (int bulletIndex = 0; bulletIndex < bullets.length; ++bulletIndex) {
                 Bullet bullet = bullets[bulletIndex];
                 if (!bullet.alive) { // write to first unused ("dead") slot in bullets array
-                    bullet.position = turret.position;
+                    bullet.position = new Vector2(turret.position);
                     bullet.velocity = Vector2.directionVectorFrom(turret.position, player.position);
                     bullets[bulletIndex].radius = 2.0;
                     bullet.color = turret.color;
