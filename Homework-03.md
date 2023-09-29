@@ -151,7 +151,7 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
 
                void setup() {
                    turret = new Turret();
-                   turret.color = Vector3.red;
+                   turret.color = new Vector3(Vector3.red);
                    ...
                    turret.position = new Vector2(0.0, 0.0);
                }
@@ -177,7 +177,7 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
                    for (int turretIndex = 0; turretIndex < turrets.length; ++turretIndex) {
                        turrets[turretIndex] = new Turret();
                        Turret turret = turrets[turretIndex]; // Convenience variable/reference so we can type turret.color instead of turrets[turretIndex].color
-                       turret.color = Vector3.red;
+                       turret.color = new Vector3(Vector3.red);
                        ...
                    }
                    turrets[0].position = new Vector2(-40.0, 0.0);
@@ -372,12 +372,12 @@ class HW03 extends App {
     
     void setup() { // called once at the beginning of the game
         player = new Player();
-        player.color = Vector3.cyan;
+        player.color = new Vector3(Vector3.cyan);
         player.radius = 4.0;
         player.position = new Vector2(0.0, -40.0);
         
         turret = new Turret();
-        turret.color = Vector3.red;
+        turret.color = new Vector3(Vector3.red);
         turret.radius = 8.0;
         turret.position = new Vector2(0.0, 0.0);
         
