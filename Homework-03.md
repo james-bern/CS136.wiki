@@ -151,7 +151,7 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
 
                void setup() {
                    turret = new Turret();
-                   turret.color = Vector3.red;
+                   turret.color = new Vector3(Vector3.red);
                    ...
                    turret.position = new Vector2(0.0, 0.0);
                }
@@ -163,7 +163,7 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
                        // fire bullet
                        ... // SO MUCH CODE
                    }
-                   drawCircle(turret.position, turret.radius, Vector3.red);
+                   drawCircle(turret.position, turret.radius, turret.color);
                }
            }
            ```
@@ -172,19 +172,19 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
            class HW03 {
                Turret[] turrets;
                
-               void setup() {
+               void setup() { // called once at the beginning of the game
                    turrets = new Turret[2];
                    for (int turretIndex = 0; turretIndex < turrets.length; ++turretIndex) {
                        turrets[turretIndex] = new Turret();
                        Turret turret = turrets[turretIndex]; // Convenience variable/reference so we can type turret.color instead of turrets[turretIndex].color
-                       turret.color = Vector3.red;
+                       turret.color = new Vector3(Vector3.red);
                        ...
                    }
                    turrets[0].position = new Vector2(-40.0, 0.0);
                    turrets[1].position = new Vector2( 40.0, 0.0);
                }
 
-               void loop() {
+               void loop() { // called over and over, once per frame
                    for (int turretIndex = 0; turretIndex < turrets.length; ++turretIndex) {
                        Turret turret = turrets[turretIndex]; // Convenience variable/reference so we can type turret.framesSinceFired instead of turrets[turretIndex].framesSinceFired
                        if (turret.framesSinceFired++ == 32) {
@@ -193,7 +193,7 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
                           // fire bullet
                           ... // SO MUCH CODE
                        }
-                       drawCircle(turret.position, turret.radius, Vector3.red); 
+                       drawCircle(turret.position, turret.radius, turret.color); 
                    }
                }
            }
@@ -215,7 +215,7 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
                    for (int bulletIndex = 0; bulletIndex < bullets.length; ++bulletIndex) {
                        Bullet bullet = bullets[bulletIndex];
                        if (!bullet.alive) { // write to first empty ("dead") slot in bullets array
-                           bullet.position = position;
+                           bullet.position = new Vector2(position);
                            ...
 
                            break;
@@ -223,11 +223,11 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
                    } 
                }
                
-               void setup() {
+               void setup() { // called once at the beginning of the game
                    ...
                }
 
-               void loop() {
+               void loop() { // called over and over, once per frame
                    // player
                    ...
                    if (keyPressed('I')) { fireBullet(player.position, ...); }
@@ -242,7 +242,7 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
                           turret.framesSinceFired = 0;
                           fireBullet(turret.position, ...);
                        }
-                       drawCircle(turret.position, turret.radius, Vector3.red); 
+                       drawCircle(turret.position, turret.radius, turret.color); 
                    }
 
                    // bullets
@@ -261,7 +261,8 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
        * ✅ If the turret gets hit by a player bullet, that bullet must disappear.
            * You can just set `bullet.alive = false;` 🙂👍    
        * 🚨 The circle-circle intersection math must show up in exactly one place in the code (NOT two places).
-           * ✨ Perhaps inside a function like `boolean circleCircleIntersection(...) { ...}`; perhaps not.   
+           * ✨ Perhaps inside a function like `boolean circleCircleIntersection(...) { ...}`;
+               * If you do write a function, keep it simple and general-purpose! Make it take positions and radii and arguments. 🙂👍  
        * ✅ Turrets have health and die after getting hit a few times.
            * 🚨 Dead turrets should not be drawn.
            * 🚨 Dead turrets should not collide with bullets.
@@ -326,23 +327,23 @@ class HW03 extends App {
     // (static nested class); it is NOT what we talked about in lecture
     // feel free to delete this comment after you finish reading it
     static class Player {
-        Vector2 position;
-        double radius;
         Vector3 color;
+        double radius;
+        Vector2 position;
     }
     
     static class Turret {
-        Vector2 position;
-        double radius;
         Vector3 color;
+        double radius;
+        Vector2 position;
         int framesSinceFired;
     }
     
     static class Bullet {
+        Vector3 color;
+        double radius;
         Vector2 position;
         Vector2 velocity;
-        double radius;
-        Vector3 color;
         boolean alive;
         int age;
         int type;
@@ -371,14 +372,14 @@ class HW03 extends App {
     
     void setup() { // called once at the beginning of the game
         player = new Player();
-        player.position = new Vector2(0.0, -40.0);
+        player.color = new Vector3(Vector3.cyan);
         player.radius = 4.0;
-        player.color = Vector3.cyan;
+        player.position = new Vector2(0.0, -40.0);
         
         turret = new Turret();
-        turret.position = new Vector2(0.0, 0.0);
+        turret.color = new Vector3(Vector3.red);
         turret.radius = 8.0;
-        turret.color = Vector3.red;
+        turret.position = new Vector2(0.0, 0.0);
         
         bullets = new Bullet[256];
         for (int bulletIndex = 0; bulletIndex < bullets.length; ++bulletIndex) {
@@ -392,7 +393,7 @@ class HW03 extends App {
         if (keyHeld('A')) { player.position.x -= 1.0; }
         if (keyHeld('S')) { player.position.y -= 1.0; }
         if (keyHeld('D')) { player.position.x += 1.0; }
-        drawCircle(player.position, player.radius, Vector3.cyan);
+        drawCircle(player.position, player.radius, player.color);
         
         // turret
         if (turret.framesSinceFired++ == 32) {
@@ -402,7 +403,7 @@ class HW03 extends App {
             for (int bulletIndex = 0; bulletIndex < bullets.length; ++bulletIndex) {
                 Bullet bullet = bullets[bulletIndex];
                 if (!bullet.alive) { // write to first unused ("dead") slot in bullets array
-                    bullet.position = turret.position;
+                    bullet.position = new Vector2(turret.position); // copy constructor (instead of just referring to the same Vector2 object)
                     bullet.velocity = Vector2.directionVectorFrom(turret.position, player.position);
                     bullets[bulletIndex].radius = 2.0;
                     bullet.color = turret.color;
@@ -414,7 +415,7 @@ class HW03 extends App {
                 }
             }
         }
-        drawCircle(turret.position, turret.radius, Vector3.red);
+        drawCircle(turret.position, turret.radius, turret.color);
         
         // bullets
         for (int bulletIndex = 0; bulletIndex < bullets.length; ++bulletIndex) {
