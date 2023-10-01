@@ -1,7 +1,7 @@
 ```java
 import java.util.*;
 
-class HW02A {
+class HW02 {
     static void simulate1DAutomaton(int rule) {
         assert (rule >= 0) && (rule < 256);
 
