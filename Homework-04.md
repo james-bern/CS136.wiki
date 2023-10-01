@@ -43,7 +43,7 @@
             }
             ```
 * **To get a B:**
-    * ✅ Create a drawing app similar to Microsoft Paint (just the pencil tool).
+    * ✅ Create a drawing app similar to the Microsoft Paint pencil tool.
         * ✅ Click and drag to create strokes (line strips).
             * 🚨 The strokes must be stored in an `ArrayList<ArrayList<Vector2>> drawing;`
         * ✨ The most elegant **B**-solution has `drawing` as its only instance variable; it should NOT need an instance variable for `stroke`.
