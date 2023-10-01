@@ -15,7 +15,7 @@
     * `ArrayList<ArrayList<Vector2>> drawing = new ArrayList<>();` is a list of lists of points, which could store an entire drawing ( a list of strokes).
     * `ArrayList<ArrayList<ArrayList<Vector2>>> animation = new ArrayList<>();` is a list of lists of lists of points, which could store an entire animation (a list of drawings).
 
-# Specification (Highly recommended to do in order)
+# Specification (I recommend implementing in order C -> B -> A -> S)
 * **To get a C:**
     * ✅ Create a drawing app where you can't lift your pencil (just one long, continuous stroke, forever and ever).
         * ✨ Your code will look something like
