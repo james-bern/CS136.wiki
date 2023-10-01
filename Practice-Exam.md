@@ -54,12 +54,12 @@ Week 01
     ```
 1. What is the value of `i` after **each line of** this code runs?
    ```java
-   int i = 0; // i = 0
-   ++i;       // i = ?
-   i++;       // i = ?
-   i *= 2;    // i = ?
-   i %= 3;    // i = ?
-   i /= i;    // i = ?
+   int i = 0; // i <- 0
+   ++i;       // i <- ?
+   i++;       // i <- ?
+   i *= 2;    // i <- ?
+   i %= 3;    // i <- ?
+   i /= i;    // i <- ?
    ```
 1. What is the value of `b` after this code runs?
    ```java
