@@ -92,9 +92,10 @@
 
 * The **midterm and final exams** will be in-person, on-paper exams with no notes permitted.
     * The **midterm review session** will be Monday, October 9, from 8 - 9:30 pm in TPL (Physics) 203.
-    * The **midterm** will be Wednesday, October 11 2023 in TCL 202, with two slots you can choose between:
+    * The **midterm** will be Wednesday, October 11 2023 in TCL 202*, with two slots you can choose between:
         * from 6 - 7:30 pm
         * from 8 - 9:30 pm
+        * *Alternate room is TCL 206; please arrive by 6 pm.
     * The **final** is scheduled will be Wednesday, December 13, 9:30 am.  
     * A **practice exam** is linked on the course home page. You are encouraged to complete it as we go.
 <!--- * You may submit **midterm corrections** for up to 50% of the missed points back.
