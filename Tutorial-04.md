@@ -14,35 +14,33 @@ class Tut04 {
         return numberOfElementsActuallyStoredInPrivateArray;
     };
 
-    // constructor
-    // NOTE: please use a starting capacity of 1
-    Tut04() {
 
+    Tut04() {
+        // TODO: construct new array list with starting capacity of 1
     }
 
-    // get element at given index
     String get(int index) {
+        // TODO: get element at given index
         return null;
     }
 
-    // append element to the back of the list
     void add(String element) {
+        // TODO: append element to the back of the list
 
     }
 
-    // insert element so it has given index in the list
     void add(int index, String element) {
-
+        // TODO: insert element so it has given index in the list
     } 
 
 
-    // remove element at given index
     void remove(int index) {
-
+        // TODO: remove element at given index
     }
 
+
     // special function called automatically by System.out.println
-    // i am having it print the empty slots (null's) so you can see what's going on
+    // prints the empty slots (null's) so you can see what's actually happening
     public String toString() {
         return Arrays.toString(privateArray);
     }
