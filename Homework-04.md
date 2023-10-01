@@ -15,7 +15,7 @@
 
 # Specification (Highly recommended to do in order)
 * **To get a C:**
-    * ✅ Create a drawing app where you can't lift your pencil (you're always drawing one long stroke).
+    * ✅ Create a drawing app where you can't lift your pencil (you just draw one long, continuous stroke, forever and ever).
         * ✨ Your code will look something like
             ```java
             import java.util.*;
