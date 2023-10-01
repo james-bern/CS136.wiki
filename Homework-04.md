@@ -9,7 +9,6 @@
 
 ## [`App` Documentation](https://github.com/james-bern/CS136/wiki/Documentation#-app)
 ## [`ArrayList` Documentation](https://github.com/james-bern/CS136/wiki/Documentation#-arraylist)
-### lists of lists of ...
 * Java's `ArrayList<ElementType>` is *generic*, which means you get to choose what type `ElementType` is.
     * `ArrayList<Vector2> stroke = new ArrayList<>();` is a list of points, which could store a single pencil stroke.
     * `ArrayList<ArrayList<Vector2>> drawing = new ArrayList<>();` is a list of lists of points, which could store an entire drawing ( a list of strokes).
