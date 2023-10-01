@@ -264,6 +264,7 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
            * ✨ Perhaps inside a function like `boolean circleCircleIntersection(...) { ...}`;
                * If you do write a function, keep it simple and general-purpose! Make it take positions and radii and arguments. 🙂👍  
        * ✅ Turrets have health and die after getting hit a few times.
+           * 🚨 Dead turrets should not be updated (should not shoot bullets).
            * 🚨 Dead turrets should not be drawn.
            * 🚨 Dead turrets should not collide with bullets.
    * ✅ Clean up your code.
