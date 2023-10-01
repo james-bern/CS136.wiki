@@ -40,7 +40,7 @@
     * ✅ Create a drawing app similar to Microsoft Paint (just the pencil tool).
         * ✅ Click and drag to create strokes (line strips).
             * 🚨 The strokes must be stored in an `ArrayList<ArrayList<Vector2>> drawing;`
-        * ✨ The most elegant solution to this problem has only one instance variable, which is `ArrayList<ArrayList<Vector2>> drawing;` A working **B**-solution should NOT need an instance variables for `stroke`.
+        * ✨ The most elegant **B**-solution has `drawing` as its only instance variable; it should NOT need an instance variable for `stroke`.
 
 * **To get an A:**
     * ✅ Add a couple fun features.
@@ -53,7 +53,7 @@
         * ✅ When paused, press `.` (period) to go to the next frame and press `,` (comma) to go to the previous frame.
             * 🚨 Pressing `S` and then pressing `,` (comma) should create a new frame and then take the user back to the frame they were just drawing.
             * ✅ Treat the list as circular. You can use `Math.floorMod(x, y)`, which is like `x % y` but works the way you want for negative numbers.
-        * ✨ The most elegant solution to this problem has only one `HW04` instance variable, which is `ArrayList<ArrayList<ArrayList<Vector2>>> animation;` A working **A**-solution should NOT need instance variables for  `drawing` or `stroke`.
+        * ✨ The most elegant **A**-solution has `animation` as its only instance variable; it should NOT need instance variables for `drawing` or `stroke`.
 
 
 
