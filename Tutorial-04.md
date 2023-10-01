@@ -1,3 +1,5 @@
+**Part 1: Implement an array list from scratch.**
+
 ```java
 // Today, you will implement Tut04, a simple array list.
 // It is very similar to Java's ArrayList<ElementType>,
@@ -61,3 +63,8 @@ class Tut04 {
     }
 } 
 ```
+
+**Part 2: Use your array list.**
+
+Give your array list a new function called `void repeatElements(int numRepeats);`
+If `list` currently contains elements `["Blango", "Sproot", "Sparket"]`, calling `list.repeatElements(3)` should cause it to contain `["Blango", "Blango", "Blango", "Sproot", "Sproot", "Sproot", "Sparket", "Sparket", "Sparket"]`
