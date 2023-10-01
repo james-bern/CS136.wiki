@@ -17,7 +17,7 @@
 
 # Specification
 * **To get a C:**
-    * ✅ Starting with the Starter Code at the very bottom of this webpage, create a drawing app where you can't lift your pencil (just one long, continuous stroke, forever and ever).
+    * ✅ Starting with the Starter Code at the very bottom of this webpage...Create a drawing app where you can't lift your pencil (just one long, continuous stroke, forever and ever).
         * ✨ **AFTER**
             ```java
             import java.util.*;
