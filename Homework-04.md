@@ -9,7 +9,7 @@
 ## lists of lists of ...
 * Java's `ArrayList<ElementType>` is *generic*, which means you get to say what type `ElementType` is.
     * For example...
-        * `ArrayList<Vector2> stroke = new ArrayList<>();` is a list of points, which could store a single stroke of a drawing.
+        * `ArrayList<Vector2> stroke = new ArrayList<>();` is a list of points, which could store a single pencil stroke.
         * `ArrayList<ArrayList<Vector2>> drawing = new ArrayList<>();` is a list of lists of points, which could store an entire drawing ( a list of strokes).
         * `ArrayList<ArrayList<ArrayList<Vector2>>> animation = new ArrayList<>();` is a list of lists of lists of points, which could store an entire animation (a list of drawings).
 
