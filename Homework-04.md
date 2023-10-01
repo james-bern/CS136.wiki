@@ -30,7 +30,7 @@
                 }
 
                 void loop() {
-                    stroke.add(mousePosition);
+                    stroke.add(...);
                     for (int i = 0; i < ...; ++i) {
                         drawLine(..., ..., Vector3.blue);
                     }
