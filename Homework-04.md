@@ -5,13 +5,14 @@
 * Make a simple animation in [Brush Ninja](https://brush.ninja)
     * Press `o` to toggle onion skinning
 * Watch a video about [DigiCel's FlipBook](https://digicel.net/flipbook/)
-## [`ArrayList` Documentation](https://github.com/james-bern/CS136/wiki/Documentation#-arraylist)
 ## lists of lists of ...
 * Java's `ArrayList<ElementType>` is *generic*, which means you get to say what type `ElementType` is.
     * For example...
         * `ArrayList<Vector2> stroke = new ArrayList<>();` is a list of points, which could store a single pencil stroke.
         * `ArrayList<ArrayList<Vector2>> drawing = new ArrayList<>();` is a list of lists of points, which could store an entire drawing ( a list of strokes).
         * `ArrayList<ArrayList<ArrayList<Vector2>>> animation = new ArrayList<>();` is a list of lists of lists of points, which could store an entire animation (a list of drawings).
+
+## [`ArrayList` Documentation](https://github.com/james-bern/CS136/wiki/Documentation#-arraylist)
 
 # Specification (Highly recommended to do in order)
 * **To get a C:**
@@ -31,7 +32,7 @@
                 void loop() {
                     stroke.add(mousePosition);
                     for (int i = 0; i < ...; ++i) {
-                        drawLine(stroke.get(i), stroke.get(i + 1), Vector3.blue);
+                        drawLine(..., ..., Vector3.blue);
                     }
                 }
 
