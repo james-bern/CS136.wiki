@@ -74,7 +74,7 @@
 ## [Cow.java](https://raw.githubusercontent.com/james-bern/CS136/main/Cow.java)
 ## HW04.java
 ```java
-// NOTE: Once you understand how this starter code works,
+// NOTE: Once you understand how this sample code works,
 //       you will want to delete/change most of it. :)
 
 import java.util.*;
