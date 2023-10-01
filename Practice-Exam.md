@@ -132,7 +132,7 @@ Week 03
 
 Week 04
 -------
-1. What will this code print?  **Note:** Don't worry about "(a, b, c, ...)" versus "[a, b, c, ...]"; just get the elements right.
+1. What will this code print (do NOT include `null`'s / "empty slots")?  **Note:** Don't worry about "(a, b, c, ...)" versus "[a, b, c, ...]"; just get the elements right.
     ```java
     ArrayList<Integer> foo = new ArrayList<>();
     foo.add(1);
@@ -140,7 +140,7 @@ Week 04
     bar.add(2);
     System.out.println(bar);
     ```
-1. Assume a `ToyArrayList` object's private array is initially `[ null, null, null, null ]` (capacity = 4) and its `add(ElementType element)` method doubles the inner array's length if there's no room to add `element`. Draw the contents **of the private array** of the array list referenced by `foo` after this code runs.
+1. Assume a `ToyArrayList` object's private array is initially `[ null, null, null, null ]` (capacity = 4) and its `add(ElementType element)` method doubles the inner array's length if there's no room to add `element`. Draw the contents **of the private array** (including `null`'s / "empty slots") of the array list referenced by `foo` after this code runs.
     ```java
     ToyArrayList<Integer> foo = new ToyArrayList<>();
     for (int i = 0; i < 9; ++i) {
