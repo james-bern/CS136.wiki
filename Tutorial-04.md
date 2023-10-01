@@ -35,7 +35,6 @@ class Tut04 {
         // TODO: insert element so it has given index in the list
     } 
 
-
     void remove(int index) {
         // TODO: remove element at given index
     }
@@ -67,4 +66,6 @@ class Tut04 {
 **Part 2: Use your array list.**
 
 Give your array list a new function called `void repeatElements(int numRepeats);`
-If `list` currently contains elements `["Blango", "Sproot", "Sparket"]`, calling `list.repeatElements(3)` should cause it to contain `["Blango", "Blango", "Blango", "Sproot", "Sproot", "Sproot", "Sparket", "Sparket", "Sparket"]`
+If `list` currently contains elements `["Blango", "Sproot", "Sparket"]`, calling `list.repeatElements(3)` should cause it to contain `["Blango", "Blango", "Blango", "Sproot", "Sproot", "Sproot", "Sparket", "Sparket", "Sparket"]`.
+
+Try to solve this problem only using `get(...)` and `add(...)` from the previous part.
