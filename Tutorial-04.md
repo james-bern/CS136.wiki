@@ -70,4 +70,4 @@ class Tut04 {
 Give your array list a new function called `void repeatElements(int numRepeats);`
 If `list` currently contains elements `["Blango", "Sproot", "Sparket"]`, calling `list.repeatElements(3)` should cause it to contain `["Blango", "Blango", "Blango", "Sproot", "Sproot", "Sproot", "Sparket", "Sparket", "Sparket"]`.
 
-Try to solve this problem only using `get(...)` and `add(...)` from the previous part.
+Try to solve this problem using only `get(...)` and `add(...)` from the previous part.
