@@ -18,7 +18,7 @@
 # Specification (I recommend implementing in order C -> B -> A -> S)
 * **To get a C:**
     * ✅ Create a drawing app where you can't lift your pencil (just one long, continuous stroke, forever and ever).
-        * ✨ Your code will look something like
+        * ✨ You will turn the Starter Code (at the bottom of the page) into something like
             ```java
             import java.util.*;
 
