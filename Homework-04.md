@@ -5,38 +5,66 @@
 * Make a simple animation in [Brush Ninja](https://brush.ninja)
     * Press `o` to toggle onion skinning
 * Watch a video about [DigiCel's FlipBook](https://digicel.net/flipbook/)
+
+
+## [`App` Documentation](https://github.com/james-bern/CS136/wiki/Documentation#-app)
 ## [`ArrayList` Documentation](https://github.com/james-bern/CS136/wiki/Documentation#-arraylist)
-## lists of lists of ...
-* Java's `ArrayList<ElementType>` is *generic*, which means you get to say what type `ElementType` is.
-    * For example...
-        * `ArrayList<Vector2> stroke = new ArrayList<>();` is a list of points, which could store a single stroke of a drawing.
-        * `ArrayList<ArrayList<Vector2>> drawing = new ArrayList<>();` is a list of lists of points, which could store an entire drawing ( a list of strokes).
-        * `ArrayList<ArrayList<ArrayList<Vector2>>> animation = new ArrayList<>();` is a list of lists of lists of points, which could store an entire animation (a list of drawings).
+### lists of lists of ...
+* Java's `ArrayList<ElementType>` is *generic*, which means you get to choose what type `ElementType` is.
+    * `ArrayList<Vector2> stroke = new ArrayList<>();` is a list of points, which could store a single pencil stroke.
+    * `ArrayList<ArrayList<Vector2>> drawing = new ArrayList<>();` is a list of lists of points, which could store an entire drawing ( a list of strokes).
+    * `ArrayList<ArrayList<ArrayList<Vector2>>> animation = new ArrayList<>();` is a list of lists of lists of points, which could store an entire animation (a list of drawings).
 
 # Specification
+* **To get a C:**
+    * ✅ Starting with the Starter Code at the very bottom of this webpage...Create a drawing app where you can't lift your pencil (just one long, continuous stroke, forever and ever).
+        * ✨ **AFTER**
+            ```java
+            import java.util.*;
+
+            class HW04 extends App {
+    
+                ArrayList<Vector2> stroke;
+
+                void setup() {
+                    stroke = new ArrayList<>();
+                }
+
+                void loop() {
+                    stroke.add(...);
+                    for (int i = 0; i < ...; ++i) {
+                        drawLine(..., ..., Vector3.blue);
+                    }
+                }
+
+                public static void main(String[] arguments) {
+                    ...
+                }
+
+            }
+            ```
 * **To get a B:**
-    * ✅ Create a drawing app similar to Microsoft Paint (just the pencil tool).
+    * ✅ Create a drawing app similar to the Microsoft Paint pencil tool.
         * ✅ Click and drag to create strokes (line strips).
             * 🚨 The strokes must be stored in an `ArrayList<ArrayList<Vector2>> drawing;`
-            * ✨ I recommend first making a program that can draw one stroke (using an `ArrayList<Vector2> stroke;`) before making a program that can draw multiple strokes.
-            * ✨ To draw a stroke, use a for loop with `drawLine(...)` inside of it.
-    * ✅ Add a couple fun features
-        * ✅ Press `X` to flip your drawing horizontally.
-        * ✅ Press `Y` to flip your drawing vertically.
-
+        * ✨ The most elegant **B**-solution has `drawing` as its only array list instance variable; it should NOT need an instance variable for `stroke`.
 
 * **To get an A:**
+    * ✅ Add a couple fun features.
+        * ✅ Press `X` to flip your drawing horizontally.
+        * ✅ Press `Y` to flip your drawing vertically.
     * ✅ Create a frame by frame animation (flip-book) app.
         * ✅ Press `S` to create a new frame of animation immediately after the current one, and go to it.
             * 🚨 After pressing `S`, the user should see a blank canvas again.
         * ✅ Press `P` to play (and pause, if you press it again) the whole animation.
-        * ✅ When paused, press `.` (period) to go to the next from and press `,` (comma) to go to the previous frame.
-            * 🚨 Pressing `S` and then `,` (comma) should create a new frame and then take the user back to the frame they were just drawing.
-
+        * ✅ When paused, press `.` (period) to go to the next frame and press `,` (comma) to go to the previous frame.
+            * 🚨 Pressing `S` and then pressing `,` (comma) should create a new frame and then take the user back to the frame they were just drawing.
+            * ✅ Treat the list as circular. You can use `Math.floorMod(x, y)`, which is like `x % y` but works the way you want for negative numbers (see Documentation).
+        * ✨ The most elegant **A**-solution has `animation` as its only array list instance variable; it should NOT need instance variables for `drawing` or `stroke`.
 
 * **To get an S:**
     * ✅ Implement [onion skinning](https://en.wikipedia.org/wiki/Onion_skinning). The user should be able to see the next few frames and the previous few frames. Try to color your onion skinning like [this](https://helpx.adobe.com/content/dam/help/en/animate/using/frame-by-frame-animation/jcr_content/main-pars/image_2032066213/Onion_skin_frames.PNG.img.PNG).
-        * ✅ Treat the list as circular. You can use `Math.floorMod(x, y)`, which is like `x % y` but works the way you want for negative numbers.
+        * ✅ Treat the list as circular. You can use `Math.floorMod(x, y)`, which is like `x % y` but works the way you want for negative numbers (see Documentation)
     * ✅ Add at least one other (significant) feature of your own choosing. 🙂
 
 # Submission Instructions
@@ -44,16 +72,13 @@
 * **Live demo** your code to Jim or a Grading TA in Lab.
     * 🚨 **You must do this in order to receive points.**
     * **If you are trying for an S, you must demo to Jim.**
-    * **Demo Checklist**
-        * There is exactly one array list stored on the class. Depending on how far the student got, it might be an `ArrayList<Vector2> stroke;`, an `ArrayList<ArrayList<Vector2>> frame;` or an `ArrayList<ArrayList<ArrayList<Vector2>>> flipbook;`.
-            * It's possible they store all three, though this is (in my opinion) not the most elegant solution. It's k though.
-        * All other code should be in main (there is really no need to write helper functions on this homework.)
+
 
 # Starter Code
 ## [Cow.java](https://raw.githubusercontent.com/james-bern/CS136/main/Cow.java)
 ## HW04.java
 ```java
-// NOTE: Once you understand how this starter code works,
+// NOTE: Once you understand how this sample code works,
 //       you will want to delete/change most of it. :)
 
 import java.util.*;
@@ -91,7 +116,7 @@ class HW04 extends App {
         app.setWindowTopLeftCornerInPixels(64, 64);
         app.run();
     }
-    
+
 }
 ```
 # Further Reading
