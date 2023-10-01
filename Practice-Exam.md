@@ -2,41 +2,6 @@
 
 # Practice Midterm
 
-Week 00
--------
-
-1. Write a Java program that, when run, prints `Hello, World`.
-
-1. What does this code print?
-    ```java
-    for (int i = 0; i < 10; ++i) {
-        if (i == 3) {
-            break;
-        }
-        System.out.println(i);
-    }
-    ```
-1. What does this code print?
-    ```java
-    for (int i = 0; i < 10; ++i) {
-        if (i == 3) {
-            continue;
-        }
-        System.out.println(i);
-    }
-    ```
-1. Does this code compile? Why or why not?
-   ```java
-   class Main {
-       public static void main(String[] arguments) {
-           {
-               int a = 0;
-           }
-           System.out.println(a);
-       }
-   }
-   ```
-
 Week 01
 -------
 
@@ -91,7 +56,35 @@ Week 01
    }
    ```
 1. Your friend tells you that in Java you can increment a `double` using either of the `++` operators. Write a small program (or sequence of commands for the `Interactions` pane) that you can run to test whether your friend is telling the truth.
-
+1. What does this code print?
+    ```java
+    for (int i = 0; i < 10; ++i) {
+        if (i == 3) {
+            break;
+        }
+        System.out.println(i);
+    }
+    ```
+1. What does this code print?
+    ```java
+    for (int i = 0; i < 10; ++i) {
+        if (i == 3) {
+            continue;
+        }
+        System.out.println(i);
+    }
+    ```
+1. Does this code compile? Why or why not?
+   ```java
+   class Main {
+       public static void main(String[] arguments) {
+           {
+               int a = 0;
+           }
+           System.out.println(a);
+       }
+   }
+   ```
 Week 02
 -------
 
