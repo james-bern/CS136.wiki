@@ -41,7 +41,9 @@ class Tut04 {
 
 
     // special function called automatically by System.out.println
-    // prints the empty slots (null's) so you can see what's actually happening
+    // NOTE: unlike the toString() function in Java's ArrayList<ElementType>,
+    //       this function prints the empty slots (null's)
+    //       so you can see what's happening under the hood
     public String toString() {
         return Arrays.toString(privateArray);
     }
