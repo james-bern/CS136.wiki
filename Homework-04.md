@@ -59,15 +59,12 @@
         * ✅ Press `P` to play (and pause, if you press it again) the whole animation.
         * ✅ When paused, press `.` (period) to go to the next frame and press `,` (comma) to go to the previous frame.
             * 🚨 Pressing `S` and then pressing `,` (comma) should create a new frame and then take the user back to the frame they were just drawing.
-            * ✅ Treat the list as circular. You can use `Math.floorMod(x, y)`, which is like `x % y` but works the way you want for negative numbers.
+            * ✅ Treat the list as circular. You can use `Math.floorMod(x, y)`, which is like `x % y` but works the way you want for negative numbers (see Documentation).
         * ✨ The most elegant **A**-solution has `animation` as its only array list instance variable; it should NOT need instance variables for `drawing` or `stroke`.
-
-
-
 
 * **To get an S:**
     * ✅ Implement [onion skinning](https://en.wikipedia.org/wiki/Onion_skinning). The user should be able to see the next few frames and the previous few frames. Try to color your onion skinning like [this](https://helpx.adobe.com/content/dam/help/en/animate/using/frame-by-frame-animation/jcr_content/main-pars/image_2032066213/Onion_skin_frames.PNG.img.PNG).
-        * ✅ Treat the list as circular. You can use `Math.floorMod(x, y)`, which is like `x % y` but works the way you want for negative numbers.
+        * ✅ Treat the list as circular. You can use `Math.floorMod(x, y)`, which is like `x % y` but works the way you want for negative numbers (see Documentation)
     * ✅ Add at least one other (significant) feature of your own choosing. 🙂
 
 # Submission Instructions
