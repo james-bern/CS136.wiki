@@ -34,6 +34,11 @@
                         drawLine(stroke.get(i), stroke.get(i + 1), Vector3.blue);
                     }
                 }
+
+                public static void main(String[] arguments) {
+                    ...
+                }
+
             }
             ```
 * **To get a B:**
@@ -112,7 +117,7 @@ class HW04 extends App {
         app.setWindowTopLeftCornerInPixels(64, 64);
         app.run();
     }
-    
+
 }
 ```
 # Further Reading
