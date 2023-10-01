@@ -1,4 +1,4 @@
-``java
+```java
 import java.util.*;
 
 class HW02A {
