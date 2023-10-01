@@ -13,13 +13,33 @@
         * `ArrayList<ArrayList<Vector2>> drawing = new ArrayList<>();` is a list of lists of points, which could store an entire drawing ( a list of strokes).
         * `ArrayList<ArrayList<ArrayList<Vector2>>> animation = new ArrayList<>();` is a list of lists of lists of points, which could store an entire animation (a list of drawings).
 
-# Specification
+# Specification (Highly recommended to do in order)
+* **To get a C:**
+    * ✅ Create a drawing app where you can't lift your pencil (you're always drawing one long stroke).
+        * ✨ Your code will look something like
+            ```java
+            import java.util.*;
+
+            class HW04 extends App {
+    
+                ArrayList<Vector2> stroke;
+
+                void setup() {
+                    stroke = new ArrayList<>();
+                }
+
+                void loop() {
+                    stroke.add(mousePosition);
+                    for (int i = 0; i < ...; ++i) {
+                        drawLine(stroke.get(i), stroke.get(i + 1), Vector3.blue);
+                    }
+                }
+            }
+            ```
 * **To get a B:**
     * ✅ Create a drawing app similar to Microsoft Paint (just the pencil tool).
         * ✅ Click and drag to create strokes (line strips).
             * 🚨 The strokes must be stored in an `ArrayList<ArrayList<Vector2>> drawing;`
-            * ✨ I recommend first making a program that can draw one stroke (using an `ArrayList<Vector2> stroke;`) before making a program that can draw multiple strokes.
-            * ✨ To draw a stroke, use a for loop with `drawLine(...)` inside of it.
         * ✨ The most elegant solution to this problem has only one instance variable, which is `ArrayList<ArrayList<Vector2>> drawing;` A working **B**-solution should NOT need an instance variables for `stroke`.
 
 * **To get an A:**
