@@ -20,18 +20,19 @@
             * 🚨 The strokes must be stored in an `ArrayList<ArrayList<Vector2>> drawing;`
             * ✨ I recommend first making a program that can draw one stroke (using an `ArrayList<Vector2> stroke;`) before making a program that can draw multiple strokes.
             * ✨ To draw a stroke, use a for loop with `drawLine(...)` inside of it.
-    * ✅ Add a couple fun features
-        * ✅ Press `X` to flip your drawing horizontally.
-        * ✅ Press `Y` to flip your drawing vertically.
-
 
 * **To get an A:**
+    * ✅ Add a couple fun features.
+        * ✅ Press `X` to flip your drawing horizontally.
+        * ✅ Press `Y` to flip your drawing vertically.
     * ✅ Create a frame by frame animation (flip-book) app.
         * ✅ Press `S` to create a new frame of animation immediately after the current one, and go to it.
             * 🚨 After pressing `S`, the user should see a blank canvas again.
         * ✅ Press `P` to play (and pause, if you press it again) the whole animation.
-        * ✅ When paused, press `.` (period) to go to the next from and press `,` (comma) to go to the previous frame.
-            * 🚨 Pressing `S` and then `,` (comma) should create a new frame and then take the user back to the frame they were just drawing.
+        * ✅ When paused, press `.` (period) to go to the next frame and press `,` (comma) to go to the previous frame.
+            * 🚨 Pressing `S` and then pressing `,` (comma) should create a new frame and then take the user back to the frame they were just drawing.
+            * ✅ Treat the list as circular. You can use `Math.floorMod(x, y)`, which is like `x % y` but works the way you want for negative numbers.
+
 
 
 * **To get an S:**
