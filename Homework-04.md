@@ -59,11 +59,11 @@
             * 🚨 The animation must play back slowly enough that you can actually see the animation! (Not okay if it all goes by in an extremely fast blur.)
         * ✅ When paused, press `.` (period) to go to the next frame and press `,` (comma) to go to the previous frame.
         * 🚨 Example
-            * Imagine you’re on frame 3
-            * You press S, which inserts a new frame (4) and takes you to it
+            * Imagine you’re on Frame 3
+            * You press S, which inserts a new frame (Frame 4) and takes you to it
             * At this point…
-                * pressing `.` (period) would take you to 5
-                * pressing `,` (comma) would take you to 3
+                * pressing `.` (period) would take you to Frame 5
+                * pressing `,` (comma) would take you back to Frame 3
             * ✅ Treat the list as circular. You can use `Math.floorMod(x, y)`, which is like `x % y` but works the way you want for negative numbers (see Documentation).
         * ✨ The most elegant **A**-solution has `animation` as its only array list instance variable; it should NOT need instance variables for `drawing` or `stroke`.
 
