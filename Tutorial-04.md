@@ -96,8 +96,8 @@ class Tut04 {
     Tut04() {
         privateArray = new String[1];
 
-        // NOTE: This line is technically optional because it setting something to 0.
-        // numberOfElementsActuallyStoredInPrivateArray = 0;
+        // NOTE: This line is technically optional because objects are automatically zero-initialized in Java.
+        numberOfElementsActuallyStoredInPrivateArray = 0;
     }
 
     String get(int index) {
