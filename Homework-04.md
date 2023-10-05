@@ -58,7 +58,7 @@
         * ✅ Press `P` to play (and pause, if you press it again) the whole animation.
             * 🚨 The animation must play back slowly enough that you can actually see the animation! (Not okay if it all goes by in an extremely fast blur.)
         * ✅ When paused, press `.` (period) to go to the next frame and press `,` (comma) to go to the previous frame.
-            * 🚨 Pressing `S` and then pressing `,` (comma) should create a new frame and then take the user back to the frame they were just drawing.
+            * ✅ Pressing `S` and then pressing `,` (comma) should create a new frame and then take the user back to the frame they were just drawing.
             * ✅ Treat the list as circular. You can use `Math.floorMod(x, y)`, which is like `x % y` but works the way you want for negative numbers (see Documentation).
         * ✨ The most elegant **A**-solution has `animation` as its only array list instance variable; it should NOT need instance variables for `drawing` or `stroke`.
 
