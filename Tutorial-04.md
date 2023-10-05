@@ -85,7 +85,6 @@ Try to solve this problem using only `get(...)`, `size(...)` and `add(...)` from
 import java.util.*;
 
 class Tut04 {  
-
     private String[] privateArray; 
     private int numberOfElementsActuallyStoredInPrivateArray; // NOTE: Feel free to rename.
 
@@ -134,6 +133,16 @@ class Tut04 {
         privateArray[numberOfElementsActuallyStoredInPrivateArray] = null;
     }
 
+    void repeatElements(int numRepeats) {
+        // this is NOT a good solution (though it does work correctly)
+        // we will discuss in class :)
+        int numBefore = size();
+        for (int i = 0; i < numBefore; ++i) {
+            for (int repetition = 0; repetition < (numRepeats - 1); ++repetition) {
+                add(i * numRepeats, get(i * numRepeats));
+            }
+        }
+    }
 
     // special function called automatically by System.out.println
     // prints the empty slots (null's) so you can see what's actually happening
@@ -142,18 +151,29 @@ class Tut04 {
     }
 
     public static void main(String[] arguments) {
-        Tut04 list = new Tut04();
-        System.out.println(list); // [null]
-        list.add("Hello");
-        System.out.println(list); // [Hello]
-        list.add("World");
-        System.out.println(list); // [Hello, World]
-        list.add(1, "Cruel");
-        System.out.println(list); // [Hello, Cruel, World, null]
-        list.remove(0);
-        System.out.println(list.size()); // 2
-        System.out.println(list); // [Cruel, World, null, null]
-                                  // NOTE: [Cruel, World, World, null] also okay if size() was 2
+        {
+            Tut04 list = new Tut04();
+            System.out.println(list); // [null]
+            list.add("Hello");
+            System.out.println(list); // [Hello]
+            list.add("World");
+            System.out.println(list); // [Hello, World]
+            list.add(1, "Cruel");
+            System.out.println(list); // [Hello, Cruel, World, null]
+            list.remove(0);
+            System.out.println(list.size()); // 2
+            System.out.println(list); // [Cruel, World, null, null]
+                                      // NOTE: [Cruel, World, World, null] also okay if size() was 2
+        }
+        {
+            Tut04 list = new Tut04();
+            list.add("Blango");
+            list.add("Sproot");
+            list.add("Sparket");
+            System.out.println(list);
+            list.repeatElements(3);
+            System.out.println(list);
+        }
     }
-}
+} 
 ```
