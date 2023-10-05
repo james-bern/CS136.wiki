@@ -46,7 +46,7 @@
     * ✅ Create a drawing app similar to the Microsoft Paint pencil tool.
         * ✅ Click and drag to create strokes (line strips).
             * 🚨 The strokes must be stored in an `ArrayList<ArrayList<Vector2>> drawing;`
-        * ✨ The most elegant **B**-solution has `drawing` as its only array list instance variable; it should NOT need an instance variable for `stroke`.
+        * ✨ A very elegant **B**-solution has `drawing` as its only array list instance variable; it should NOT need an instance variable for `stroke`.
 
 * **To get an A:**
     * ✅ Add a couple fun features.
@@ -66,7 +66,7 @@
             * At this point…
                 * ...pressing `.` (period) would take you to Frame 5.
                 * ...pressing `,` (comma) would take you back to Frame 3.
-        * ✨ The most elegant **A**-solution has `animation` as its only array list instance variable; it should NOT need instance variables for `drawing` or `stroke`.
+        * ✨ A very elegant **A**-solution has `animation` as its only array list instance variable; it should NOT need instance variables for `drawing` or `stroke`.
 
 * **To get an S:**
     * ✅ Implement [onion skinning](https://en.wikipedia.org/wiki/Onion_skinning). The user should be able to see the next few frames and the previous few frames. Try to color your onion skinning like [this](https://helpx.adobe.com/content/dam/help/en/animate/using/frame-by-frame-animation/jcr_content/main-pars/image_2032066213/Onion_skin_frames.PNG.img.PNG).
