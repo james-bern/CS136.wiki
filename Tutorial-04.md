@@ -1,4 +1,6 @@
-**Part 1: Implement an array list from scratch.**
+# Problems
+
+## Implement an array list from scratch.
 
 ```java
 // Today, you will implement Tut04, a simple array list.
@@ -65,9 +67,93 @@ class Tut04 {
 } 
 ```
 
-**Part 2: Use your array list.**
+## Use your array list.
 
 Give your array list a new function called `void repeatElements(int numRepeats);`
 If `list` currently contains elements `["Blango", "Sproot", "Sparket"]`, calling `list.repeatElements(3)` should cause it to contain `["Blango", "Blango", "Blango", "Sproot", "Sproot", "Sproot", "Sparket", "Sparket", "Sparket"]`.
 
 Try to solve this problem using only `get(...)` and `add(...)` from the previous part.
+
+
+# Solutions
+
+```java
+// Today, you will implement Tut04, a simple array list.
+// It is very similar to Java's ArrayList<ElementType>,
+// except that is NOT generic; it can only store String's.
+
+import java.util.*;
+
+class Tut04 {  
+
+    private String[] privateArray; 
+    private int numberOfElementsActuallyStoredInPrivateArray; // NOTE: Feel free to rename.
+
+    public int size() {
+        return numberOfElementsActuallyStoredInPrivateArray;
+    };
+
+
+    Tut04() {
+        privateArray = new String[1];
+
+        // this line is technically optional because it setting something to 0
+        // numberOfElementsActuallyStoredInPrivateArray = 0;
+    }
+
+    String get(int index) {
+        return privateArray[index];
+    }
+
+    void add(String element) {
+        add(numberOfElementsActuallyStoredInPrivateArray, element);
+    }
+
+    void add(int index, String element) {
+        if (numberOfElementsActuallyStoredInPrivateArray == privateArray.length) {
+            String[] newPrivateArray = new String[2 * privateArray.length];
+            for (int i = 0; i < privateArray.length; ++i) {
+                newPrivateArray[i] = privateArray[i];
+            }
+            privateArray = newPrivateArray;
+        }
+        for (int i = numberOfElementsActuallyStoredInPrivateArray - 1; i >= index; --i) {
+            privateArray[i + 1] = privateArray[i];
+        }
+        privateArray[index] = element;
+        numberOfElementsActuallyStoredInPrivateArray++;
+    } 
+
+    void remove(int index) {
+        for (int i = index; i < numberOfElementsActuallyStoredInPrivateArray - 1; ++i) {
+            privateArray[i] = privateArray[i + 1];
+        }
+        --numberOfElementsActuallyStoredInPrivateArray;
+
+        // NOTE: This line is optional; sets the newly-empty slot to null
+        privateArray[numberOfElementsActuallyStoredInPrivateArray] = null;
+    }
+
+
+    // special function called automatically by System.out.println
+    // prints the empty slots (null's) so you can see what's actually happening
+    public String toString() {
+        return Arrays.toString(privateArray);
+    }
+
+    public static void main(String[] arguments) {
+        Tut04 list = new Tut04();
+        System.out.println(list); // [null]
+        list.add("Hello");
+        System.out.println(list); // [Hello]
+        list.add("World");
+        System.out.println(list); // [Hello, World]
+        list.add(1, "Cruel");
+        System.out.println(list); // [Hello, Cruel, World, null]
+        list.remove(0);
+        System.out.println(list.size()); // 2
+        System.out.println(list); // [Cruel, World, null, null]
+                                  // NOTE: [Cruel, World, World, null] also okay if size() was 2
+    }
+}
+```
