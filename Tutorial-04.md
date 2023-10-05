@@ -96,7 +96,7 @@ class Tut04 {
     Tut04() {
         privateArray = new String[1];
 
-        // this line is technically optional because it setting something to 0
+        // NOTE: This line is technically optional because it setting something to 0.
         // numberOfElementsActuallyStoredInPrivateArray = 0;
     }
 
@@ -134,8 +134,9 @@ class Tut04 {
     }
 
     void repeatElements(int numRepeats) {
-        // this is NOT a good solution (though it does work correctly)
-        // we will discuss in class :)
+        // NOTE: This is NOT a good algorithm for solving this problem (though it does work correctly).
+        // We will discuss in class :)
+        // FORNOW: Think about what it actually does under the 
         int numBefore = size();
         for (int i = 0; i < numBefore; ++i) {
             for (int repetition = 0; repetition < (numRepeats - 1); ++repetition) {
