@@ -140,7 +140,8 @@ class Tut04 {
         int numBefore = size();
         for (int i = 0; i < numBefore; ++i) {
             for (int repetition = 0; repetition < (numRepeats - 1); ++repetition) {
-                add(i * numRepeats, get(i * numRepeats));
+                int index = i * numRepeats;
+                add(index, get(index));
             }
         }
     }
