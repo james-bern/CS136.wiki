@@ -108,11 +108,12 @@ Week 02
 Week 03
 -------
 
-1. What is the value of `bar` after this code runs?
+1. What will this code print?
     ```java
     int foo = 1;
     int bar = foo;
     ++foo;
+    System.out.println(bar);
     ```
 
 1. What will this code print? **Note:** Don't worry about "(x, y)" versus "[x, y]"; just get the numbers right.
@@ -120,7 +121,7 @@ Week 03
     Vector2 foo = new Vector2(0.0, 0.0);
     Vector2 bar = foo;
     foo.x = 1.0;
-    System.out.println(foo);
+    System.out.println(bar);
     ```
 
 Week 04
