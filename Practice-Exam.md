@@ -136,9 +136,9 @@ Week 04
     ```
 1. Assume a `ToyArrayList` object's private array is initially `[ null, null, null, null ]` (capacity = 4) and its `add(ElementType element)` method doubles the inner array's length if there's no room to add `element`. Draw the contents **of the private array** (including `null`'s / "empty slots") of the array list referenced by `foo` after this code runs.
     ```java
-    ToyArrayList<Integer> foo = new ToyArrayList<>();
+    ArrayList<Integer> foo = new ArrayList<>();
     for (int i = 0; i < 9; ++i) {
-        foo.add(foo.length);
+        foo.add(i);
     }
     ```
 
