@@ -204,7 +204,6 @@ class Vector2 {
     static Vector2 directionVectorFrom(Vector2 a, Vector2 b); // unit (length = 1) vector pointing from a to b
     static Vector2 lerp(double t, Vector2 a, Vector2 b); // linearly interpolate between a and b; returns (1.0 - t) * a + t * b;
 
-
     // constants
     static final Vector2 right; // ( 1.0,  0.0)
     static final Vector2 left;  // (-1.0,  0.0)
