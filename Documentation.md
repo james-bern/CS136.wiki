@@ -241,7 +241,7 @@ class Vector3 {
     // NOTE: t is wrapped to the internal [0.0, 1.0)
     static Vector3 rainbowSwirl(double t);
 
-    // (similar math methods toVector2)
+    // same math methods as Vector2
     Vector3 plus(Vector3 other);
     Vector3 minus(Vector3 other);
     Vector3 times(double scalar);
