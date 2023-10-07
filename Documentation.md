@@ -202,7 +202,7 @@ class Vector2 {
     // static methods
     static double distanceBetween(Vector2 a, Vector2 b); // distance between points a and b
     static Vector2 directionVectorFrom(Vector2 a, Vector2 b); // unit (length = 1) vector pointing from a to b
-    static Vector2 lerp(double t, Vector2 a, Vector2 b); // a + t * (b - a)
+    static Vector2 lerp(double t, Vector2 a, Vector2 b); // linearly interpolate between a and b; returns (1.0 - t) * a + t * b;
 
 
     // constants
