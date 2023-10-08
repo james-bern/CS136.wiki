@@ -32,7 +32,7 @@
 |  0   |      🇺🇸|     🌞 |     🌞  | Sep 08 | [hello](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week00.pdf) | [Paging Dr. Java](https://github.com/james-bern/CS136/wiki/Tutorial-00) | [Text Adventure](https://github.com/james-bern/CS136/wiki/Homework-00) | [HW00.java](https://github.com/james-bern/CS136/wiki/Solution-00) |
 |  1   |     11 |     13 |    14 |     15 | [built-in data types, operators, flow control, & scope](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week01.pdf) | [Practice Exam Problems](https://github.com/james-bern/CS136/wiki/Practice-Exam) | [FUNdaMENTALs](https://github.com/james-bern/CS136/wiki/Homework-01) | [HW01.java](https://github.com/james-bern/CS136/wiki/Solution-01) |
 |  2   |     18 |     20 |    21 |     22 | [arrays](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week02.pdf) | [Some Array Problems](https://github.com/james-bern/CS136/wiki/Tutorial-02) | [Automata](https://github.com/james-bern/CS136/wiki/Homework-02) | [HW02.java](https://github.com/james-bern/CS136/wiki/Solution-02) |
-|  3   |     25 |     27 |    28 |     29 | [functions & classes](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week03.pdf) | [`class Automaton1D`](https://github.com/james-bern/CS136/wiki/Tutorial-03) | [Twin-Stick Shooter](https://github.com/james-bern/CS136/wiki/Homework-03) | |
+|  3   |     25 |     27 |    28 |     29 | [functions & classes](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week03.pdf) | [`class Automaton1D`](https://github.com/james-bern/CS136/wiki/Tutorial-03) | [Twin-Stick Shooter](https://github.com/james-bern/CS136/wiki/Homework-03) | [HW03.java](https://github.com/james-bern/CS136/wiki/Solution-03) |
 |  4   | Oct 02 |     04 |    05 |  🏔 06 | [array lists](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week04.pdf) | [Array List Tutorial](https://github.com/james-bern/CS136/wiki/Tutorial-04) | [Flip Book<br>(tentative)](https://github.com/james-bern/CS136/wiki/Homework-04) | |
 |  5   |      📚|  ✏️ | ✏️ |  ✏️ 🏔 | [midterm review](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week05.pdf) | [Practice Midterm<br>(available now!)](https://github.com/james-bern/CS136/wiki/Practice-Exam) | ✏️[](https://github.com/james-bern/CS136/wiki/Homework-05) | |
 |  6   |     16 |     18 |    19 |  🏔 20 | [stacks & queues](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week06.pdf) | [`ToyStack` & `ToyQueue`](https://github.com/james-bern/CS136/wiki/Tutorial-06) | [PostScript Interpreter<br>(tentative)](https://github.com/james-bern/CS136/wiki/Homework-06) | |
@@ -51,7 +51,7 @@
 * 🦉✨ Kahoot! and Advanced Topics
 * 🏔 Mountain Day?
 * ✏️ No Class; No Lab (Evening Midterm)
-* 🇺🇸🌞📚🦃 No Class (Holiday)
+* 🌞📚🦃 No Class (Holiday)
 
 # Syllabus
 
@@ -89,14 +89,15 @@
     * **S** (A+): A-tier homework that goes above and beyond (either by completing a challenging extra credit question or by pushing the regular assignment further than anticipated)
 
 ## Exams
+<!--in TPL (Physics) 203-->
 
 * The **midterm and final exams** will be in-person, on-paper exams with no notes permitted.
-    * The **midterm review session** will be Monday, October 9, from 8 - 9:30 pm in TPL (Physics) 203.
+    * The **midterm review session** will be Monday, October 9, from 8 - 9:30 pm (location to be announced). It will be recorded and posted to Glow immediately after.
     * The **midterm** will be Wednesday, October 11 2023 in TCL 202*, with two slots you can choose between:
         * from 6 - 7:30 pm
         * from 8 - 9:30 pm
-        * **Alternate room is TCL 206; please arrive by 6 pm.*
-    * The **final** is scheduled will be Wednesday, December 13, 9:30 am.  
+        * **Alternate room is TBA; please arrive by 6 pm.*
+    * The **final** is scheduled will be Wednesday, December 13, 9:30 am. <!--One student taking it 11th-->
     * A **practice exam** is linked on the course home page. You are encouraged to complete it as we go.
 <!--- * You may submit **midterm corrections** for up to 50% of the missed points back.
     * You must submit midterm corrections at least one week before the final.

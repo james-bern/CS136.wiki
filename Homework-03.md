@@ -297,6 +297,8 @@ a.x = 1.0;                         // a, b -> (1.0, 0.0)
             * You have a pet.
             * Turrets have health bars.
             * You can dive roll like in enter the gungeon.
+            * Obstacles (walls, etc.)
+            * Enemies are smart (A* search, etc.)
             * ???
 
 # Submission Instructions

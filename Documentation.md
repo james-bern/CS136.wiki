@@ -202,6 +202,7 @@ class Vector2 {
     // static methods
     static double distanceBetween(Vector2 a, Vector2 b); // distance between points a and b
     static Vector2 directionVectorFrom(Vector2 a, Vector2 b); // unit (length = 1) vector pointing from a to b
+    static Vector2 lerp(double t, Vector2 a, Vector2 b); // linearly interpolate between a and b; returns (1.0 - t) * a + t * b;
 
     // constants
     static final Vector2 right; // ( 1.0,  0.0)
@@ -239,6 +240,19 @@ class Vector3 {
     // returns a color from a silly cyclic rainbow colormap
     // NOTE: t is wrapped to the internal [0.0, 1.0)
     static Vector3 rainbowSwirl(double t);
+
+    // same math methods as Vector2
+    Vector3 plus(Vector3 other);
+    Vector3 minus(Vector3 other);
+    Vector3 times(double scalar);
+    Vector3 dividedBy(double scalar);
+    double length();
+    double squaredLength();
+    Vector3 directionVector();
+    static double distanceBetween(Vector3 a, Vector3 b);
+    static Vector3 directionVectorFrom(Vector3 a, Vector3 b);
+    static Vector3 lerp(double t, Vector3 a, Vector3 b);
+
 }
 ```
 

@@ -108,11 +108,12 @@ Week 02
 Week 03
 -------
 
-1. What is the value of `bar` after this code runs?
+1. What will this code print?
     ```java
     int foo = 1;
     int bar = foo;
     ++foo;
+    System.out.println(bar);
     ```
 
 1. What will this code print? **Note:** Don't worry about "(x, y)" versus "[x, y]"; just get the numbers right.
@@ -120,7 +121,7 @@ Week 03
     Vector2 foo = new Vector2(0.0, 0.0);
     Vector2 bar = foo;
     foo.x = 1.0;
-    System.out.println(foo);
+    System.out.println(bar);
     ```
 
 Week 04
@@ -133,11 +134,11 @@ Week 04
     bar.add(2);
     System.out.println(bar);
     ```
-1. Assume a `ToyArrayList` object's private array is initially `[ null, null, null, null ]` (capacity = 4) and its `add(ElementType element)` method doubles the inner array's length if there's no room to add `element`. Draw the contents **of the private array** (including `null`'s / "empty slots") of the array list referenced by `foo` after this code runs.
+1. Assume `ArrayList`'s private array is initially `[ null, null, null, null ]` (capacity = 4) and its `add(ElementType element)` method doubles the length of the private array if there's no room to add `element`. Draw the contents **of the private array** (including `null`'s / "empty slots") of the array list referenced by `foo` after this code runs.
     ```java
-    ToyArrayList<Integer> foo = new ToyArrayList<>();
+    ArrayList<Integer> foo = new ArrayList<>();
     for (int i = 0; i < 9; ++i) {
-        foo.add(foo.length);
+        foo.add(i);
     }
     ```
 

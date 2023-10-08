@@ -46,7 +46,7 @@
     * ✅ Create a drawing app similar to the Microsoft Paint pencil tool.
         * ✅ Click and drag to create strokes (line strips).
             * 🚨 The strokes must be stored in an `ArrayList<ArrayList<Vector2>> drawing;`
-        * ✨ The most elegant **B**-solution has `drawing` as its only array list instance variable; it should NOT need an instance variable for `stroke`.
+        * ✨ A very elegant **B**-solution has `drawing` as its only array list instance variable; it should NOT need an instance variable for `stroke`.
 
 * **To get an A:**
     * ✅ Add a couple fun features.
@@ -56,10 +56,18 @@
         * ✅ Press `S` to create a new frame of animation immediately after the current one, and go to it.
             * 🚨 After pressing `S`, the user should see a blank canvas again.
         * ✅ Press `P` to play (and pause, if you press it again) the whole animation.
+            * 🚨 Like the animated GIF at the top of this page, your animation should play slowly enough that you can actually see what's going on! (It should NOT all go by in an extremely fast blur.)
+                * 🚨 Do NOT solve this by using `Thread.sleep(...);` or similar. We need the app to remain responsive.
         * ✅ When paused, press `.` (period) to go to the next frame and press `,` (comma) to go to the previous frame.
-            * 🚨 Pressing `S` and then pressing `,` (comma) should create a new frame and then take the user back to the frame they were just drawing.
             * ✅ Treat the list as circular. You can use `Math.floorMod(x, y)`, which is like `x % y` but works the way you want for negative numbers (see Documentation).
-        * ✨ The most elegant **A**-solution has `animation` as its only array list instance variable; it should NOT need instance variables for `drawing` or `stroke`.
+        * 🚨 **Example**
+            * Imagine you’re on Frame 3 of 10.
+            * You press S, which inserts a new blank frame (Frame 4 of 11) and takes you to it.
+            * You're now on Frame 4.
+            * At this point…
+                * ...pressing `.` (period) would take you to Frame 5.
+                * ...pressing `,` (comma) would take you back to Frame 3.
+        * ✨ A very elegant **A**-solution has `animation` as its only array list instance variable; it should NOT need instance variables for `drawing` or `stroke`.
 
 * **To get an S:**
     * ✅ Implement [onion skinning](https://en.wikipedia.org/wiki/Onion_skinning). The user should be able to see the next few frames and the previous few frames. Try to color your onion skinning like [this](https://helpx.adobe.com/content/dam/help/en/animate/using/frame-by-frame-animation/jcr_content/main-pars/image_2032066213/Onion_skin_frames.PNG.img.PNG).

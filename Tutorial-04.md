@@ -72,7 +72,7 @@ class Tut04 {
 Give your array list a new function called `void repeatElements(int numRepeats);`
 If `list` currently contains elements `["Blango", "Sproot", "Sparket"]`, calling `list.repeatElements(3)` should cause it to contain `["Blango", "Blango", "Blango", "Sproot", "Sproot", "Sproot", "Sparket", "Sparket", "Sparket"]`.
 
-Try to solve this problem using only `get(...)` and `add(...)` from the previous part.
+Try to solve this problem using only `get(...)`, `size(...)` and `add(...)` from the previous part.
 
 
 # Solutions
@@ -85,7 +85,6 @@ Try to solve this problem using only `get(...)` and `add(...)` from the previous
 import java.util.*;
 
 class Tut04 {  
-
     private String[] privateArray; 
     private int numberOfElementsActuallyStoredInPrivateArray; // NOTE: Feel free to rename.
 
@@ -97,8 +96,8 @@ class Tut04 {
     Tut04() {
         privateArray = new String[1];
 
-        // this line is technically optional because it setting something to 0
-        // numberOfElementsActuallyStoredInPrivateArray = 0;
+        // NOTE: This line is technically optional because objects are automatically zero-initialized in Java.
+        numberOfElementsActuallyStoredInPrivateArray = 0;
     }
 
     String get(int index) {
@@ -134,6 +133,18 @@ class Tut04 {
         privateArray[numberOfElementsActuallyStoredInPrivateArray] = null;
     }
 
+    void repeatElements(int numRepeats) {
+        // NOTE: This is NOT a good algorithm for solving this problem (though it does work correctly).
+        // We will discuss in class :)
+        // FORNOW: Think about what it actually does under the 
+        int numBefore = size();
+        for (int i = 0; i < numBefore; ++i) {
+            for (int repetition = 0; repetition < (numRepeats - 1); ++repetition) {
+                int index = i * numRepeats;
+                add(index, get(index));
+            }
+        }
+    }
 
     // special function called automatically by System.out.println
     // prints the empty slots (null's) so you can see what's actually happening
@@ -142,18 +153,29 @@ class Tut04 {
     }
 
     public static void main(String[] arguments) {
-        Tut04 list = new Tut04();
-        System.out.println(list); // [null]
-        list.add("Hello");
-        System.out.println(list); // [Hello]
-        list.add("World");
-        System.out.println(list); // [Hello, World]
-        list.add(1, "Cruel");
-        System.out.println(list); // [Hello, Cruel, World, null]
-        list.remove(0);
-        System.out.println(list.size()); // 2
-        System.out.println(list); // [Cruel, World, null, null]
-                                  // NOTE: [Cruel, World, World, null] also okay if size() was 2
+        {
+            Tut04 list = new Tut04();
+            System.out.println(list); // [null]
+            list.add("Hello");
+            System.out.println(list); // [Hello]
+            list.add("World");
+            System.out.println(list); // [Hello, World]
+            list.add(1, "Cruel");
+            System.out.println(list); // [Hello, Cruel, World, null]
+            list.remove(0);
+            System.out.println(list.size()); // 2
+            System.out.println(list); // [Cruel, World, null, null]
+                                      // NOTE: [Cruel, World, World, null] also okay if size() was 2
+        }
+        {
+            Tut04 list = new Tut04();
+            list.add("Blango");
+            list.add("Sproot");
+            list.add("Sparket");
+            System.out.println(list);
+            list.repeatElements(3);
+            System.out.println(list);
+        }
     }
-}
+} 
 ```
