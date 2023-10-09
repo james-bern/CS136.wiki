@@ -22,9 +22,9 @@
 
 * Our PostScript interpreter uses 2 data structures:
     * a **stack** to store token we're still working with 
-        * _e.g._, the `sub` function pops two tokens (which must be doubles) from the stack, subtracts them, and pushes the result to the stack
+        * the `sub` function pops two tokens (which must be doubles) from the stack, subtracts them, and pushes the result to the stack
     * a **map** (_aka_, dictionary, table) to store key-token pairs
-        * `def` which will let us define our own constants and functions using `def`
+        * the `def` function will let us define our own constants and functions
 
 ## [PostScript Reference (`Control + F` / `⌘ + F` is your friend)](https://personal.math.ubc.ca/~cass/courses/ps.html)
 * 🚨 The order of arguments can be confusing.
