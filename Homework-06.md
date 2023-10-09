@@ -92,10 +92,10 @@ class Token {
     Token(String           value); // creates a new string  type token with given value
     Token(ArrayList<Token> value); // creates a new list    type token with given value
 
-    boolean getBoolean(); // gets token's value as a  boolean          (crashes if not type boolean) 
-    double  getDouble();  // gets token's value as a  double           (crashes if not type double) 
-    String  getString();  // gets token's value as a  string           (crashes if not type string)
-    String  getList();    // gets token's value as an ArrayList<Token> (crashes if not type list) 
+    boolean          getBoolean(); // gets token's value as a  boolean          (crashes if not type boolean) 
+    double           getDouble();  // gets token's value as a  double           (crashes if not type double) 
+    String           getString();  // gets token's value as a  string           (crashes if not type string)
+    ArrayList<Token> getList();    // gets token's value as an ArrayList<Token> (crashes if not type list) 
 
     static ArrayList<Token> tokenize(String postScriptProgram); // turns PostScript program into a list of tokens
 }
