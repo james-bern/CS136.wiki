@@ -2,7 +2,6 @@
 import java.util.*;
 
 class HW04 extends App {
-
     ArrayList<ArrayList<ArrayList<Vector2>>> animation;
     int currentFrameIndex;
     double timeSinceLastAutomaticFlip;
@@ -38,8 +37,8 @@ class HW04 extends App {
             animation.add(++currentFrameIndex, new ArrayList<>());
         }
 
-        // convenience variable
-        ArrayList<ArrayList<Vector2>> currentFrame = animation.get(currentFrameIndex % animation.size());
+        // convenience reference
+        ArrayList<ArrayList<Vector2>> currentFrame = animation.get(currentFrameIndex);
 
         // x and y flip
         for (int strokeIndex = 0; strokeIndex < currentFrame.size(); ++strokeIndex) {
@@ -82,6 +81,5 @@ class HW04 extends App {
         app.setWindowTopLeftCornerInPixels(64, 64);
         app.run();
     }
-
 }
 ```
