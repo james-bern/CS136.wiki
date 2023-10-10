@@ -5,28 +5,28 @@ class HW04 extends App {
 
     ArrayList<ArrayList<ArrayList<Vector2>>> animation;
     int currentFrameIndex;
-    double timeSinceKeyTogglePRequestedNextFrame;
+    double timeSinceLastAutomaticFlip;
 
     void setup() {
         animation = new ArrayList<>();
         animation.add(new ArrayList<>());
         currentFrameIndex = 0;
-        timeSinceKeyTogglePRequestedNextFrame = 0.0;
+        timeSinceLastAutomaticFlip = 0.0;
     }
 
     void loop() {
-        boolean keyToggledPRequestingNextFrame = false;
+        boolean requestAutomaticFlip = false;
         if (keyToggled('p')) {
-            timeSinceKeyTogglePRequestedNextFrame += 0.0167;
-            if (timeSinceKeyTogglePRequestedNextFrame > 1.0 / 16.0) {
-                timeSinceKeyTogglePRequestedNextFrame = 0.0;
-                keyToggledPRequestingNextFrame = true;
+            timeSinceLastAutomaticFlip += 0.0167;
+            if (timeSinceLastAutomaticFlip > 1.0 / 16.0) {
+                timeSinceLastAutomaticFlip = 0.0;
+                requestAutomaticFlip = true;
             }
         } else {
-            timeSinceKeyTogglePRequestedNextFrame = 0.0;
+            timeSinceLastAutomaticFlip = 0.0;
         }
 
-        if (keyPressed('.') || keyToggledPRequestingNextFrame) {
+        if (keyPressed('.') || requestAutomaticFlip) {
             currentFrameIndex = (currentFrameIndex + 1) % animation.size();
         }
 
@@ -35,12 +35,16 @@ class HW04 extends App {
         }
 
         if (keyPressed('s')) {
-            animation.add(currentFrameIndex++ + 1, new ArrayList<>());
+            animation.add(++currentFrameIndex, new ArrayList<>());
         }
 
-        ArrayList<ArrayList<Vector2>> curentFrame = animation.get(currentFrameIndex % animation.size());
+        // convenience variable
+        ArrayList<ArrayList<Vector2>> currentFrame = animation.get(currentFrameIndex % animation.size());
 
-        for (ArrayList<Vector2> stroke : curentFrame) {
+        // x and y flip
+        for (int strokeIndex = 0; strokeIndex < currentFrame.size(); ++strokeIndex) {
+            ArrayList<Vector2> stroke = currentFrame.get(strokeIndex);
+
             for (int i = 0; i < stroke.size(); ++i) {
                 Vector2 position = stroke.get(i);
                 if (keyPressed('x')) { stroke.set(i, new Vector2(-position.x,  position.y)); }
@@ -48,15 +52,23 @@ class HW04 extends App {
             }
         }
 
-        if (mousePressed) { curentFrame.add(new ArrayList<>()); }
-        if (curentFrame.size() > 0) {
-            ArrayList<Vector2> activeStroke = curentFrame.get(curentFrame.size() - 1);
-            if (mouseHeld) { activeStroke.add(new Vector2(mousePosition)); }
+        // create new stroke
+        if (mousePressed) {
+            currentFrame.add(new ArrayList<>());
+        }
 
-            for (ArrayList<Vector2> stroke : curentFrame) {
-                for (int i = 0; i < stroke.size() - 1; ++i) {
-                    drawLine(stroke.get(i), stroke.get(i + 1), Vector3.blue);
-                }
+        // add point to stroke
+        if (mouseHeld) {
+            ArrayList<Vector2> activeStroke = currentFrame.get(currentFrame.size() - 1);
+            activeStroke.add(new Vector2(mousePosition));
+        }
+
+        // draw
+        for (int strokeIndex = 0; strokeIndex < currentFrame.size(); ++strokeIndex) {
+            ArrayList<Vector2> stroke = currentFrame.get(strokeIndex);
+
+            for (int i = 0; i < stroke.size() - 1; ++i) {
+                drawLine(stroke.get(i), stroke.get(i + 1), Vector3.blue);
             }
         }
     }
