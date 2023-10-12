@@ -442,7 +442,7 @@ static void sleepThenClearTerminal(int millisecondsToSleep) {
 
 
 # ❤️‍🔥 Vim
-**To use Vim as a Java IDE (still use DrJava for Debugger), put this in your .vimrc**
+**To use Vim as a Java IDE (you'll still have to use DrJava or other for your Debugger), put this code in your .vimrc**
     * ⚠️ **This makes several (big) assumptions; see comments in code below.**
 
 ```vim
