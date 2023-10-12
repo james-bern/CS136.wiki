@@ -1,3 +1,8 @@
+<img width="475" alt="image" src="https://github.com/james-bern/CS136/assets/5091875/88036172-c587-45be-955c-18c6bd0c47b6">
+<img width="475" alt="image" src="https://github.com/james-bern/CS136/assets/5091875/ccd55769-6010-49ba-87db-3a2f694f1f17">
+
+# Problems
+## Implement a stack using an array list; implement a queue using an array list.
 ```java
 import java.util.*;
 
