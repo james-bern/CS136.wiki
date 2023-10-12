@@ -146,6 +146,7 @@ System.out.println(list); // [Cruel, World]
 
 ## 🥞 Stack
 **A stack. This extends ArrayList (ish)**
+    * ⚠️ I find the output of `System.out.println(stack);` in Java very confusing. Careful printing stacks; see example code below.
 ```java
 class Stack<ElementType> extends ArrayList<ElementType> {
     int size(); // Returns the number of elements currently in the stack.
@@ -153,6 +154,17 @@ class Stack<ElementType> extends ArrayList<ElementType> {
     ElementType pop(); // Removes the top element and returns it.
     ElementType peek(); // Looks at the top element (without removing it) and returns it.
 }
+```
+```java
+Stack<String> stack = new Stack<>();
+stack.push("Hello");
+stack.push("Cruel");
+stack.push("World");
+// BOTTOM [Hello, Cruel, World] <-> TOP
+System.out.println("BOTTOM " + stack + " <-> TOP");
+System.out.println(stack.pop()); // World
+System.out.println(stack.pop()); // Cruel
+System.out.println(stack.pop()); // Hello
 ```
 
 ## 🎢 Queue
@@ -164,6 +176,17 @@ class ArrayDeque<ElementType>  {
     ElementType remove(); // Removes the front element.
     ElementType peek(); // Looks at the front element (without removing it) and returns it.
 }
+```
+```java
+ArrayDeque<String> queue = new ArrayDeque<>();
+queue.add("Hello");
+queue.add("Cruel");
+queue.add("World");
+// FRONT <- [Hello, Cruel, World] <- BACK
+System.out.println("FRONT <- " + queue + " <- BACK");
+System.out.println(queue.remove()); // Hello
+System.out.println(queue.remove()); // Cruel
+System.out.println(queue.remove()); // World
 ```
 
 ## 🗺️ HashMap
