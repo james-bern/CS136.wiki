@@ -97,7 +97,7 @@ class Math {
     static double max(double x, double y);
 
     // NOTE: if you just want to square a number, use `x * x`
-    static double pow(double x, double y); // returns the result of x ^ y
+    static double pow(double x, double y); // returns x to the power of y
 
     // // returns (((x % y) + y) % y), which is (x % y) but does what you want for negative x
     // floorMod( 2, 3) -> 2
