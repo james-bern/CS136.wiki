@@ -162,8 +162,7 @@ Stack<String> stack = new Stack<>();
 stack.push("Hello");
 stack.push("Cruel");
 stack.push("World");
-// BOTTOM [Hello, Cruel, World] <-> TOP
-System.out.println("BOTTOM " + stack + " <-> TOP");
+System.out.println("BOTTOM " + stack + " <-> TOP"); // BOTTOM [Hello, Cruel, World] <-> TOP
 System.out.println(stack.peek()); // World
 System.out.println(stack.pop()); // World
 System.out.println(stack.pop()); // Cruel
@@ -185,8 +184,7 @@ ArrayDeque<String> queue = new ArrayDeque<>();
 queue.add("Hello");
 queue.add("Cruel");
 queue.add("World");
-// FRONT <- [Hello, Cruel, World] <- BACK
-System.out.println("FRONT <- " + queue + " <- BACK");
+System.out.println("FRONT <- " + queue + " <- BACK"); // FRONT <- [Hello, Cruel, World] <- BACK
 System.out.println(queue.peek()); // Hello
 System.out.println(queue.remove()); // Hello
 System.out.println(queue.remove()); // Cruel
