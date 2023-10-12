@@ -121,11 +121,12 @@ double foo = Math.sqrt(9.0); // 3.0
 **An automatically-expanding array, aka a stretchy buffer, dynamic array, vector, ... Internally, this is an array.**
 ```java
 class ArrayList<ElementType> {
-    int size(); // number of elements in the list
-    void add(ElementType element); // add element to the end of the list
-    void add(int index, ElementType element); // insert element into the list at index
-    ElementType get(int index); // get element at index
-    void remove(int index); // remove element by index
+    int size(); // Returns the number of elements currently actually stored in the list.
+    void add(ElementType element); // Adds element to the back of the list.
+    void add(int index, ElementType element); // Insert an element into the list at index.
+    ElementType get(int index); // Gets element at index. Similar to `array[index]`.
+    void set(int index, ElementType element); // Sets the element at index. Similar to `array[index] = element;`
+    void remove(int index); // Removes element by index.
 }
 ```
 
@@ -143,16 +144,38 @@ list.remove(0);
 System.out.println(list); // [Cruel, World]
 ```
 
+## 🥞 Stack
+**A stack. This extends ArrayList (ish)**
+```java
+class Stack<ElementType> extends ArrayList<ElementType> {
+    int size(); // Returns the number of elements currently in the stack.
+    void push(ElementType element); // Pushes a new element to the top.
+    ElementType pop(); // Removes the top element and returns it.
+    ElementType peek(); // Looks at the top element (without removing it) and returns it.
+}
+```
+
+## 🎢 Queue
+**A basic First In First Out queue. (Java doesn't actually have one, so I'm just leaving out a bunch of functions from something more complicated, and we can pretend.)**
+```java
+class ArrayDeque<ElementType>  {
+    int size(); // Returns the number of elements currently in the queue.
+    void add(ElementType element); // Add element to the back.
+    ElementType remove(); // Removes the front element.
+    ElementType peek(); // Looks at the front element (without removing it) and returns it.
+}
+```
+
 ## 🗺️ HashMap
 **A map/dictionary (similar to Python or Lua's dictionary). Internally, this is an array.**
-```c
-class HashMap<Key, Value> {
-    void put(Key key, Value value); // put a key-value pair into the map; overwrites old value if pair already exists
-    Value get(Key key); // get the value corresponding to key in the map; returns null if map doesn't contain key
+```java
+class HashMap<KeyType, ValueType> {
+    void put(KeyType key, ValueType value); // put a key-value pair into the map; overwrites old value if pair already exists
+    Value get(KeyType key); // get the value corresponding to key in the map; returns null if map doesn't contain key
     int size(); // number of key-value pairs in the map
-    boolean containsKey(Key key);
-    boolean containsValue(Key key);
-    Set<Key> keySet(); // set of all keys contained in the hash map; keys are not in any particular order
+    boolean containsKey(KeyType key);
+    boolean containsValue(KeyType key);
+    Set<KeyType> keySet(); // set of all keys contained in the hash map; keys are not in any particular order
 }
 ```
 
