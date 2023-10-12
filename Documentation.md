@@ -99,7 +99,10 @@ class Math {
     // NOTE: if you just want to square a number, use `x * x`
     static double pow(double x, double y); // returns x to the power of y
 
-    // // returns (((x % y) + y) % y), which is (x % y) but does what you want for negative x
+    // // returns (x % y) but does what you want for negative x
+    //
+    // internally, this does something similar to (((x % y) + y) % y)
+    //
     // floorMod( 2, 3) -> 2
     // floorMod( 1, 3) -> 1
     // floorMod( 0, 3) -> 0
