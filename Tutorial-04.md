@@ -1,4 +1,4 @@
-**Today, we will implement an array list from scratch (using an array). 🙂👍**
+<img width="302" alt="image" src="https://github.com/james-bern/CS136/assets/5091875/2643a416-90fc-4318-8ed3-930951fcb342">
 
 # Problems
 
