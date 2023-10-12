@@ -164,6 +164,7 @@ stack.push("Cruel");
 stack.push("World");
 System.out.println("BOTTOM " + stack + " <-> TOP"); // BOTTOM [Hello, Cruel, World] <-> TOP
 System.out.println(stack.peek()); // World
+System.out.println(stack.size()); // 3
 System.out.println(stack.pop()); // World
 System.out.println(stack.pop()); // Cruel
 System.out.println(stack.pop()); // Hello
@@ -186,6 +187,7 @@ queue.add("Cruel");
 queue.add("World");
 System.out.println("FRONT <- " + queue + " <- BACK"); // FRONT <- [Hello, Cruel, World] <- BACK
 System.out.println(queue.peek()); // Hello
+System.out.println(queue.size()); // 3
 System.out.println(queue.remove()); // Hello
 System.out.println(queue.remove()); // Cruel
 System.out.println(queue.remove()); // World
