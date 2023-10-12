@@ -1,7 +1,6 @@
-# Problems
+Today, we will implement an array list from scratch (using an array). 🙂👍
 
-Today, we will implement Tut04, a simple array list.
-* It is very similar to Java's `ArrayList<ElementType>`, except that is NOT generic; it can only store String's.
+# Problems
 
 ## Implement an array list from scratch.
 
