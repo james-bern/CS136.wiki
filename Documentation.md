@@ -151,7 +151,7 @@ System.out.println(list); // [Cruel, Summer]
 
 ## 🥞 Stack
 **A stack. This extends ArrayList (ish)**
-* ⚠️ **I find the output of `System.out.println(stack);` in Java very confusing. Careful printing stacks; see example code below.**⚠️
+* ⚠️ **I find the output of `System.out.println(stack);` in Java very confusing. Careful printing stacks; see example code below.**
 ```java
 class Stack<ElementType> extends ArrayList<ElementType> {
     int size(); // Returns the number of elements currently in the stack.
