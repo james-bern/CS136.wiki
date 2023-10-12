@@ -150,7 +150,7 @@ System.out.println(list); // [Cruel, Summer]
 ```
 
 ## 🥞 Stack
-**A stack. This extends ArrayList (ish)**
+**A basic stack. Push to the top. Pop from the top. (Peek at the top.) This extends ArrayList (ish)**
 * ⚠️ **I find the output of `System.out.println(stack);` in Java very confusing. Careful printing stacks; see example code below.**
 ```java
 class Stack<ElementType> extends ArrayList<ElementType> {
@@ -174,7 +174,8 @@ System.out.println(stack.pop()); // Hello
 ```
 
 ## 🎢 Queue
-**A basic First In First Out queue. (Java doesn't actually have one, so I'm just leaving out a bunch of functions from something more complicated, and we can pretend.)**
+**A basic First In First Out queue. Add to the back. Remove from the front. (Also peek at the front.)**
+* (Java doesn't actually have this data structure, so I'm using something more complicated and leaving out a bunch of functions so we can pretend.)**
 ```java
 class ArrayDeque<ElementType>  {
     int size(); // Returns the number of elements currently in the queue.
