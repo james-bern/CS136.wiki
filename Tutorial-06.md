@@ -1,4 +1,3 @@
-```java
 import java.util.*;
 
 class Tut06 {  
@@ -69,6 +68,7 @@ class Tut06 {
         stack.push("World");
         System.out.println(stack.peek()); // World
         System.out.println(stack.size()); // 3
+        System.out.println(stack); // ???
         System.out.println(stack.pop()); // World
         System.out.println(stack.pop()); // Cruel
         System.out.println(stack.pop()); // Hello
@@ -82,10 +82,10 @@ class Tut06 {
         queue.add("World");
         System.out.println(queue.peek()); // Hello
         System.out.println(queue.size()); // 3
+        System.out.println(queue); // ???
         System.out.println(queue.remove()); // Hello
         System.out.println(queue.remove()); // Cruel
         System.out.println(queue.remove()); // World
     }
 
 } 
-```
