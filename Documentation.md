@@ -151,7 +151,7 @@ System.out.println(list); // [Cruel, Summer]
 
 ## 🥞 Stack
 **A basic stack. Push to the top. Pop from the top. (Peek at the top.) This extends ArrayList (ish).**
-* ⚠️ **I find the output of `System.out.println(stack);` in Java very confusing. Careful printing stacks; see example code below.**
+* ⚠️ **I find the output of `System.out.println(stack);` very confusing (feels "upside-down"). Careful printing stacks; see example code below to understand what happens.**
 ```java
 class Stack<ElementType> extends ArrayList<ElementType> {
     int size(); // Returns the number of elements currently in the stack.
