@@ -1,4 +1,4 @@
-Today, we will implement an array list from scratch (using an array). 🙂👍
+**Today, we will implement an array list from scratch (using an array). 🙂👍**
 
 # Problems
 
