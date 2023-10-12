@@ -148,7 +148,7 @@ System.out.println(list); // [Cruel, Summer]
 
 ## 🥞 Stack
 **A stack. This extends ArrayList (ish)**
-    * ⚠️ I find the output of `System.out.println(stack);` in Java very confusing. Careful printing stacks; see example code below.
+    * ⚠️ **I find the output of `System.out.println(stack);` in Java very confusing. Careful printing stacks; see example code below.**⚠️
 ```java
 class Stack<ElementType> extends ArrayList<ElementType> {
     int size(); // Returns the number of elements currently in the stack.
@@ -443,6 +443,7 @@ static void sleepThenClearTerminal(int millisecondsToSleep) {
 
 # ❤️‍🔥 Vim
 **To use Vim as a Java IDE (still use DrJava for Debugger), put this in your .vimrc**
+    * ⚠️ **This makes several (big) assumptions; see comments in code below.**
 
 ```vim
 " set up windows for terminal on top and quickfix on right 
