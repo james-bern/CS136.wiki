@@ -1,12 +1,11 @@
 # Problems
 
+Today, we will implement Tut04, a simple array list.
+* It is very similar to Java's `ArrayList<ElementType>`, except that is NOT generic; it can only store String's.
+
 ## Implement an array list from scratch.
 
 ```java
-// Today, you will implement Tut04, a simple array list.
-// It is very similar to Java's ArrayList<ElementType>,
-// except that is NOT generic; it can only store String's.
-
 import java.util.*;
 
 class Tut04 {  
@@ -78,10 +77,6 @@ Try to solve this problem using only `get(...)`, `size(...)` and `add(...)` from
 # Solutions
 
 ```java
-// Today, you will implement Tut04, a simple array list.
-// It is very similar to Java's ArrayList<ElementType>,
-// except that is NOT generic; it can only store String's.
-
 import java.util.*;
 
 class Tut04 {  
