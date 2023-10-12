@@ -142,6 +142,8 @@ System.out.println(list.size()); // 3
 System.out.println(list.get(1)); // Cruel
 list.remove(0);
 System.out.println(list); // [Cruel, World]
+list.set(1, "Summer");
+System.out.println(list); // [Cruel, Summer]
 ```
 
 ## 🥞 Stack
