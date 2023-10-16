@@ -122,6 +122,8 @@ double foo = Math.sqrt(9.0); // 3.0
 
 ## 💪 ArrayList
 **An automatically-expanding array, aka a stretchy buffer, dynamic array, vector, ... Internally, this is an array.**
+    * ⚠️ **Be very careful removing elements from an array list while you are iterating over it!** (If you find yourself wanting to do this, there is probably a different (better) approach!
+    * ⚠️ **You can only call `list.set(index, ...);` if `list`'s size is at least `index + 1`.** Otherwise you will get an out of bounds error just like if you have called `array[index] = ...;`
 ```java
 class ArrayList<ElementType> {
     void add(ElementType element); // Adds a new element to the back of the list.
