@@ -154,10 +154,10 @@ System.out.println(list); // [Cruel, Summer]
 * ⚠️ **I find the output of `System.out.println(stack);` very confusing (feels "upside-down"). Careful printing stacks; see example code below to understand what happens.**
 ```java
 class Stack<ElementType> extends ArrayList<ElementType> {
+    void push(ElementType element); // Push (add) a new element to the top of the stack.
+    ElementType pop(); // Pop (remove) the top element of the stack and returns it.
+    ElementType peek(); // Peek (look) at the top element of the stack (without removing it) and return it.
     int size(); // Returns the number of elements currently in the stack.
-    void push(ElementType element); // Pushes a new element to the top.
-    ElementType pop(); // Removes the top element and returns it.
-    ElementType peek(); // Looks at the top element (without removing it) and returns it.
 }
 ```
 ```java
@@ -175,13 +175,13 @@ System.out.println(stack.pop()); // Hello
 
 ## 🎢 Queue
 **A basic First In First Out queue. Add to the back. Remove from the front. (Also peek at the front.)**
-* (Java doesn't actually have this data structure, so I'm using something more complicated and leaving out a bunch of functions so we can pretend.)**
+* **(Java doesn't actually have this data structure, so I'm using something more complicated and leaving out a bunch of functions so we can pretend.)**
 ```java
 class ArrayDeque<ElementType>  {
-    int size(); // Returns the number of elements currently in the queue.
-    void add(ElementType element); // Add element to the back.
-    ElementType remove(); // Removes the front element.
-    ElementType peek(); // Looks at the front element (without removing it) and returns it.
+    void add(ElementType element); // Add (enqueue) a new element to the back of the queue.
+     ElementType remove(); // Remove (dequeue) the front element of the queue and return it.
+     ElementType peek(); // Peek (look) at the front element of the queue (without removing it) and return it.
+     int size(); // Returns the number of elements currently in the queue.
 }
 ```
 ```java
