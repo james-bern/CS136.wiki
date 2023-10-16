@@ -18,10 +18,7 @@
     * a **String**, including...
         * built-in PostScript **functions** like `def`, `add`, `sub`, `mul`, `sqrt`, `eq`, `exch`, `dup`  
         * any String's that is NOT a built-in function is a **key**
-            * the first occurrence of a key must start with a `/`, like `/pi`
-            * following occurrences of the key do not need to start with a `/`, like `pi`
-    * a **list** of tokens like `[dup, mul, exch, dup, mul, add, sqrt]`
-        * we will use these to define our own functions!
+    * a **list** of tokens like `[dup, mul, exch, dup, mul, add, sqrt]` (this whole list is one token!)
 
 ### Stack and Map
 * Our PostScript interpreter uses 2 data structures:
@@ -63,7 +60,7 @@
     * a **map** (dictionary, table, hash table, hash map) to store key-token pairs
         * the `def` function will let us define our own constants and functions
             * ⚠️ **when defining a new constant using `def`, you prefix the name with a `/`**, like `/pi`
-                * after the constant has been defined, you use it without a slash, like `pi` 
+            * after the constant has been defined, you use it without a slash, like `pi` 
             * given the teeny tiny PostScript program `/pi 3.14 def pi`, a working interpreter...
                 * sees `/pi` (with a slash) --> pushes `pi` onto the stack
                 * sees `3.14` --> pushes `3.14` onto the stack
