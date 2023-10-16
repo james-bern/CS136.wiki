@@ -76,13 +76,12 @@ if (string.equals("sub")) {
 ```
 
 ## API
-* Here are some useful classes and functions I wrote for you in the starter code
-    * They are optional; if you want a (much) more challenging experience, start with a blank file 🙂👍
+* Here are some useful classes and functions that you get in the starter code.
 
 ### Token
 * Simple class that can represent any type of token.
     * Convenient getters with assert statements.
-    * Static method to tokenize program.
+    * Static method to "tokenize" a PostScript program (turn it into a list of tokens).
 ```java
 class Token {
     int type; // type of Token; can be TYPE_BOOLEAN, TYPE_DOUBLE, or TYPE_STRING
@@ -151,7 +150,6 @@ if (any.type == Token.TYPE_BOOLEAN) {
 ```
 
 # Rubric
-* **Note:** (Unless you're starting from scratch) Only code inside of the `interpret(Token token);` function. 🙂👍
 * **To get a B:**
     * Implement an `interpret(Token token);` that can successfully run the first two example programs.
 
