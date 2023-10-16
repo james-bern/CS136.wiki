@@ -21,162 +21,23 @@
         * this one is kind of weird and will be used to define our own functions
 
 * Our PostScript interpreter uses 2 data structures:
-    * a **stack** to store token we're still working with 
-        * the `sub` function pops two tokens (which must be doubles) from the stack, subtracts them, and pushes the result to the stack
+    * a **stack** to store tokens we're still working with
+        * the `add` function pops two tokens (which must be doubles) from the stack, adds them together, and pushes the result to the stack
+            * given the teeny tiny PostScript program `2.0 3.0 add`, an interpreter...
+                * sees `2.0` --> **pushes** `2.0` on to the stack
+                * sees `3.0` --> **pushes** `3.0` on to the stack
+                * sees `add` --> **pops** `3.0` off of the stack, pops `2.0` from the stack, computes `3.0 + 2.0 = 5.0`, and pushes `5.0` onto the stack
+
     * a **map** (dictionary, table, hash table, hash map) to store key-token pairs
         * the `def` function will let us define our own constants and functions
+            * ⚠️ **when defining a new constant using `def`, the name of the constant is prefixed with a `/`**
+                * given the teeny tiny PostScript program `/pi 3.14 def`, an interpreter...
+                    * sees `/pi` (with a slash) --> pushes `pi` onto the stack
+                    * sees `3.14` --> pushes `3.14` on to the stack
+                    * sees `def` --> pops `3.14` off of the stack, pops `pi` from the stack, and **puts** the key-value pair `(pi, 3.14)` in the map
+                    * NOTE: in the future, when the interpreter sees `pi` (no slash), it will **get** the value corresponding to `pi` from the map (`3.14`) and pushes it onto the stack
 
-## [PostScript Reference (`Control + F` / `⌘ + F` is your friend)](https://personal.math.ubc.ca/~cass/courses/ps.html)
-* 🚨 The order of arguments can be confusing.
-    * Consider `sub` which has the following documentation:
-        ```
-        sub
-            num1 num2 sub
-            num1 - num2
-        ```
-        * This means that the teeny tiny PostScript program `num1 num2 sub` will compute `num1 - num2`.
-        * Let's work out what happens on paper:
-            * First, num1 gets pushed to the stack
-                ```
-                > num1
-
-                num1
-                -----
-                stack
-                ```
-            * Next, num2 gets pushed to the stack
-                ```
-                > num2
-
-                num2
-                num1
-                -----
-                stack
-                ```
-            * Then, `sub` gets called, pops `num2` and `num1`, and pushes `num1 - num2`
-                ```
-                > sub
-
-                num1 - num2
-                -----
-                stack
-                ```
-        * Note that `num2` gets popped *before* `num1` gets popped! Be careful!
-```java
-// example of how sub might be implemented using our API (see below)
-
-double num2 = stackPopDouble();
-double num1 = stackPopDouble();
-
-...
-
-if (string.equals("sub")) {
-    stackPush(num1 - num2);
-}
-```
-
-## API
-* Here are some useful classes and functions that you get in the starter code.
-
-### Token
-* Simple class that can represent any type of token.
-    * Convenient getters with assert statements.
-    * Static method to "tokenize" a PostScript program (turn it into a list of tokens).
-```java
-class Token {
-    int type; // type of Token; can be TYPE_BOOLEAN, TYPE_DOUBLE, or TYPE_STRING
-
-    Token(boolean          value); // creates a new boolean type token with given value
-    Token(double           value); // creates a new double  type token with given value
-    Token(String           value); // creates a new string  type token with given value
-    Token(ArrayList<Token> value); // creates a new list    type token with given value
-
-    boolean          getBoolean(); // gets token's value as a  boolean          (crashes if not type boolean) 
-    double           getDouble();  // gets token's value as a  double           (crashes if not type double) 
-    String           getString();  // gets token's value as a  string           (crashes if not type string)
-    ArrayList<Token> getList();    // gets token's value as an ArrayList<Token> (crashes if not type list) 
-
-    static ArrayList<Token> tokenize(String postScriptProgram); // turns PostScript program into a list of tokens
-}
-```
-
-### Interpreter
-* Class that wraps around the stack and the map.
-    * Method to interpret a PostScript program that helpfully prints out the stack and map for you.
-    * Method to interpret a single token (the only thing you need to implement).
-    * Convenient methods for working with the stack and map with assert statements.
-```java
-class Interpreter {
-    void interpret(ArrayList<Token> tokens); // interprets a list of tokens
-    void interpret(Token token); // interprets a single token
-
-    Token             stackPopToken();   // pops a Token from the stack
-    boolean           stackPopBoolean(); // pops a Token from the stack and gets its value as a  boolean           (crashes if not type boolean)
-    double            stackPopDouble();  // pops a Token from the stack and gets its value as a  double            (crashes if not type double)
-    String            stackPopString();  // pops a Token from the stack and gets its value as a  String            (crashes if not type string)
-    ArrayList<Token>  stackPopList();    // pops a Token from the stack and gets its value as an ArrayList<Token>  (crashes if not type list)
-    void stackPush(Token            token); // pushes a token to the stack
-    void stackPush(boolean          value); // creates a new boolean type token with given value and pushes it to the stack
-    void stackPush(double           value); // creates a new double  type token with given value and pushes it to the stack
-    void stackPush(String           value); // creates a new string  type token with given value and pushes it to the stack
-    void stackPush(ArrayList<Token> value); // creates a new list    type token with given value and pushes it to the stack
-    
-    void    mapPut(String key, Token value); // puts a key-value pair into the map
-    Token   mapGet(String key); // for the given key, looks up the corresponding value in the map (crashes if key not in map)
-    boolean mapContainsKey(String key); // returns whether the map contains a key-value pair with the given key
-}
-```
-#### Special-purpose vs. General-purpose `stackPop*()` functions
-* If you know the token you're about to pop must be, e.g., type `double` (e.g., when handling the `sub` command), then you should call `stackPopDouble()`
-    * `stackPopDouble()` calls `stackPopToken()`, asserts the result is of type `double`, and returns the result of calling `getDouble()` on it.
-```java
-double num = stackPopDouble();
-```
-* However, if you don't know what type the token you're about to pop is, then you will have to use `stackPopToken()` and, depending on the situation, use something like:
-```java
-Token any = stackPopToken();
-if (any.type == Token.TYPE_BOOLEAN) {
-    boolean bool = any.getBoolean();
-    ...
-} else if (any.type == Token.TYPE_DOUBLE) {
-    double num = any.getDouble();
-    ...
-} else if (any.type == Token.TYPE_STRING) {
-    String string = any.getString();
-    ...
-} else if (any.type == Token.TYPE_LIST) {
-    ArrayList<Token> list = any.getList();
-} ...
-```
-
-# Rubric
-* **To get a B:**
-    * Implement an `interpret(Token token);` that can successfully run the first two example programs.
-
-* **To get an A:**
-    * Implement an `interpret(Token token);` that can successfully run all three example programs.
-
-* **To get an S:**
-    * Implement everything above.
-    * Write a Postscript program that...
-        1. Defines a custom function `is_prime` using `def` (you may implement and use any standard PostScript commands from the reference, e.g., `if`, `mod`).
-            ```
-            is_prime
-                num is_prime
-                returns boolean for whether num is prime
-            ```
-        1. Calls `is_prime` on `2`, `3`, `33`, and `37`
-            * Or, if you're feeling really ambitious, uses some sort of PostScript for loop or something to call `is_prime` on the first `100` numbers 
-    * Implement an `interpret(Token token);` that can successfully run the PostScript program you wrote :D
-
-# Submission Instructions
-* Self-grade your assignment according to the rubric and put your grade in a comment at the top of your code file (if you scored lower than a B, just put C).
-    * 🚨 **You must do this in order to receive points.**
-* **Upload** your code file to GradeScope by the due date.
-* Go over your code with Jim or a Grading TA in Lab.
-    * **If you are trying for an S, you must demo to Jim.**
-
-## examples
+## Longer Examples
 ### basics: (5 - 2) == 3
 This function performs the subtraction $5 - 2$ and checks whether the result is (approximately) equal to $3$. It sure is!
 ```ps
@@ -221,7 +82,7 @@ stack
 ```
 
 ### def (to define a constant): pi <- 3.14; tau <- (pi + pi)
-This function defines $\pi = 3.14$ (which is like...close), and then defines $\tau = 2\pi$.
+This function defines $\pi = 3.14$, and then defines $\tau = 2\pi$.
 ```ps
 /pi 3.14 def /tau pi pi add def
 ```
@@ -386,6 +247,156 @@ stack + map {pythag=[dup, mul, exch, dup, mul, add, sqrt]}
 
 --- END INTERPRETING [/pythag, [dup, mul, exch, dup, mul, add, sqrt], def, 3.0, 4.0, pythag] ------------
 ```
+
+## [PostScript Reference (`Control + F` / `⌘ + F` is your friend)](https://personal.math.ubc.ca/~cass/courses/ps.html)
+* 🚨 The order of arguments can be confusing.
+    * Consider `sub` which has the following documentation:
+        ```
+        sub
+            num1 num2 sub
+            num1 - num2
+        ```
+        * This means that the teeny tiny PostScript program `num1 num2 sub` will compute `num1 - num2`.
+        * Let's work out what happens on paper:
+            * First, num1 gets pushed to the stack
+                ```
+                > num1
+
+                num1
+                -----
+                stack
+                ```
+            * Next, num2 gets pushed to the stack
+                ```
+                > num2
+
+                num2
+                num1
+                -----
+                stack
+                ```
+            * Then, `sub` gets called, pops `num2` and `num1`, and pushes `num1 - num2`
+                ```
+                > sub
+
+                num1 - num2
+                -----
+                stack
+                ```
+        * Note that `num2` gets popped *before* `num1` gets popped! Be careful!
+```java
+// example of how sub might be implemented using our API (see below)
+
+double num2 = stackPopDouble();
+double num1 = stackPopDouble();
+
+...
+
+if (string.equals("sub")) {
+    stackPush(num1 - num2);
+}
+```
+
+## API
+* Here are some useful classes and functions that you get in the starter code.
+
+### Token
+* Simple class that can represent any type of token.
+    * Convenient getters with assert statements.
+    * Static method to "tokenize" a PostScript program (turn it into a list of tokens).
+```java
+class Token {
+    int type; // type of Token; can be TYPE_BOOLEAN, TYPE_DOUBLE, or TYPE_STRING
+
+    Token(boolean          value); // creates a new boolean type token with given value
+    Token(double           value); // creates a new double  type token with given value
+    Token(String           value); // creates a new string  type token with given value
+    Token(ArrayList<Token> value); // creates a new list    type token with given value
+
+    boolean          getBoolean(); // gets token's value as a  boolean          (crashes if not type boolean) 
+    double           getDouble();  // gets token's value as a  double           (crashes if not type double) 
+    String           getString();  // gets token's value as a  string           (crashes if not type string)
+    ArrayList<Token> getList();    // gets token's value as an ArrayList<Token> (crashes if not type list) 
+
+    static ArrayList<Token> tokenize(String postScriptProgram); // turns PostScript program into a list of tokens
+}
+```
+
+### Interpreter
+* Class that wraps around the stack and the map.
+    * Method to interpret a PostScript program that helpfully prints out the stack and map for you.
+    * Method to interpret a single token (the only thing you need to implement).
+    * Convenient methods for working with the stack and map with assert statements.
+```java
+class Interpreter {
+    void interpret(ArrayList<Token> tokens); // interprets a list of tokens
+    void interpret(Token token); // interprets a single token
+
+    Token             stackPopToken();   // pops a Token from the stack
+    boolean           stackPopBoolean(); // pops a Token from the stack and gets its value as a  boolean           (crashes if not type boolean)
+    double            stackPopDouble();  // pops a Token from the stack and gets its value as a  double            (crashes if not type double)
+    String            stackPopString();  // pops a Token from the stack and gets its value as a  String            (crashes if not type string)
+    ArrayList<Token>  stackPopList();    // pops a Token from the stack and gets its value as an ArrayList<Token>  (crashes if not type list)
+    void stackPush(Token            token); // pushes a token to the stack
+    void stackPush(boolean          value); // creates a new boolean type token with given value and pushes it to the stack
+    void stackPush(double           value); // creates a new double  type token with given value and pushes it to the stack
+    void stackPush(String           value); // creates a new string  type token with given value and pushes it to the stack
+    void stackPush(ArrayList<Token> value); // creates a new list    type token with given value and pushes it to the stack
+    
+    void    mapPut(String key, Token value); // puts a key-value pair into the map
+    Token   mapGet(String key); // for the given key, looks up the corresponding value in the map (crashes if key not in map)
+    boolean mapContainsKey(String key); // returns whether the map contains a key-value pair with the given key
+}
+```
+#### Special-purpose vs. General-purpose `stackPop*()` functions
+* If you know the token you're about to pop must be, e.g., type `double` (e.g., when handling the `sub` command), then you should call `stackPopDouble()`
+    * `stackPopDouble()` calls `stackPopToken()`, asserts the result is of type `double`, and returns the result of calling `getDouble()` on it.
+```java
+double num = stackPopDouble();
+```
+* However, if you don't know what type the token you're about to pop is, then you will have to use `stackPopToken()` and, depending on the situation, use something like:
+```java
+Token any = stackPopToken();
+if (any.type == Token.TYPE_BOOLEAN) {
+    boolean bool = any.getBoolean();
+    ...
+} else if (any.type == Token.TYPE_DOUBLE) {
+    double num = any.getDouble();
+    ...
+} else if (any.type == Token.TYPE_STRING) {
+    String string = any.getString();
+    ...
+} else if (any.type == Token.TYPE_LIST) {
+    ArrayList<Token> list = any.getList();
+} ...
+```
+
+# Specification
+* **To get a B:**
+    * Implement an `interpret(Token token);` that can successfully run the first two example programs.
+
+* **To get an A:**
+    * Implement an `interpret(Token token);` that can successfully run all three example programs.
+
+* **To get an S:**
+    * Implement everything above.
+    * Write a Postscript program that...
+        1. Defines a custom function `is_prime` using `def` (you may implement and use any standard PostScript commands from the reference, e.g., `if`, `mod`).
+            ```
+            is_prime
+                num is_prime
+                returns boolean for whether num is prime
+            ```
+        1. Calls `is_prime` on `2`, `3`, `33`, and `37`
+            * Or, if you're feeling really ambitious, uses some sort of PostScript for loop or something to call `is_prime` on the first `100` numbers 
+    * Implement an `interpret(Token token);` that can successfully run the PostScript program you wrote :D
+
+# Submission Instructions
+* Self-grade your assignment according to the rubric and put your grade in a comment at the top of your code file (if you scored lower than a B, just put C).
+    * 🚨 **You must do this in order to receive points.**
+* **Upload** your code file to GradeScope by the due date.
+* Go over your code with Jim or a Grading TA in Lab.
+    * **If you are trying for an S, you must demo to Jim.**
 
 # Starter Code
 ```java
