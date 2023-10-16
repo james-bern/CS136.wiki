@@ -444,11 +444,11 @@ class Interpreter {
     void interpret(ArrayList<Token> tokens); // interprets a list of tokens
     void interpret(Token token); // interprets a single token
 
-    Token             stackPopToken();   // pops a Token off of the stack
-    boolean           stackPopBoolean(); // pops a Token off of the stack and gets its value as a  boolean           (crashes if not type boolean)
-    double            stackPopDouble();  // pops a Token off of the stack and gets its value as a  double            (crashes if not type double)
-    String            stackPopString();  // pops a Token off of the stack and gets its value as a  String            (crashes if not type string)
-    ArrayList<Token>  stackPopList();    // pops a Token off of the stack and gets its value as an ArrayList<Token>  (crashes if not type list)
+    Token            stackPopToken();   // pops a Token off of the stack
+    boolean          stackPopBoolean(); // pops a Token off of the stack and gets its value as a  boolean           (crashes if not type boolean)
+    double           stackPopDouble();  // pops a Token off of the stack and gets its value as a  double            (crashes if not type double)
+    String           stackPopString();  // pops a Token off of the stack and gets its value as a  String            (crashes if not type string)
+    ArrayList<Token> stackPopList();    // pops a Token off of the stack and gets its value as an ArrayList<Token>  (crashes if not type list)
     void stackPush(Token            token); // pushes a token onto the stack
     void stackPush(boolean          value); // creates a new boolean type token with given value and pushes it onto the stack
     void stackPush(double           value); // creates a new double  type token with given value and pushes it onto the stack
