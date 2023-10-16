@@ -228,7 +228,7 @@ stack + map {pi=3.14, tau=6.28}
 ```
 
 ### defining a custom function: pythag(num1, num2) <- sqrt(num1^2 + num2^2); pythag(3.0, 4.0)
-`pythag` is a custom function that takes the lengths of the two legs of a right triangle and returns the length of the hypotenuse by applying the formula $a^2 + b^2 = c^2 \implies c = \sqrt{a^2 + b^2}$
+`pythag` is a custom function that takes the lengths of the two legs of a right triangle and returns the length of the hypotenuse by applying the formula $c = \sqrt{a^2 + b^2}$
 
 given leg lengths $3$ and $4$, this program finds the length of the hypotenuse (5)
 
