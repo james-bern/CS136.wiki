@@ -5,6 +5,7 @@
 ## Overview
 ### PostScript
 * PostScript is a cool programming language.
+    * Here is an example of a tiny PostScript program: `2.0 3.0 add`
     * Like Python, it is an **interpreted language**.
         * PostScript programs are not compiled.
         * Instead, they are _interpreted_ by another program called an **interpreter**
