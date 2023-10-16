@@ -461,12 +461,12 @@ class Interpreter {
 }
 ```
 #### Special-purpose vs. General-purpose `stackPush*()` functions
-* You'll usually want a special-purpose `stackPush*()` function.
+* The special-purpose `stackPush()` functions can be helpful.
 ```java
-// Option A
-stackPushDouble(1.0);
+// Option A (special-purpose)
+stackPush(1.0);
 
-// Option B (equivalent, but harder to read and more typing)
+// Option B (general-purpose; equivalent, but harder to read and more typing)
 stackPush(new Token(1.0));
 ```
 #### Special-purpose vs. General-purpose `stackPop*()` functions
