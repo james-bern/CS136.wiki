@@ -460,13 +460,15 @@ class Interpreter {
     boolean mapContainsKey(String key); // returns whether the map contains a key-value pair with the given key
 }
 ```
-#### Special-purpose vs. General-purpose `stackPush*()` functions
-* The special-purpose `stackPush()` functions can be helpful.
+#### `stackPush(...)`
+* There are multiple versions of `stackPush(...)`; in general use I recommend using the one that's easiest to read.
 ```java
-// Option A (special-purpose)
+// // Two ways of pushing a new double type token with value 1.0 to the stack:
+
+// Option A
 stackPush(1.0);
 
-// Option B (general-purpose; equivalent, but harder to read and more typing)
+// Option B (totally equivalent, but harder to read)
 stackPush(new Token(1.0));
 ```
 #### Special-purpose vs. General-purpose `stackPop*()` functions
