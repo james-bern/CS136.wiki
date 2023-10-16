@@ -33,6 +33,7 @@
                     ```
                     --- BEGIN INTERPRETING [2.0, 3.0, add] ----------
 
+
                     > 2.0
 
                     2.0
@@ -71,6 +72,7 @@
                    ```
                     --- BEGIN INTERPRETING [/pi, 3.14, def, pi] ----------
 
+
                     > /pi
 
                     pi
@@ -100,6 +102,7 @@
                     stack
                      + map {pi=3.14}
 
+
                     --- END INTERPRETING [/pi, 3.14, def, pi] ------------
                    ```
 
@@ -112,11 +115,13 @@ This function performs the subtraction $5 - 2$ and checks whether the result is 
 ```
 --- BEGIN INTERPRETING [5.0, 2.0, sub, 3.0, eq] ----------
 
+
 > 5.0
 
 5.0
 ----- 
 stack
+
 
 > 2.0
 
@@ -125,11 +130,13 @@ stack
 ----- 
 stack
 
+
 > sub
 
 3.0
 ----- 
 stack
+
 
 > 3.0
 
@@ -138,11 +145,13 @@ stack
 ----- 
 stack
 
+
 > eq
 
 true
 ----- 
 stack
+
 
 --- END INTERPRETING [5.0, 2.0, sub, 3.0, eq] ------------
 ```
@@ -155,11 +164,13 @@ This function defines $\pi = 3.14$, and then defines $\tau = 2\pi$.
 ```
 --- BEGIN INTERPRETING [/pi, 3.14, def, /tau, pi, pi, add, def] ----------
 
+
 > /pi
 
 pi
 ----- 
 stack
+
 
 > 3.14
 
@@ -168,10 +179,12 @@ pi
 ----- 
 stack
 
+
 > def
 
 ----- 
 stack + map {pi=3.14}
+
 
 > /tau
 
@@ -179,6 +192,7 @@ tau
 ----- 
 stack + map {pi=3.14}
 
+
 > pi
 
 3.14
@@ -186,6 +200,7 @@ tau
 ----- 
 stack + map {pi=3.14}
 
+
 > pi
 
 3.14
@@ -193,6 +208,7 @@ stack + map {pi=3.14}
 tau
 ----- 
 stack + map {pi=3.14}
+
 
 > add
 
@@ -201,10 +217,12 @@ tau
 ----- 
 stack + map {pi=3.14}
 
+
 > def
 
 ----- 
 stack + map {pi=3.14, tau=6.28}
+
 
 --- END INTERPRETING [/pi, 3.14, def, /tau, pi, pi, add, def] ------------
 ```
@@ -221,11 +239,13 @@ given leg lengths $3$ and $4$, this program finds the length of the hypotenuse (
 ```
 --- BEGIN INTERPRETING [/pythag, [dup, mul, exch, dup, mul, add, sqrt], def, 3.0, 4.0, pythag] ----------
 
+
 > /pythag
 
 pythag
 ----- 
 stack
+
 
 > [dup, mul, exch, dup, mul, add, sqrt]
 
@@ -234,27 +254,36 @@ pythag
 ----- 
 stack
 
+
 > def
 
 ----- 
-stack + map {pythag=[dup, mul, exch, dup, mul, add, sqrt]}
+stack
+ + map {pythag=[dup, mul, exch, dup, mul, add, sqrt]}
+
 
 > 3.0
 
 3.0
 ----- 
-stack + map {pythag=[dup, mul, exch, dup, mul, add, sqrt]}
+stack
+ + map {pythag=[dup, mul, exch, dup, mul, add, sqrt]}
+
 
 > 4.0
 
 4.0
 3.0
 ----- 
-stack + map {pythag=[dup, mul, exch, dup, mul, add, sqrt]}
+stack
+ + map {pythag=[dup, mul, exch, dup, mul, add, sqrt]}
+
 
 > pythag
 
+
 --- BEGIN INTERPRETING [dup, mul, exch, dup, mul, add, sqrt] ----------
+
 
 > dup
 
@@ -262,21 +291,27 @@ stack + map {pythag=[dup, mul, exch, dup, mul, add, sqrt]}
 4.0
 3.0
 ----- 
-stack + map {pythag=[dup, mul, exch, dup, mul, add, sqrt]}
+stack
+ + map {pythag=[dup, mul, exch, dup, mul, add, sqrt]}
+
 
 > mul
 
 16.0
 3.0
 ----- 
-stack + map {pythag=[dup, mul, exch, dup, mul, add, sqrt]}
+stack
+ + map {pythag=[dup, mul, exch, dup, mul, add, sqrt]}
+
 
 > exch
 
 3.0
 16.0
 ----- 
-stack + map {pythag=[dup, mul, exch, dup, mul, add, sqrt]}
+stack
+ + map {pythag=[dup, mul, exch, dup, mul, add, sqrt]}
+
 
 > dup
 
@@ -284,32 +319,43 @@ stack + map {pythag=[dup, mul, exch, dup, mul, add, sqrt]}
 3.0
 16.0
 ----- 
-stack + map {pythag=[dup, mul, exch, dup, mul, add, sqrt]}
+stack
+ + map {pythag=[dup, mul, exch, dup, mul, add, sqrt]}
+
 
 > mul
 
 9.0
 16.0
 ----- 
-stack + map {pythag=[dup, mul, exch, dup, mul, add, sqrt]}
+stack
+ + map {pythag=[dup, mul, exch, dup, mul, add, sqrt]}
+
 
 > add
 
 25.0
 ----- 
-stack + map {pythag=[dup, mul, exch, dup, mul, add, sqrt]}
+stack
+ + map {pythag=[dup, mul, exch, dup, mul, add, sqrt]}
+
 
 > sqrt
 
 5.0
 ----- 
-stack + map {pythag=[dup, mul, exch, dup, mul, add, sqrt]}
+stack
+ + map {pythag=[dup, mul, exch, dup, mul, add, sqrt]}
+
 
 --- END INTERPRETING [dup, mul, exch, dup, mul, add, sqrt] ------------
 
+
 5.0
 ----- 
-stack + map {pythag=[dup, mul, exch, dup, mul, add, sqrt]}
+stack
+ + map {pythag=[dup, mul, exch, dup, mul, add, sqrt]}
+
 
 --- END INTERPRETING [/pythag, [dup, mul, exch, dup, mul, add, sqrt], def, 3.0, 4.0, pythag] ------------
 ```
