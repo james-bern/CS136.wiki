@@ -355,8 +355,7 @@ class HW03 extends App {
     
     Player player;
     
-    Turret turret;
-    // TODO: Turret[] turrets;
+    Turret turret; // TODO: Replace this line with "Turret[] turrets;"
     
     // bullets is a big, fixed-size array of Bullet objects (slots)
     // initially all Bullet objects are "not live" ("dead"),
@@ -365,7 +364,7 @@ class HW03 extends App {
     
     ////////////////////////////////////////////////////////////////////////////
 
-    // TODO: void fireBullet(...) { ... }
+    // TODO: Write a new function "void fireBullet(...) { ... }"
 
     ////////////////////////////////////////////////////////////////////////////
     
