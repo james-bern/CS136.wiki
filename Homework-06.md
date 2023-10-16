@@ -91,6 +91,7 @@
                     stack
                      + map {pi=3.14}
 
+
                     > pi
 
                     3.14
@@ -564,7 +565,7 @@ class HW06 {
             boolean PRINT_BEGIN_AND_END_INTERPRETING = true;
 
             if (PRINT_BEGIN_AND_END_INTERPRETING) {
-                System.out.println("--- BEGIN INTERPRETING " + tokens + " ----------\n");
+                System.out.println("--- BEGIN INTERPRETING " + tokens + " ----------\n\n");
             }
 
             for (Token token : tokens) {
@@ -580,16 +581,13 @@ class HW06 {
                     System.out.println("----- \nstack");
                     if (_map.size() > 0) {
                         System.out.print(" + map ");
-                        mapPrint();
-                    } else {
-                        System.out.println();
                     }
-                    System.out.println();
+                    System.out.println("\n");
                 }
             }
 
             if (PRINT_BEGIN_AND_END_INTERPRETING) {
-                System.out.println("--- END INTERPRETING " + tokens + " ------------\n");
+                System.out.println("--- END INTERPRETING " + tokens + " ------------");
             }
         }
 
