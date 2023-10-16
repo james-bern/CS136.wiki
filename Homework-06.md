@@ -101,7 +101,7 @@ class Token {
 ```
 
 ### Interpreter
-* Class that wraps up the stack and the map
+* Class that wraps around the stack and the map.
     * Method to interpret a PostScript program that helpfully prints out the stack and map for you.
     * Method to interpret a single token (the only thing you need to implement).
     * Convenient methods for working with the stack and map with assert statements.
