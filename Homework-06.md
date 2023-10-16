@@ -60,12 +60,13 @@
 
     * a **map** (dictionary, table, hash table, hash map) to store key-token pairs
         * the `def` function will let us define our own constants and functions
-            * ⚠️ **when defining a new constant using `def`, the name of the constant is prefixed with a `/`**; otherwise it is not
+            * ⚠️ **when defining a new constant using `def`, you prefix the name with a `/`**, for example `/pi`
+                * after the constant has been defined, you use it without a slash, for example, `pi` 
             * given the teeny tiny PostScript program `/pi 3.14 def pi`, an interpreter...
-                * sees `/pi` (with slash) --> pushes `pi` onto the stack
+                * sees `/pi` (with a slash) --> pushes `pi` onto the stack
                 * sees `3.14` --> pushes `3.14` on to the stack
                 * sees `def` --> pops `3.14` off of the stack, pops `pi` from the stack, and **puts** the key-value pair `(pi, 3.14)` in the map
-                * sees `pi` (no slash) --> **gets** the value corresponding to `pi` from the map (`3.14`), pushes `3.14` onto the stack
+                * sees `pi` (without a slash) --> **gets** the value corresponding to `pi` from the map (`3.14`), pushes `3.14` onto the stack
 
                    ```
                     --- BEGIN INTERPRETING [/pi, 3.14, def, pi] ----------
