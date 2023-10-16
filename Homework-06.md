@@ -362,7 +362,7 @@ stack
 ```
 
 ## [PostScript Reference (`Control + F` / `⌘ + F` is your friend)](https://personal.math.ubc.ca/~cass/courses/ps.html)
-* 🚨 The order of arguments can be confusing.
+* 🚨 **The order of arguments in the Documentation can be confusing!**
     * Consider `sub`, which has the following documentation:
         ```
         sub
@@ -370,29 +370,29 @@ stack
             num1 - num2
         ```
         * This means that the teeny tiny PostScript program `num1 num2 sub` will compute `num1 - num2`.
-        * Let's work out what happens on paper:
-            * First, num1 gets pushed onto the stack
+        * Let's work out what happens on paper for `1.0 2.0 sub`:
+            * First, `1.0` gets pushed onto the stack
                 ```
-                > num1
+                > 1.0
 
-                num1
+                1.0
                 -----
                 stack
                 ```
-            * Next, num2 gets pushed onto the stack
+            * Next, `2.0` gets pushed onto the stack
                 ```
-                > num2
+                > 2.0
 
-                num2
-                num1
+                2.0
+                1.0
                 -----
                 stack
                 ```
-            * Then, `sub` gets called, pops `num2` and `num1`, and pushes `num1 - num2`
+            * Then, `sub` gets called, pops `2.0` and `1.0`, and pushes `1.0 - 2.0 -> -1.0` (🚨 **note the minus sign!**)
                 ```
                 > sub
 
-                num1 - num2
+                -1.0
                 -----
                 stack
                 ```
@@ -411,7 +411,7 @@ if (string.equals("sub")) {
 ```
 
 ## API
-* Here are some useful classes and functions that you get in the starter code.
+* The starter code has some useful classes and functions.
 
 ### Token
 * Simple class that can represent any type of token.
