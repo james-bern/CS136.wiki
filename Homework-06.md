@@ -59,7 +59,7 @@
                     ```
 
     * a **map** (dictionary, table, hash table, hash map) to store key-token pairs
-        * the `def` function will let us define our own constants and functions
+        * the `def` function will let us define our own constants and custom functions
             * ⚠️ **when defining a new constant using `def`, you prefix the name with a `/`**, like `/pi`
             * after the constant has been defined, you use it without a slash, like `pi` 
             * given the teeny tiny PostScript program `/pi 3.14 def pi`, a working interpreter...
@@ -155,7 +155,7 @@ stack
 --- END INTERPRETING [5.0, 2.0, sub, 3.0, eq] ------------
 ```
 
-### def (to define a constant): pi <- 3.14; tau <- (pi + pi)
+### defining a constant: pi <- 3.14; tau <- (pi + pi)
 This function defines $\pi = 3.14$, and then defines $\tau = 2\pi$.
 ```ps
 /pi 3.14 def /tau pi pi add def
@@ -226,7 +226,7 @@ stack + map {pi=3.14, tau=6.28}
 --- END INTERPRETING [/pi, 3.14, def, /tau, pi, pi, add, def] ------------
 ```
 
-### def (to define a function): pythag(num1, num2) <- sqrt(num1^2 + num2^2); pythag(3, 4)
+### defining a custom function: pythag(num1, num2) <- sqrt(num1^2 + num2^2); pythag(3.0, 4.0)
 `pythag` is a custom function that takes the lengths of the two legs of a right triangle and returns the length of the hypotenuse by applying the formula $a^2 + b^2 = c^2 \implies c = \sqrt{a^2 + b^2}$
 
 given leg lengths $3$ and $4$, this program finds the length of the hypotenuse (5)
