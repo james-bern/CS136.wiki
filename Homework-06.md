@@ -610,6 +610,7 @@ class HW06 {
         Token mapGet(String key) { assert mapContainsKey(key); return _map.get(key); }
         void mapPrint() { System.out.println(_map); }
 
+
         void interpret(ArrayList<Token> tokens) {
             boolean PRINT_TOKEN = true;
             boolean PRINT_STACK_AND_MAP = true;
