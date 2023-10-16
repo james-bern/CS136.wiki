@@ -25,11 +25,11 @@
 ### Stack and Map
 * Our PostScript interpreter uses 2 data structures:
     * a **stack** to store tokens we're still working with
-        * the `add` function pops two tokens (which must be doubles) from the stack, adds them together, and pushes the result to the stack
-            * given the teeny tiny PostScript program `2.0 3.0 add`, an interpreter...
+        * the `add` function pops two tokens (which must be doubles) off of the stack, adds them together, and pushes the result onto the stack
+            * given the teeny tiny PostScript program `2.0 3.0 add`, a working interpreter...
                 * sees `2.0` --> **pushes** `2.0` onto the stack
                 * sees `3.0` --> **pushes** `3.0` onto the stack
-                * sees `add` --> **pops** `3.0` off of the stack, pops `2.0` from the stack, computes `3.0 + 2.0 -> 5.0`, and pushes `5.0` onto the stack
+                * sees `add` --> **pops** `3.0` off of the stack, pops `2.0` off of the stack, computes `3.0 + 2.0 -> 5.0`, and pushes `5.0` onto the stack
                     ```
                     --- BEGIN INTERPRETING [2.0, 3.0, add] ----------
 
@@ -63,10 +63,10 @@
         * the `def` function will let us define our own constants and functions
             * ⚠️ **when defining a new constant using `def`, you prefix the name with a `/`**, for example `/pi`
                 * after the constant has been defined, you use it without a slash, for example, `pi` 
-            * given the teeny tiny PostScript program `/pi 3.14 def pi`, an interpreter...
+            * given the teeny tiny PostScript program `/pi 3.14 def pi`, a working interpreter...
                 * sees `/pi` (with a slash) --> pushes `pi` onto the stack
-                * sees `3.14` --> pushes `3.14` on to the stack
-                * sees `def` --> pops `3.14` off of the stack, pops `pi` from the stack, and **puts** the key-value pair `(pi, 3.14)` into the map
+                * sees `3.14` --> pushes `3.14` onto the stack
+                * sees `def` --> pops `3.14` off of the stack, pops `pi` off of the stack, and **puts** the key-value pair `(pi, 3.14)` into the map
                 * sees `pi` (without a slash) --> **gets** the value corresponding to `pi` from the map (`3.14`), pushes `3.14` onto the stack
 
                    ```
@@ -370,7 +370,7 @@ stack
         ```
         * This means that the teeny tiny PostScript program `num1 num2 sub` will compute `num1 - num2`.
         * Let's work out what happens on paper:
-            * First, num1 gets pushed to the stack
+            * First, num1 gets pushed onto the stack
                 ```
                 > num1
 
@@ -378,7 +378,7 @@ stack
                 -----
                 stack
                 ```
-            * Next, num2 gets pushed to the stack
+            * Next, num2 gets pushed onto the stack
                 ```
                 > num2
 
@@ -444,16 +444,16 @@ class Interpreter {
     void interpret(ArrayList<Token> tokens); // interprets a list of tokens
     void interpret(Token token); // interprets a single token
 
-    Token             stackPopToken();   // pops a Token from the stack
-    boolean           stackPopBoolean(); // pops a Token from the stack and gets its value as a  boolean           (crashes if not type boolean)
-    double            stackPopDouble();  // pops a Token from the stack and gets its value as a  double            (crashes if not type double)
-    String            stackPopString();  // pops a Token from the stack and gets its value as a  String            (crashes if not type string)
-    ArrayList<Token>  stackPopList();    // pops a Token from the stack and gets its value as an ArrayList<Token>  (crashes if not type list)
-    void stackPush(Token            token); // pushes a token to the stack
-    void stackPush(boolean          value); // creates a new boolean type token with given value and pushes it to the stack
-    void stackPush(double           value); // creates a new double  type token with given value and pushes it to the stack
-    void stackPush(String           value); // creates a new string  type token with given value and pushes it to the stack
-    void stackPush(ArrayList<Token> value); // creates a new list    type token with given value and pushes it to the stack
+    Token             stackPopToken();   // pops a Token off of the stack
+    boolean           stackPopBoolean(); // pops a Token off of the stack and gets its value as a  boolean           (crashes if not type boolean)
+    double            stackPopDouble();  // pops a Token off of the stack and gets its value as a  double            (crashes if not type double)
+    String            stackPopString();  // pops a Token off of the stack and gets its value as a  String            (crashes if not type string)
+    ArrayList<Token>  stackPopList();    // pops a Token off of the stack and gets its value as an ArrayList<Token>  (crashes if not type list)
+    void stackPush(Token            token); // pushes a token onto the stack
+    void stackPush(boolean          value); // creates a new boolean type token with given value and pushes it onto the stack
+    void stackPush(double           value); // creates a new double  type token with given value and pushes it onto the stack
+    void stackPush(String           value); // creates a new string  type token with given value and pushes it onto the stack
+    void stackPush(ArrayList<Token> value); // creates a new list    type token with given value and pushes it onto the stack
     
     void    mapPut(String key, Token value); // puts a key-value pair into the map
     Token   mapGet(String key); // for the given key, looks up the corresponding value in the map (crashes if key not in map)
