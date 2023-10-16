@@ -410,8 +410,7 @@ if (string.equals("sub")) {
 }
 ```
 
-## API
-* The starter code has some useful classes and functions.
+## Starter Code Documentation
 
 ### Token
 * Simple class that can represent any type of token.
