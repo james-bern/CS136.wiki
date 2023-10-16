@@ -29,6 +29,7 @@
                 * sees double `2.0` --> **pushes** `2.0` onto the stack
                 * sees double `3.0` --> **pushes** `3.0` onto the stack
                 * sees built-in function `add` --> **pops** `3.0` off of the stack, pops `2.0` off of the stack, computes `3.0 + 2.0 -> 5.0`, and pushes `5.0` onto the stack
+
                     ```
                     --- BEGIN INTERPRETING [2.0, 3.0, add] ----------
 
