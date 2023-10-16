@@ -107,7 +107,7 @@
                    ```
 
 ## Longer Examples
-### basics: (5 - 2) == 3
+### basics
 * This program first calculates $5.0 - 2.0$.
 * The program then checks whether the result is (approximately) equal to $3$. It sure is! 🙂
 ```ps
@@ -157,8 +157,9 @@ stack
 --- END INTERPRETING [5.0, 2.0, sub, 3.0, eq] ------------
 ```
 
-### defining a constant: pi <- 3.14; tau <- (pi + pi)
-* This program defines a constant $\pi = 3.14$, and then uses it to define another constant $\tau = 2\pi$.
+### defining and using a constant
+* This program first defines a constant $\pi = 3.14$.
+* The program then uses `pi` to define another constant $\tau = 2\pi$.
 ```ps
 /pi 3.14 def /tau pi pi add def
 ```
@@ -228,7 +229,7 @@ stack + map {pi=3.14, tau=6.28}
 --- END INTERPRETING [/pi, 3.14, def, /tau, pi, pi, add, def] ------------
 ```
 
-### defining a custom function: pythag(num1, num2) <- sqrt(num1^2 + num2^2); pythag(3.0, 4.0)
+### defining and using a custom function
 * This program first defines a custom function `pythag(a, b)` which computes $c = \sqrt{a^2 + b^2}$
 * The program then calls `pythag(3.0, 4.0)`, which returns `5.0`. 🙂👍
 
