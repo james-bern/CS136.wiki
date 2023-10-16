@@ -233,7 +233,7 @@ stack + map {pi=3.14, tau=6.28}
 * This program first defines a custom function `pythag(a, b)` which computes $c = \sqrt{a^2 + b^2}$
 * The program then calls `pythag(3.0, 4.0)`, which returns `5.0`. 🙂👍
 
-**Hint:** Read the sample output carefully!
+✨ **Hint:** Read the sample output carefully!
 ```ps
 /pythag { dup mul exch dup mul add sqrt } def 3.0 4.0 pythag
 ```
