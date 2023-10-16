@@ -108,7 +108,7 @@
 
 ## Longer Examples
 ### basics: (5 - 2) == 3
-This function performs the subtraction $5 - 2$ and checks whether the result is (approximately) equal to $3$. It sure is!
+* This program calculates $5.0 - 2.0$ and checks whether the result is (approximately) equal to $3$. It sure is!
 ```ps
 5.0 2.0 sub 3.0 eq
 ```
@@ -157,7 +157,7 @@ stack
 ```
 
 ### defining a constant: pi <- 3.14; tau <- (pi + pi)
-This function defines $\pi = 3.14$, and then defines $\tau = 2\pi$.
+* This program defines a constant $\pi = 3.14$, and then uses it to define another constant $\tau = 2\pi$.
 ```ps
 /pi 3.14 def /tau pi pi add def
 ```
@@ -228,9 +228,8 @@ stack + map {pi=3.14, tau=6.28}
 ```
 
 ### defining a custom function: pythag(num1, num2) <- sqrt(num1^2 + num2^2); pythag(3.0, 4.0)
-`pythag` is a custom function that takes the lengths of the two legs of a right triangle and returns the length of the hypotenuse by applying the formula $c = \sqrt{a^2 + b^2}$
-
-given leg lengths $3$ and $4$, this program finds the length of the hypotenuse (5)
+* This program first defines a custom function `pythag(a, b)` which computes $c = \sqrt{a^2 + b^2}$
+* The program then calls `pythag(3.0, 4.0)`, which returns `5.0`. 🙂👍
 
 **Hint:** Read the sample output carefully!
 ```ps
