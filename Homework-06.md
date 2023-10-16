@@ -488,7 +488,7 @@ if (any.type == Token.TYPE_BOOLEAN) {
 * **To get a B:**
     * ✅ Implement an `interpret(Token token);` that can successfully run the first two example programs.
        * ✅ Check your output against the example programs described above in this writeup.
-       * 🚨 Start simple! `5.0` is a great program! All it does is push `5.0` onto the stack.
+       * 🚨 Start simple! `5.0` is a great program! All it should do is push `5.0` onto the stack.
        * 🚨 Get the first example program working first!
        * 🚨 Only implement what you need!
 
@@ -652,9 +652,9 @@ class HW06 {
     }
 
     public static void main(String[] arguments) {
-        // Definitely write your own teeny tiny PostScript programs to help you develop.
-        // Implement one feature at a time!
+        // Definitely write your own teeny tiny PostScript programs to help you develop!
         // A good program to start with is just "5.0"
+        // Implement one feature at a time!
 
         String program = "5.0 2.0 sub 3.0 eq";
         // String program = "/pi 3.14 def /tau pi pi add def";
