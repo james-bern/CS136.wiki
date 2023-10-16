@@ -124,12 +124,12 @@ double foo = Math.sqrt(9.0); // 3.0
 **An automatically-expanding array, aka a stretchy buffer, dynamic array, vector, ... Internally, this is an array.**
 ```java
 class ArrayList<ElementType> {
-    int size(); // Returns the number of elements currently actually stored in the list.
-    void add(ElementType element); // Adds element to the back of the list.
-    void add(int index, ElementType element); // Insert an element into the list at index.
-    ElementType get(int index); // Gets element at index. Similar to `array[index]`.
-    void set(int index, ElementType element); // Sets the element at index. Similar to `array[index] = element;`
-    void remove(int index); // Removes element by index.
+    void add(ElementType element); // Adds a new element to the back of the list.
+    void add(int index, ElementType element); // Add (insert) a new element into the list at a specific index.
+    ElementType get(int index); // Get the element at a specific index. Similar to `array[index]`.
+    void set(int index, ElementType element); // Set the element at a specific index. Similar to `array[index] = element;`
+    void remove(int index); // Remove the element at a specific index. NOTE: Careful doing this while iterating over the list!
+    int size(); // Get the number of elements currently in the list.
 }
 ```
 
@@ -157,7 +157,7 @@ class Stack<ElementType> extends ArrayList<ElementType> {
     void push(ElementType element); // Push (add) a new element to the top of the stack.
     ElementType pop(); // Pop (remove) the top element of the stack and returns it.
     ElementType peek(); // Peek (look) at the top element of the stack (without removing it) and return it.
-    int size(); // Returns the number of elements currently in the stack.
+    int size(); // Get the number of elements currently in the stack.
 }
 ```
 ```java
@@ -181,7 +181,7 @@ class ArrayDeque<ElementType>  {
     void add(ElementType element); // Add (enqueue) a new element to the back of the queue.
      ElementType remove(); // Remove (dequeue) the front element of the queue and return it.
      ElementType peek(); // Peek (look) at the front element of the queue (without removing it) and return it.
-     int size(); // Returns the number of elements currently in the queue.
+     int size(); // Get the number of elements currently in the queue.
 }
 ```
 ```java
