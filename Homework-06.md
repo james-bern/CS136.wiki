@@ -115,11 +115,11 @@ class Interpreter {
     double            stackPopDouble();  // pops a Token from the stack and gets its value as a  double            (crashes if not type double)
     String            stackPopString();  // pops a Token from the stack and gets its value as a  String            (crashes if not type string)
     ArrayList<Token>  stackPopList();    // pops a Token from the stack and gets its value as an ArrayList<Token>  (crashes if not type list)
-    void stackPush(Token             token); // pushes a token to the stack
-    void stackPush(boolean           value); // creates a new boolean type token with given value and pushes it to the stack
-    void stackPush(double            value); // creates a new double  type token with given value and pushes it to the stack
-    void stackPush(String            value); // creates a new string  type token with given value and pushes it to the stack
-    void stackPush(ArrayList<Token>  value); // creates a new list    type token with given value and pushes it to the stack
+    void stackPush(Token            token); // pushes a token to the stack
+    void stackPush(boolean          value); // creates a new boolean type token with given value and pushes it to the stack
+    void stackPush(double           value); // creates a new double  type token with given value and pushes it to the stack
+    void stackPush(String           value); // creates a new string  type token with given value and pushes it to the stack
+    void stackPush(ArrayList<Token> value); // creates a new list    type token with given value and pushes it to the stack
     
     void    mapPut(String key, Token value); // puts a key-value pair into the map
     Token   mapGet(String key); // for the given key, looks up the corresponding value in the map (crashes if key not in map)
@@ -469,11 +469,11 @@ class HW06 {
         String            stackPopString()  { Token token = stackPopToken(); return token.getString();  }
         ArrayList<Token>  stackPopList()    { Token token = stackPopToken(); return token.getList();  }
 
-        void stackPush(Token             token) { _stack.push(token);            }
-        void stackPush(boolean           value) { _stack.push(new Token(value)); }
-        void stackPush(double            value) { _stack.push(new Token(value)); }
-        void stackPush(String            value) { _stack.push(new Token(value)); }
-        void stackPush(ArrayList<Token>  value) { _stack.push(new Token(value)); }
+        void stackPush(Token            token) { _stack.push(token);            }
+        void stackPush(boolean          value) { _stack.push(new Token(value)); }
+        void stackPush(double           value) { _stack.push(new Token(value)); }
+        void stackPush(String           value) { _stack.push(new Token(value)); }
+        void stackPush(ArrayList<Token> value) { _stack.push(new Token(value)); }
 
         void stackPrint() {
             ArrayList<Token> tmp = new ArrayList<>();
