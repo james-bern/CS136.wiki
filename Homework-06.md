@@ -610,16 +610,17 @@ class HW06 {
         void stackPush(String           value) { _stack.push(new Token(value)); }
         void stackPush(ArrayList<Token> value) { _stack.push(new Token(value)); }
 
+        boolean mapContainsKey(String key) { return _map.containsKey(key); }
+        void mapPut(String key, Token value) { _map.put(key, value); }
+        Token mapGet(String key) { assert mapContainsKey(key); return _map.get(key); }
+        void mapPrint() { System.out.println(_map); }
+
+
         void stackPrint() {
             ArrayList<Token> tmp = new ArrayList<>();
             for (Token token : _stack) { tmp.add(token); }
             for (int i = tmp.size() - 1; i >= 0; --i) { System.out.println(tmp.get(i)); }
         }
-
-        boolean mapContainsKey(String key) { return _map.containsKey(key); }
-        void mapPut(String key, Token value) { _map.put(key, value); }
-        Token mapGet(String key) { assert mapContainsKey(key); return _map.get(key); }
-        void mapPrint() { System.out.println(_map); }
 
 
         void interpret(ArrayList<Token> tokens) {
