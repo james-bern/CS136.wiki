@@ -460,6 +460,15 @@ class Interpreter {
     boolean mapContainsKey(String key); // returns whether the map contains a key-value pair with the given key
 }
 ```
+#### Special-purpose vs. General-purpose `stackPush*()` functions
+* You'll usually want a special-purpose `stackPush*()` function.
+```
+// Option A
+stackPushDouble(1.0);
+
+// Option B (equivalent, but harder to read and more typing)
+stackPush(new Token(1.0));
+```
 #### Special-purpose vs. General-purpose `stackPop*()` functions
 * If you know the token you're about to pop must be, e.g., type `double` (e.g., when handling the `sub` command), then you should call `stackPopDouble()`
     * `stackPopDouble()` calls `stackPopToken()`, asserts the result is of type `double`, and returns the result of calling `getDouble()` on it.
