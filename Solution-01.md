@@ -10,8 +10,7 @@ class HW01 {
     // returns whether n is prime
     static boolean isPrime(int n) {
         if (n < 2) { return false; }
-        // NOTE: a more efficient solution uses, for example, (i < Math.sqrt(n) + 1)
-        for (int i = 2; i < n; ++i) {
+        for (int i = 2; i < n; ++i) { // NOTE: not efficient
             if (n % i == 0) {
                 return false;
             }
