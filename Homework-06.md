@@ -26,9 +26,9 @@
     * a **stack** to store tokens we're still working with
         * the `add` function pops two tokens (which must be doubles) off of the stack, adds them together, and pushes the result onto the stack
             * given the teeny tiny PostScript program `2.0 3.0 add`, a working interpreter...
-                * sees `2.0` --> **pushes** `2.0` onto the stack
-                * sees `3.0` --> **pushes** `3.0` onto the stack
-                * sees `add` --> **pops** `3.0` off of the stack, pops `2.0` off of the stack, computes `3.0 + 2.0 -> 5.0`, and pushes `5.0` onto the stack
+                * sees double `2.0` --> **pushes** `2.0` onto the stack
+                * sees double `3.0` --> **pushes** `3.0` onto the stack
+                * sees built-in function `add` --> **pops** `3.0` off of the stack, pops `2.0` off of the stack, computes `3.0 + 2.0 -> 5.0`, and pushes `5.0` onto the stack
                     ```
                     --- BEGIN INTERPRETING [2.0, 3.0, add] ----------
 
@@ -63,10 +63,10 @@
             * ⚠️ **when defining a new constant using `def`, you prefix the name with a `/`**, like `/pi`
             * after the constant has been defined, you use it without a slash, like `pi` 
             * given the teeny tiny PostScript program `/pi 3.14 def pi`, a working interpreter...
-                * sees `/pi` (with a slash) --> pushes `pi` onto the stack
-                * sees `3.14` --> pushes `3.14` onto the stack
-                * sees `def` --> pops `3.14` off of the stack, pops `pi` off of the stack, and **puts** the key-value pair `(pi, 3.14)` into the map
-                * sees `pi` (without a slash) --> **gets** the value corresponding to `pi` from the map (`3.14`), pushes `3.14` onto the stack
+                * sees key `/pi` (with a slash) --> pushes `pi` onto the stack
+                * sees double `3.14` --> pushes `3.14` onto the stack
+                * sees built-in function `def` --> pops `3.14` off of the stack, pops `pi` off of the stack, and **puts** the key-value pair `(pi, 3.14)` into the map
+                * sees key `pi` (without a slash) --> **gets** the value corresponding to `pi` from the map (`3.14`), pushes `3.14` onto the stack
 
                    ```
                     --- BEGIN INTERPRETING [/pi, 3.14, def, pi] ----------
