@@ -18,7 +18,8 @@
     * a **String**, including...
         * **built-in functions** like `def`, `add`, `sub`, `mul`, `sqrt`, `eq`, `exch`, `dup`  
         * any String's that is NOT a built-in function is a **key**
-    * a **list** of tokens like `[dup, mul, exch, dup, mul, add, sqrt]` (that whole list is one token!)
+    * a **list** of tokens like `[dup, mul, exch, dup, mul, add, sqrt]`
+        * (that whole list is one token!)
 
 ### Stack and Map
 * Our interpreter uses 2 data structures:
