@@ -108,7 +108,8 @@
 
 ## Longer Examples
 ### basics: (5 - 2) == 3
-* This program calculates $5.0 - 2.0$ and checks whether the result is (approximately) equal to $3$. It sure is!
+* This program first calculates $5.0 - 2.0$.
+* The program then checks whether the result is (approximately) equal to $3$. It sure is! 🙂
 ```ps
 5.0 2.0 sub 3.0 eq
 ```
