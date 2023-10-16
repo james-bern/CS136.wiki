@@ -462,7 +462,7 @@ class Interpreter {
 ```
 #### Special-purpose vs. General-purpose `stackPush*()` functions
 * You'll usually want a special-purpose `stackPush*()` function.
-```
+```java
 // Option A
 stackPushDouble(1.0);
 
