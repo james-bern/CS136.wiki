@@ -21,7 +21,7 @@
     * a **list** of tokens like `[dup, mul, exch, dup, mul, add, sqrt]` (that whole list is one token!)
 
 ### Stack and Map
-* Our PostScript interpreter uses 2 data structures:
+* Our interpreter uses 2 data structures:
     * a **stack** to store tokens we're still working with
         * the `add` function pops two tokens (which must be doubles) off of the stack, adds them together, and pushes the result onto the stack
             * given the teeny tiny PostScript program `2.0 3.0 add`, a working interpreter...
