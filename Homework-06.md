@@ -12,16 +12,16 @@
             * In this homework, you will write a simple but very real PostScript interpreter! 🎉 (Some features not included.)
 
 ### Tokens
-* Our PostScript interpreter will interpret PostScript programs one **token** at a time. Tokens include...
-    * **booleans** like `true` and `false`
-    * **doubles** like `4.0`
-    * **Strings**, including...
-        * built-in PostScript **functions** like `add`
+* Our PostScript interpreter will interpret PostScript programs one **token** at a time. A tookens can be...
+    * a **boolean** like `true` and `false`
+    * a **double** like `4.0`
+    * a **String**, including...
+        * built-in PostScript **functions** like `def`, `add`, `sub`, `mul`, `sqrt`, `eq`, `exch`, `dup`  
         * other (non-built-in) **keys**
-            * the first occurrence will start with a `'/'` like `/pi`
-            * subsequent occurrences will not, and will be like `pi`
-    * **lists** of tokens
-        * this one is kind of weird and will be used to define our own functions
+            * the first occurrence of a key must start with a `'/'`, like `/pi`
+            * following occurrences of the key do not, like `pi`
+    * a **list** of tokens like `[dup, mul, exch, dup, mul, add, sqrt]`
+        * we will use these to define our own functions!
 
 ### Stack and Map
 * Our PostScript interpreter uses 2 data structures:
@@ -62,8 +62,8 @@
 
     * a **map** (dictionary, table, hash table, hash map) to store key-token pairs
         * the `def` function will let us define our own constants and functions
-            * ⚠️ **when defining a new constant using `def`, you prefix the name with a `/`**, for example `/pi`
-                * after the constant has been defined, you use it without a slash, for example, `pi` 
+            * ⚠️ **when defining a new constant using `def`, you prefix the name with a `/`**, like `/pi`
+                * after the constant has been defined, you use it without a slash, like `pi` 
             * given the teeny tiny PostScript program `/pi 3.14 def pi`, a working interpreter...
                 * sees `/pi` (with a slash) --> pushes `pi` onto the stack
                 * sees `3.14` --> pushes `3.14` onto the stack
