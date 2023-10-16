@@ -17,9 +17,9 @@
     * a **double** like `4.0`
     * a **String**, including...
         * built-in PostScript **functions** like `def`, `add`, `sub`, `mul`, `sqrt`, `eq`, `exch`, `dup`  
-        * other (non-built-in) **keys**
-            * the first occurrence of a key must start with a `'/'`, like `/pi`
-            * following occurrences of the key do not, like `pi`
+        * any String's that is NOT a built-in function is a **key**
+            * the first occurrence of a key must start with a `/`, like `/pi`
+            * following occurrences of the key do not need to start with a `/`, like `pi`
     * a **list** of tokens like `[dup, mul, exch, dup, mul, add, sqrt]`
         * we will use these to define our own functions!
 
