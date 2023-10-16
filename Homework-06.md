@@ -29,7 +29,7 @@
             * given the teeny tiny PostScript program `2.0 3.0 add`, an interpreter...
                 * sees `2.0` --> **pushes** `2.0` onto the stack
                 * sees `3.0` --> **pushes** `3.0` onto the stack
-                * sees `add` --> **pops** `3.0` off of the stack, pops `2.0` from the stack, computes `3.0 + 2.0 = 5.0`, and pushes `5.0` onto the stack
+                * sees `add` --> **pops** `3.0` off of the stack, pops `2.0` from the stack, computes `3.0 + 2.0 -> 5.0`, and pushes `5.0` onto the stack
                     ```
                     --- BEGIN INTERPRETING [2.0, 3.0, add] ----------
 
