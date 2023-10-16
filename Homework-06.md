@@ -363,7 +363,7 @@ stack
 
 ## [PostScript Reference (`Control + F` / `⌘ + F` is your friend)](https://personal.math.ubc.ca/~cass/courses/ps.html)
 * 🚨 The order of arguments can be confusing.
-    * Consider `sub` which has the following documentation:
+    * Consider `sub`, which has the following documentation:
         ```
         sub
             num1 num2 sub
