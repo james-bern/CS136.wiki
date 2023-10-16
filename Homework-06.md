@@ -533,10 +533,10 @@ class HW06 {
         static final String[] _typeNames = { "boolean", "double", "String", "list" };
         static String stringFromType(int type) { return _typeNames[type]; }
 
-        Token(boolean           value) { type = TYPE_BOOLEAN; _valueIfTypeBoolean = value; } 
-        Token(double            value) { type = TYPE_DOUBLE;  _valueIfTypeDouble  = value; }
-        Token(String            value) { type = TYPE_STRING;  _valueIfTypeString  = value; }
-        Token(ArrayList<Token>  value) { type = TYPE_LIST;    _valueIfTypeList    = value; }
+        Token(boolean          value) { type = TYPE_BOOLEAN; _valueIfTypeBoolean = value; } 
+        Token(double           value) { type = TYPE_DOUBLE;  _valueIfTypeDouble  = value; }
+        Token(String           value) { type = TYPE_STRING;  _valueIfTypeString  = value; }
+        Token(ArrayList<Token> value) { type = TYPE_LIST;    _valueIfTypeList    = value; }
 
         public String toString() {
             if (type == TYPE_BOOLEAN) { return "" + _valueIfTypeBoolean; }
