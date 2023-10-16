@@ -65,7 +65,7 @@
             * given the teeny tiny PostScript program `/pi 3.14 def pi`, an interpreter...
                 * sees `/pi` (with a slash) --> pushes `pi` onto the stack
                 * sees `3.14` --> pushes `3.14` on to the stack
-                * sees `def` --> pops `3.14` off of the stack, pops `pi` from the stack, and **puts** the key-value pair `(pi, 3.14)` in the map
+                * sees `def` --> pops `3.14` off of the stack, pops `pi` from the stack, and **puts** the key-value pair `(pi, 3.14)` into the map
                 * sees `pi` (without a slash) --> **gets** the value corresponding to `pi` from the map (`3.14`), pushes `3.14` onto the stack
 
                    ```
