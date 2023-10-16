@@ -403,7 +403,7 @@ class HW03 extends App {
                     bullets[bulletIndex].position = new Vector2(turret.position); // copy constructor (instead of just referring to the same Vector2 object)
                     bullets[bulletIndex].velocity = Vector2.directionVectorFrom(turret.position, player.position);
                     bullets[bulletIndex].radius = 2.0;
-                    bullets[bulletIndex].color = new Vector3(turret.color);
+                    bullets[bulletIndex].color = new Vector3(Vector3.yellow);
                     bullets[bulletIndex].alive = true;
                     bullets[bulletIndex].age = 0;
                     bullets[bulletIndex].type = Bullet.TYPE_TURRET;
