@@ -483,14 +483,18 @@ if (any.type == Token.TYPE_BOOLEAN) {
 
 # Specification
 * **To get a B:**
-    * Implement an `interpret(Token token);` that can successfully run the first two example programs.
+    * ✅ Implement an `interpret(Token token);` that can successfully run the first two example programs.
+       * ✅ Check your output against the example programs described above in this writeup.
+       * 🚨 Start simple! `5.0` is a great program! All it does is push `5.0` onto the stack.
+       * 🚨 Get the first example program working first!
+       * 🚨 Only implement what you need!
 
 * **To get an A:**
-    * Implement an `interpret(Token token);` that can successfully run all three example programs.
+    * ✅ Implement an `interpret(Token token);` that can successfully run all three example programs.
 
 * **To get an S:**
-    * Implement everything above.
-    * Write a Postscript program that...
+    * ✅ Implement everything above.
+    * ✅ Write a Postscript program that...
         1. Defines a custom function `is_prime` using `def` (you may implement and use any standard PostScript commands from the reference, e.g., `if`, `mod`).
             ```
             is_prime
@@ -499,7 +503,7 @@ if (any.type == Token.TYPE_BOOLEAN) {
             ```
         1. Calls `is_prime` on `2`, `3`, `33`, and `37`
             * Or, if you're feeling really ambitious, uses some sort of PostScript for loop or something to call `is_prime` on the first `100` numbers 
-    * Implement an `interpret(Token token);` that can successfully run the PostScript program you wrote :D
+    * ✅ Implement an `interpret(Token token);` that can successfully run the PostScript program you wrote :D
 
 # Submission Instructions
 * Self-grade your assignment according to the rubric and put your grade in a comment at the top of your code file (if you scored lower than a B, just put C).
