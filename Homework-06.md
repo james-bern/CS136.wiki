@@ -2,13 +2,15 @@
 
 # README (Before Lab)
 
-## PostScript Overview
+## Overview
+### PostScript
 * PostScript is a cool programming language.
     * Like Python, it is an **interpreted language**.
         * PostScript programs are not compiled.
         * Instead, they are _interpreted_ by another program called an **interpreter**
-            * In this homework, we will write the world's simplest PostScript interpreter! 🎉
+            * In this homework, you will write a simple but very real PostScript interpreter! 🎉 (Some features not included.)
 
+### Tokens
 * Our PostScript interpreter will interpret one **token** at a time. Tokens include...
     * **booleans** like `true` and `false`
     * **doubles** like `4.0`
@@ -20,22 +22,84 @@
     * **lists** of tokens
         * this one is kind of weird and will be used to define our own functions
 
+### Stack and Map
 * Our PostScript interpreter uses 2 data structures:
     * a **stack** to store tokens we're still working with
         * the `add` function pops two tokens (which must be doubles) from the stack, adds them together, and pushes the result to the stack
             * given the teeny tiny PostScript program `2.0 3.0 add`, an interpreter...
-                * sees `2.0` --> **pushes** `2.0` on to the stack
-                * sees `3.0` --> **pushes** `3.0` on to the stack
+                * sees `2.0` --> **pushes** `2.0` onto the stack
+                * sees `3.0` --> **pushes** `3.0` onto the stack
                 * sees `add` --> **pops** `3.0` off of the stack, pops `2.0` from the stack, computes `3.0 + 2.0 = 5.0`, and pushes `5.0` onto the stack
+                    ```
+                    --- BEGIN INTERPRETING [2.0, 3.0, add] ----------
+
+                    > 2.0
+
+                    2.0
+                    ----- 
+                    stack
+
+
+                    > 3.0
+
+                    3.0
+                    2.0
+                    ----- 
+                    stack
+
+
+                    > add
+
+                    5.0
+                    ----- 
+                    stack
+
+
+                    --- END INTERPRETING [2.0, 3.0, add] ------------
+                    ```
 
     * a **map** (dictionary, table, hash table, hash map) to store key-token pairs
         * the `def` function will let us define our own constants and functions
-            * ⚠️ **when defining a new constant using `def`, the name of the constant is prefixed with a `/`**
-                * given the teeny tiny PostScript program `/pi 3.14 def`, an interpreter...
-                    * sees `/pi` (with a slash) --> pushes `pi` onto the stack
-                    * sees `3.14` --> pushes `3.14` on to the stack
-                    * sees `def` --> pops `3.14` off of the stack, pops `pi` from the stack, and **puts** the key-value pair `(pi, 3.14)` in the map
-                    * NOTE: in the future, when the interpreter sees `pi` (no slash), it will **get** the value corresponding to `pi` from the map (`3.14`) and pushes it onto the stack
+            * ⚠️ **when defining a new constant using `def`, the name of the constant is prefixed with a `/`**; otherwise it is not
+            * given the teeny tiny PostScript program `/pi 3.14 def pi`, an interpreter...
+                * sees `/pi` (with slash) --> pushes `pi` onto the stack
+                * sees `3.14` --> pushes `3.14` on to the stack
+                * sees `def` --> pops `3.14` off of the stack, pops `pi` from the stack, and **puts** the key-value pair `(pi, 3.14)` in the map
+                * sees `pi` (no slash) --> **gets** the value corresponding to `pi` from the map (`3.14`), pushes `3.14` onto the stack
+
+                   ```
+                    --- BEGIN INTERPRETING [/pi, 3.14, def, pi] ----------
+
+                    > /pi
+
+                    pi
+                    ----- 
+                    stack
+
+
+                    > 3.14
+
+                    3.14
+                    pi
+                    ----- 
+                    stack
+
+
+                    > def
+
+                    ----- 
+                    stack
+                     + map {pi=3.14}
+
+                    > pi
+
+                    3.14
+                    ----- 
+                    stack
+                     + map {pi=3.14}
+
+                    --- END INTERPRETING [/pi, 3.14, def, pi] ------------
+                   ```
 
 ## Longer Examples
 ### basics: (5 - 2) == 3
