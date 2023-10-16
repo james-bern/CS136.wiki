@@ -175,9 +175,6 @@ if (any.type == Token.TYPE_BOOLEAN) {
 * **Upload** your code file to GradeScope by the due date.
 * Go over your code with Jim or a Grading TA in Lab.
     * **If you are trying for an S, you must demo to Jim.**
-    * **Code Review Checklist**
-        * Reasonable use of provided API.
-        * Very little repetition.
 
 ## examples
 ### basics: (5 - 2) == 3
