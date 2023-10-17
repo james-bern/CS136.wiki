@@ -501,9 +501,12 @@ if (any.type == Token.TYPE_BOOLEAN) {
        * 🚨 Start simple! `5.0` is a great program! All it should do is push `5.0` onto the stack.
        * 🚨 Get the first example program working first!
        * 🚨 Only implement what you need!
+          * The first example uses these built-in functions: `sub` and `eq`
+          * The second example uses these built-in functions: `add`, `/myKeyName ... def`, and `myKeyName`
 
 * **To get an A:**
     * ✅ Implement an `interpret(Token token);` that can successfully run all three example programs.
+       * The third example uses these built-in functions: `dup`, `mul`, `exch`, `add`, `sqrt`, `/myKeyName ... def`, and `myKeyName`
 
 * **To get an S:**
     * ✅ Implement everything above.
