@@ -657,7 +657,7 @@ class HW06 {
         }
 
         void interpret(Token token) {
-            // TODO: Implement this function.
+            // TODO: Implement this function (if-else if is your friend!)
             // NOTE: Resist the urge to write "helper functions." First make sure you actually need them!
             // NOTE: You can get an A with ~50 lines of code.
             //       (But feel free to use more. Just not like...way more.)
