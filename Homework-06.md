@@ -635,7 +635,7 @@ class HW06 {
             for (Token token : tokens) {
                 if (PRINT_TOKEN) { System.out.println("> " + token + "\n"); }
                 interpret(token);
-                if (PRINT_STACK_AND_MAP) { stackPrint(); System.out.println("----- \nstack"); if (_map.size() > 0) { System.out.print(" + map "); } System.out.println("\n"); }
+                if (PRINT_STACK_AND_MAP) { stackPrint(); System.out.println("----- \nstack"); if (_map.size() > 0) { System.out.print(" + map "); } mapPrint(); System.out.println("\n"); }
             }
             if (PRINT_BEGIN_AND_END_INTERPRETING) { System.out.println("--- END INTERPRETING " + tokens + " ------------"); }
         }
