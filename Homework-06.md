@@ -538,10 +538,10 @@ import java.util.*;
 class HW06 {
     static class Token {
         int type;
-        private boolean           _valueIfTypeBoolean;
-        private double            _valueIfTypeDouble;
-        private String            _valueIfTypeString;
-        private ArrayList<Token>  _valueIfTypeList;
+        private boolean          _valueIfTypeBoolean;
+        private double           _valueIfTypeDouble;
+        private String           _valueIfTypeString;
+        private ArrayList<Token> _valueIfTypeList;
 
         static final int TYPE_BOOLEAN = 0;
         static final int TYPE_DOUBLE  = 1;
@@ -564,10 +564,10 @@ class HW06 {
             return "";
         }
 
-        boolean           getBoolean() { assert type == TYPE_BOOLEAN : "Token type is " + stringFromType(type); return _valueIfTypeBoolean; }
-        double            getDouble()  { assert type == TYPE_DOUBLE  : "Token type is " + stringFromType(type); return _valueIfTypeDouble;  }
-        String            getString()  { assert type == TYPE_STRING  : "Token type is " + stringFromType(type); return _valueIfTypeString;  }
-        ArrayList<Token>  getList()    { assert type == TYPE_LIST    : "Token type is " + stringFromType(type); return _valueIfTypeList;    }
+        boolean          getBoolean() { assert type == TYPE_BOOLEAN : "Token type is " + stringFromType(type); return _valueIfTypeBoolean; }
+        double           getDouble()  { assert type == TYPE_DOUBLE  : "Token type is " + stringFromType(type); return _valueIfTypeDouble;  }
+        String           getString()  { assert type == TYPE_STRING  : "Token type is " + stringFromType(type); return _valueIfTypeString;  }
+        ArrayList<Token> getList()    { assert type == TYPE_LIST    : "Token type is " + stringFromType(type); return _valueIfTypeList;    }
 
         static ArrayList<Token> tokenize(String postScriptProgram) {
             ArrayList<Token> result = new ArrayList<>();
@@ -604,11 +604,11 @@ class HW06 {
             _map = new HashMap<>();
         }
 
-        Token             stackPopToken()   { assert _stack.size() > 0 : "can't pop; stack is empty"; return _stack.pop(); }
-        boolean           stackPopBoolean() { Token token = stackPopToken(); return token.getBoolean(); }
-        double            stackPopDouble()  { Token token = stackPopToken(); return token.getDouble();  }
-        String            stackPopString()  { Token token = stackPopToken(); return token.getString();  }
-        ArrayList<Token>  stackPopList()    { Token token = stackPopToken(); return token.getList();  }
+        Token            stackPopToken()   { assert _stack.size() > 0 : "can't pop; stack is empty"; return _stack.pop(); }
+        boolean          stackPopBoolean() { Token token = stackPopToken(); return token.getBoolean(); }
+        double           stackPopDouble()  { Token token = stackPopToken(); return token.getDouble();  }
+        String           stackPopString()  { Token token = stackPopToken(); return token.getString();  }
+        ArrayList<Token> stackPopList()    { Token token = stackPopToken(); return token.getList();  }
 
         void stackPush(Token            token) { _stack.push(token);            }
         void stackPush(boolean          value) { _stack.push(new Token(value)); }
@@ -631,17 +631,12 @@ class HW06 {
             boolean PRINT_TOKEN = true;
             boolean PRINT_STACK_AND_MAP = true; // NOTE: only prints map if nonempty
             boolean PRINT_BEGIN_AND_END_INTERPRETING = true;
-
             if (PRINT_BEGIN_AND_END_INTERPRETING) { System.out.println("--- BEGIN INTERPRETING " + tokens + " ----------\n\n"); }
-
             for (Token token : tokens) {
                 if (PRINT_TOKEN) { System.out.println("> " + token + "\n"); }
-
                 interpret(token);
-
                 if (PRINT_STACK_AND_MAP) { stackPrint(); System.out.println("----- \nstack"); if (_map.size() > 0) { System.out.print(" + map "); } System.out.println("\n"); }
             }
-
             if (PRINT_BEGIN_AND_END_INTERPRETING) { System.out.println("--- END INTERPRETING " + tokens + " ------------"); }
         }
 
