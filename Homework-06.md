@@ -604,7 +604,6 @@ class HW06 {
             _map = new HashMap<>();
         }
 
-
         Token             stackPopToken()   { assert _stack.size() > 0 : "can't pop; stack is empty"; return _stack.pop(); }
         boolean           stackPopBoolean() { Token token = stackPopToken(); return token.getBoolean(); }
         double            stackPopDouble()  { Token token = stackPopToken(); return token.getDouble();  }
@@ -623,43 +622,27 @@ class HW06 {
             for (int i = tmp.size() - 1; i >= 0; --i) { System.out.println(tmp.get(i)); }
         }
 
-
         boolean mapContainsKey(String key) { return _map.containsKey(key); }
         void mapPut(String key, Token value) { _map.put(key, value); }
         Token mapGet(String key) { assert mapContainsKey(key); return _map.get(key); }
         void mapPrint() { System.out.println(_map); }
 
-
         void interpret(ArrayList<Token> tokens) {
             boolean PRINT_TOKEN = true;
-            boolean PRINT_STACK_AND_MAP = true;
+            boolean PRINT_STACK_AND_MAP = true; // NOTE: only prints map if nonempty
             boolean PRINT_BEGIN_AND_END_INTERPRETING = true;
 
-            if (PRINT_BEGIN_AND_END_INTERPRETING) {
-                System.out.println("--- BEGIN INTERPRETING " + tokens + " ----------\n\n");
-            }
+            if (PRINT_BEGIN_AND_END_INTERPRETING) { System.out.println("--- BEGIN INTERPRETING " + tokens + " ----------\n\n"); }
 
             for (Token token : tokens) {
-                if (PRINT_TOKEN) {
-                    System.out.println("> " + token + "\n");
-                }
+                if (PRINT_TOKEN) { System.out.println("> " + token + "\n"); }
 
                 interpret(token);
 
-                if (PRINT_STACK_AND_MAP) {
-                    // only prints map if nonempty
-                    stackPrint();
-                    System.out.println("----- \nstack");
-                    if (_map.size() > 0) {
-                        System.out.print(" + map ");
-                    }
-                    System.out.println("\n");
-                }
+                if (PRINT_STACK_AND_MAP) { stackPrint(); System.out.println("----- \nstack"); if (_map.size() > 0) { System.out.print(" + map "); } System.out.println("\n"); }
             }
 
-            if (PRINT_BEGIN_AND_END_INTERPRETING) {
-                System.out.println("--- END INTERPRETING " + tokens + " ------------");
-            }
+            if (PRINT_BEGIN_AND_END_INTERPRETING) { System.out.println("--- END INTERPRETING " + tokens + " ------------"); }
         }
 
         void interpret(Token token) {
@@ -667,6 +650,7 @@ class HW06 {
             // NOTE: Resist the urge to write "helper functions." First make sure you actually need them!
             // NOTE: You can get an A with ~50 lines of code.
             //       (But feel free to use more. Just not like...way more.)
+
         }
     }
 
