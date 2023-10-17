@@ -531,6 +531,8 @@ if (any.type == Token.TYPE_BOOLEAN) {
 
 # Starter Code
 ```java
+// TODO: Before changing/adding anything, Compile and Run this code!
+
 import java.util.*;
 
 class HW06 {
