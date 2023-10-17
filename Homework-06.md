@@ -631,13 +631,13 @@ class HW06 {
             boolean PRINT_TOKEN = true;
             boolean PRINT_STACK_AND_MAP = true; // NOTE: only prints map if nonempty
             boolean PRINT_BEGIN_AND_END_INTERPRETING = true;
-            if (PRINT_BEGIN_AND_END_INTERPRETING) { System.out.println("--- BEGIN INTERPRETING " + tokens + " ----------\n\n"); }
+            if (PRINT_BEGIN_AND_END_INTERPRETING) { System.out.println("\n- BEGIN INTERPRETING " + tokens + " -\n\n"); }
             for (Token token : tokens) {
                 if (PRINT_TOKEN) { System.out.println("> " + token + "\n"); }
                 interpret(token);
                 if (PRINT_STACK_AND_MAP) { stackPrint(); System.out.println("----- \nstack"); if (_map.size() > 0) { System.out.print(" + map "); mapPrint(); } System.out.println("\n"); }
             }
-            if (PRINT_BEGIN_AND_END_INTERPRETING) { System.out.println("--- END INTERPRETING " + tokens + " ------------"); }
+            if (PRINT_BEGIN_AND_END_INTERPRETING) { System.out.println("-- END INTERPRETING " + tokens + " --\n\n"); }
         }
 
         void interpret(Token token) {
