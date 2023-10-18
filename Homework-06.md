@@ -527,7 +527,7 @@ if (any.type == Token.TYPE_BOOLEAN) {
         1. Calls `is_prime` on `2`, `3`, `33`, and `37`
             * Or, if you're feeling really ambitious, uses some sort of PostScript for loop or something to call `is_prime` on the first `100` numbers 
     * ✅ Implement an `interpret(Token token);` that can successfully run the PostScript program you wrote :D
-        ✅ You may also have to extend/modify `tokenize(...)`. 🙂👍
+        * ✅ You may also have to extend/modify `tokenize(...)`. 🙂👍
 
 # Submission Instructions
 * Self-grade your assignment according to the rubric and put your grade in a comment at the top of your code file (if you scored lower than a B, just put C).
