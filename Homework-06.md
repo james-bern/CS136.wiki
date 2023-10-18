@@ -424,7 +424,7 @@ if (string.equals("sub")) {
     * Static method to "tokenize" a PostScript program (turn it into a list of tokens).
 ```java
 class Token {
-    int type; // type of Token; can be TYPE_BOOLEAN, TYPE_DOUBLE, TYPE_STRING, TYPE_LIST
+    int type; // type of Token; can be Token.TYPE_BOOLEAN, Token.TYPE_DOUBLE, Token.TYPE_STRING, Token.TYPE_LIST
 
     Token(boolean          value); // creates a new boolean type token with given value
     Token(double           value); // creates a new double  type token with given value
