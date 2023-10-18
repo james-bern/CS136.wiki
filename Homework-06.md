@@ -3,8 +3,8 @@
 # README (Before Lab)
 
 ## Overview
-### Review: Checking Equality
-* For checking equality between String's, do NOT use the `==`.
+### ⚠️ Review: Checking Equality
+* ⚠️ For checking equality between String's, do NOT use the `==`.
     * Instead, use `string.equals("sub")`.
 * For checking (approximate) equality between double's, do NOT use `==`.
     * Instead, use `Math.abs(num - 5.0) < 0.0001`.
