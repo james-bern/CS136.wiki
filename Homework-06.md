@@ -579,6 +579,7 @@ class HW06 {
             ArrayList<Token> list = null;
             ArrayList<Token> target = result;
             Scanner scanner = new Scanner(postScriptProgram);
+            scanner.useLocale(Locale.US);
             while (scanner.hasNext()) {
                 if (scanner.hasNextDouble()) {
                     target.add(new Token(scanner.nextDouble()));
