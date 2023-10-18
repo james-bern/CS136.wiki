@@ -89,8 +89,6 @@
     * **S** (A+): A-tier homework that goes above and beyond (either by completing a challenging extra credit question or by pushing the regular assignment further than anticipated)
 
 ## Exams
-<!--in TPL (Physics) 203-->
-
 * The **midterm and final exams** will be in-person, on-paper exams with no notes permitted.
     * The **final** is scheduled will be Wednesday, December 13, 9:30 am. <!--One student taking it 11th-->
     * A **practice exam** is linked on the course home page. You are encouraged to complete it as we go.
