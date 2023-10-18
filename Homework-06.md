@@ -3,12 +3,17 @@
 # README (Before Lab)
 
 ## Overview
+### Review: Checking Equality
+* For checking equality between String's, do NOT use the `==`.
+    * Instead, use `string.equals("sub")`.
+* For checking (approximate) equality between double's, do NOT use `==`.
+    * Instead, use `Math.abs(num - 5.0) < 0.0001`.
 ### PostScript
 * PostScript is a cool programming language.
     * Here is an example of a tiny PostScript program: `2.0 3.0 add`
     * Like Python, PostScript is an **interpreted language**.
         * PostScript programs are NOT compiled.
-        * Instead, they are _interpreted_ by another program called an **interpreter**
+        * Instead, they are _interpreted_ by another program called an **interpreter**.
             * In this homework, you will write a simple but very real PostScript interpreter! 🎉 (Some features not included.)
 
 ### Tokens
