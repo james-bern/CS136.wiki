@@ -367,6 +367,7 @@ stack
 ```
 
 ## [PostScript Reference (`Control + F` / `⌘ + F` is your friend)](https://personal.math.ubc.ca/~cass/courses/ps.html)
+* 🚨 In the reference, `num` is `double`, `bool` is `boolean`, `proc` is `list`.
 * 🚨 **The order of arguments in the Documentation can be confusing!**
     * Consider `sub`, which has the following documentation:
         ```
