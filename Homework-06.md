@@ -8,6 +8,19 @@
     * Instead, use `string.equals("sub")`.
 * For checking (approximate) equality between double's, do NOT use `==`.
     * Instead, use `Math.abs(num - 5.0) < 0.0001`.
+### Review: `if-else if-...-else
+* This may be a useful pattern for this lab :)
+```java
+if (...) {
+
+} else if (...) {
+
+} else if (...) {
+
+} else {
+
+}
+```
 ### PostScript
 * PostScript is a cool programming language.
     * Here is an example of a tiny PostScript program: `2.0 3.0 add`
