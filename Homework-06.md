@@ -479,7 +479,8 @@ stackPush(new Token(1.0));
 ```
 #### Special-purpose vs. General-purpose `stackPop*()` functions
 * If you know the token you're about to pop must be, e.g., type `double` (e.g., when handling the `sub` command), then you should call `stackPopDouble()`
-    * `stackPopDouble()` calls `stackPopToken()` and returns the result of calling `getDouble()` on it (NOTE: `getDouble()` asserts the Token on top of the stack is of type `double` before popping it)
+    * `stackPopDouble()` calls `stackPopToken()` and returns the result of calling `getDouble()` on it
+        * **Note:** `getDouble()` asserts the Token on top of the stack is of type `double` before popping it
 ```java
 double num = stackPopDouble();
 ```
