@@ -369,7 +369,7 @@ class HW07 {
     }
     static Random _random = new Random(0);
 
-    // pass true for removeExcessWhiteSpace to condense multiple spaces and newlines into a single space
+    // pass true for removeExcessWhiteSpace to condense multiple contiguous spaces and newlines into a single space
     static String readTxtFileIntoString(String fileName, boolean removeExcessWhiteSpace) {
         String result = null;
         try {
