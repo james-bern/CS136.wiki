@@ -133,8 +133,9 @@ Notes:
 * `Edit` -> `Preferences`
     * `Miscellaneous`
         * 🚨 `Indent Level` -> `4`
+        * `Keep Emacs-style Backup Files` -> Uncheck box.
     * `Display Options`
-        * `Show All Line Numbers` -> Check box.
+        * 🚨 `Show All Line Numbers` -> Check box.
         * **Mac:** (Optional) `Look and Feel` -> Select `Nimbus`.
     * `Fonts`
         * Set all font sizes to `14` (or a bigger number if `14` is too small for you to read comfortably)

@@ -24,7 +24,7 @@ class Tut06 {
             return list.size();
         }
 
-        void push(String string) {
+        void push(String element) {
         }
 
         String pop() {
@@ -54,7 +54,7 @@ class Tut06 {
             return list.size();
         }
 
-        void add(String string) {
+        void add(String element) {
         }
 
         String remove() {

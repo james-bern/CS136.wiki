@@ -3,12 +3,30 @@
 # README (Before Lab)
 
 ## Overview
+### ⚠️ Review: Checking Equality
+* ⚠️ For checking equality between String's, do NOT use the `==`.
+    * Instead, use `string.equals("sub")`.
+* For checking (approximate) equality between double's, do NOT use `==`.
+    * Instead, use `Math.abs(num - 5.0) < 0.0001`.
+### Review: `if-else if-...-else
+* This may be a useful pattern for this lab :)
+```java
+if (...) {
+
+} else if (...) {
+
+} else if (...) {
+
+} else {
+
+}
+```
 ### PostScript
 * PostScript is a cool programming language.
     * Here is an example of a tiny PostScript program: `2.0 3.0 add`
     * Like Python, PostScript is an **interpreted language**.
         * PostScript programs are NOT compiled.
-        * Instead, they are _interpreted_ by another program called an **interpreter**
+        * Instead, they are _interpreted_ by another program called an **interpreter**.
             * In this homework, you will write a simple but very real PostScript interpreter! 🎉 (Some features not included.)
 
 ### Tokens
@@ -20,6 +38,7 @@
         * any String's that is NOT a built-in function is a **key**
     * a **list** of tokens like `[dup, mul, exch, dup, mul, add, sqrt]`
         * (that whole list is one token!)
+        * a list is (only) used to define a custom function 🙂👍
 
 ### Stack and Map
 * Our interpreter uses 2 data structures:
@@ -362,6 +381,7 @@ stack
 ```
 
 ## [PostScript Reference (`Control + F` / `⌘ + F` is your friend)](https://personal.math.ubc.ca/~cass/courses/ps.html)
+* 🚨 In the reference, `num` is `double`, `bool` is `boolean`, `any` is (some) `Token`, `proc` is `list`.
 * 🚨 **The order of arguments in the Documentation can be confusing!**
     * Consider `sub`, which has the following documentation:
         ```
@@ -418,7 +438,7 @@ if (string.equals("sub")) {
     * Static method to "tokenize" a PostScript program (turn it into a list of tokens).
 ```java
 class Token {
-    int type; // type of Token; can be TYPE_BOOLEAN, TYPE_DOUBLE, or TYPE_STRING
+    int type; // type of Token; can be Token.TYPE_BOOLEAN, Token.TYPE_DOUBLE, Token.TYPE_STRING, Token.TYPE_LIST
 
     Token(boolean          value); // creates a new boolean type token with given value
     Token(double           value); // creates a new double  type token with given value
@@ -473,7 +493,8 @@ stackPush(new Token(1.0));
 ```
 #### Special-purpose vs. General-purpose `stackPop*()` functions
 * If you know the token you're about to pop must be, e.g., type `double` (e.g., when handling the `sub` command), then you should call `stackPopDouble()`
-    * `stackPopDouble()` calls `stackPopToken()`, asserts the result is of type `double`, and returns the result of calling `getDouble()` on it.
+    * `stackPopDouble()` calls `stackPopToken()` and returns the result of calling `getDouble()` on it
+        * **Note:** `getDouble()` asserts the Token on top of the stack is of type `double` before popping it
 ```java
 double num = stackPopDouble();
 ```
@@ -521,6 +542,7 @@ if (any.type == Token.TYPE_BOOLEAN) {
         1. Calls `is_prime` on `2`, `3`, `33`, and `37`
             * Or, if you're feeling really ambitious, uses some sort of PostScript for loop or something to call `is_prime` on the first `100` numbers 
     * ✅ Implement an `interpret(Token token);` that can successfully run the PostScript program you wrote :D
+        * ✅ You may also have to extend/modify `tokenize(...)`. 🙂👍
 
 # Submission Instructions
 * Self-grade your assignment according to the rubric and put your grade in a comment at the top of your code file (if you scored lower than a B, just put C).
@@ -574,6 +596,7 @@ class HW06 {
             ArrayList<Token> list = null;
             ArrayList<Token> target = result;
             Scanner scanner = new Scanner(postScriptProgram);
+            scanner.useLocale(Locale.US);
             while (scanner.hasNext()) {
                 if (scanner.hasNextDouble()) {
                     target.add(new Token(scanner.nextDouble()));
