@@ -38,6 +38,7 @@ if (...) {
         * any String's that is NOT a built-in function is a **key**
     * a **list** of tokens like `[dup, mul, exch, dup, mul, add, sqrt]`
         * (that whole list is one token!)
+        * a list is (only) used to define a custom function 🙂👍
 
 ### Stack and Map
 * Our interpreter uses 2 data structures:
