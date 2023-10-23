@@ -301,7 +301,7 @@ If the source text is a big ol' loop, then it has no (dead) end. 🙂👍
 * **To get a A:**
     * Implement a working text generator.
         * Generate 100 characters from `sourceText = "aaaabbbb"` with `windowLength = 3` and verify for yourself it looks "right."
-        * Generate 1000 characters `sourceText = Helpers.readTxtFileIntoString("HW07.java", false)` with `windowLength = 6` and verify for yourself it looks "right."
+        * Generate 1000 characters `sourceText = readTxtFileIntoString("HW07.java", false)` with `windowLength = 6` and verify for yourself it looks "right."
     * Pass your code review.
 
 # Submission Instructions
@@ -348,7 +348,7 @@ class HW07 {
         String sourceText = "aaaabbbb";
         // String sourceText = "bananas";
         // String sourceText = "red leather yellow leather ";
-        // String sourceText = Helpers.readTxtFileIntoString("HW07.java", false);
+        // String sourceText = readTxtFileIntoString("HW07.java", false);
 
         int windowLength = 3;
         int numberOfCharactersToGenerate = 8;
