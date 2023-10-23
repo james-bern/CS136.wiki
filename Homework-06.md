@@ -605,7 +605,7 @@ class HW06 {
                 } else {
                     String string = scanner.next().trim();
                     if (string.equals("{")) {
-                        list = new ArrayList<Token>()
+                        list = new ArrayList<Token>();
                         target = list;
                     } else if (string.equals("}")) {
                         target = result;
