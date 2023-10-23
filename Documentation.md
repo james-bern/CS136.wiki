@@ -418,6 +418,7 @@ static int getIntFromUser() {
 static double lerp(double t, double a, double b) {
     return (1.0 - t) * a + t * b;
 }
+```
 ```java
 static boolean areApproximatelyEqual(double a, double b) {
     return Math.abs(a - b) < 1e-5;
