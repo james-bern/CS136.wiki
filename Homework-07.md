@@ -301,7 +301,7 @@ If the source text is a big ol' loop, then it has no (dead) end. 🙂👍
     * ✅ Implement a working text generator using the functions provided.
         * ✅ `buildFrequencyTables(...)`
         * ✅ `sampleFrequencyTable(...)`
-            * 🚨 Code does NOT build any massive arrays of characters in order to implement `sampleFrequencyTable(...)`.
+            * 🚨 You should NOT need to build any massive arrays of characters in order to do this.
         * ✅ `generateText(...)`
     * Test your full pipeline in `main(...)`.
         * Generate 100 characters from `sourceText = "aaaabbbb"` with `windowLength = 3` and verify for yourself it looks "right."
