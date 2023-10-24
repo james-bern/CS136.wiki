@@ -82,7 +82,9 @@ class Tut07HashMap {
 } 
 ```
 
-## Use your own custom hash function instead of the build in `object.hashCode()` and compare how many collisions you get. Can you design a really good hash function for this problem? Can you design a really bad one?
+## Custom hash functions.
+Use your own custom hash function instead of the build in `object.hashCode()` and compare how many collisions you get. Can you design a really good hash function for this problem? Can you design a really bad one?
 
-## Once a hash map gets too full, it stops being as fast. This is because we waste a bunch of time looking through array lists. **Load factor** is the technical term for how full a hash map is. Add a method called `resize()` that doubles the number of buckets. Automatically call this function inside of `put(...)` if the load factor is high enough (NOTE: you may want to add an instance variable `int size;` that tells you how many elements are currently stored in the hash map).
+## `resize()`
+Once a hash map gets too full, it stops being as fast. This is because we waste a bunch of time looking through array lists. **Load factor** is the technical term for how full a hash map is. Add a method called `resize()` that doubles the number of buckets. Automatically call this function inside of `put(...)` if the load factor is high enough (NOTE: you may want to add an instance variable `int size;` that tells you how many elements are currently stored in the hash map).
 * 🚨 This question is trickier than it sounds! You will need to **rehash** all the elements, because a key's bucket index `Math.floorMod(key.hashCode(), buckets.length)` is a function of the number of buckets!
