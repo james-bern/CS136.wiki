@@ -17,7 +17,7 @@ Imagine you want a computer to write you a book, one `char` at a time. Here is o
 ### `buildFrequencyTables(...)`
 
 * `String sourceText;` is the text the computer read beforehand. It could be the entirety of Moby Dick, or it could literally just be the string `"bananas"`. Remember that song Hollaback Girl? I sure do.
-* The process of the computer "reading" works like this. The computer **samples** the source text by moving a **window** that is **int windowLength;** many characters wide along the source text. For example, if `sourceText = "bananas"` and `windowLength = 3`, then our first substring would be `"ban"`, our second window substring would be `"ana"`, our third substring would be `"nan"`, and so on.  Here's a picture:
+* The process of the computer "reading" works like this. The computer **samples** the source text by moving a **window** that is **windowLength** many characters wide along the source text. For example, if `sourceText = "bananas"` and `windowLength = 3`, then our first substring would be `"ban"`, our second window substring would be `"ana"`, our third substring would be `"nan"`, and so on.  Here's a picture:
     ```
     > bananas
     > ---
