@@ -69,11 +69,11 @@ Imagine you want a computer to write you a book, one `char` at a time. Here is o
 
     frequencyTables = {ana={s=1, n=1}, nan={a=1}, ban={a=1}}
     ```
-* ✨ **Note:** We must make our sampling "wrap around."
-    * We modify the source text adding its first `windowLength` characters to the source text's end.
+* ✨ **Note:** In practice, we must make our sampling "wrap around."
+    * The easiest way to accomplish this is to modify the source text by appending its first `windowLength` characters to its end.
         * `sourceText += sourceText.substring(0, windowLength);`
-        * This simple pre-processing step would turn `"bananas"` into `"bananasban"` (assuming `windowLength = 3`).
-    * The reason we need to do this is subtle, and we'll talk about it later in the context of a concrete example.
+            * For a window length of 3, this simple pre-processing step would turn `"bananas"` into `"bananasban"`.
+    * The reason we need to do this pre-processing step is very subtle. We will talk about it later on in the README in the context of a concrete example.
 
 ### `sampleFrequencyTable(...)`
 
