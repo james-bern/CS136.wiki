@@ -332,7 +332,7 @@ class HW07Starter {
         return result;
     }
 
-    static char sample(HashMap<Character, Integer> frequencyTable) {
+    static char sampleFrequencyTable(HashMap<Character, Integer> frequencyTable) {
         // TODO
         return 'X';
     }
@@ -340,6 +340,7 @@ class HW07Starter {
     static String generateText(int windowLength, HashMap<String, HashMap<Character, Integer>> frequencyTables, String seed, int numberOfCharactersToGenerate) {
         String result = seed;
         // TODO
+        // NOTE: This function will call sampleFrequencyTable(...)
         return result;
     }
 
