@@ -100,11 +100,13 @@ i 0 1 2 3 4 5 6 7 8 9 10
             cutoff for a
 ```
 For this example...
-* if `i < 7`, then return `'a'`
-* if `i < 8 = (7 + 1)`, then return `b`
-* else (if `i < 10 = (8 + 2)`) return `z`
+* if `i < 5`, then return `'a'`
+* if `i < 8 = (5 + 3)`, then return `'b'`
+* if `i < 10 = (5 + 3 + 2)`, then return `'z'`
 
-This suggests the following pseudocode
+<details>
+<summary>✨HINT (pseudocode) -- Click the triangle to show hint.</summary>
+
 ```
 precompute (find beforehand) totalNumberOfOccurences
 pick i randomly from { 0, 1, ..., getRandomInt(totalNumberOfOccurences) - 1 }
@@ -114,15 +116,17 @@ foreach key in frequencyTable:
     if (i < cutoff):
         return key
 ```
+</details>
 
 
 ### `generateTextFromSeed(...)`
 
-Text generation starts with a **seed**...
-1. grabbing the last `windowLength` characters (suffix) of the generated text,
-1. grabbing the frequency table keyed by that suffix,
-1. randomly sampling a character from that frequency table, and
-1. appending that character to the generated text.
+* Starting your `generatedText` with a **seed** string (a reasonable choice of which is `sourceText.substring(0, windowLength)`)
+* Now repeat the following, `numberOfCharactersToGenerate` times:
+    1. Grab the last `windowLength` characters (suffix) of the generated text.
+    1. Lookup the frequency table keyed by that suffix.
+    1. Sample a character from that frequency table.
+    1. Append (add) that character to the generated text.
 ```
 ban
 ---^
@@ -143,6 +147,8 @@ banan
 
 * `sourceText = "bananas";` (which we modify to "wrap around", as described above)
 * `windowLength = 3;`
+* `seed = "ban";`
+* `numberOfCharactersToGenerate = 8;`
 
 ### Building Frequency Tables
 
@@ -184,9 +190,6 @@ frequencyTables = {nas={b=1}, asb={a=1}, sba={n=1}, ana={s=1, n=1}, nan={a=1}, b
 ```
 
 ### Generating Text
-
-* `seed = "ban";`
-* `numberOfCharactersToGenerate = 8;`
 
 ```
 ban
