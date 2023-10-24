@@ -2,7 +2,7 @@
 
 # README (Before Lab)
 
-## High-Level Overview
+## Description
 
 Imagine you want a computer to write you a book, one `char` at a time. Here is one way that could work.
 * You provide the computer with a `String seed;` which is how you want the book to start. For example, `String seed = "four sco";` In this case, the length of the seed is `8` (the space counts).
@@ -12,9 +12,9 @@ Imagine you want a computer to write you a book, one `char` at a time. Here is o
 * Next, the computer examines the last `8` characters of the book it's writing, and asks *Hm, what character do I expect to follow `"our scon"`?*
 * The process continues, and in no time at all, you could have `"four scon-mediated cKO approach transforms object is a vertical matrix of NSFormCell objects"` A masterpiece!
 
-## Algorithm
+## Functions
 
-### Building `frequencyTables`
+### `buildFrequencyTables(...)`
 
 * `String sourceText;` is the text the computer read beforehand. It could be the entirety of Moby Dick, or it could literally just be the string `"bananas"`. Remember that song Hollaback Girl? I sure do.
 * The process of the computer "reading" (which the story above just glossed over) works like this. The computer **samples** the source text by moving a **window** that is **int windowLength;** many characters wide along the source text. For example, if `sourceText = "bananas"` and `windowLength = 3`, then our first substring would be `"ban"`, our second window substring would be `"ana"`, our third substring would be `"nan"`, and so on.  Here's a picture:
@@ -70,7 +70,19 @@ Imagine you want a computer to write you a book, one `char` at a time. Here is o
     frequencyTables = {ana={s=1, n=1}, nan={a=1}, ban={a=1}}
     ```
 
-### Generating Text
+
+### `sampleFrequencyTable(...)`
+
+Imagine sampling a character from the frequency table `{a=2, b=5, x=3}`.
+There are `10` total occurrences of characters in the table.
+That is, the function `sampleFrequencyTable(...)`, called on this frequency table, should return `'a'` 2/10 times, `'b'` 5/10 times, and `'x'` 3/10 times.
+
+A naive solution would be to actually build an `array` of characters `['a', 'a', 'b', 'b', 'b', 'b', 'b', 'x', 'x', 'x']`, and then choose a random int `i` uniformly from the interval [0, array.length), i.e., one of these numbers { 0, 1, 2, ..., array.length - 1 }. Then we just return `array[i]`, and we're done. 🙂
+
+This naive solution will work, but unfortunately it's reaaaaally inefficient (so inefficient that it won't score points 😔).
+
+
+### `generateTextFromSeed(...)`
 
 Text generation works by repeatedly...
 1. grabbing the last `windowLength` characters (suffix) of the generated text,
@@ -92,24 +104,6 @@ bana
 
 banan
 ```
-
-The tricky bit will be implementing this function:
-```
-static char sampleFrequencyTable(HashMap<Character, Integer> frequencyTable) {
-    ...
-}
-```
-Imagine sampling a character from the frequency table `{a=2, b=5, x=3}`.
-There are `10` total occurrences of characters in the table.
-That is, the function `sampleFrequencyTable(...)`, called on this frequency table, should return `'a'` 2/10 times, `'b'` 5/10 times, and `'x'` 3/10 times.
-
-A naive solution would be to actually build an `array` of characters `['a', 'a', 'b', 'b', 'b', 'b', 'b', 'x', 'x', 'x']`, and then choose a random int `i` uniformly from the interval [0, array.length), i.e., one of these numbers { 0, 1, 2, ..., array.length - 1 }. Then we just return `array[i]`, and we're done. 🙂
-
-This naive solution will work, but unfortunately it's reaaaaally inefficient (so inefficient that it won't score points 😔).
-
-You will have to do better!
-
-Good luck! 🎉🤪
 
 ## Complete Example with Details
 
@@ -298,7 +292,7 @@ If the source text is a big ol' loop, then it has no (dead) end. 🙂👍
 
 # Rubric
 * **To get a A:**
-    * ✅ Implement a working text generator using the functions provided.
+    * ✅ Implement the provided functions in order to make a working text generator. **Write code in `main(...)` to test each function as you go!** 
         * ✅ `buildFrequencyTables(...)`
         * ✅ `sampleFrequencyTable(...)`
             * 🚨 You should NOT need to build any massive arrays of characters in order to do this.
