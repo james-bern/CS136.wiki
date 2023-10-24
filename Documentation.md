@@ -203,12 +203,27 @@ System.out.println(queue.remove()); // World
 **A map/dictionary (similar to Python or Lua's dictionary). Internally, this is an array.**
 ```java
 class HashMap<KeyType, ValueType> {
-    void put(KeyType key, ValueType value); // put a key-value pair into the map; overwrites old value if pair already exists
-    Value get(KeyType key); // get the value corresponding to key in the map; returns null if map doesn't contain key
-    int size(); // number of key-value pairs in the map
+    // Put (add, insert) a new key-value pair into the map.
+    // NOTE: Can also be used to update a given key's value.
+    void put(KeyType key, ValueType value); 
+    
+    // Get (lookup) a key's value in the map.
+    // NOTE: Returns null if map doesn't contain key.
+    Value get(KeyType key);
+
+    // Get the (unordered) set of all keys.
+    // NOTE: Use this to iterate through all keys.
+    //       for (KeyType key : map.keySet()) { ... }
+    Set<KeyType> keySet(); 
+
+    // Get the number of key-value pairs currently in the hash map.
+    int size();
+
+    // Return whether the map contains a key-value pair with the specified key.
     boolean containsKey(KeyType key);
-    boolean containsValue(KeyType key);
-    Set<KeyType> keySet(); // set of all keys contained in the hash map; keys are not in any particular order
+
+    // Return whether the map contains a key-value pair with the specified value.
+    boolean containsValue(ValueType value);
 }
 ```
 
