@@ -121,9 +121,9 @@ foreach key in frequencyTable:
 
 ### `generateTextFromSeed(...)`
 
-* Starting your `generatedText` with a **seed** string (a reasonable choice of which is `sourceText.substring(0, windowLength)`)
-* Now repeat the following, `numberOfCharactersToGenerate` times:
-    1. Grab the last `windowLength` characters (suffix) of the generated text.
+* Initialize `generatedText` with a **seed** (`sourceText.substring(0, windowLength)`)
+* Repeat the following, `numberOfCharactersToGenerate` times:
+    1. Grab the last `windowLength` characters (**suffix**) of the generated text.
     1. Lookup the frequency table keyed by that suffix.
     1. Sample a character from that frequency table.
     1. Append (add) that character to the generated text.
