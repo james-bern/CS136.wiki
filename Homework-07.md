@@ -81,7 +81,7 @@ A naive solution would be to actually build an `array` of characters `['a', 'a',
 
 This naive solution will work, but unfortunately it's reaaaaally inefficient (so inefficient that it won't score points 😔).
 
-A better solution is to...
+✨ A better solution is to...
 
 
 ### `generateTextFromSeed(...)`
@@ -111,7 +111,7 @@ banan
 
 * `sourceText = "bananas";`
 * `windowLength = 3;`
-* **Note:** In order to make our sampling "wrap around," we modify the source text adding its first `windowLength` characters to the source text's end. I.e., `sourceText += sourceText.substring(0, windowLength);` After this simple pre-processing step, `sourceText` for this example stores `"bananasban"`. The reason we do this is subtle, and we'll talk about it after your look over the example below.
+* ✨ **Note:** In order to make our sampling "wrap around," we modify the source text adding its first `windowLength` characters to the source text's end. I.e., `sourceText += sourceText.substring(0, windowLength);` After this simple pre-processing step, `sourceText` for this example stores `"bananasban"`. The reason we do this is subtle, and we'll talk about it after your look over the example below.
 
 ### Building Frequency Tables
 
@@ -296,9 +296,9 @@ If the source text is a big ol' loop, then it has no (dead) end. 🙂👍
 * **To get a A:**
     * ✅ Implement the provided functions in order to make a working text generator. **Write code in `main(...)` to test each function as you go!** 
         * ✅ `buildFrequencyTables(...)`
-            * 🚨 You MUST make the source text "wrap around" before building the frequency tables (explanation in the reading).
+            * 🚨 You MUST make the source text "wrap around" before building the frequency tables (✨ explanation in the reading).
         * ✅ `sampleFrequencyTable(...)`
-            * 🚨 You must NOT build any massive arrays of characters in order to do this (explanation in the reading).
+            * 🚨 You must NOT build any massive arrays of characters in order to do this (✨ explanation in the reading).
         * ✅ `generateTextFromSeed(...)`
     * Test your full pipeline in `main(...)`.
         * Generate 100 characters from `sourceText = "aaaabbbb"` with `windowLength = 3` and verify for yourself it looks "right."
