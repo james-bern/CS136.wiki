@@ -351,7 +351,7 @@ If the source text is a big ol' loop, then it has no (dead) end. 🙂👍
     * ✅ **In a separate file**, implement a word n-gram language model.
         * ✅ Include a `boolean smoothing;` to toggle (your choice of) smoothing on/off.
         * ✅ Include an `int k;` to make your model a word k-skip-n-gram language model.
-            * **Note:** `k = 0 means no skipping
+            * **Note:** `k = 0;` for no skipping
         * ✅ Train your model on a large text of your choice and add a comment at the top of your code explaining what you actually observe about the effects of smoothing and skipping.
 
 # Submission Instructions
