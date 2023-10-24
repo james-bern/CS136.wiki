@@ -298,7 +298,12 @@ If the source text is a big ol' loop, then it has no (dead) end. 🙂👍
 
 # Rubric
 * **To get a A:**
-    * Implement a working text generator.
+    * ✅ Implement a working text generator using the functions provided.
+        * ✅ `buildFrequencyTables(...)`
+        * ✅ `sample(...)`
+            * 🚨 Code does NOT build any massive arrays of characters in order to implement `sample(...)`.
+        * ✅ `generateText(...)`
+    * Test your full pipeline in `main(...)`.
         * Generate 100 characters from `sourceText = "aaaabbbb"` with `windowLength = 3` and verify for yourself it looks "right."
             * If you get `aaaaaaaaaaaaaaaaaaaaaa...`, then something is wrong.
         * Generate 1000 characters `sourceText = readTxtFileIntoString("HW07.java", false)` with `windowLength = 6` and verify for yourself it looks "right."
@@ -309,8 +314,6 @@ If the source text is a big ol' loop, then it has no (dead) end. 🙂👍
     * 🚨 **You must do this in order to receive points.**
 * **Upload** your code file to GradeScope by the due date.
 * Go over your code with Jim or a Grading TA in Lab.
-    * **Code Review Checklist**
-        * Code does not build a massive array in order to implement `sample(...)`
 
 # Starter Code
 
