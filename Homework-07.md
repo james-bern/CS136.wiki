@@ -345,10 +345,6 @@ class HW07Starter {
     }
 
     public static void main(String[] arguments) {
-        // Definitely try out your own sourceText's and windowLength's! Very fun!
-        // Also, try the "aaaabbbb" sourceText with a windowLength of 3
-        // - If you get aaaaaaaaaaaaaa..., then something is wrong.
-
         String sourceText = "aaaabbbb";
         // String sourceText = "bananas";
         // String sourceText = "red leather yellow leather ";
