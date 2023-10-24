@@ -6,3 +6,5 @@
 
 ```java
 ```
+
+## Use your own custom hash function instead of the build in `object.hashCode()` and compare how many collisions you get. Can you design a really good hash function for this problem?
