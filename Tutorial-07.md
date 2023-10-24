@@ -1,4 +1,4 @@
-<img width="745" alt="image" src="https://github.com/james-bern/CS136/assets/5091875/6455cb27-1b34-40c9-b9af-175c16b932cf">
+<img width="512" alt="image" src="https://github.com/james-bern/CS136/assets/5091875/ae7490c8-71e3-4607-bca9-8c160e644844">
 
 # Problems
 
