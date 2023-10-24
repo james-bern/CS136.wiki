@@ -296,9 +296,11 @@ If the source text is a big ol' loop, then it has no (dead) end. 🙂👍
 * **To get a A:**
     * ✅ Implement the provided functions in order to make a working text generator. **Write code in `main(...)` to test each function as you go!** 
         * ✅ `buildFrequencyTables(...)`
-            * 🚨 You MUST make the source text "wrap around" before building the frequency tables (✨ explanation in the reading).
+            * 🚨 You MUST make the source text "wrap around" before building the frequency tables
+                * ✨ explanation in the README
         * ✅ `sampleFrequencyTable(...)`
-            * 🚨 You must NOT build any massive arrays of characters in order to do this (✨ explanation in the reading).
+            * 🚨 You must NOT build any massive arrays of characters in order to do this
+                * ✨ explanation in the README
         * ✅ `generateTextFromSeed(...)`
     * Test your full pipeline in `main(...)`.
         * Generate 100 characters from `sourceText = "aaaabbbb"` with `windowLength = 3` and verify for yourself it looks "right."
