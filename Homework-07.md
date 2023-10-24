@@ -7,7 +7,7 @@
 Imagine you want a computer to write you a book, one `char` at a time. Here is one way that could work.
 * You provide the computer with a `String seed;` which is how you want the book to start. For example, `String seed = "four sco";` In this case, the length of the seed is `8` (the space counts).
 * The computer looks at this seed and asks, *Hm, what `char` would I expect to follow `"four sco"`?* Luckily, the computer has been reading like A LOT, and in its experience, 90% of the time `"four sco"` is followed by `'r'` (e.g., *four score and seven years ago...*) and 10% of the time `"four sco"` is followed by `'n'` (e.g. *...four scones, four small coffees, for Jim.*). In this example, the computer has never seen `"four sco"` followed by any character other than an `'r'` or and `'n'`. What now shall it do?
-* The computer could just choose the more likely character (`'r'`), but that would mean our book is never ever going to get to talk about those four scones, which would be heartbreaking. But wait! Instead of just choosing the most likely character every time, the computer can use ✨probability✨. It calls a rather clever function called `sample(...)`. In this particular case, `sample(...)` returns `'r'` 90% of the time and returns `'n'` 10% of the time. For the sake of fun (and scones), let's say we get `'n'`.
+* The computer could just choose the more likely character (`'r'`), but that would mean our book is never ever going to get to talk about those four scones, which would be heartbreaking. But wait! Instead of just choosing the most likely character every time, the computer can use ✨probability✨. It calls a rather clever function called `sampleFrequencyTable(...)`. In this particular case, `sampleFrequencyTable(...)` returns `'r'` 90% of the time and returns `'n'` 10% of the time. For the sake of fun (and scones), let's say we get `'n'`.
 * The computer appends `'n'` to the book it's writing (which starts with the seed), so the book it's writing now says `"four scon"`. Wow!
 * Next, the computer examines the last `8` characters of the book it's writing, and asks *Hm, what character do I expect to follow `"our scon"`?*
 * The process continues, and in no time at all, you could have `"four scon-mediated cKO approach transforms object is a vertical matrix of NSFormCell objects"` A masterpiece!
@@ -93,15 +93,15 @@ bana
 banan
 ```
 
-The tricky bit will be implementing a function something like this:
+The tricky bit will be implementing this function:
 ```
-static char sample(HashMap<Character, Integer> frequencyTable) {
+static char sampleFrequencyTable(HashMap<Character, Integer> frequencyTable) {
     ...
 }
 ```
 Imagine sampling a character from the frequency table `{a=2, b=5, x=3}`.
 There are `10` total occurrences of characters in the table.
-That is, the function `sample(...)`, called on this frequency table, should return `'a'` 2/10 times, `'b'` 5/10 times, and `'x'` 3/10 times.
+That is, the function `sampleFrequencyTable(...)`, called on this frequency table, should return `'a'` 2/10 times, `'b'` 5/10 times, and `'x'` 3/10 times.
 
 A naive solution would be to actually build an `array` of characters `['a', 'a', 'b', 'b', 'b', 'b', 'b', 'x', 'x', 'x']`, and then choose a random int `i` uniformly from the interval [0, array.length), i.e., one of these numbers { 0, 1, 2, ..., array.length - 1 }. Then we just return `array[i]`, and we're done. 🙂
 
@@ -283,7 +283,7 @@ banananas
 
 > frequencyTables["nas"] = null
 Exception in thread "main" java.lang.NullPointerException
-        at Main.sample(HW07.java:36)
+        at Main.sampleFrequencyTable(HW07.java:36)
         at Main.generateText(HW07.java:62)
         at Main.main(HW07.java:79)
 ```
@@ -300,8 +300,8 @@ If the source text is a big ol' loop, then it has no (dead) end. 🙂👍
 * **To get a A:**
     * ✅ Implement a working text generator using the functions provided.
         * ✅ `buildFrequencyTables(...)`
-        * ✅ `sample(...)`
-            * 🚨 Code does NOT build any massive arrays of characters in order to implement `sample(...)`.
+        * ✅ `sampleFrequencyTable(...)`
+            * 🚨 Code does NOT build any massive arrays of characters in order to implement `sampleFrequencyTable(...)`.
         * ✅ `generateText(...)`
     * Test your full pipeline in `main(...)`.
         * Generate 100 characters from `sourceText = "aaaabbbb"` with `windowLength = 3` and verify for yourself it looks "right."
