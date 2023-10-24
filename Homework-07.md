@@ -344,6 +344,7 @@ class HW07Starter {
         return result;
     }
 
+
     public static void main(String[] arguments) {
         String sourceText = "aaaabbbb";
         // String sourceText = "bananas";
