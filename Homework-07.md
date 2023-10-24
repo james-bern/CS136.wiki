@@ -300,6 +300,7 @@ If the source text is a big ol' loop, then it has no (dead) end. 🙂👍
 * **To get a A:**
     * Implement a working text generator.
         * Generate 100 characters from `sourceText = "aaaabbbb"` with `windowLength = 3` and verify for yourself it looks "right."
+            * If you get `aaaaaaaaaaaaaaaaaaaaaa...`, then something is wrong.
         * Generate 1000 characters `sourceText = readTxtFileIntoString("HW07.java", false)` with `windowLength = 6` and verify for yourself it looks "right."
     * Pass your code review.
 
