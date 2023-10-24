@@ -318,8 +318,6 @@ If the source text is a big ol' loop, then it has no (dead) end. 🙂👍
 
 ## HW07.cpp
 
-Starter code is actually optional this week. It is totally valid if you would prefer to code the entire thing is `main` with no additional functions whatsoever.
-
 ```java
 import java.util.*;
 import java.nio.file.*;
