@@ -347,8 +347,8 @@ If the source text is a big ol' loop, then it has no (dead) end. 🙂👍
             * If you get `aaaaaaaaaaaaaaaaaaaaaa...`, then something is wrong.
         * ✅ Generate 1000 characters `sourceText = readTxtFileIntoString("HW07.java", false)` with `windowLength = 6` and verify for yourself it looks "right."
 * **To get an S:**
-    * What we implemented in this homework could be called a **character n-gram language model**.
-    * ✅ Implement a word n-gram language model.
+    * What we implemented in this homework could be called a *character n-gram language model*.
+    * ✅ **In a separate file**, implement a word n-gram language model.
         * ✅ Include a `boolean smoothing;` to toggle (your choice of) smoothing on/off.
         * ✅ Include an `int k;` to make your model a word k-skip-n-gram language model.
             * **Note:** `k = 0 means no skipping
