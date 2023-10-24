@@ -352,7 +352,7 @@ class HW07 {
         // String sourceText = readTxtFileIntoString("HW07.java", false);
 
         int windowLength = 3;
-        int numberOfCharactersToGenerate = 8;
+        int numberOfCharactersToGenerate = 100;
         String seed = sourceText.substring(0, windowLength);
         HashMap<String, HashMap<Character, Integer>> frequencyTables = buildFrequencyTables(sourceText, windowLength);
         String generatedText = generateTextFromSeed(windowLength, frequencyTables, seed, numberOfCharactersToGenerate);
