@@ -69,7 +69,11 @@ Imagine you want a computer to write you a book, one `char` at a time. Here is o
 
     frequencyTables = {ana={s=1, n=1}, nan={a=1}, ban={a=1}}
     ```
-
+* ✨ **Note:** We must make our sampling "wrap around."
+    * We modify the source text adding its first `windowLength` characters to the source text's end.
+        * `sourceText += sourceText.substring(0, windowLength);`
+        * This simple pre-processing step would turn `"bananas"` into `"bananasban"` (assuming `windowLength = 3`).
+    * The reason we need to do this is subtle, and we'll talk about it later in the context of a concrete example.
 
 ### `sampleFrequencyTable(...)`
 
@@ -109,9 +113,8 @@ banan
 
 ## Complete Example with Details
 
-* `sourceText = "bananas";`
+* `sourceText = "bananas";` (which we modify to "wrap around", as described above)
 * `windowLength = 3;`
-* ✨ **Note:** In order to make our sampling "wrap around," we modify the source text adding its first `windowLength` characters to the source text's end. I.e., `sourceText += sourceText.substring(0, windowLength);` After this simple pre-processing step, `sourceText` for this example stores `"bananasban"`. The reason we do this is subtle, and we'll talk about it after your look over the example below.
 
 ### Building Frequency Tables
 
