@@ -336,11 +336,14 @@ If the source text is a big ol' loop, then it has no (dead) end. 🙂👍
             * 🚨 You must NOT build any massive arrays of characters in order to do this
                 * ✨ explanation in the README
         * ✅ `generateTextFromSeed(...)`
+            * Feel free to use either the `+` operator for string concatenation, or the more efficient `StringBuilder` class.
     * Test your full pipeline in `main(...)`.
         * Generate 100 characters from `sourceText = "aaaabbbb"` with `windowLength = 3` and verify for yourself it looks "right."
             * If you get `aaaaaaaaaaaaaaaaaaaaaa...`, then something is wrong.
         * Generate 1000 characters `sourceText = readTxtFileIntoString("HW07.java", false)` with `windowLength = 6` and verify for yourself it looks "right."
     * Pass your code review.
+* **To get an S:**
+
 
 # Submission Instructions
 * Put the output of the tests specified in the Rubric in a comment at the top of your code file.
