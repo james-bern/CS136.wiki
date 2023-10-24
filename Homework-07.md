@@ -284,7 +284,7 @@ banananas
 > frequencyTables["nas"] = null
 Exception in thread "main" java.lang.NullPointerException
         at Main.sampleFrequencyTable(HW07.java:36)
-        at Main.generateText(HW07.java:62)
+        at Main.generateTextFromSeed(HW07.java:62)
         at Main.main(HW07.java:79)
 ```
 
@@ -302,7 +302,7 @@ If the source text is a big ol' loop, then it has no (dead) end. 🙂👍
         * ✅ `buildFrequencyTables(...)`
         * ✅ `sampleFrequencyTable(...)`
             * 🚨 You should NOT need to build any massive arrays of characters in order to do this.
-        * ✅ `generateText(...)`
+        * ✅ `generateTextFromSeed(...)`
     * Test your full pipeline in `main(...)`.
         * Generate 100 characters from `sourceText = "aaaabbbb"` with `windowLength = 3` and verify for yourself it looks "right."
             * If you get `aaaaaaaaaaaaaaaaaaaaaa...`, then something is wrong.
@@ -337,7 +337,7 @@ class HW07Starter {
         return 'X';
     }
 
-    static String generateText(int windowLength, HashMap<String, HashMap<Character, Integer>> frequencyTables, String seed, int numberOfCharactersToGenerate) {
+    static String generateTextFromSeed(int windowLength, HashMap<String, HashMap<Character, Integer>> frequencyTables, String seed, int numberOfCharactersToGenerate) {
         String result = seed;
         // TODO
         // NOTE: This function will call sampleFrequencyTable(...)
@@ -354,7 +354,7 @@ class HW07Starter {
         int numberOfCharactersToGenerate = 8;
         String seed = sourceText.substring(0, windowLength);
         HashMap<String, HashMap<Character, Integer>> frequencyTables = buildFrequencyTables(sourceText, windowLength);
-        String generatedText = generateText(windowLength, frequencyTables, seed, numberOfCharactersToGenerate);
+        String generatedText = generateTextFromSeed(windowLength, frequencyTables, seed, numberOfCharactersToGenerate);
         System.out.println(generatedText);
     }
 
