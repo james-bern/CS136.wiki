@@ -322,7 +322,7 @@ Starter code is actually optional this week. It is totally valid if you would pr
 import java.util.*;
 import java.nio.file.*;
 
-class HW07 {
+class HW07Starter {
     static HashMap<String, HashMap<Character, Integer>> buildFrequencyTables(String sourceText, int windowLength) {
         HashMap<String, HashMap<Character, Integer>> result = new HashMap<>();
         // TODO
@@ -358,29 +358,27 @@ class HW07 {
         System.out.println(generatedText);
     }
 
-    // HELPERS ///////////////////////////////////////////////////////////
-
+    
     // return a random int in range [0, upperBoundExclusive)
     // e.g., getRandomInt(10) returns a random number from { 0, 1, 2, 3, 4, 5, 6, 7, 8, 9 }
-    // NOTE: behavior will be the same each time you run your program
-    //       if you want it to be non-repeatably random, change Random(0) -> Random()
     static int getRandomInt(int upperBoundExclusive) {
         return _random.nextInt(upperBoundExclusive);
     }
+    
+    // NOTE: As written, the behavior of getRandomInt(...)
+    //       will be the same each time you run your program.
+    //       To make it different each time...
+    //       ...change "new Random(0)" -> "new Random()" below
     static Random _random = new Random(0);
 
-    // pass true for removeExcessWhiteSpace to condense multiple contiguous spaces and newlines into a single space
-    static String readTxtFileIntoString(String fileName, boolean removeExcessWhiteSpace) {
+    
+    // Reads the contens of a file into a String and returns it.
+    // removeExcessWhiteSpace=true condenses multiple spaces and newlines into a single space
+    static String readFileIntoString(String fileName, boolean removeExcessWhiteSpace) {
         String result = null;
-        try {
-            result = new String(Files.readAllBytes(Paths.get(fileName)));
-        } catch (Exception exception) {
-            System.out.println(exception);
-            assert false;
-        }
-        if (removeExcessWhiteSpace) {
-            result = result.replaceAll("[ \n]+", " ");
-        }
+        try { result = new String(Files.readAllBytes(Paths.get(fileName))); }
+        catch (Exception exception) { System.out.println(exception); assert false; }
+        if (removeExcessWhiteSpace) { result = result.replaceAll("[ \n]+", " "); }
         return result;
     }
 }
