@@ -322,7 +322,7 @@ If the source text is a big ol' loop, then it has no (dead) end. 🙂👍
 import java.util.*;
 import java.nio.file.*;
 
-class HW07Starter {
+class HW07 {
     static HashMap<String, HashMap<Character, Integer>> buildFrequencyTables(String sourceText, int windowLength) {
         HashMap<String, HashMap<Character, Integer>> result = new HashMap<>();
         // TODO
