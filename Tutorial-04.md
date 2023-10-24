@@ -7,7 +7,7 @@
 ```java
 import java.util.*;
 
-class Tut04 {  
+class Tut04ArrayList {  
 
     private String[] privateArray; 
     private int numberOfElementsActuallyStoredInPrivateArray; // NOTE: Feel free to rename.
@@ -17,7 +17,7 @@ class Tut04 {
     };
 
 
-    Tut04() {
+    Tut04ArrayList() {
         // TODO: construct new array list with starting capacity of 1
     }
 
@@ -49,7 +49,7 @@ class Tut04 {
     }
 
     public static void main(String[] arguments) {
-        Tut04 list = new Tut04();
+        Tut04ArrayList list = new Tut04ArrayList();
         System.out.println(list); // [null]
         list.add("Hello");
         System.out.println(list); // [Hello]
@@ -78,7 +78,7 @@ Try to solve this problem using only `get(...)`, `size(...)` and `add(...)` from
 ```java
 import java.util.*;
 
-class Tut04 {  
+class Tut04ArrayList {  
     private String[] privateArray; 
     private int numberOfElementsActuallyStoredInPrivateArray; // NOTE: Feel free to rename.
 
@@ -87,7 +87,7 @@ class Tut04 {
     };
 
 
-    Tut04() {
+    Tut04ArrayList() {
         privateArray = new String[1];
 
         // NOTE: This line is technically optional because objects are automatically zero-initialized in Java.
@@ -148,7 +148,7 @@ class Tut04 {
 
     public static void main(String[] arguments) {
         {
-            Tut04 list = new Tut04();
+            Tut04ArrayList list = new Tut04ArrayList();
             System.out.println(list); // [null]
             list.add("Hello");
             System.out.println(list); // [Hello]
