@@ -72,20 +72,48 @@ Imagine you want a computer to write you a book, one `char` at a time. Here is o
 * ✨ **Note:** In practice, we must make our sampling "wrap around."
     * The easiest way to accomplish this is to modify the source text by appending its first `windowLength` characters to its end.
         * `sourceText += sourceText.substring(0, windowLength);`
-            * For a window length of 3, this simple pre-processing step would turn `"bananas"` into `"bananasban"`.
+            * For a window length of 3, this simple pre-processing step would turn `"bananas"` into `"bananasban"`. We would actually create the frequency table for this modified string.
     * The reason we need to do this pre-processing step is very subtle. We will talk about it later on in the README in the context of a concrete example.
 
 ### `sampleFrequencyTable(...)`
 
-Imagine randomly sampling a character from the frequency table `{a=2, b=5, x=3}`.
-There are `10` total occurrences of characters in the table.
-The function `sampleFrequencyTable(...)`, called on this particular frequency table, should return `'a'` 2/10 times, `'b'` 5/10 times, and `'x'` 3/10 times.
+Imagine randomly sampling a character from the frequency table `{a=5, b=3, z=2}`.
+There are `10 = (5 + 3 + 2)` total occurrences of characters in the table.
+The function `sampleFrequencyTable(...)`, called on this particular frequency table, should return `'a'` 5/10 times, `'b'` 3/10 times, and `'z'` 2/10 times.
 
-A naive solution would be to actually build an `array` of characters `['a', 'a', 'b', 'b', 'b', 'b', 'b', 'x', 'x', 'x']`, and then choose a random int `i` uniformly from the interval [0, array.length), i.e., one of these numbers { 0, 1, 2, ..., array.length - 1 }. Then we just return `array[i]`, and we're done. 🙂
+A naive solution would be to actually build an `array` of characters `['a', 'a', 'a', 'a', 'a', 'b', 'b', 'b', 'z', 'z']`, and then choose a random int `i` uniformly from the interval [0, array.length), i.e., one of these numbers { 0, 1, 2, ..., array.length - 1 }. Then we just return `array[i]`. 🙂
 
-This naive solution will work, but unfortunately it's reaaaaally inefficient (so inefficient that it won't score points 😔).
+This naive solution will work, but unfortunately it's reaaaaally inefficient (especially in terms of space). It is so inefficient that it won't score points. 😔
 
-✨ A better solution is to...
+✨ A better solution is as follows.
+
+We will still choose the random int `i`, but we will figure out which `char` it corresponds to without building an array.
+```
+  a a a a a b b b z z
+i 0 1 2 3 4 5 6 7 8 9 10
+            ^     ^   ^
+            |     |   | 
+            |     |   cutoff for z
+            |     |
+            |     cutoff for b
+            |
+            cutoff for a
+```
+For this example...
+* if `i < 7`, then return `'a'`
+* if `i < 8 = (7 + 1)`, then return `b`
+* else (if `i < 10 = (8 + 2)`) return `z`
+
+This suggests the following pseudocode
+```
+precompute (find beforehand) totalNumberOfOccurences
+pick i randomly from { 0, 1, ..., getRandomInt(totalNumberOfOccurences) - 1 }
+cutoff = 0
+foreach key in frequencyTable:
+    cutoff += frequencyTable[key]
+    if (i < cutoff):
+        return key
+```
 
 
 ### `generateTextFromSeed(...)`
@@ -361,7 +389,7 @@ class HW07 {
 
     
     // return a random int in range [0, upperBoundExclusive)
-    // e.g., getRandomInt(10) returns a random number from { 0, 1, 2, 3, 4, 5, 6, 7, 8, 9 }
+    // e.g., getRandomInt(10) returns a random number from { 0, 1, 2, ..., 9 }
     static int getRandomInt(int upperBoundExclusive) {
         return _random.nextInt(upperBoundExclusive);
     }
