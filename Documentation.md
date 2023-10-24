@@ -204,7 +204,7 @@ System.out.println(queue.remove()); // World
 ```java
 class HashMap<KeyType, ValueType> {
     // Put (add, insert) a new key-value pair into the map.
-    // NOTE: Can also be used to update a given key's value.
+    // NOTE: Can also be used to update a key's value.
     void put(KeyType key, ValueType value); 
     
     // Get (lookup) a key's value in the map.
