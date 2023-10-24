@@ -144,6 +144,10 @@ banan
 ```
 
 ## Complete Example with Details
+<details>
+<summary>✨Click the triangle to show.</summary>
+
+---
 
 * `sourceText = "bananas";` (which we modify to "wrap around", as described above)
 * `windowLength = 3;`
@@ -325,6 +329,7 @@ This is because `"nas"` only shows up at the very end of our source text (*no ch
 
 The cute solution to this problem is to make the source text wrap-around like I talked about earlier.
 If the source text is a big ol' loop, then it has no (dead) end. 🙂👍
+</details>
 
 # Rubric
 * **To get a A:**
@@ -342,7 +347,12 @@ If the source text is a big ol' loop, then it has no (dead) end. 🙂👍
             * If you get `aaaaaaaaaaaaaaaaaaaaaa...`, then something is wrong.
         * Generate 1000 characters `sourceText = readTxtFileIntoString("HW07.java", false)` with `windowLength = 6` and verify for yourself it looks "right."
 * **To get an S:**
-
+    * What we implemented in this homework could be called a **character n-gram language model**.
+    * Implement a word n-gram language model.
+        * Include a `boolean smoothing;` to toggle (your choice of) smoothing on/off.
+        * Include an `int k;` to make your model a word k-skip-n-gram language model.
+            * **Note:** `k = 0 means no skipping
+        * Train your model on a large text of your choice and actually observe the effects of smoothing and skipping.
 
 # Submission Instructions
 * Put the output of the tests specified in the Rubric in a comment at the top of your code file.
