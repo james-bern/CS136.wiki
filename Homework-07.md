@@ -73,18 +73,20 @@ Imagine you want a computer to write you a book, one `char` at a time. Here is o
 
 ### `sampleFrequencyTable(...)`
 
-Imagine sampling a character from the frequency table `{a=2, b=5, x=3}`.
+Imagine randomly sampling a character from the frequency table `{a=2, b=5, x=3}`.
 There are `10` total occurrences of characters in the table.
-That is, the function `sampleFrequencyTable(...)`, called on this frequency table, should return `'a'` 2/10 times, `'b'` 5/10 times, and `'x'` 3/10 times.
+The function `sampleFrequencyTable(...)`, called on this particular frequency table, should return `'a'` 2/10 times, `'b'` 5/10 times, and `'x'` 3/10 times.
 
 A naive solution would be to actually build an `array` of characters `['a', 'a', 'b', 'b', 'b', 'b', 'b', 'x', 'x', 'x']`, and then choose a random int `i` uniformly from the interval [0, array.length), i.e., one of these numbers { 0, 1, 2, ..., array.length - 1 }. Then we just return `array[i]`, and we're done. 🙂
 
 This naive solution will work, but unfortunately it's reaaaaally inefficient (so inefficient that it won't score points 😔).
 
+A better solution is to...
+
 
 ### `generateTextFromSeed(...)`
 
-Text generation works by repeatedly...
+Text generation starts with a **seed**...
 1. grabbing the last `windowLength` characters (suffix) of the generated text,
 1. grabbing the frequency table keyed by that suffix,
 1. randomly sampling a character from that frequency table, and
