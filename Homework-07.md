@@ -297,7 +297,6 @@ The cute solution to this problem is to make the source text wrap-around like I 
 If the source text is a big ol' loop, then it has no (dead) end. 🙂👍
 
 # Rubric
-* **Note:** (Unless you're starting from scratch) Only code inside of the `interpret(Token token);` function. 🙂👍
 * **To get a A:**
     * Implement a working text generator.
         * Generate 100 characters from `sourceText = "aaaabbbb"` with `windowLength = 3` and verify for yourself it looks "right."
