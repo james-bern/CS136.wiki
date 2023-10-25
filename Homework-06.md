@@ -126,6 +126,8 @@ if (...) {
                    ```
 
 ## Longer Examples
+<details>
+<summary>Press the triangle to show.</summary>
 ### basics
 * This program first calculates $5.0 - 2.0$.
 * The program then checks whether the result is (approximately) equal to $3$. It sure is! 🙂
@@ -429,6 +431,7 @@ if (string.equals("sub")) {
     stackPush(num1 - num2);
 }
 ```
+</details>
 
 ## Starter Code Documentation
 
