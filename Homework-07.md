@@ -131,7 +131,7 @@ return 0; // Java requires me to have a return
 <summary>✨👀HINT How to iterate over the keys of a HashMap.</summary>
 
 ```java
-for (KeyType key : map.ketSet()) {
+for (KeyType key : map.keySet()) {
     ...
 }
 ```
