@@ -363,7 +363,7 @@ If the source text is a big ol' loop, then it has no (dead) end. 🙂👍
             ✨ For the simplest version of smoothing, you will need a list of all (or at least a bunch of) words in the English language (not just from the source text). You will want there to be a low but nonzero probability of choosing any of these words. (Do NOT store the whole English language in every frequency table. While it would work in principle, this approach would be VERY space-inefficient.)
         * ✅ Include an `int k;` to make your model a word k-skip-n-gram language model.
             * **Note:** `k = 0;` for no skipping
-        * ✅ Train your model on a large text of your choice and add a comment at the top of your code explaining what you actually observe about the effects of smoothing and skipping.
+        * ✅ Train your model on a large text (like all of Moby Dick) of your choice and add a comment at the top of your code explaining what you actually observe about the effects of smoothing and skipping.
 
 # Submission Instructions
 * Put the output of the tests specified in the Rubric in a comment at the top of your code file.
