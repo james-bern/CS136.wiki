@@ -145,9 +145,7 @@ banan
 
 ## Complete Example with Details
 <details>
-<summary>✨Click the triangle to show.</summary>
-
----
+<summary>👀 Click the eyes to show.</summary>
 
 * `sourceText = "bananas";` (which we modify to "wrap around", as described above)
 * `windowLength = 3;`
