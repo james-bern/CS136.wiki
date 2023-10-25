@@ -105,11 +105,11 @@ For this example...
 * if `i < 10 = (5 + 3 + 2)`, then return `'z'`
 
 <details>
-<summary>✨HINT (pseudocode) -- Click the triangle to show hint.</summary>
+<summary>✨👀HINT (pseudocode) -- Click the triangle to show hint.</summary>
 
 ```
 precompute (find beforehand) totalNumberOfOccurences of all characters
-pick i randomly from { 0, 1, ..., (totalNumberOfOccurences - 1) }
+i = getRandomInt(totalNumberOfOccurrences) // pick i randomly from { 0, 1, ..., (totalNumberOfOccurences - 1) }
 cutoff = 0
 foreach key in frequencyTable:
     cutoff += frequencyTable[key]
