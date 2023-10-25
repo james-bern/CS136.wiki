@@ -356,6 +356,14 @@ If the source text is a big ol' loop, then it has no (dead) end. 🙂👍
 # Submission Instructions
 * Put the output of the tests specified in the Rubric in a comment at the top of your code file.
     * 🚨 **You must do this in order to receive points.**
+    * This is how you do a block comment in Java
+    ```java
+    /*
+    lorem
+    ipsum
+    dolor
+    */
+    ```
 * **Upload** your code file to GradeScope by the due date.
 * Go over your code with Jim or a Grading TA in Lab.
 
