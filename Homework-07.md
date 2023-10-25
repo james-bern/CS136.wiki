@@ -106,6 +106,7 @@ For this example...
 
 <details>
 <summary>✨👀HINT How to iterate over the keys of a HashMap.</summary>
+
 ```java
 for (KeyType key : map.ketSet()) {
     ...
