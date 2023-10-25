@@ -108,6 +108,9 @@ For this example...
 <summary>✨👀HINT (pseudocode) -- Click the triangle to show hint.</summary>
 
 ```
+// if the frequency table is empty, something went wrong earlier!
+assert frequency table is NOT empty
+
 precompute (find beforehand) totalNumberOfOccurences of all characters
 
 // pick i randomly from { 0, 1, ..., (totalNumberOfOccurences - 1) }
@@ -118,6 +121,9 @@ foreach key in frequencyTable:
     cutoff += frequencyTable[key]
     if (i < cutoff):
         return key
+
+assert false; // code should never get here
+return 0; // Java requires me to have a return
 ```
 </details>
 
