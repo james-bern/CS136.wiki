@@ -620,33 +620,37 @@ class HW06 {
     }
 
     static class Interpreter {
-        static Stack<Token> _stack = new Stack<>(); 
-        static HashMap<String, Token> _map = new HashMap<>();
+        Stack<Token> _stack;
+        HashMap<String, Token> _map;
+        
+        Interpreter() {
+            _stack = new Stack<>();
+            _map = new HashMap<>();
+        }
 
-        static Token            stackPopToken()   { assert _stack.size() > 0 : "can't pop; stack is empty"; return _stack.pop(); }
-        static boolean          stackPopBoolean() { Token token = stackPopToken(); return token.getBoolean(); }
-        static double           stackPopDouble()  { Token token = stackPopToken(); return token.getDouble();  }
-        static String           stackPopString()  { Token token = stackPopToken(); return token.getString();  }
-        static ArrayList<Token> stackPopList()    { Token token = stackPopToken(); return token.getList();  }
+        Token            stackPopToken()   { assert _stack.size() > 0 : "can't pop; stack is empty"; return _stack.pop(); }
+        boolean          stackPopBoolean() { Token token = stackPopToken(); return token.getBoolean(); }
+        double           stackPopDouble()  { Token token = stackPopToken(); return token.getDouble();  }
+        String           stackPopString()  { Token token = stackPopToken(); return token.getString();  }
+        ArrayList<Token> stackPopList()    { Token token = stackPopToken(); return token.getList();  }
 
-        static void stackPush(Token            token) { _stack.push(token);            }
-        static void stackPush(boolean          value) { _stack.push(new Token(value)); }
-        static void stackPush(double           value) { _stack.push(new Token(value)); }
-        static void stackPush(String           value) { _stack.push(new Token(value)); }
-        static void stackPush(ArrayList<Token> value) { _stack.push(new Token(value)); }
-
-        static void stackPrint() {
+        void stackPush(Token            token) { _stack.push(token);            }
+        void stackPush(boolean          value) { _stack.push(new Token(value)); }
+        void stackPush(double           value) { _stack.push(new Token(value)); }
+        void stackPush(String           value) { _stack.push(new Token(value)); }
+        void stackPush(ArrayList<Token> value) { _stack.push(new Token(value)); }
+        void stackPrint() {
             ArrayList<Token> tmp = new ArrayList<>();
             for (Token token : _stack) { tmp.add(token); }
             for (int i = tmp.size() - 1; i >= 0; --i) { System.out.println(tmp.get(i)); }
         }
+        
+        boolean mapContainsKey(String key) { return _map.containsKey(key); }
+        void mapPut(String key, Token value) { _map.put(key, value); }
+        Token mapGet(String key) { assert mapContainsKey(key); return _map.get(key); }
+        void mapPrint() { System.out.println(_map); }
 
-        static boolean mapContainsKey(String key) { return _map.containsKey(key); }
-        static void mapPut(String key, Token value) { _map.put(key, value); }
-        static Token mapGet(String key) { assert mapContainsKey(key); return _map.get(key); }
-        static void mapPrint() { System.out.println(_map); }
-
-        static void interpretListOfTokens(ArrayList<Token> listOfTokens) {
+        void interpretListOfTokens(ArrayList<Token> listOfTokens) {
             boolean PRINT_TOKEN = true;
             boolean PRINT_STACK_AND_MAP = true; // NOTE: only prints map if nonempty
             boolean PRINT_BEGIN_AND_END_INTERPRETING = true;
@@ -659,11 +663,12 @@ class HW06 {
             if (PRINT_BEGIN_AND_END_INTERPRETING) { System.out.println("-- END INTERPRETING " + listOfTokens + " --\n\n"); }
         }
 
-        static void interpretToken(Token token) {
+        void interpretToken(Token token) {
             // TODO: Implement this function (if-else if is your friend!)
             // NOTE: Resist the urge to write "helper functions." First make sure you actually need them!
             // NOTE: You can get an A with ~50 lines of code.
             //       (But feel free to use more. Just not like...way more.)
+            // NOTE: Do NOT make a new instance of the Interpreter class.
 
         }
     }
@@ -678,7 +683,9 @@ class HW06 {
         // String program = "/pythag { dup mul exch dup mul add sqrt } def 3.0 4.0 pythag";
 
         ArrayList<Token> listOfTokens = Token.tokenize(program);
-        Interpreter.interpretListOfTokens(listOfTokens);
+        
+        Interpreter interpreter = new Interpreter();
+        interpreter.interpretListOfTokens(listOfTokens);
     }
 }
 ```
