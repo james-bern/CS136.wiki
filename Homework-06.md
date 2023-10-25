@@ -138,6 +138,7 @@ if (...) {
 
 ## Longer Examples
 <details><summary>👀</summary>
+
 ### basics
 * This program first calculates $5.0 - 2.0$.
 * The program then checks whether the result is (approximately) equal to $3$. It sure is! 🙂
