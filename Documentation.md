@@ -103,12 +103,12 @@ class Math {
     //
     // internally, this does something similar to (((x % y) + y) % y)
     //
-    // floorMod( 2, 3) -> 2
-    // floorMod( 1, 3) -> 1
-    // floorMod( 0, 3) -> 0
-    // floorMod(-1, 3) -> 2
-    // floorMod(-2, 3) -> 1
     // floorMod(-3, 3) -> 0
+    // floorMod(-2, 3) -> 1
+    // floorMod(-1, 3) -> 2
+    // floorMod( 0, 3) -> 0
+    // floorMod( 1, 3) -> 1
+    // floorMod( 2, 3) -> 2
     static int floorMod(int x, int y); 
 }
 ```
