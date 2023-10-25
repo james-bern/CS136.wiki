@@ -40,101 +40,103 @@ if (...) {
         * (that whole list is one token!)
         * a list is (only) used to define a custom function 🙂👍
 
-### Stack and Map
-* Our interpreter uses 2 data structures:
-    * a **stack** to store tokens we're still working with
-        * the `add` function pops two tokens (which must be doubles) off of the stack, adds them together, and pushes the result onto the stack
-            <details><summary>👀 given the teeny tiny PostScript program `2.0 3.0 add`, a working interpreter...</summary>
+### Stack
+* the interpreter uses a **stack** to store tokens we're still working with
+    * the `add` function pops two tokens (which must be doubles) off of the stack, adds them together, and pushes the result onto the stack
+        <details><summary>👀 given the teeny tiny PostScript program `2.0 3.0 add`, a working interpreter...</summary>
 
-            ```
-            --- BEGIN INTERPRETING [2.0, 3.0, add] ----------
+        ```
+        --- BEGIN INTERPRETING [2.0, 3.0, add] ----------
 
-            // sees double 2.0
+        // sees double 2.0
 
-            > 2.0
+        > 2.0
 
-            // pushes 2.0 onto the stack
+        // pushes 2.0 onto the stack
 
-            2.0
-            ----- 
-            stack
+        2.0
+        ----- 
+        stack
 
-            // sees double 3.0
+        // sees double 3.0
 
-            > 3.0
+        > 3.0
 
-            // pushes 3.0 onto the stack
+        // pushes 3.0 onto the stack
 
-            3.0
-            2.0
-            ----- 
-            stack
+        3.0
+        2.0
+        ----- 
+        stack
 
-            // sees built-in function `add`
+        // sees built-in function `add`
 
-            > add
+        > add
 
-            // pops 3.0 off of the stack
-            // pops 2.0 off of the stack
-            // computes 3.0 + 2.0 -> 5.0
-            // pushes 5.0 onto the stack
+        // pops 3.0 off of the stack
+        // pops 2.0 off of the stack
+        // computes 3.0 + 2.0 -> 5.0
+        // pushes 5.0 onto the stack
 
-            5.0
-            ----- 
-            stack
-
-
-            --- END INTERPRETING [2.0, 3.0, add] ------------
-            ```
-            </details>
+        5.0
+        ----- 
+        stack
 
 
-    * a **map** (dictionary, table, hash table, hash map) to store key-token pairs
-        * the `def` function will let us define our own constants and custom functions
-            * ⚠️ **when defining a new constant using `def`, you prefix the name with a `/`**, like `/pi`
-            * after the constant has been defined, you use it without a slash, like `pi` 
-            * given the teeny tiny PostScript program `/pi 3.14 def pi`, a working interpreter...
-                * sees key `/pi` (with a slash) --> pushes `pi` onto the stack
-                * sees double `3.14` --> pushes `3.14` onto the stack
-                * sees built-in function `def` --> pops `3.14` off of the stack, pops `pi` off of the stack, and **puts** the key-value pair `(pi, 3.14)` into the map
-                * sees key `pi` (without a slash) --> **gets** the value corresponding to `pi` from the map (`3.14`), pushes `3.14` onto the stack
-
-                   ```
-                    --- BEGIN INTERPRETING [/pi, 3.14, def, pi] ----------
+        --- END INTERPRETING [2.0, 3.0, add] ------------
+        ```
+        </details>
 
 
-                    > /pi
 
-                    pi
-                    ----- 
-                    stack
-
-
-                    > 3.14
-
-                    3.14
-                    pi
-                    ----- 
-                    stack
-
-
-                    > def
-
-                    ----- 
-                    stack
-                     + map {pi=3.14}
+* the interpreter uses a **map** (dictionary, table, hash table, hash map) to store key-token pairs
+    * the `def` function will let us define our own constants and custom functions
+        * ⚠️ **when defining a new constant using `def`, you prefix the name with a `/`**, like `/pi`
+        * after the constant has been defined, you use it without a slash, like `pi` 
+        <details><summary>👀 given the teeny tiny PostScript program `/pi 3.14 def pi`, a working interpreter...</summary>
+        
+        * sees key `/pi` (with a slash) --> pushes `pi` onto the stack
+        * sees double `3.14` --> pushes `3.14` onto the stack
+        * sees built-in function `def` --> pops `3.14` off of the stack, pops `pi` off of the stack, and **puts** the key-value pair `(pi, 3.14)` into the map
+        * sees key `pi` (without a slash) --> **gets** the value corresponding to `pi` from the map (`3.14`), pushes `3.14` onto the stack
+        ```
+        --- BEGIN INTERPRETING [/pi, 3.14, def, pi] ----------
 
 
-                    > pi
+        > /pi
 
-                    3.14
-                    ----- 
-                    stack
-                     + map {pi=3.14}
+        pi
+        ----- 
+        stack
 
 
-                    --- END INTERPRETING [/pi, 3.14, def, pi] ------------
-                   ```
+        > 3.14
+
+        3.14
+        pi
+        ----- 
+        stack
+
+
+        > def
+
+        ----- 
+        stack
+         + map {pi=3.14}
+
+
+        > pi
+
+        3.14
+        ----- 
+        stack
+         + map {pi=3.14}
+
+
+        --- END INTERPRETING [/pi, 3.14, def, pi] ------------
+       ```        
+       </details>
+
 
 ## Longer Examples
 <details><summary>👀</summary>
