@@ -44,39 +44,50 @@ if (...) {
 * Our interpreter uses 2 data structures:
     * a **stack** to store tokens we're still working with
         * the `add` function pops two tokens (which must be doubles) off of the stack, adds them together, and pushes the result onto the stack
-            * given the teeny tiny PostScript program `2.0 3.0 add`, a working interpreter...
-                * sees double `2.0` --> **pushes** `2.0` onto the stack
-                * sees double `3.0` --> **pushes** `3.0` onto the stack
-                * sees built-in function `add` --> **pops** `3.0` off of the stack, pops `2.0` off of the stack, computes `3.0 + 2.0 -> 5.0`, and pushes `5.0` onto the stack
+            <details><summary>👀 given the teeny tiny PostScript program `2.0 3.0 add`, a working interpreter...</summary>
 
-                    ```
-                    --- BEGIN INTERPRETING [2.0, 3.0, add] ----------
+            ```
+            --- BEGIN INTERPRETING [2.0, 3.0, add] ----------
+
+            // sees double 2.0
+
+            > 2.0
+
+            // pushes 2.0 onto the stack
+
+            2.0
+            ----- 
+            stack
+
+            // sees double 3.0
+
+            > 3.0
+
+            // pushes 3.0 onto the stack
+
+            3.0
+            2.0
+            ----- 
+            stack
+
+            // sees built-in function `add`
+
+            > add
+
+            // pops 3.0 off of the stack
+            // pops 2.0 off of the stack
+            // computes 3.0 + 2.0 -> 5.0
+            // pushes 5.0 onto the stack
+
+            5.0
+            ----- 
+            stack
 
 
-                    > 2.0
+            --- END INTERPRETING [2.0, 3.0, add] ------------
+            ```
+            </details>
 
-                    2.0
-                    ----- 
-                    stack
-
-
-                    > 3.0
-
-                    3.0
-                    2.0
-                    ----- 
-                    stack
-
-
-                    > add
-
-                    5.0
-                    ----- 
-                    stack
-
-
-                    --- END INTERPRETING [2.0, 3.0, add] ------------
-                    ```
 
     * a **map** (dictionary, table, hash table, hash map) to store key-token pairs
         * the `def` function will let us define our own constants and custom functions
@@ -126,8 +137,7 @@ if (...) {
                    ```
 
 ## Longer Examples
-<details>
-<summary>Press the triangle to show.</summary>
+<details><summary>👀</summary>
 ### basics
 * This program first calculates $5.0 - 2.0$.
 * The program then checks whether the result is (approximately) equal to $3$. It sure is! 🙂
