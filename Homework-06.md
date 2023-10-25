@@ -461,8 +461,8 @@ class Token {
     * Convenient methods for working with the stack and map with assert statements.
 ```java
 class Interpreter {
-    void interpret(ArrayList<Token> tokens); // interprets a list of tokens
-    void interpret(Token token); // interprets a single token
+    void interpretListOfTokens(ArrayList<Token> tokens); // interprets a list of tokens
+    void interpretToken(Token token); // interprets a single token
 
     Token            stackPopToken();   // pops a Token off of the stack
     boolean          stackPopBoolean(); // pops a Token off of the stack and gets its value as a  boolean           (crashes if not type boolean)
@@ -516,7 +516,7 @@ if (any.type == Token.TYPE_BOOLEAN) {
 
 # Specification
 * **To get a B:**
-    * ✅ Implement an `interpret(Token token);` that can successfully run the first two example programs.
+    * ✅ Implement an `interpretToken(Token token);` that can successfully run the first two example programs.
        * ✅ Check your output against the example programs described above in this writeup.
        * 🚨 Start simple! `5.0` is a great program! All it should do is push `5.0` onto the stack.
        * 🚨 Get the first example program working first!
@@ -526,7 +526,7 @@ if (any.type == Token.TYPE_BOOLEAN) {
               * ✨ See the reading for how to use `def` (`/myKeyName ... def`, and `myKeyName`)
 
 * **To get an A:**
-    * ✅ Implement an `interpret(Token token);` that can successfully run all three example programs.
+    * ✅ Implement an `interpretToken(Token token);` that can successfully run all three example programs.
        * ✨ The third example uses these built-in functions: `dup`, `mul`, `exch`, `add`, `sqrt`, `def`
 
 * **To get an S:**
@@ -540,8 +540,8 @@ if (any.type == Token.TYPE_BOOLEAN) {
             ```
         1. Calls `is_prime` on `2`, `3`, `33`, and `37`
             * Or, if you're feeling really ambitious, uses some sort of PostScript for loop or something to call `is_prime` on the first `100` numbers 
-    * ✅ Implement an `interpret(Token token);` that can successfully run the PostScript program you wrote :D
-        * ✅ You may also have to extend/modify `tokenize(...)`. 🙂👍
+    * ✅ Implement an `interpretToken(Token token);` that can successfully run the PostScript program you wrote :D
+        * ✅ You may also have to extend/modify `tokenize(...)`. 🙂👍 I recommend using a `Stack<ArrayList<Token>> stack;`
 
 # Submission Instructions
 * Self-grade your assignment according to the rubric and put your grade in a comment at the top of your code file (if you scored lower than a B, just put C).
@@ -552,7 +552,8 @@ if (any.type == Token.TYPE_BOOLEAN) {
 
 # Starter Code
 ```java
-// TODO: Before changing/adding anything, Compile and Run this code!
+// TODO: Make sure you read the Starter Code Documentation first!
+// TODO: Before changing/adding anything, Compile and Run this Starter Code.
 
 import java.util.*;
 
@@ -619,51 +620,46 @@ class HW06 {
     }
 
     static class Interpreter {
-        Stack<Token> _stack; 
-        HashMap<String, Token> _map;
+        static Stack<Token> _stack = new Stack<>(); 
+        static HashMap<String, Token> _map = new HashMap<>();
 
-        Interpreter() {
-            _stack = new Stack<>();
-            _map = new HashMap<>();
-        }
+        static Token            stackPopToken()   { assert _stack.size() > 0 : "can't pop; stack is empty"; return _stack.pop(); }
+        static boolean          stackPopBoolean() { Token token = stackPopToken(); return token.getBoolean(); }
+        static double           stackPopDouble()  { Token token = stackPopToken(); return token.getDouble();  }
+        static String           stackPopString()  { Token token = stackPopToken(); return token.getString();  }
+        static ArrayList<Token> stackPopList()    { Token token = stackPopToken(); return token.getList();  }
 
-        Token            stackPopToken()   { assert _stack.size() > 0 : "can't pop; stack is empty"; return _stack.pop(); }
-        boolean          stackPopBoolean() { Token token = stackPopToken(); return token.getBoolean(); }
-        double           stackPopDouble()  { Token token = stackPopToken(); return token.getDouble();  }
-        String           stackPopString()  { Token token = stackPopToken(); return token.getString();  }
-        ArrayList<Token> stackPopList()    { Token token = stackPopToken(); return token.getList();  }
+        static void stackPush(Token            token) { _stack.push(token);            }
+        static void stackPush(boolean          value) { _stack.push(new Token(value)); }
+        static void stackPush(double           value) { _stack.push(new Token(value)); }
+        static void stackPush(String           value) { _stack.push(new Token(value)); }
+        static void stackPush(ArrayList<Token> value) { _stack.push(new Token(value)); }
 
-        void stackPush(Token            token) { _stack.push(token);            }
-        void stackPush(boolean          value) { _stack.push(new Token(value)); }
-        void stackPush(double           value) { _stack.push(new Token(value)); }
-        void stackPush(String           value) { _stack.push(new Token(value)); }
-        void stackPush(ArrayList<Token> value) { _stack.push(new Token(value)); }
-
-       void stackPrint() {
+        static void stackPrint() {
             ArrayList<Token> tmp = new ArrayList<>();
             for (Token token : _stack) { tmp.add(token); }
             for (int i = tmp.size() - 1; i >= 0; --i) { System.out.println(tmp.get(i)); }
         }
 
-        boolean mapContainsKey(String key) { return _map.containsKey(key); }
-        void mapPut(String key, Token value) { _map.put(key, value); }
-        Token mapGet(String key) { assert mapContainsKey(key); return _map.get(key); }
-        void mapPrint() { System.out.println(_map); }
+        static boolean mapContainsKey(String key) { return _map.containsKey(key); }
+        static void mapPut(String key, Token value) { _map.put(key, value); }
+        static Token mapGet(String key) { assert mapContainsKey(key); return _map.get(key); }
+        static void mapPrint() { System.out.println(_map); }
 
-        void interpret(ArrayList<Token> tokens) {
+        static void interpretListOfTokens(ArrayList<Token> listOfTokens) {
             boolean PRINT_TOKEN = true;
             boolean PRINT_STACK_AND_MAP = true; // NOTE: only prints map if nonempty
             boolean PRINT_BEGIN_AND_END_INTERPRETING = true;
-            if (PRINT_BEGIN_AND_END_INTERPRETING) { System.out.println("\n- BEGIN INTERPRETING " + tokens + " -\n\n"); }
-            for (Token token : tokens) {
-                if (PRINT_TOKEN) { System.out.println("> " + token + "\n"); }
-                interpret(token);
+            if (PRINT_BEGIN_AND_END_INTERPRETING) { System.out.println("\n- BEGIN INTERPRETING " + listOfTokens + " -\n\n"); }
+            for (int tokenIndex = 0; tokenIndex < listOfTokens.size(); ++tokenIndex) {
+                if (PRINT_TOKEN) { System.out.println("> " + listOfTokens.get(tokenIndex) + "\n"); }
+                interpretToken(listOfTokens.get(tokenIndex));
                 if (PRINT_STACK_AND_MAP) { stackPrint(); System.out.println("----- \nstack"); if (_map.size() > 0) { System.out.print(" + map "); mapPrint(); } System.out.println("\n"); }
             }
-            if (PRINT_BEGIN_AND_END_INTERPRETING) { System.out.println("-- END INTERPRETING " + tokens + " --\n\n"); }
+            if (PRINT_BEGIN_AND_END_INTERPRETING) { System.out.println("-- END INTERPRETING " + listOfTokens + " --\n\n"); }
         }
 
-        void interpret(Token token) {
+        static void interpretToken(Token token) {
             // TODO: Implement this function (if-else if is your friend!)
             // NOTE: Resist the urge to write "helper functions." First make sure you actually need them!
             // NOTE: You can get an A with ~50 lines of code.
@@ -681,10 +677,8 @@ class HW06 {
         // String program = "/pi 3.14 def /tau pi pi add def";
         // String program = "/pythag { dup mul exch dup mul add sqrt } def 3.0 4.0 pythag";
 
-        ArrayList<Token> tokens = Token.tokenize(program);
-
-        Interpreter interpreter = new Interpreter();
-        interpreter.interpret(tokens);
+        ArrayList<Token> listOfTokens = Token.tokenize(program);
+        Interpreter.interpretListOfTokens(listOfTokens);
     }
 }
 ```
