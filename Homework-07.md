@@ -105,16 +105,6 @@ For this example...
 * if `i < 10 = (5 + 3 + 2)`, then return `'z'`
 
 <details>
-<summary>✨👀HINT How to iterate over the keys of a HashMap.</summary>
-
-```java
-for (KeyType key : map.ketSet()) {
-    ...
-}
-```
-</details>
-
-<details>
 <summary>✨👀HINT (pseudocode) -- Click the triangle to show hint.</summary>
 
 ```
@@ -131,6 +121,15 @@ foreach key in frequencyTable:
 ```
 </details>
 
+<details>
+<summary>✨👀HINT How to iterate over the keys of a HashMap.</summary>
+
+```java
+for (KeyType key : map.ketSet()) {
+    ...
+}
+```
+</details>
 
 ### `generateTextFromSeed(...)`
 
