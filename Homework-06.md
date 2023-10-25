@@ -87,8 +87,7 @@ if (...) {
         ```
         </details>
 
-
-
+### Map
 * the interpreter uses a **map** (dictionary, table, hash table, hash map) to store key-token pairs
     * the `def` function will let us define our own constants and custom functions
         * ⚠️ **when defining a new constant using `def`, you prefix the name with a `/`**, like `/pi`
