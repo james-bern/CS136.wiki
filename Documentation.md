@@ -56,6 +56,7 @@ String string = "Hello"; // makes a new String
 System.out.println(string.length()); // 5 
 System.out.println(string.charAt(1)); // 'e' 
 System.out.println(string.substring(0, 3)); // "Hel" (characters 0, 1, 2, but NOT 3)
+System.out.println(string.substring(1, 3)); // "el" (characters 1, 2, but NOT 3)
 ```
 ### the `+` operator for String concatenation and converstion
 **The `+` operator is oddly convenient.**
