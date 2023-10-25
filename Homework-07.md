@@ -391,7 +391,7 @@ class HW07 {
         String sourceText = "aaaabbbb";
         // String sourceText = "bananas";
         // String sourceText = "red leather yellow leather ";
-        // String sourceText = readTxtFileIntoString("HW07.java", false);
+        // String sourceText = readFileIntoString("HW07.java", false);
 
         int windowLength = 3;
         int numberOfCharactersToGenerate = 100;
