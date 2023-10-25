@@ -358,11 +358,11 @@ If the source text is a big ol' loop, then it has no (dead) end. 🙂👍
     * 🚨 **You must do this in order to receive points.**
     * This is how you do a block comment in Java
     ```java
-    /*
-    lorem
-    ipsum
-    dolor
-    */
+        /*
+        lorem
+        ipsum
+        dolor
+        */
     ```
 * **Upload** your code file to GradeScope by the due date.
 * Go over your code with Jim or a Grading TA in Lab.
