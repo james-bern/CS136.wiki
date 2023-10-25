@@ -108,8 +108,8 @@ For this example...
 <summary>✨HINT (pseudocode) -- Click the triangle to show hint.</summary>
 
 ```
-precompute (find beforehand) totalNumberOfOccurences
-pick i randomly from { 0, 1, ..., getRandomInt(totalNumberOfOccurences) - 1 }
+precompute (find beforehand) totalNumberOfOccurences of all characters
+pick i randomly from { 0, 1, ..., (totalNumberOfOccurences - 1) }
 cutoff = 0
 foreach key in frequencyTable:
     cutoff += frequencyTable[key]
