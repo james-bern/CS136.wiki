@@ -105,12 +105,24 @@ For this example...
 * if `i < 10 = (5 + 3 + 2)`, then return `'z'`
 
 <details>
+<summary>✨👀HINT How to iterate over the keys of a HashMap.</summary>
+```java
+for (KeyType key : map.ketSet()) {
+    ...
+}
+```
+</details>
+
+<details>
 <summary>✨👀HINT (pseudocode) -- Click the triangle to show hint.</summary>
 
 ```
 precompute (find beforehand) totalNumberOfOccurences of all characters
-i = getRandomInt(totalNumberOfOccurrences) // pick i randomly from { 0, 1, ..., (totalNumberOfOccurences - 1) }
+
+// pick i randomly from { 0, 1, ..., (totalNumberOfOccurences - 1) }
+i = getRandomInt(totalNumberOfOccurrences) 
 cutoff = 0
+
 foreach key in frequencyTable:
     cutoff += frequencyTable[key]
     if (i < cutoff):
