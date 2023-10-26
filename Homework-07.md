@@ -360,11 +360,12 @@ If the source text is a big ol' loop, then it has no (dead) end. 🙂👍
             * Feel free to use either the `+` operator for string concatenation, or the more efficient `StringBuilder` class.
     * ✅ Test your full pipeline in `main(...)`.
         * ✅ Generate 100 characters from `sourceText = "aaaabbbb"` with `windowLength = 3` and verify for yourself it looks "right."
-            * If you get `aaaaaaaaaaaaaaaaaaaaaa...`, then something is wrong.
+            * 🚨 If you get `aaaaaaaaaaaaaaaaaaaaaa...`, then something is wrong.
         * ✅ Generate 1000 characters `sourceText = readFileIntoString("HW07.java", false)` with `windowLength = 6` and verify for yourself it looks "right."
 * **To get an S:**
     * What we implemented in this homework could be called a *character n-gram language model*.
     * ✅ **In a separate file**, implement a word n-gram language model.
+        * ✨ You will need to use/build your Google skills!
         * ✅ Include a `boolean smoothing;` to toggle (your choice of) smoothing on/off.
             ✨ For the simplest version of smoothing, you will need a list of all (or at least a bunch of) words in the English language (not just from the source text). You will want there to be a low but nonzero probability of choosing any of these words. (Do NOT store the whole English language in every frequency table. While it would work in principle, this approach would be VERY space-inefficient.)
         * ✅ Include an `int k;` to make your model a word k-skip-n-gram language model.
