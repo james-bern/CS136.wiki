@@ -9,6 +9,8 @@
 
 **Do NOT try to implement them all at once. Build and run early; build and run often. 🙂👍**
 
+**S: In a new file, repeat the entire homework including output for a doubly-linked list.**
+
 # Starter Code
 ```java
 class HW08 {
