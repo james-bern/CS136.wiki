@@ -3,3 +3,162 @@
 
 
 # Starter Code
+```java
+class HW08Starter {
+
+    // SinglyLinkedListNode
+    static class Node {
+        String value; // the actual data stored on the node
+        Node next; // a reference (link) to the next node in the list (chain)
+
+        Node(String value) {
+            this.value = value;
+            this.next = null; // NOTE: Java does this automatically
+        }
+
+        public String toString() { return value; }
+    }
+
+
+    // SinglyLinkedList
+    static class LinkedList {
+        // The head of the list.
+        // If head is null, then the list is empty.
+        Node head;
+
+        // Constructs linked list
+        // array[0] -> array[1] -> ... -> array[array.length - 1]
+        // 
+        // head = new Node(array[0]);
+        // head.next = new Node(array[1]);
+        // head.next.next = new Node(array[2]);
+        // head.next.next.next = new Node(array[3]);
+        // ...
+        LinkedList(String[] array) {
+            head = null;
+            if (array.length > 0) {
+                head = new Node(array[0]);
+                Node curr = head;
+                for (int i = 1; i < array.length; ++i) {
+                    curr.next = new Node(array[i]);
+                    curr = curr.next;
+                }
+            }
+        }
+
+        // Get the number of elements in the list.
+        // The size of an empty list is zero.
+        int size() {
+            int result = 0;
+            // TODO
+
+            return result;
+        }
+
+        // Prints: head -> ... -> tail (followed by a newline)
+        // If head is null, this function should print: null (followed by a newline)
+        // NOTE: See usage code in main for expected output.
+        void print() {
+            // TODO
+
+        }
+
+        // Add a node with the given value to the end of the list.
+        // If head is null, the new node becomes the head.
+        //
+        // NOTE: This special case is mostly a warmup.
+        //       After you have finished the assignment,
+        //       you can replace the body of this function with
+        //       a single call to the more general add(index, value).
+        void add(String value) {
+            // TODO
+
+        }
+
+        // Removes the first node in the list that has the target value.
+        // NOTE: Make sure you use stringA.equals(stringB) to compare String's.
+        //       for example, curr.value.equals(target)
+        void removeByValue(String target) {
+            Node prev = null; // previous node
+            Node curr = head; // current node
+
+            // TODO
+
+        }
+
+        // Insert a node with the given value ito the list so that it has the given index.
+        void add(int index, String value) {
+            // TODO
+
+        }
+
+        // Reverse the list.
+        // The old tail becomes the new head.
+        // A list with 0 or 1 elements is not changed.
+        // NOTE: This can be solved in ~10 lines.
+        void reverse() {
+            // TODO
+
+        }
+    }
+
+
+    public static void main(String[] arguments) {
+        // 3
+        // Abe -> Ben -> Cam
+        // Abe -> Ben -> Cam -> Dan
+        // Abe -> Ben -> Dan
+        // Abe -> Ben
+        // Ben
+        // null
+        LinkedList list = new LinkedList(new String[]{ "Abe", "Ben", "Cam" });
+        System.out.println(list.size());
+        list.print();
+        list.add("Dan");           list.print();
+        list.removeByValue("Cam"); list.print();
+        list.removeByValue("Dan"); list.print();
+        list.removeByValue("Abe"); list.print();
+        list.removeByValue("Ben"); list.print();
+
+        // Guy
+        // Guy -> Hal
+        // Guy -> Hal -> Ivy
+        // Guy -> Hal -> Ivy -> Kay
+        // Guy -> Hal -> Ivy -> Jax -> Kay
+        // Eve -> Hal -> Ivy -> Jax -> Kay
+        // Eve -> Fin -> Hal -> Ivy -> Jax -> Kay
+        list.add("Guy");           list.print(); // special case: adding to an empty list
+        list.add("Hal");           list.print();
+        list.add("Ivy");           list.print();
+        list.add("Kay");           list.print();
+        list.add(3, "Jax");        list.print();
+        list.add(0, "Eve");        list.print();
+        list.add(1, "Fin");        list.print();
+
+        // null
+        // 0
+        // Lex
+        list.head = null;
+        list.print();
+        System.out.println(list.size());
+        list.add(0, "Lex");        list.print(); // special case: adding to an empty list
+
+        // Wes -> Xao -> Yee -> Zeb
+        // Zeb -> Yee -> Xao -> Wes
+        list = new LinkedList(new String[]{ "Wes", "Xao", "Yee", "Zeb" });
+        list.print();
+        list.reverse(); list.print();
+
+        // null
+        // null
+        // Vee
+        // Vee
+        list.head = null;
+        list.print();
+        list.reverse(); list.print();
+        list.add("Vee"); list.print();
+        list.reverse(); list.print();
+    }
+
+}
+```
