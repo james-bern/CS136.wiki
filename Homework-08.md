@@ -163,9 +163,9 @@ class HW08 {
         // Vee
         list.head = null;
         list.print();
-        list.reverse(); list.print(); // Reversing an empty list does nothing.
+        list.reverse();  list.print(); // Reversing an empty list does nothing.
         list.add("Vee"); list.print();
-        list.reverse(); list.print(); // Reversing a list with only one element does nothing. 
+        list.reverse();  list.print(); // Reversing a list with only one element does nothing. 
     }
 
 }
