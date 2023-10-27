@@ -1,6 +1,7 @@
 ![image](https://github.com/james-bern/CS136/assets/5091875/a03f1929-30b5-49f6-a696-73d03f3d0d9e)
 
 **Implement the functions, one at a time, testing as you go.**
+
 **Do NOT try to implement them all at once. Build and run early; build and run often.**
 
 # Starter Code
