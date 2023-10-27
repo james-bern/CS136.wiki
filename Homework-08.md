@@ -118,9 +118,9 @@ class HW08 {
         // Ben
         // null
         LinkedList list = new LinkedList(new String[]{ "Abe", "Ben", "Cam" });
-        System.out.println(list.size());
+        System.out.println(list.size()); // There are 3 nodes in the list.
         list.print();
-        list.add("Dan");           list.print();
+        list.add("Dan");           list.print(); // Dan gets added to the end.
         list.removeByValue("Cam"); list.print();
         list.removeByValue("Dan"); list.print();
         list.removeByValue("Abe"); list.print();
@@ -133,13 +133,13 @@ class HW08 {
         // Guy -> Hal -> Ivy -> Jax -> Kay
         // Eve -> Hal -> Ivy -> Jax -> Kay
         // Eve -> Fin -> Hal -> Ivy -> Jax -> Kay
-        list.add("Guy");           list.print(); // special case: adding to an empty list
-        list.add("Hal");           list.print();
-        list.add("Ivy");           list.print();
-        list.add("Kay");           list.print();
-        list.add(3, "Jax");        list.print();
-        list.add(0, "Eve");        list.print();
-        list.add(1, "Fin");        list.print();
+        list.add("Guy");    list.print(); // special case: adding to an empty list
+        list.add("Hal");    list.print();
+        list.add("Ivy");    list.print();
+        list.add("Kay");    list.print();
+        list.add(3, "Jax"); list.print(); // Jax's index is now 3.
+        list.add(0, "Eve"); list.print(); // Eve's index is now 0.
+        list.add(1, "Fin"); list.print(); // Fin's index is now 1.
 
         // null
         // 0
@@ -161,9 +161,9 @@ class HW08 {
         // Vee
         list.head = null;
         list.print();
-        list.reverse(); list.print();
+        list.reverse(); list.print(); // Reversing an empty list does nothing.
         list.add("Vee"); list.print();
-        list.reverse(); list.print();
+        list.reverse(); list.print(); // Reversing a list with only one element does nothing. 
     }
 
 }
