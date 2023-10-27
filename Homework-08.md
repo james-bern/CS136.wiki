@@ -50,6 +50,8 @@ class HW08 {
 
         // Get the number of elements in the list.
         // The size of an empty list is zero.
+        // You should NEVER need to call this function in any of the other functions you write.
+        // Don't do it! :)
         int size() {
             int result = 0;
             // TODO
