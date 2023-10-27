@@ -61,8 +61,8 @@ class HW08 {
             return result;
         }
 
-        // Prints: head -> ... -> tail (followed by a newline)
-        // If head is null, this function should print: null (followed by a newline)
+        // Prints: head -> ... -> tail (including a newline at the end)
+        // If head is null, this function should print: null (including a newline at the end)
         // NOTE: See usage code in main for expected output.
         void print() {
             // TODO
