@@ -6,7 +6,7 @@
 
 # Starter Code
 ```java
-class HW08Starter {
+class HW08 {
 
     // SinglyLinkedListNode
     static class Node {
