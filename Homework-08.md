@@ -1,6 +1,6 @@
 ![image](https://github.com/james-bern/CS136/assets/5091875/a03f1929-30b5-49f6-a696-73d03f3d0d9e)
 
-**Implement the functions, one at a time, in order, checking against the expected output as you go. Don't move on to the next function until the one you are implementing works perfectly. 🙂👍**
+**Implement the functions marked with TODO's, one at a time, in order, checking against the expected output as you go. Don't move on to the next function until the one you are implementing works perfectly. 🙂👍**
 
 **Do NOT try to implement them all at once. Build and run early; build and run often. 🙂👍**
 
