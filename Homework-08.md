@@ -1,6 +1,4 @@
-![](https://taijigame.files.wordpress.com/2020/10/water.gif)
-*https://taijigame.files.wordpress.com/*
-
+![image](https://github.com/james-bern/CS136/assets/5091875/a03f1929-30b5-49f6-a696-73d03f3d0d9e)
 
 # Starter Code
 ```java
