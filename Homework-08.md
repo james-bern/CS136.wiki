@@ -9,7 +9,7 @@
 
 **Do NOT try to implement them all at once. Build and run early; build and run often. 🙂👍**
 
-**S: In a new file, repeat the entire homework for a doubly-linked list. You MUST write test cases that prove your code actually works (and that you didn't just change the body of print to have <-> instead of ->🙂👍**
+**S: In a new file, repeat the entire homework for a doubly-linked list. You MUST write test cases that prove your code actually works (and that you didn't just change the body of print to have <-> instead of -> 🙂👍**
 
 # Starter Code
 ```java
