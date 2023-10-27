@@ -2,6 +2,9 @@
 
 **Read through the constructor I gave you until it makes sense. Work it out on paper! Ask questions! 🙂👍**
 
+**Read through the usage code and expected output (in comments) in main until they make sense! Ask questions! 🙂👍**
+
+
 **Implement the functions marked with TODO's, one at a time, in order, checking against the expected output as you go. Don't move on to the next function until the one you are implementing works perfectly. 🙂👍**
 
 **Do NOT try to implement them all at once. Build and run early; build and run often. 🙂👍**
