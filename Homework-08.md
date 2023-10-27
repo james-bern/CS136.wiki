@@ -126,6 +126,7 @@ class HW08 {
         list.removeByValue("Abe"); list.print();
         list.removeByValue("Ben"); list.print();
 
+        // null
         // Guy
         // Guy -> Hal
         // Guy -> Hal -> Ivy
@@ -133,7 +134,8 @@ class HW08 {
         // Guy -> Hal -> Ivy -> Jax -> Kay
         // Eve -> Hal -> Ivy -> Jax -> Kay
         // Eve -> Fin -> Hal -> Ivy -> Jax -> Kay
-        list.add("Guy");    list.print(); // special case: adding to an empty list
+        list.head = null;   list.print();
+        list.add("Guy");    list.print(); // Gus is added to the empty list.
         list.add("Hal");    list.print();
         list.add("Ivy");    list.print();
         list.add("Kay");    list.print();
