@@ -17,7 +17,7 @@ class HW08 {
 
         Node(String value) {
             this.value = value;
-            this.next = null; // NOTE: Java does this automatically
+            this.next = null; // NOTE: This line is unnecessary; Java already automatically set this.next to null.
         }
 
         public String toString() { return value; }
@@ -39,7 +39,7 @@ class HW08 {
         // head.next.next.next = new Node(array[3]);
         // ...
         LinkedList(String[] array) {
-            head = null;
+            head = null; // NOTE: This line is unnecessary; Java already automatically set this.head to null.
             if (array.length > 0) {
                 head = new Node(array[0]);
                 Node curr = head;
