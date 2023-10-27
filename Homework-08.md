@@ -27,7 +27,7 @@ class HW08 {
     // SinglyLinkedList
     static class LinkedList {
         // The head of the list.
-        // If head is null, then the list is empty.
+        // head being null means the list is empty.
         Node head;
 
         // Constructs linked list
