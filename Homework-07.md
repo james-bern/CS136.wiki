@@ -347,7 +347,7 @@ The cute solution to this problem is to make the source text wrap-around like I 
 If the source text is a big ol' loop, then it has no (dead) end. 🙂👍
 </details>
 
-# Rubric
+# Specification
 * **To get a A:**
     * ✅ Implement the provided functions in order to make a working text generator. **Write code in `main(...)` to test each function as you go!** 
         * ✅ `buildFrequencyTables(...)`
