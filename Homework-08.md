@@ -59,7 +59,7 @@
 
 
 # Submission Instructions
-* Put the output of `grade()` in a comment at the top of your code file. Self-grade your homework according to this scale (A = all functions working perfectly, B = 1 function not working perfectly, C = 2 functions not working perfectly) and put this above grade.
+* Put the output of `grade()` in a comment at the top of your code file. Self-grade your homework according to this scale (an A is all functions working perfectly, a B is 1 function not working perfectly, a C is >=2 functions not working perfectly) and put this above grade.
     * 🚨 **You must do this in order to receive points.**
     * This is how you do a block comment in Java
         ```java
