@@ -40,7 +40,9 @@
     * ✅ Implement all  functions marked with TODO's, one at a time, in order, testing as you go.
         * ✨ `main()` calls `grade()`, which runs a grading script.
         * 🚨 Do NOT try to implement all the functions at once. Build and run early; build and run often. 🙂👍
-        * 🚨 Don't move on to the next function until you are confident the one you are currently on works perfectly. 🙂👍 
+        * 🚨 Don't move on to the next function until you are confident the one you are currently on works perfectly. 🙂👍
+    * ✅ Take time to "clean up your code" so it makes sense to a reader.
+        * 🚨 If anything is (even a little bit) unclear, add a comment!
 
 * **To get an S:**
     * ✅ Extend `toString()` to work for circular lists. (Do something similar to what Python does when you print a recursive list.)
