@@ -183,7 +183,7 @@ class HW08 {
 
         // Remove the first node in the list that has the given value.
         // NOTE: Make sure you use stringA.equals(stringB) to compare String's.
-        //       for example, curr.value.equals(target)
+        //       for example, value.equals(curr.value)
         void remove(String value) {
             Node prev = null;
             Node curr = head;
