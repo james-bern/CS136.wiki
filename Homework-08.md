@@ -14,7 +14,9 @@
 
 * **To get an S:**
     * ✅ Extend `toString()` to work for circular lists. (Do something similar to what Python does when you print a recursive list.)
-        * 🚨 Do NOT call `isCircular()`.
+        * 🚨 Do NOT call `isCircular()` inside of `toString()`.
+            * ✅🚨 You MUST write a simple test case to prove your code actually works (printing a circular list is fine; see comment in Starter Code). 🙂👍
+
     * ✅ In a new file, repeat the entire homework for a doubly-linked list.
         * ✅ Each `List2` should have a `Node2 tail` in addition to a `Node2 head`.
         * ✅ Each `Node2` should have a `Node2 prev` in addition to a `Node2 next`.
