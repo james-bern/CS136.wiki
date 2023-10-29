@@ -5,6 +5,27 @@
 * In this homework, you will implement a few fun linked list functions.
     * They're like little puzzles!
 
+## Iterating through a linked list.
+* A **while loop** is a reasonable way to iterate through a linked list.
+    * Here is just one example; there are many possible variations.
+        ```java
+         Node curr = head; // the node we are currently looking at
+         while (curr != null) {
+            ...
+            curr = curr.next;
+        }
+         ```
+    * It is sometimes useful to keep track of additional nodes.
+         ```java
+         Node prev = null; // the previous node
+         Node curr = head; // the current node
+         while (curr != null) {
+            ...
+            prev = curr;
+            curr = curr.next;
+        }
+```
+
 # Specification
 * **To get a A:**
     * ✅ Implement all  functions marked with TODO's, one at a time, in order, testing as you go.
@@ -97,7 +118,7 @@ class HW08 {
             return result;
         }
 
-        // HELPER FUNCTIONS (USED FOR AUTOGRADER) ///////////////////////////////////////
+        // HELPER FUNCTIONS (USED BY grade()) //////////////////////////////////////////
 
         // Compare the list to a String of the form "Abe -> Ben -> Cam".
         void _grade(String _string) {
