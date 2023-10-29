@@ -5,8 +5,8 @@
 * In this homework, you will implement a few fun linked list functions.
     * They're like little puzzles!
 
-## Iterating through linked lists.
-* A **while loop** is a reasonable way to iterate through a linked list.
+## Coding Tips
+* A while loop is a reasonable way to iterate through a linked list.
     * Here is just one example; there are many possible variations.
         ```java
          Node curr = head; // the "current node" (node we are currently considering)
