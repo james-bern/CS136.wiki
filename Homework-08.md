@@ -7,13 +7,23 @@
 
 # Specification
 * **To get a A:**
-    * ✅ Implement all  functions marked with TODO's, one at a time, in order, checking against the expected output as you go.
-        * 🚨 Be sure to check against the sample output in main().
+    * ✅ Implement all  functions marked with TODO's, one at a time, in order, testing as you go.
+        * ✨ `main()` calls `grade()`, which runs a grading script.
         * 🚨 Do NOT try to implement all the functions at once. Build and run early; build and run often. 🙂👍
         * 🚨 Don't move on to the next function until you are confident the one you are currently on works perfectly. 🙂👍 
 
 * **To get an S:**
-    * ✅ In a new file, repeat the entire homework for a doubly-linked list. You MUST write test cases that prove your code actually works (and that you didn't just change the body of `toString` to have <-> instead of -> 🙂👍
+    * ✅ Extend `toString()` to work for circular lists. (Do something similar to what Python does when you print a recursive list.)
+        * 🚨 Do NOT call `isCircular()`.
+    * ✅ In a new file, repeat the entire homework for a doubly-linked list.
+        * ✅ Each `List2` should have a `Node2 tail` in addition to a `Node2 head`.
+        * ✅ Each `Node2` should have a `Node2 prev` in addition to a `Node2 next`.
+        * ✅ `add(value)` should be replaced with `addFront(value)` and `addBack(value)`
+        * ✅ Your implementation should be efficient (though first, just make it work).
+            * ✅ For example, `add(index, value)` should start from either `head` or `tail` depending on which is closer to `index`.
+                * ✨ To make this work efficiently, each `List2` will need an `int size;` that says how many elements are in the list. Functions that change the size of the list will also be responsible for updating `size`. 
+        * ✅🚨 You MUST write test cases that prove your code actually works (and that you didn't just change the body of `toString` to have <-> instead of -> 🙂👍
+            * ✨ Perhaps test walking forward from the head AND walking backward from the tail?
 
 
 
