@@ -25,7 +25,7 @@
             curr = curr.next;
         }
         ```
-* A null head means the list is empty.
+* Our linked list is empty (has zero elements) if its head is null.
     * Sometimes, it makes sense to treat the empty list as a special case at the very top of a function.
         ```java
         if (head == null) {
