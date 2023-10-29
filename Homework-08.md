@@ -5,11 +5,11 @@
 * In this homework, you will implement a few fun linked list functions.
     * They're like little puzzles!
 
-## Iterating through a linked list.
+## Iterating through linked lists.
 * A **while loop** is a reasonable way to iterate through a linked list.
     * Here is just one example; there are many possible variations.
         ```java
-         Node curr = head; // the node we are currently looking at
+         Node curr = head; // the "current node" (node we are currently considering)
          while (curr != null) {
             ...
             curr = curr.next;
@@ -23,6 +23,14 @@
             ...
             prev = curr;
             curr = curr.next;
+        }
+        ```
+* A null head means the list is empty.
+    * Sometimes, it makes sense to treat the empty list as a special case at the very top of a function.
+        ```java
+        if (head == null) {
+            ...
+            return;
         }
         ```
 
