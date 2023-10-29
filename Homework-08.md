@@ -45,7 +45,7 @@
         * 🚨 If anything is (even a little bit) unclear, add a comment!
 
 * **To get an S:**
-    * ✅ Extend `toString()` to work for circular lists. (Do something similar to what Python does when you print a recursive list.)
+    * ✅ Extend `toString()` to work for circular lists. (Do something similar to what Python does when you print a list that contains a reference to itself. Document your decisions in the comment above `toString()`.)
         * 🚨 Do NOT call `isCircular()` inside of `toString()`.
             * ✅🚨 You MUST write a simple test case to prove your code actually works (printing a circular list is fine; see comment in Starter Code). 🙂👍
 
