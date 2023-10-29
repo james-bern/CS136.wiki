@@ -2,8 +2,9 @@
 
 # README
 ## Overview
-* In this homework, you will implement a few fun linked list functions.
+* In this homework, you will implement some fundamental linked list functions.
     * They're like little puzzles!
+    * They will also get you comfortable working with linked lists and get us warmed up for trees next week.
 
 ## Coding Tips
 * A while loop can be a good way to iterate through a linked list.
