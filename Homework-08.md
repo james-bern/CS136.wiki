@@ -6,8 +6,8 @@
     * They're like little puzzles!
 
 ## Coding Tips
-* A while loop is a reasonable way to iterate through a linked list.
-    * Here is just one example; there are many possible variations.
+* A while loop can be a good way to iterate through a linked list.
+    * Here is just one example; there are many variations on it. For example, you may want `(curr.next != null)` instead of `(curr != null)`.
         ```java
          Node curr = head; // the "current node" (node we are currently considering)
          while (curr != null) {
