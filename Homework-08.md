@@ -24,7 +24,7 @@
             prev = curr;
             curr = curr.next;
         }
-```
+        ```
 
 # Specification
 * **To get a A:**
