@@ -56,7 +56,7 @@
         * ✅ Your implementation should be efficient (though first, just make it work).
             * ✅ For example, `add(index, value)` should start from either `head` or `tail` depending on which is closer to `index`.
                 * ✨ To make this work efficiently, each `List2` will need an `int size;` that says how many elements are in the list. Functions that change the size of the list will also be responsible for updating `size`. 
-        * ✅🚨 You MUST write test cases that prove your code actually works (and that you didn't just change the body of `toString` to have <-> instead of -> 🙂👍
+        * ✅🚨 You MUST write test cases that prove your code actually works. 🙂👍
             * ✨ Perhaps test walking forward from the head AND walking backward from the tail?
 
 
