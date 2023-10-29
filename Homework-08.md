@@ -15,7 +15,7 @@
             curr = curr.next;
         }
          ```
-    * It is sometimes useful to keep track of additional nodes.
+    * It can also be useful to keep track of other nodes (previous node; next node).
          ```java
          Node prev = null; // the previous node
          Node curr = head; // the current node
