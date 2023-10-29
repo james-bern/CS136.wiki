@@ -97,7 +97,7 @@ class HW08 {
             return result;
         }
 
-        // HELPER FUNTIONS (USED FOR AUTOGRADER) ///////////////////////////////////////
+        // HELPER FUNCTIONS (USED FOR AUTOGRADER) ///////////////////////////////////////
 
         // Compare the list to a String of the form "Abe -> Ben -> Cam".
         void _grade(String _string) {
