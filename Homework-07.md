@@ -139,7 +139,7 @@ for (KeyType key : map.keySet()) {
 
 ### `generateTextFromSeed(...)`
 
-* Initialize `generatedText` with a **seed** (`sourceText.substring(0, windowLength)`)
+* Initialize `generatedText` with a **seed**
 * Repeat the following, `numberOfCharactersToGenerate` times:
     1. Grab the last `windowLength` characters (**suffix**) of the generated text.
     1. Lookup the frequency table keyed by that suffix.
