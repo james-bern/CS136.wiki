@@ -156,15 +156,15 @@ class HW08 {
         list.removeByValue("Ben"); list.print();
 
         // null
-        // Guy
-        // Guy -> Hal
-        // Guy -> Hal -> Ivy
-        // Guy -> Hal -> Ivy -> Kay
-        // Guy -> Hal -> Ivy -> Jax -> Kay
+        // Gus
+        // Gus -> Hal
+        // Gus -> Hal -> Ivy
+        // Gus -> Hal -> Ivy -> Kay
+        // Gus -> Hal -> Ivy -> Jax -> Kay
         // Eve -> Hal -> Ivy -> Jax -> Kay
         // Eve -> Fin -> Hal -> Ivy -> Jax -> Kay
         list.head = null;   list.print();
-        list.add("Guy");    list.print(); // Gus is added to the empty list.
+        list.add("Gus");    list.print(); // Gus is added to the empty list.
         list.add("Hal");    list.print();
         list.add("Ivy");    list.print();
         list.add("Kay");    list.print();
