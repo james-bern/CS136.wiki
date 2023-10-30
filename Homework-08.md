@@ -48,7 +48,7 @@
         * ✨ For example, what if the user calls `get(7)` on a list with only 5 elements?
             * 🚨 You should NOT need to call a `size()` function or store a `size` instance variable to handle this.
         * 🚨 The grading script doesn't check whether you've handled invalid input, but you still have to do it. 💪
-    * ✅ Take time to "clean up your code". It should make sense to another programmer who reads your implementation.
+    * ✅ Take time to "clean up your code." Your implementations should make sense to programmers who aren't you!
         * 🚨 If anything is still (even a little bit) unclear, add a comment!
     * ✅ Add additional documentation to the comments above the functions you implement. Other programmers should be able to use your functions without having to read the implementation.
         * ✅ Note the big O runtime.
