@@ -152,6 +152,10 @@ class HW08 {
             _gradeHelper(isCorrect, this.toString(), _string);
         }
 
+        static void _grade(String studentAnswer, String correctAnswer) {
+            _gradeHelper(correctAnswer.equals(studentAnswer), studentAnswer, correctAnswer);
+        }
+
         static void _grade(boolean studentAnswer, boolean correctAnswer) {
             _gradeHelper(studentAnswer == correctAnswer, "" + studentAnswer, "" + correctAnswer);
         }
@@ -174,6 +178,12 @@ class HW08 {
 
         // FUNCTIONS FOR YOU TO IMPLEMENT :D ///////////////////////////////////////////
 
+        String get(int index) {
+            // TODO
+
+            return null;
+        }
+
         // Add a node with the given value to the end of the list.
         // If head is null, the new node becomes the head.
         void add(String value) {
@@ -183,6 +193,7 @@ class HW08 {
 
         // Remove the first node in the list that has the given value.
         // NOTE: Make sure you use stringA.equals(stringB) to compare String's.
+        //       for example, curr.value.equals(target)
         void remove(String value) {
             Node prev = null;
             Node curr = head;
@@ -230,6 +241,12 @@ class HW08 {
         System.out.println("\n-- RUNNING AUTOGRADER --\n");
 
         LinkedList list = new LinkedList("Abe -> Ben");
+
+        LinkedList._grade(list.get(0), "Abe");
+        LinkedList._grade(list.get(1), "Ben");
+
+        System.out.println();
+
         /**/                list._grade("Abe -> Ben");
         list.add("Cam");    list._grade("Abe -> Ben -> Cam");
         list.add("Dan");    list._grade("Abe -> Ben -> Cam -> Dan");
