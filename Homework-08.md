@@ -37,15 +37,35 @@
         }
         ```
 
+
 # Specification
 * **To get a A:**
     * ✅ Implement all  functions marked with TODO's, one at a time, in order, testing as you go.
         * ✨ `main()` calls `grade()`, which runs a grading script.
         * 🚨 Do NOT try to implement all the functions at once. Build and run early; build and run often. 🙂👍
         * 🚨 Don't move on to the next function until you are confident the one you are currently on works perfectly. 🙂👍
+    * ✅ Add additional documentation to the comment above each of the functions you implement.
+        * ✅ Make sure all edge-cases are explained.
+        * ✅ Add the big O runtime.
+        * ✅ Be concise and clear. (What would YOU want to read?)
+        * ✨ Here is an example of a "perfectly" documented function:
+            ```java
+            // Get the number of elements in the list.
+            // Returns 0 if the list is empty.
+            // Runtime: O(n)
+            int size() {
+                int result = 0;
+                Node curr = head;
+                while (curr != null) {
+                    ++result;
+                    curr = curr.next;
+                }
+                return result;
+            }
+            ```
+ Handle invalid input/edge-cases where appropriate and document your design decisions (in comments above the relevant functions.)
     * ✅ Take time to "clean up your code" so it makes sense to a reader.
         * 🚨 If anything is (even a little bit) unclear, add a comment!
-    * ✅ Handle invalid input/edge-cases where appropriate and document your design decisions (in comments above the relevant functions.)
 
 * **To get an S:**
     * ✅ Extend `toString()` to work for circular lists. (Do something similar to what Python does when you print a list that contains a reference to itself. Document your decisions in the comment above `toString()`.)
@@ -65,7 +85,7 @@
 
 
 # Submission Instructions
-* Put the output of `grade()` in a comment at the top of your code file. Self-grade your homework according to this scale (an A is all functions working perfectly, a B is 1 function not working perfectly, a C is >=2 functions not working perfectly) and put this above grade.
+* Put the output of `grade()` in a comment at the top of your code file. Self-grade your homework according to this scale (an A is all functions working **and documented** perfectly, a B is 1 function not working or documented perfectly, a C is >=2 functions not working or documented perfectly) and put this above grade.
     * 🚨 **You must do this in order to receive points.**
     * This is how you do a block comment in Java
         ```java
