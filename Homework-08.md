@@ -33,7 +33,7 @@
         ```java
         if (head == null) {
             ...
-            return;
+            return ...;
         }
         ```
 
