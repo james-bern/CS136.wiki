@@ -1,3 +1,5 @@
+![image](https://github.com/james-bern/CS136/assets/5091875/20502cdb-4ba5-49c5-8cb4-39bacc282ce3)
+
 ![image](https://github.com/james-bern/CS136/assets/5091875/a03f1929-30b5-49f6-a696-73d03f3d0d9e)
 
 # README
@@ -43,6 +45,7 @@
         * 🚨 Don't move on to the next function until you are confident the one you are currently on works perfectly. 🙂👍
     * ✅ Take time to "clean up your code" so it makes sense to a reader.
         * 🚨 If anything is (even a little bit) unclear, add a comment!
+    * ✅ Handle invalid input/edge-cases where appropriate and document your design decisions (in comments above the relevant functions.)
 
 * **To get an S:**
     * ✅ Extend `toString()` to work for circular lists. (Do something similar to what Python does when you print a list that contains a reference to itself. Document your decisions in the comment above `toString()`.)
@@ -178,6 +181,9 @@ class HW08 {
 
         // FUNCTIONS FOR YOU TO IMPLEMENT :D ///////////////////////////////////////////
 
+        // Get the value of the node with this index.
+        // TODO: Do something reasonable if index not valid and document it here.
+        //       (Replace this TODO with your documentation.)
         String get(int index) {
             // TODO
 
