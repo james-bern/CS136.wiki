@@ -1,6 +1,5 @@
 ![image](https://github.com/james-bern/CS136/assets/5091875/20502cdb-4ba5-49c5-8cb4-39bacc282ce3)
 
-![image](https://github.com/james-bern/CS136/assets/5091875/a03f1929-30b5-49f6-a696-73d03f3d0d9e)
 <img width="560" alt="image" src="https://github.com/james-bern/CS136/assets/5091875/e13fc7d7-a343-426a-9e7d-b8056964fcc0">
 
 # README
