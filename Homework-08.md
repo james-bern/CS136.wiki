@@ -257,7 +257,6 @@ class HW08 {
         }
     }
 
-
     public static void main(String[] arguments) {
         // NOTE: Feel free to write your own little tests in main!
         //       Just make sure you pass the autograder before you submit.
@@ -267,7 +266,6 @@ class HW08 {
 
         grade();
     }
-
 
     // Run a full grading script.
     static void grade() {
