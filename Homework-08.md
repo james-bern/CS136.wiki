@@ -41,17 +41,21 @@
 # Specification
 * **To get a A:**
     * ✅ Implement all  functions marked with TODO's, one at a time, in order, testing as you go.
-        * ✨ `main()` calls `grade()`, which runs a grading script.
+        * ✨ `main()` currently calls `grade()`, which runs a basic grading script.
         * 🚨 Do NOT try to implement all the functions at once. Build and run early; build and run often. 🙂👍
         * 🚨 Don't move on to the next function until you are confident the one you are currently on works perfectly. 🙂👍
-    * ✅ Add additional documentation to the comment above each of the functions you implement.
-        * ✅ Make sure all edge-cases are explained.
-        * ✅ Add the big O runtime.
+    * ✅ Handle obviously invalid input using assert's.
+        * ✨ For example, what if the user calls `get(7)` on a list with only 5 elements?
+            * 🚨 You should NOT need to write a `size()` function or store a `size` variable, but you can if you really want to.
+        * 🚨 The grading script doesn't check whether you've handled invalid input, but you still have to do it. 💪
+    * ✅ Add additional documentation to the comments above the functions you implement.
+        * ✅ Note the big O runtime.
+        * ✅ Explain any ambiguity/edge-cases/decisions you had to make that the user of the function should be aware of.
         * ✅ Be concise and clear. (What would YOU want to read?)
         * ✨ Here is an example of a "perfectly" documented function:
             ```java
             // Get the number of elements in the list.
-            // Returns 0 if the list is empty.
+            // If the list is empty, returns 0.
             // Runtime: O(n)
             int size() {
                 int result = 0;
@@ -85,8 +89,13 @@
 
 
 # Submission Instructions
-* Put the output of `grade()` in a comment at the top of your code file. Self-grade your homework according to this scale (an A is all functions working **and documented** perfectly, a B is 1 function not working or documented perfectly, a C is >=2 functions not working or documented perfectly) and put this above grade.
-    * 🚨 **You must do this in order to receive points.**
+* Put the output of `grade()` in a comment at the top of your code file.
+* Above the output of grade (at the very top), self-grade your homework and according to this scale.
+    * **an A** is all functions working **and documented** perfectly
+    * **a B** is 1 function not working or documented perfectly
+    * **a C** is >=2 functions not working or documented perfectly)
+* Notes
+    * 🚨 **You must follow these instructions this in order to receive points.**
     * This is how you do a block comment in Java
         ```java
         /*
@@ -118,7 +127,7 @@ class HW08 {
 
     static class LinkedList {
         // The head of the list.
-        // head being null means the list is empty.
+        // If head is null, then the list is empty.
         Node head;
 
         // Construct a list from a String of the form "Abe -> Ben -> Cam".
@@ -202,32 +211,30 @@ class HW08 {
         // FUNCTIONS FOR YOU TO IMPLEMENT :D ///////////////////////////////////////////
 
         // Get the value of the node with this index.
-        // TODO: Do something reasonable if index not valid and document it here.
-        //       (Replace this TODO with your documentation.)
         String get(int index) {
             // TODO
 
             return null;
         }
 
-        // Add a node with the given value to the end of the list.
-        // If head is null, the new node becomes the head.
+        // Add a new node with the given value to the end of the list.
+        // If list is empty (head is null), the new node becomes the head.
         void add(String value) {
             // TODO
 
         }
 
-        // Remove the first node in the list that has the given value.
-        // NOTE: Make sure you use stringA.equals(stringB) to compare String's.
-        //       for example, curr.value.equals(target)
+        // Remove the first node in the list with this value.
         void remove(String value) {
             Node prev = null;
             Node curr = head;
             // TODO
+            // HINT: Make sure you use stringA.equals(stringB) to compare String's.
+            //       for example, curr.value.equals(target)
 
         }
 
-        // Insert a node with the given value ito the list so that it has the given index.
+        // Insert a new node (with given value) into the list so that it has this index.
         void add(int index, String value) {
             // TODO
 
@@ -235,10 +242,10 @@ class HW08 {
 
         // Reverse the list in place.
         // The old tail becomes the new head.
-        // A list with 0 or 1 elements is not changed.
-        // HINT: Consider prev, curr, and next
+        // If list is empty or has only one element, this function does nothing.
         void reverse() {
             // TODO
+            // HINT: Consider prev, curr, and next
 
         }
 
