@@ -43,7 +43,7 @@
     * ✅ Implement all  functions marked with TODO's, one at a time, in order, testing as you go.
         * ✨ `main()` currently calls `grade()`, which runs a basic grading script.
         * 🚨 Do NOT try to implement all the functions at once. Build and run early; build and run often. 🙂👍
-        * 🚨 Don't move on to the next function until you are confident the one you are currently on works perfectly. 🙂👍
+        * 🚨 Don't move on until you are confident the function you are currently implementing works perfectly. 🙂👍
     * ✅ Handle obviously invalid input using assert's.
         * ✨ For example, what if the user calls `get(7)` on a list with only 5 elements?
             * 🚨 You should NOT need to write a `size()` function or store a `size` variable, but you can if you really want to.
