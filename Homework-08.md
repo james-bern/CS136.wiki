@@ -50,7 +50,7 @@
         * 🚨 The grading script doesn't check whether you've handled invalid input, but you still have to do it. 💪
     * ✅ Add additional documentation to the comments above the functions you implement.
         * ✅ Note the big O runtime.
-        * ✅ Explain any ambiguity/edge-cases/decisions you had to make that the user of the function should be aware of.
+        * ✅ Explain any ambiguity/edge-cases that the user of the function should be aware of.
         * ✅ Be concise and clear. (What would YOU want to read?)
         * ✨ Here is an example of a "perfectly" documented function:
             ```java
