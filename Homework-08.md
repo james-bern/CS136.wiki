@@ -52,10 +52,10 @@
         * ✅ Note the big O runtime.
         * ✅ Explain any ambiguity/edge-cases that the user of the function should be aware of.
         * ✅ Be concise and clear. (What would YOU want to read?)
-        * ✨ Here is an example of a "perfectly" documented function:
+        * ✨ Here is an example of documentation that would get an A.
             ```java
             // Get the number of elements in the list.
-            // If the list is empty, returns 0.
+            // If the list is empty, this function returns 0.
             // Runtime: O(n)
             int size() {
                 int result = 0;
