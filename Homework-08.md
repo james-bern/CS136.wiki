@@ -222,7 +222,7 @@ class HW08 {
 
         }
 
-        // Get whether the list is circular (can keep going to next node forever).
+        // Get whether the list is circular (references form a loop).
         boolean isCircular() {
             // TODO
 
