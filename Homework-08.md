@@ -184,14 +184,8 @@ class HW08 {
             _gradeHelper(isCorrect, this.toString(), _string);
         }
 
-        static void _grade(String studentAnswer, String correctAnswer) {
-            _gradeHelper(correctAnswer.equals(studentAnswer), studentAnswer, correctAnswer);
-        }
-
-        static void _grade(boolean studentAnswer, boolean correctAnswer) {
-            _gradeHelper(studentAnswer == correctAnswer, "" + studentAnswer, "" + correctAnswer);
-        }
-
+        static void _grade(String studentAnswer, String correctAnswer) { _gradeHelper(correctAnswer.equals(studentAnswer), studentAnswer, correctAnswer); }
+        static void _grade(boolean studentAnswer, boolean correctAnswer) { _gradeHelper(studentAnswer == correctAnswer, "" + studentAnswer, "" + correctAnswer); }
         static void _gradeHelper(boolean isCorrect, String studentAnswer, String correctAnswer) {
             System.out.print(isCorrect ? "[+] " : "[-] ");
             System.out.print(studentAnswer);
