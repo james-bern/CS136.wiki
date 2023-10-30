@@ -48,6 +48,8 @@
         * ✨ For example, what if the user calls `get(7)` on a list with only 5 elements?
             * 🚨 You should NOT need to call a `size()` function or store a `size` instance variable to handle this.
         * 🚨 The grading script doesn't check whether you've handled invalid input, but you still have to do it. 💪
+    * ✅ Take time to "clean up your code" so it would makes sense to another programmer.
+        * 🚨 If anything is still (even a little bit) unclear, add a comment!
     * ✅ Add additional documentation to the comments above the functions you implement.
         * ✅ Note the big O runtime.
         * ✅ Explain any ambiguity/edge-cases that the user of the function should be aware of.
@@ -67,9 +69,7 @@
                 return result;
             }
             ```
- Handle invalid input/edge-cases where appropriate and document your design decisions (in comments above the relevant functions.)
-    * ✅ Take time to "clean up your code" so it makes sense to a reader.
-        * 🚨 If anything is (even a little bit) unclear, add a comment!
+
 
 * **To get an S:**
     * ✅ Extend `toString()` to work for circular lists. (Do something similar to what Python does when you print a list that contains a reference to itself. Document your decisions in the comment above `toString()`.)
