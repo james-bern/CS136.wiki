@@ -25,6 +25,7 @@
         * Translation: You used the dot operator on a `null` object.
         * TODO: Figure out which object was null.
         * TODO: Figure out why.
+            * `map.get(key)` returns `null` if map doesn't contain `key`
 
 ## 🅰️ array
 **A fixed-size sequence of elements of the same type.** 
