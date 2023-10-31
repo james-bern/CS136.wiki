@@ -5,8 +5,7 @@
 * The Stack Trace is the state of the call stack at the time your program crashed.
     * We **read a Stack Trace from bottom-to-top, starting from `main()`**.
         * Example
-            ```c++
-            // Example Stack Trace
+            ```
             java.lang.ArrayIndexOutOfBoundsException: 8
                 at HW02.simulate1DAutomaton(HW02.java:10)
                 at HW02.main(HW02.java:47)
