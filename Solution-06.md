@@ -27,7 +27,7 @@ class HW06 {
             if (type == TYPE_BOOLEAN) { return "" + _valueIfTypeBoolean; }
             if (type == TYPE_DOUBLE ) { return "" + _valueIfTypeDouble;  }
             if (type == TYPE_STRING ) { return "" + _valueIfTypeString;  }
-            if (type == TYPE_LIST   ) { return "" + _valueIfTypeList;  }
+            if (type == TYPE_LIST   ) { return "" + _valueIfTypeList;    }
             assert false : "Token type not recognized; Token type = " + type;
             return "";
         }
