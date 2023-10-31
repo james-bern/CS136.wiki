@@ -4,14 +4,14 @@
 ## 🙋 how to read a Java run-time error
 * The Stack Trace is the state of the call stack at the time your program crashed.
     * We **read a Stack Trace from bottom-to-top, starting from `main()`**.
-        ```c++
-        // Example Stack Trace
-        java.lang.ArrayIndexOutOfBoundsException: 8
-            at HW02.simulate1DAutomaton(HW02.java:10)
-            at HW02.main(HW02.java:47)
-            ...
-        ```
-        * Translation:
+        * Example
+            ```c++
+            // Example Stack Trace
+            java.lang.ArrayIndexOutOfBoundsException: 8
+                at HW02.simulate1DAutomaton(HW02.java:10)
+                at HW02.main(HW02.java:47)
+                ...
+            ```
             * `HW02`'s `main()` function on line `47` called...
             * `HW02`'s `simulate1DAutomaton()` function, which on line `10`...
             * accessed some array out of bounds (with invalid index 8)
