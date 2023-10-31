@@ -1,15 +1,30 @@
 # ☕️ Java
 **Java is an object-oriented, garbage-collected programming language.**
 
-## 🙋 how to read errors in Java
-
-* Stack trace.
-* Common errors.
+## 🙋 how to read a Java run-time error
+* The Stack Trace is the state of the call stack at the time your program crashed.
+    * We **read a Stack Trace from bottom-to-top, starting from `main()`**.
+        ```c++
+        // Example Stack Trace
+        java.lang.ArrayIndexOutOfBoundsException: 8
+            at HW02.simulate1DAutomaton(HW02.java:10)
+            at HW02.main(HW02.java:47)
+            ...
+        ```
+        * Translation:
+            * `HW02`'s `main()` function on line `47` called...
+            * `HW02`'s `simulate1DAutomaton()` function, which on line `10`...
+            * accessed some array out of bounds (with invalid index 8)
+* Types of Error's
+    * **`java.lang.ArrayIndexOutOfBoundsException: INVALID_INDEX`**
+        * Translation: You called `array[index]` with an invalid index.
+            * `index` must be `>= 0` and `< array.length`.
+        * TODO: Figure out why the index was invalid.
+            * `<` vs. `<=`?
     * **`java.lang.NullPointerException`**
         * Translation: You used the dot operator on a `null` object.
-    * **`java.lang.ArrayIndexOutOfBoundsException`**
-        * Translation: You indexed an array with an invalid index.
-            * In Java, an index must be `>= 0` and `< array.length`.
+        * TODO: Figure out which object was null.
+        * TODO: Figure out why.
 
 ## 🅰️ array
 **A fixed-size sequence of elements of the same type.** 
