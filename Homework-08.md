@@ -97,7 +97,7 @@
     * **a C** is >=2 functions not working or documented perfectly)
 * Notes
     * 🚨 **You must follow these instructions this in order to receive points.**
-    * This is how you do a block comment in Java
+    * This is a block comment:
         ```java
         /*
         lorem
