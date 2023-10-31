@@ -49,7 +49,6 @@ class HW06 {
                 stackPush(token);
             }
         }
-    }
 
     ...
 
