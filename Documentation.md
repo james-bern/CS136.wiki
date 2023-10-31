@@ -1,7 +1,7 @@
 # ☕️ Java
 **Java is an object-oriented, garbage-collected programming language.**
 
-## 🙋 how to read a Java run-time error
+## 🙋 how to read a Java runtime error
 * The Stack Trace is the state of the call stack at the time your program crashed.
     * We **read a Stack Trace from bottom-to-top, starting from `main()`**.
         * Example
