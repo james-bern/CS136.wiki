@@ -5,7 +5,7 @@
 * The Stack Trace is the state of the call stack at the time your program crashed.
     * We **read a Stack Trace from bottom-to-top, starting from `main()`**.
         * Example
-            ```
+            ```c++
             java.lang.ArrayIndexOutOfBoundsException: 8
                 at HW02.simulate1DAutomaton(HW02.java:10)
                 at HW02.main(HW02.java:47)
@@ -13,7 +13,7 @@
             ```
             * The program started with `HW02`'s `main()` function, which on line `47`...
             * called `HW02`'s `simulate1DAutomaton()` function, which on line `10`...
-            * accessed some array out of bounds (with invalid index 8)
+            * accessed some array out of bounds (with invalid index 8).
 * Common Errors (Exceptions)
     * **`java.lang.ArrayIndexOutOfBoundsException: INVALID_INDEX`**
         * Translation: You called `array[index]` with an invalid index.
