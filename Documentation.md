@@ -1,9 +1,12 @@
 # ☕️ Java
 **Java is an object-oriented, garbage-collected programming language.**
 
-## 🙋 common Java errors
-* `NullPointerException`
-    * This means you used the dot operator on an object that is `null`.
+## 🙋 how to read errors in Java
+
+* Stack trace.
+* Common errors.
+    * `NullPointerException`
+        * This means you used the dot operator on an object that is `null`.
 
 ## 🅰️ array
 **A fixed-size sequence of elements of the same type.** 
