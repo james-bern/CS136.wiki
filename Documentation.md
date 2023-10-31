@@ -20,11 +20,11 @@
         * Translation: You called `array[index]` with an invalid index.
             * `index` must be `>= 0` and `< array.length`.
         * TODO: Figure out why the index was invalid.
-            * `<` vs. `<=`?
+            * `<` vs. `<=`
     * **`java.lang.NullPointerException`**
         * Translation: You used the dot operator on a `null` object.
-        * TODO: Figure out which object was null.
-        * TODO: Figure out why.
+        * TODO: Figure out which object was `null`.
+        * TODO: Figure out why that object was `null`.
             * `map.get(key)` returns `null` if map doesn't contain `key`
 
 ## 🅰️ array
