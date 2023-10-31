@@ -15,7 +15,7 @@
             * `HW02`'s `main()` function on line `47` called...
             * `HW02`'s `simulate1DAutomaton()` function, which on line `10`...
             * accessed some array out of bounds (with invalid index 8)
-* Types of Error's
+* Common Errors (Exceptions)
     * **`java.lang.ArrayIndexOutOfBoundsException: INVALID_INDEX`**
         * Translation: You called `array[index]` with an invalid index.
             * `index` must be `>= 0` and `< array.length`.
