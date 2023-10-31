@@ -29,9 +29,12 @@
 * Our linked list is empty (has zero elements) if its head is null.
     * Sometimes, it makes sense to treat the empty list as a special case at the very top of a function.
         ```java
-        if (head == null) {
+        ... foo(...) {
+             if (head == null) {
+                 ...
+                 return ...;
+            }
             ...
-            return ...;
         }
         ```
 
