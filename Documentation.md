@@ -5,8 +5,11 @@
 
 * Stack trace.
 * Common errors.
-    * `NullPointerException`
-        * This means you used the dot operator on an object that is `null`.
+    * **`java.lang.NullPointerException`**
+        * Translation: You used the dot operator on a `null` object.
+    * **`java.lang.ArrayIndexOutOfBoundsException`**
+        * Translation: You indexed an array with an invalid index.
+            * In Java, an index must be `>= 0` and `< array.length`.
 
 ## 🅰️ array
 **A fixed-size sequence of elements of the same type.** 
