@@ -1,6 +1,8 @@
 # ☕️ Java
 **Java is an object-oriented, garbage-collected programming language.**
 
+## ⚠️ common Java errors
+
 ## 🅰️ array
 **A fixed-size sequence of elements of the same type.** 
 ```c
