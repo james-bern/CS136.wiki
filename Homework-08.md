@@ -75,12 +75,12 @@
             * ✅🚨 You MUST write a simple test case to prove your code actually works (printing a circular list is fine; see comment in Starter Code). 🙂👍
 
     * ✅ In a new file, repeat the entire homework for a doubly-linked list.
-        * ✅ Each `List2` should have a `Node2 tail` in addition to a `Node2 head`.
+        * ✅ Each `LinkedList2` should have a `Node2 tail` in addition to a `Node2 head`.
         * ✅ Each `Node2` should have a `Node2 prev` in addition to a `Node2 next`.
         * ✅ `add(value)` should be replaced with `addFront(value)` and `addBack(value)`
         * ✅ Your implementation should be efficient (though first, just make it work).
             * ✅ For example, `add(index, value)` should start from either `head` or `tail` depending on which is closer to `index`.
-                * ✨ To make this work efficiently, each `List2` will need an `int size;` that says how many elements are in the list. Functions that change the size of the list will also be responsible for updating `size`. 
+                * ✨ To make this work efficiently, each `LinkedList2` will need an `int size;` that says how many elements are in the list. Functions that change the size of the list will also be responsible for updating `size`. 
         * ✅🚨 You MUST write test cases that prove your code actually works. 🙂👍
             * ✨ Perhaps test walking forward from the head AND walking backward from the tail?
 
