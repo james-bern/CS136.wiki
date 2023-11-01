@@ -225,7 +225,6 @@ class HW08 {
         // If list is empty or has only one element, this function does nothing.
         void reverse() {
             // TODO
-            // HINT: Consider prev, curr, and next
 
         }
 
