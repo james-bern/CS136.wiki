@@ -1,3 +1,5 @@
+**TODO (Jim): Test case that makes frequencies aren't all 1 (being overwritten incorrectly).** 
+
 ![](https://gifdb.com/images/thumbnail/kermit-keyboard-typing-4f0lo7iopip9gjjf.gif)
 
 # README (Before Lab)
