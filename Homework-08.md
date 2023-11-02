@@ -1,6 +1,9 @@
 <img width="560" alt="image" src="https://github.com/james-bern/CS136/assets/5091875/e13fc7d7-a343-426a-9e7d-b8056964fcc0">
 
 # README
+## Drawing Pictures
+* ✨ Drawing pictures will be very helpful for this lab. Give it a shot! Especially if you can't figure out why your code doesn't work. :)
+
 ## Overview
 * Let's implement some fundamental linked list functions!
     * They're like little puzzles :)
