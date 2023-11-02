@@ -42,7 +42,7 @@
 # Specification
 * **To get a A:**
     * ✅ Implement all  functions marked with TODO's, one at a time, in order, testing as you go.
-        * ✨ `main()` currently calls `grade()`, which runs a basic grading script.
+        * ✨ `main()` currently calls `runAutograder()`, which runs a basic grading script.
         * 🚨 Do NOT try to implement all the functions at once. Build and run early; build and run often. 🙂👍
         * 🚨 Don't move on until you are confident the function you are currently implementing works perfectly. 🙂👍
     * ✅ Handle obviously invalid input using assert's.
@@ -90,7 +90,7 @@
 
 
 # Submission Instructions
-* Put the output of `grade()` in a comment at the top of your code file.
+* Put the output of `runAutograder()` in a comment at the top of your code file.
 * Above the output of grade (at the very top), self-grade your homework and according to this scale.
     * **an A** is all functions working **and documented** perfectly
     * **a B** is 1 function not working or documented perfectly
