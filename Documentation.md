@@ -1,11 +1,11 @@
 # ☕️ Java
 **Java is an object-oriented, garbage-collected programming language.**
 
-## 🙋 how to read a Java compiler error
+## ⚠️ How to read a Java compiler error
 * Illegal Start of Expression
     * You might be missing the closing curly brace of a function. (Which means your *next* function starts *inside* of a function; this is not allowed.)
     
-## 🙋 how to read a Java runtime error
+## 🚨 How to read a Java runtime error
 * The Stack Trace is the state of the call stack at the time your program crashed.
     * We **read a Stack Trace from bottom-to-top, starting from `main()`**.
         * Example
