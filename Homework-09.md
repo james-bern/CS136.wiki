@@ -1,7 +1,4 @@
-
-![image](https://github.com/james-bern/CS136/assets/5091875/255b5fed-97a7-4b5c-818f-dca67ba18bee)
-
-
+![image](https://github.com/james-bern/CS136/assets/5091875/e8b57910-2c8c-4aec-b60e-ea3dce2d09f8)
 
 # README
 ## Drawing Pictures
