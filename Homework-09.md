@@ -3,30 +3,14 @@
 ![image](https://github.com/james-bern/CS136/assets/5091875/e8b57910-2c8c-4aec-b60e-ea3dce2d09f8)
 
 # README
-## Lexicon
-* 
-
-## Overview
-* TODO: trie
-* TODO: null array
 
 ## Coding Tips
-### For-each loop
-* A **for-each loop** can be a convenient way to iterate through the elements in an array or ArrayList (or Set, ...). For example, we could iterate through a node's children.
-    ```java
-    for (Node child : curr.children) {
-        ...
-    }
-    ```
-### Filtering a for loop with `if (...) { continue; }`
-* The `if (...) { continue; }` pattern lets us skip certain iterations of a for (or for-each) loop. For example, we could skip a node's null children (empty slots).
-    ```java
-    for (Node child : curr.children) {
-        if (child == null) { continue; } // skip empty slots
+### Converting between `int letterIndex` and `char letter`.
+* `int letterIndex = letter - 'a';`
+* `char letter = (char)('a' + letterIndex);`
+    * We need to **cast** to a `char` in order to assign the result of the addition (which, in Java, is an `int`) to a `char`.
 
-        ...
-    }
-    ```
+
 
 
 # Specification
