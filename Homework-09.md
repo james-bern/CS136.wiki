@@ -45,7 +45,7 @@
         * 🚨
 * **To get an S, do 1+ of these options...**
     * ✅ Make the output of `Trie`'s `draw()` function easier to read. The tree should be beautifully centered (see below) instead of smooshed to the left.
-        * 🚨 Your approach needs to work for a bunch of examples, not just the one shown below.
+        * 🚨 Your approach needs to work well for a bunch of examples, not just this one.
             
             ![S](https://github.com/james-bern/CS136/assets/5091875/4e87742f-bda9-4bb7-a44d-7c437a8b0b1f)
     
