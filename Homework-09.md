@@ -15,9 +15,9 @@
 
 * Here is an example:
     * Terminal nodes are colored cyan (greenish-blue).
-    * The trie stores these words: `a app apple ba ban banana ze zebra`
+    * The trie stores these words: `[a, app, apple, ban, banana, ze, zebra]`
 
-![image](https://github.com/james-bern/CS136/assets/5091875/951a7e58-9edd-4cc1-a9a5-aaf5fd3e5bb6)
+        ![image](https://github.com/james-bern/CS136/assets/5091875/951a7e58-9edd-4cc1-a9a5-aaf5fd3e5bb6)
 
 ### the Node class in the Starter Code
 * Each instance of the Node class contains an array of references to its `children` and a `boolean isLastLetterInWord`.
