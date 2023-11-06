@@ -7,9 +7,8 @@
 * 
 
 ## Overview
-* Let's implement some fundamental linked list functions!
-    * They're like little puzzles :)
-    * Goal: Get you comfortable working with linked lists and get warmed up for trees next week. 🌞🌴
+* TODO: trie
+* TODO: null array
 
 ## Coding Tips
 ### For-each loop
