@@ -46,8 +46,9 @@
 * **To get an S, do 1+ of these options...**
     * ✅ Make the output of `Trie`'s `draw()` function easier to read. The tree should be beautifully (ish) centered instead of smooshed to the left.
         * ✅ Explain your approach in a comment at the top of your code.
-        * 🚨 Your approach needs to work well for a bunch of examples, not just this one. You do not need to match the output exactly.
-            ![S](https://github.com/james-bern/CS136/assets/5091875/2040bcb8-8394-47b9-9190-89bf509750aa)
+        * 🚨 Your approach should work (reasonably) well for a bunch of examples, not just this one.
+            * Do NOT worry about matching the picture below exactly.            
+                ![S](https://github.com/james-bern/CS136/assets/5091875/e1af5cea-13d5-417e-b06e-1ac18fe93225)
 
     * ✅ Implement the Optional Extensions from [last year's version of the homework](https://williams-cs.github.io/cs136-s23-www/assets/labs/lab8/README.html).
         * Feel free to temporarily comment out `trie.draw()`.
