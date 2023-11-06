@@ -52,7 +52,7 @@
 * **To get an S (Option 2):**
     * ✅ Implement the Optional Extensions from [last year's version of the homework](https://williams-cs.github.io/cs136-s23-www/assets/labs/lab8/README.html).
         * Feel free to temporarily comment out `trie.draw()`.
-        * Also feel free to create a copy of HW09.java that doesn't have any of the Cow.java stuff.
+        * Also feel free to create a copy of your file HW09S.java and remove all the Cow.java stuff.
 
 # Submission Instructions
 * Put the output of `runAutograder()` in a comment at the top of your code file.
