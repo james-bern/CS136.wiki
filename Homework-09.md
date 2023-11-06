@@ -40,7 +40,7 @@
 * Put the output of `runAutograder()` in a comment at the top of your code file.
 
 # Starter Code
-1. Grab an updated [Cow.java](https://github.com/james-bern/CS136/blob/main/Cow.java).
+1. Grab an updated [Cow.java](https://github.com/james-bern/CS136/blob/main/Cow.java) (OK to replace your current version; should be backwards compatible.)
 1. Create a new file called `HW09.java` and copy and paste the starter code below inside.
 1. Open both `Cow.java` and `HW09.java` in DrJava
 1. Click on `HW09.java`
