@@ -27,13 +27,13 @@
 
 * We will sometimes need to go convert between a letter index (`0`, `1`, ..., `25`) and a letter (`'a'`, `'b'`, ..., `'z'`). Here is how:
     * `int letterIndex = letter - 'a';`
-        * `0` <--letterIndex from letter-- `'a'`
-        * `1` <--letterIndex from letter-- `'b'`
+        * `0  <--letterIndex from letter--  'a'`
+        * `1  <--letterIndex from letter--  'b'`
         * ...
     * `char letter = (char)('a' + letterIndex);`
         * **Note:** `(char)(...)` is a **cast**. In order to assign the result of `'a' + letterIndex` to `letter`, we have to cast it from an `int` to a `char`.
-        * `'a'` <--letter from letterIndex-- `0`
-        * `'b'` <--letter from letterIndex-- `1`
+        * `'a'  <--letter from letterIndex--  0`
+        * `'b'  <--letter from letterIndex--  1`
         * ...
 
 ## Complete Example
