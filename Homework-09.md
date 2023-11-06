@@ -6,7 +6,7 @@
 
 ## Notes
 ### What is a Trie?
-* A trie is a special kind of tree, where each node corresponds to a letter.
+* A trie (prefix tree) is a special kind of tree.
     * A trie stores a bunch of words (a **vocabulary**) in a really interesting way.
         * Each node has a single letter (except for the root node, which is blank).
         * Each node also has a boolean that says whether it corresponds to the last letter in a word ("terminates" the word).
