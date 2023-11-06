@@ -2,15 +2,41 @@
 
 ![image](https://github.com/james-bern/CS136/assets/5091875/e8b57910-2c8c-4aec-b60e-ea3dce2d09f8)
 
-# README
+# README (Before Lab)
 
-## Coding Tips
-### Converting between `int letterIndex` and `char letter`.
-* `int letterIndex = letter - 'a';`
-* `char letter = (char)('a' + letterIndex);`
-    * We need to **cast** to a `char` in order to assign the result of the addition (which, in Java, is an `int`) to a `char`.
+## Notes
+### What is a Trie?
+* A trie is a special kind of tree, where each node corresponds to a letter.
+    * A trie stores a bunch of words (a **vocabulary**) in a really interesting way.
+        * Each node has a single letter (except for the root node, which is blank).
+        * Each node also has a boolean that says whether it corresponds to the last letter in a word ("terminates" the word).
+            * If this boolean is true, then we say the node is a **terminal** node.
+        * We can read a word out of a trie by following a path down from the root to a terminal node.
 
+* Here is an example:
+    * Terminal nodes are colored cyan (greenish-blue).
+    * The trie stores these words: `a app apple ba ban banana ze zebra`
 
+![image](https://github.com/james-bern/CS136/assets/5091875/951a7e58-9edd-4cc1-a9a5-aaf5fd3e5bb6)
+
+### the Node class in the Starter Code
+* Each instance of the Node class contains an array of references to its `children` and a `boolean isLastLetterInWord`.
+    * `Node[] children` is constructed to have 26 elements (corresponding to `'a'`, `'b'`, ..., `'z'` in order)
+    * **It might seem weird at first, but our `Node` class does NOT actually store its own letter!**
+        * Instead, a node's letter is *implicit* in its index in its parent's array of children (see below).
+
+* We will sometimes need to go convert between a letter index (`0`, `1`, ..., `25`) and a letter (`'a'`, `'b'`, ..., `'z'`). Here is how:
+    * `int letterIndex = letter - 'a';`
+        * `0` <- `'a'`
+        * `1` <- `'b'`
+        * ...
+    * `char letter = (char)('a' + letterIndex);`
+        * **Note:** `(char)(...)` is a **cast**. In order to assign the result of `'a' + letterIndex` to `letter`, we have to cast it from an `int` to a `char`.
+        * `a` <- `'0'`
+        * `b` <- `'1'`
+        * ...
+
+## Complete Example
 
 
 # Specification
