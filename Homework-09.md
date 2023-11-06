@@ -20,7 +20,7 @@
         ![image](https://github.com/james-bern/CS136/assets/5091875/4d7490d8-2ff7-4f39-a747-0a416e6e9c9c)
 
 ### the Node class in the Starter Code
-* Each instance of the Node class has an array of references to its `children` and a boolean.
+* Each instance of the Node class has an array of references to its `children`.
     * `Node[] children` is constructed to have 26 elements (corresponding to `'a'`, `'b'`, ..., `'z'` in order)
     * **It might seem weird at first, but our `Node` class does NOT actually store its own letter!**
         * Instead, a node's letter is *implicit* in its index in its parent's array of children (see below).
