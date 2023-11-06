@@ -22,7 +22,7 @@
 * The `if (...) { continue; }` pattern lets us skip certain iterations of a for (or for-each) loop. For example, we could skip a node's null children (empty slots).
     ```java
     for (Node child : curr.children) {
-        if (child == null) { continue; }
+        if (child == null) { continue; } // skip empty slots
 
         ...
     }
