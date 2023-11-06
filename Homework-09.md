@@ -12,17 +12,21 @@
     * Goal: Get you comfortable working with linked lists and get warmed up for trees next week. 🌞🌴
 
 ## Coding Tips
-### Filtering a for loop with `if (...) { continue; }`
 ### For-each loop
-* A **for-each loop** can be a good way to iterate through a node's children.
-    * Here is just one example; there are many variations, for example `(curr.next != null)` vs. `(curr != null)`.
-        ```java
-         Node curr = head; // the "current node" (node we are currently considering)
-         while (curr != null) {
-            ...
-            curr = curr.next;
-        }
-         ```
+* A **for-each loop** can be a convenient way to iterate through a node's children.
+    ```java
+    for (Node child : curr.children) {
+        ...
+    }
+    ```
+### Filtering a for loop with `if (...) { continue; }`
+    ```java
+    for (Node child : curr.children) {
+        if (child == null) { continue; }
+
+        ...
+    }
+    ```
 
 
 # Specification
