@@ -13,7 +13,7 @@
 
 ## Coding Tips
 ### For-each loop
-* A **for-each loop** can be a convenient way to iterate through a node's children.
+* A **for-each loop** can be a convenient way to iterate through the elements in an array or ArrayList (or Set, ...). For example, we could iterate through a node's children.
     ```java
     for (Node child : curr.children) {
         ...
