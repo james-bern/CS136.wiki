@@ -36,13 +36,11 @@
 * Put the output of `runAutograder()` in a comment at the top of your code file.
 
 # Starter Code
-1. Create a folder called `HW03`
-1. Create a new file in that folder called `Cow.java` and copy and paste the contents of [Cow.java](https://github.com/james-bern/CS136/blob/main/Cow.java) inside
-    * Click link above
-    * Click icon with the two squares at the top right of the file to copy it
-1. Create a new file in that folder called `HW09.java` and copy and paste the starter code below inside
+1. Grab an updated [Cow.java](https://github.com/james-bern/CS136/blob/main/Cow.java).
+1. Create a new file called `HW09.java` and copy and paste the starter code below inside.
 1. Open both `Cow.java` and `HW09.java` in DrJava
 1. Click on `HW09.java`
 1. `Compile` and `Run`
+## HW09.java
 ```java
 ```
