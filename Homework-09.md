@@ -43,8 +43,16 @@
 * **To get a A:**
     * ✅ 
         * 🚨
-* **To get an S:**
+* **To get an S (Option 1):**
+    * ✅ Make the output of `Trie`'s `draw()` function easier to read. The tree should be beautifully centered instead of smooshed to the left (see below).
+        * 🚨 Your approach needs to work for a bunch of examples, not just the one shown below.
+            
+![S](https://github.com/james-bern/CS136/assets/5091875/4e87742f-bda9-4bb7-a44d-7c437a8b0b1f)
 
+* **To get an S (Option 2):**
+    * ✅ Implement the Optional Extensions from [last year's version of the homework](https://williams-cs.github.io/cs136-s23-www/assets/labs/lab8/README.html).
+        * Feel free to temporarily comment out `trie.draw()`.
+        * Also feel free to create a copy of HW09.java that doesn't have any of the Cow.java stuff.
 
 # Submission Instructions
 * Put the output of `runAutograder()` in a comment at the top of your code file.
