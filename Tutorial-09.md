@@ -1,6 +1,6 @@
-# Implement breadth-first and (pre-order) depth-first traversal.
+## Implement breadth-first and (pre-order) depth-first traversal.
 
-## Create a simple test case in `main`
+### Create a simple test case in `main`
 <details><summary>👀 Solution</summary>
 
 ```java
@@ -22,12 +22,12 @@ public static void main(String[] arguments) {
     tree.root.children.get(0).children.get(0).children.add(new Node(6));
 
     System.out.println(tree.traverseBreadthFirst()); // [0 1 2 3 4 5 6]
-    System.out.println(tree.traverseDepthFirst()); // [0 1 4 6 5 2 3]
+    System.out.println(tree.traversePreOrderDepthFirst()); // [0 1 4 6 5 2 3]
 }
 ```
 </details>
 
-## Implement `traverseBreadthFirst`
+### Implement `traverseBreadthFirst`
 <details><summary>👀 Solution</summary>
 
 ```java
@@ -49,26 +49,26 @@ ArrayList<Node> traverseBreadthFirst() {
 ```
 </details>
 
-## Implement `traverseDepthFirst`
+### Implement `traversePreOrderDepthFirst`
 <details><summary>👀 Solution</summary>
 
 ```java
-ArrayList<Node> traverseDepthFirst() {
+ArrayList<Node> traversePreOrderDepthFirst() {
     ArrayList<Node> result = new ArrayList<>();
-    _traverseDepthFirstHelper(root, result);
+    _traversePreOrderDepthFirstHelper(root, result);
     return result;
 }
 
-void _traverseDepthFirstHelper(Node curr, ArrayList<Node> result) {
+void _traversePreOrderDepthFirstHelper(Node curr, ArrayList<Node> result) {
     result.add(curr);
     for (Node child : curr.children) {
-        _traverseDepthFirstHelper(child, result);
+        _traversePreOrderDepthFirstHelper(child, result);
     }
 }
 ```
 </details>
 
-# Starter Code
+## Starter Code
 
 ```java
 import java.util.*;
