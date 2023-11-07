@@ -29,7 +29,7 @@
         * `1  <--letterIndex from letter--  'b'`
         * ...
     * `char letter = (char)('a' + letterIndex);`
-        * **Note:** `(char)(...)` is a **cast**. In order to assign the result of `'a' + letterIndex` to `letter`, we have to cast it from an `int` to a `char`.
+        * **Note:** `(char)(...)` is a **cast**. In order to assign the result of `'a' + letterIndex` to `letter`, we have to cast it from an `int` to a `char`. Otherwise, we get acompiler error. (***Error:** incompatible types: possible lossy conversion from int to char*)
         * `'a'  <--letter from letterIndex--  0`
         * `'b'  <--letter from letterIndex--  1`
         * ...
