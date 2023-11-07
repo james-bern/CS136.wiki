@@ -42,6 +42,7 @@
 # Specification
 * **To get a A:**
     * ✅ Implement the functions marked with TODO's.
+        * ✨ Implement them one at a time, in order, testing as you go.
         * ✨ Try out the interactive app to test your code!
             * ✨ The app prints out instructions when it starts; Please ask questions if you are unsure about how to use it. 🙂👍
 * **To get an S, do 1+ of these options...**
