@@ -84,7 +84,8 @@ class HW09 extends App {
         // Whether this node corresponds to the last letter in a word.
         boolean isTerminal;
 
-        // Initially, all children are null.
+        // Construct a new Node object.
+        // Initially, all its children are null.
         Node() {
             this.children = new Node[26]; // [ null, null, ..., null ]
             this.isTerminal = false;
