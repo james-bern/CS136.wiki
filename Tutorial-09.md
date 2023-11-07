@@ -1,3 +1,5 @@
+![image](https://github.com/james-bern/CS136/assets/5091875/77542667-fa73-4a08-92f6-4c4b8459bf41)
+
 ## Implement breadth-first and (pre-order) depth-first traversal.
 
 ### Create a simple test case in `main`
