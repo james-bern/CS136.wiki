@@ -94,6 +94,7 @@ class Tut09 {
     static class Tree {
         Node root;
 
+
         // Gather the tree's nodes into an array list using a breadth-first traversal.
         // HINT: A queue (see Documentation) will be helpful.
         ArrayList<Node> traverseBreadthFirst() {
