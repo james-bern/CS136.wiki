@@ -68,7 +68,7 @@
 ```java
 import java.util.*;
 
-class HW09Starter extends App {
+class HW09 extends App {
 
     static class Node  {
         // This node's children.
@@ -366,7 +366,7 @@ class HW09Starter extends App {
     }
 
     public static void main(String[] arguments) {
-        App app = new HW09Starter();
+        App app = new HW09();
         double S = 10.0;
         app.setWindowSizeInWorldUnits(S, S);
         app.setWindowCenterInWorldUnits(S / 2 - 1.0, -S / 2 + 1.0);
