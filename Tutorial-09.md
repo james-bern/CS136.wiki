@@ -77,6 +77,20 @@ import java.util.*;
 
 class Tut09 {
 
+    static class Node {
+        int value;
+        ArrayList<Node> children;
+
+        Node(int value) {
+            this.value = value;
+            this.children = new ArrayList<>();
+        }
+
+        public String toString() {
+            return "" + value;
+        }
+    }
+
     static class Tree {
         Node root;
 
@@ -104,21 +118,6 @@ class Tut09 {
 
         }
     }
-
-    static class Node {
-        int value;
-        ArrayList<Node> children;
-
-        Node(int value) {
-            this.value = value;
-            this.children = new ArrayList<>();
-        }
-
-        public String toString() {
-            return "" + value;
-        }
-    }
-
 
     public static void main(String[] arguments) {
         //            0   
