@@ -38,7 +38,7 @@
 
 <details><summary>👀</summary>
 
-```
+```java
  *
 
 > addWord("app"); // returns true
