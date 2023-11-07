@@ -41,8 +41,9 @@
 
 # Specification
 * **To get a A:**
-    * ✅ 
-        * 🚨
+    * ✅ Implement the functions marked with TODO's.
+        * ✨ Try out the interactive app to test your code!
+            * ✨ The app prints out instructions when it starts; Please ask questions if you are unsure about how to use it. 🙂👍
 * **To get an S, do 1+ of these options...**
     * ✅ Make the output of `Trie`'s `draw()` function easier to read. The tree should be more or less centered (instead of smooshed to the left).
         * ✅ Explain your approach in a comment at the top of your code.
@@ -56,7 +57,8 @@
         * Also feel free to create a copy of your file HW09S.java and remove all the Cow.java stuff.
 
 # Submission Instructions
-* Put the output of `runAutograder()` in a comment at the top of your code file.
+* ✅ Put the output of `runAutograder()` in a comment at the top of your code file.
+    * 🚨 You must do this. 
 
 # Starter Code
 1. Grab an updated [Cow.java](https://github.com/james-bern/CS136/blob/main/Cow.java) (please replace your current version; all my updates should be backwards compatible.)
