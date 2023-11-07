@@ -188,7 +188,7 @@ class HW09 extends App {
         // Initially, all its children are null.
         Node() {
             this.children = new Node[26]; // [ null, null, ..., null ]
-            this.isTerminal = false;
+            this.isTerminal = false; // NOTE: This line is optional (new Object's are zero-initialized--cleared to 0/false/null)
         }
     }
 
