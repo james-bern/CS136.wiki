@@ -36,9 +36,107 @@
 
 ## Complete Example
 
-```diff
-+ coming soon
+<summary><details>👀</details>
 ```
+ *
+
+> addWord("app"); // returns true
+
+ *
+ |
+ a
+ |
+ p
+ |
+[p]
+
+> addWord("a"); // returns true
+
+ *
+ |
+[a]
+ |
+ p
+ |
+[p]
+
+> addWord("a"); // returns false ("a" already in trie)
+
+> containsWord("a"); // returns true
+
+> containsWord("app"); // returns true
+
+> containsWord("apple"); // returns false
+
+> removeWord("app"); // returns true
+
+ *
+ |
+[a]
+ |
+ p
+ |
+ p
+
+> removeWord("app"); // returns false ("app" was not in trie)
+
+> containsWord("a"); // returns true
+
+> containsWord("app"); // returns false
+
+> containsWord("apple"); // returns false
+
+> addWord("at");
+
+ *
+ |
+[a]
+ | \
+ p [t]
+ |
+ p
+
+> addWord("cow");
+
+ *
+ |  \ 
+[a]  c
+ | \  \
+ p [t] o
+ |    /
+ p [w]
+
+> addWord("atom");
+
+ *
+ |  \ 
+[a]  c
+ | \  \
+ p [t] o
+ |  |  |
+ p  o [w]
+   /
+[m]
+
+> getAllWords(); // returns [a, at, atom, cow]
+
+> removeWord("atom"); // returns true
+
+ *
+ |  \ 
+[a]  c
+ | \  \
+ p [t] o
+ |  |  |
+ p  o [w]
+   /
+ m
+
+> removeWord("atom"); // returns false
+
+> getAllWords(); // returns [a, at, cow]
+```
+</summary>
 
 
 # Specification
@@ -330,7 +428,7 @@ class HW09 extends App {
                     } else if (consoleState == CONSOLE_STATE_QUERYING) {
                         boolean containsWord = _trie.containsWord(word);
                         if (containsWord) {
-                            System.out.println("[containsWord] contains \"" + word + "\".");
+                            System.out.println("[containsWord] contains \"" + word + "\"");
                         } else {
                             System.err.println("[containsWord] does NOT contain \"" + word + "\"");
                         }
