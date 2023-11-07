@@ -36,8 +36,7 @@
 
 ## Complete Example
 
-<summary><details>👀</details>
-
+<details><summary>👀</summary>
 ```
  *
 
@@ -137,7 +136,7 @@
 
 > getAllWords(); // returns [a, at, cow]
 ```
-</summary>
+</details>
 
 
 # Specification
