@@ -4,12 +4,11 @@
 
 ## Notes
 ### What is a Trie?
-* A trie (prefix tree) is a special kind of tree.
-    * A trie stores a bunch of words (a **vocabulary**) in a really interesting way.
-        * Each node has a single letter (except for the root node, which is blank).
-        * Each node also has a boolean that says whether the node has the last letter in a word ("terminates" the word).
-            * If this boolean is true, then we say the node is a **terminal** node.
-            * We can read a word out of a trie by following a path down from the root to a terminal node.
+* A **trie** (prefix tree) is a special kind of tree that can store bunch of words (a **vocabulary**) in a super cool way.
+    * Each node has a single letter (except for the root node, which is blank).
+    * Each node also has a boolean that says whether the node has the last letter in a word ("terminates" the word).
+        * If this boolean is true, then we say the node is a **terminal** node.
+        * We can read a word out of a trie by following a path down from the root to a terminal node.
 
 * Here is an example:
     * Terminal nodes are colored cyan (greenish-blue).
