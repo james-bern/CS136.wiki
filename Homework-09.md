@@ -216,6 +216,7 @@ class HW09 extends App {
         // NOTE: Do NOT call containsWord() inside this function.
         //       Doing so would be inefficient (slow).
         boolean addWord(String word) {
+            Node curr = root;
             // TODO
 
             return false;
