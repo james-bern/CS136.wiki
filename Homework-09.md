@@ -20,7 +20,8 @@
 * Each instance of the Node class has an array of references to its `children`.
     * `Node[] children` is constructed to have 26 elements (corresponding to `'a'`, `'b'`, ..., `'z'` in order)
     * **It might seem weird at first, but a `Node` object does NOT actually store its own letter!**
-        * Instead, a node's letter is *implicit* in its index in its parent's array of children (see below).
+        * Instead, a node's letter is *implicit* in its index in its parent's array of children.
+            * `children[0]` has letter `'a'`, `children[1]` has letter `'b'`, and so on.
 
 * We will sometimes need to go convert between a letter index (`0`, `1`, ..., `25`) and a letter (`'a'`, `'b'`, ..., `'z'`). Here is how:
     * `int letterIndex = letter - 'a';`
