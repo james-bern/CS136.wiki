@@ -37,6 +37,7 @@
 ## Complete Example
 
 <summary><details>👀</details>
+
 ```
  *
 
