@@ -1,6 +1,6 @@
 # Problems
 
-## Implement breadth-first and depth-first traversal.
+## Implement breadth-first and pre-order depth-first traversal.
 
 ```java
 import java.util.*;
@@ -19,16 +19,17 @@ class Tut09 {
             return result;
         }
 
+
         // Gather the tree's nodes into an array list using a depth-first traversal.
         // NOTE: I assume you will use recursion.
-        ArrayList<Node> traverseDepthFirst() {
+        ArrayList<Node> traversePreOrderDepthFirst() {
             ArrayList<Node> result = new ArrayList<>();
-            _traverseDepthFirstHelper(root, result);
+            _traversePreOrderDepthFirstHelper(root, result);
             return result;
         }
 
         // Recursive helper function.
-        void _traverseDepthFirstHelper(Node curr, ArrayList<Node> result) {
+        void _traversePreOrderDepthFirstHelper(Node curr, ArrayList<Node> result) {
             // TODO
 
         }
@@ -65,7 +66,7 @@ class Tut09 {
         //       (same order as picutre, reading left-to-right)
 
         System.out.println(tree.traverseBreadthFirst()); // [0 1 2 3 4 5 6]
-        System.out.println(tree.traverseDepthFirst());   // [0 1 4 6 5 2 3]
+        System.out.println(tree.traversePreOrderDepthFirst());   // [0 1 4 6 5 2 3]
     }
 
 } 
