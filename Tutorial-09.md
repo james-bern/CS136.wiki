@@ -1,6 +1,6 @@
 # Problems
 
-## Implement breadth-first and pre-order depth-first traversal.
+## Implement breadth-first and (pre-order) depth-first traversal.
 
 ```java
 import java.util.*;
