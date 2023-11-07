@@ -130,7 +130,7 @@ class Tut09 {
         Tree tree = new Tree();
         // TODO: Finish building the tree in the picture above.
         // NOTE: root.children should be [1, 2, 3]
-        //       (same order as picutre, reading left-to-right)
+        //       (same order as picture, reading left-to-right)
 
         System.out.println(tree.traverseBreadthFirst()); // [0 1 2 3 4 5 6]
         System.out.println(tree.traversePreOrderDepthFirst());   // [0 1 4 6 5 2 3]
@@ -138,4 +138,3 @@ class Tut09 {
 
 } 
 ```
-
