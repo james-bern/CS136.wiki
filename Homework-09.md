@@ -147,7 +147,7 @@ class HW09 extends App {
         // NOTE: Don't worry about the list being alphabetical.
         //       Our trie gives us this "for free."
         // 
-        // NOTE: This problem has a cute recursive (if very inefficient) solution in Java.
+        // NOTE: This problem has a cute recursive solution in Java.
         //       I've set things up assuming you will use recursion (optional).
         ArrayList<String> getAllWords() {
             ArrayList<String> result = new ArrayList<>();
