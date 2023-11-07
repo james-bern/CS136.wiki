@@ -23,7 +23,7 @@
         * Instead, a node's letter is *implicit* in its index in its parent's array of children.
             * `children[0]` has letter `'a'`, `children[1]` has letter `'b'`, and so on.
 
-* We will sometimes need to go convert between a letter index (`0`, `1`, ..., `25`) and a letter (`'a'`, `'b'`, ..., `'z'`). Here is how:
+* We can convert between a letter index (`0`, `1`, ..., `25`) and its corresponding letter (`'a'`, `'b'`, ..., `'z'`).
     * `int letterIndex = letter - 'a';`
         * `0  <--letterIndex from letter--  'a'`
         * `1  <--letterIndex from letter--  'b'`
