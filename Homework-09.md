@@ -234,6 +234,7 @@ class HW09 extends App {
         }
 
         // Get whether a word is in the trie.
+        // NOTE: Do NOT call getAllWords() inside this function.
         boolean containsWord(String word) {
             // TODO
 
