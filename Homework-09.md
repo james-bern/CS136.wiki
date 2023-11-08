@@ -283,6 +283,7 @@ class HW09 extends App {
 
         void runAutograder() {
             System.out.print("[runAutograder] ");
+            root = null;
             _grade(addWord("app"), true);
             _grade(addWord("a"), true);
             _grade(addWord("a"), false);
