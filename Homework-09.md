@@ -148,7 +148,7 @@
         * ✨ Try out the interactive app to test your code!
             * ✨ The app prints out instructions when it starts; Please ask questions if you are unsure about how to use it. 🙂👍
 * **To get an S, do 1+ of these options...**
-    * ✅ Improve `removeWord` to prune away any of the trie that is no longer needed.  The final state of the Complete Example should now be:
+    * ✅ Improve `removeWord` to prune away any of the trie that is no longer needed. (Maybe recursion is helpful? Maybe not?) The final state of the Complete Example should now be:
         ```java
          *
          |  \ 
