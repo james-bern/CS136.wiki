@@ -162,6 +162,7 @@
         * Feel free to temporarily comment out `trie.draw()`.
         * Also feel free to create a copy of your file HW09S.java and remove all the Cow.java stuff.
     * ✅ Make the output of `Trie`'s `draw()` function easier to read. The tree should be more or less centered (instead of smooshed to the left).
+        * ✨ The approach in the starter code is kind of garbage. You may want to kind of start over.
         * ✅ Explain your approach in a comment at the top of your code.
         * 🚨 Your approach should work reasonably well for a bunch of examples, not just this one.
             * 🚨 Do NOT worry about matching the picture below exactly; it is just for inspiration.
