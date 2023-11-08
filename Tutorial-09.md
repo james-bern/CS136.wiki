@@ -33,9 +33,8 @@ public static void main(String[] arguments) {
 
 ```java
 public static void main(String[] arguments) {
-    Tree tree = new Tree(); {
+    Tree tree; {
         Node node0 = new Node(0);
-        tree.root = node0;
         Node node1 = new Node(1);
         Node node2 = new Node(2);
         Node node3 = new Node(3);
@@ -48,6 +47,9 @@ public static void main(String[] arguments) {
         node1.children.add(node4);
         node1.children.add(node5);
         node4.children.add(node6);
+
+        Tree tree = new Tree();
+        tree.root = node0;
     }
 
     System.out.println(tree.traverseBreadthFirst()); // [0 1 2 3 4 5 6]
