@@ -29,7 +29,7 @@ public static void main(String[] arguments) {
 ```
 </details>
 
-<details><summary>👀 AlternateSolution</summary>
+<details><summary>👀 Alternate Solution</summary>
 
 ```java
 public static void main(String[] arguments) {
