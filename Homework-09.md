@@ -147,7 +147,8 @@
         * ✨ Implement them one at a time, in order, testing as you go.
         * ✨ Try out the interactive app to test your code!
             * ✨ The app prints out instructions when it starts; Please ask questions if you are unsure about how to use it. 🙂👍
-* **To get an S, do 1+ of these options...**
+* **To get an S, do 2+ of these options...**
+    * ✅ Improve `removeWord` to prune away any of the trie that is no longer needed.
     * ✅ Implement the Optional Extensions from [last year's version of the homework](https://williams-cs.github.io/cs136-s23-www/assets/labs/lab8/README.html).
         * Feel free to temporarily comment out `trie.draw()`.
         * Also feel free to create a copy of your file HW09S.java and remove all the Cow.java stuff.
