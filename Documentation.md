@@ -77,6 +77,7 @@ class String {
     int length(); // number of characters in the string
     char charAt(int index); // character at index
     String substring(int beginIndexInclusive, int endIndexExclusive);
+    char[] toCharArray(); // NOTE: use sparingly, is O(n)
 }
 ```
 
@@ -97,6 +98,11 @@ String string = "" + 3; // "3"
 ```
 ```java
 System.out.println("You have been asleep for " + numberOfDaysInRoom + " days.");
+```
+```java
+for (char c : string.toCharArray()) {
+    ...
+}
 ```
 
 # 🧮 java.lang.*
