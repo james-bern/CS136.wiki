@@ -388,7 +388,7 @@ class HW09 extends App {
         System.out.println("Press ? start querying (asking) whether words are in the _trie.");
         System.out.println("Type a word like you normally do.");
         System.out.println("Press Enter to add/remove/query a word.");
-        System.out.println("Press Space to print all the words in the _trie.");
+        System.out.println("Press Space to print all the words in the trie.");
         System.out.println("Press Escape to quit.");
         System.out.println();
     }
