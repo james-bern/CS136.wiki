@@ -1,3 +1,5 @@
+<!-- TODO (Jim): Recommended development order -->
+
 ![image](https://github.com/james-bern/CS136/assets/5091875/e8b57910-2c8c-4aec-b60e-ea3dce2d09f8)
 
 # README (Before Lab)
