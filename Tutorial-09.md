@@ -55,6 +55,7 @@ public static void main(String[] arguments) {
     System.out.println(tree.traverseBreadthFirst()); // [0 1 2 3 4 5 6]
     System.out.println(tree.traversePreOrderDepthFirst()); // [0 1 4 6 5 2 3]
 }
+```
 </details>
 
 ### Implement `traverseBreadthFirst`
