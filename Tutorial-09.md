@@ -1,4 +1,4 @@
-![image](https://github.com/james-bern/CS136/assets/5091875/89241726-4973-4f50-b00e-6672a4e62713)
+<img width="480" alt="image" src="https://github.com/james-bern/CS136/assets/5091875/1c3f22d6-4fbe-4e0a-a9a8-80a59c50fe72">
 
 ## Implement breadth-first and (pre-order) depth-first traversal.
 
