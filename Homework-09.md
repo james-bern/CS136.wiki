@@ -1,3 +1,5 @@
+<!-- TODO (Jim): Recommended development order -->
+
 ![image](https://github.com/james-bern/CS136/assets/5091875/e8b57910-2c8c-4aec-b60e-ea3dce2d09f8)
 
 # README (Before Lab)
@@ -148,16 +150,28 @@
         * ✨ Try out the interactive app to test your code!
             * ✨ The app prints out instructions when it starts; Please ask questions if you are unsure about how to use it. 🙂👍
 * **To get an S, do 1+ of these options...**
+    * ✅ Improve `removeWord` to prune away any of the trie that is no longer needed. (Maybe recursion is helpful? Maybe not?) The final state of the Complete Example should now be:
+        ```java
+         *
+         |  \ 
+        [a]  c
+         |   |
+        [t]  o
+             |
+            [w]
+         ```
+    * ✅ Implement the Optional Extensions from [last year's version of the homework](https://williams-cs.github.io/cs136-s23-www/assets/labs/lab8/README.html).
+        * Feel free to temporarily comment out `trie.draw()`.
+        * Also feel free to create a copy of your file HW09S.java and remove all the Cow.java stuff.
     * ✅ Make the output of `Trie`'s `draw()` function easier to read. The tree should be more or less centered (instead of smooshed to the left).
+        * ✨ The approach in the starter code is kind of garbage. You may want to kind of start over.
         * ✅ Explain your approach in a comment at the top of your code.
         * 🚨 Your approach should work reasonably well for a bunch of examples, not just this one.
             * 🚨 Do NOT worry about matching the picture below exactly; it is just for inspiration.
 
                 ![S](https://github.com/james-bern/CS136/assets/5091875/e1af5cea-13d5-417e-b06e-1ac18fe93225)
 
-    * ✅ Implement the Optional Extensions from [last year's version of the homework](https://williams-cs.github.io/cs136-s23-www/assets/labs/lab8/README.html).
-        * Feel free to temporarily comment out `trie.draw()`.
-        * Also feel free to create a copy of your file HW09S.java and remove all the Cow.java stuff.
+
 
 # Submission Instructions
 * ✅ Put the output of `runAutograder()` in a comment at the top of your code file.
@@ -223,6 +237,9 @@ class HW09 extends App {
         }
 
         // Get whether a word is in the trie.
+        // NOTE: Do NOT call getAllWords() inside this function.
+        // NOTE: Do NOT call addWord() inside this function.
+        // NOTE: Do NOT call removeWord() inside this function.
         boolean containsWord(String word) {
             // TODO
 
@@ -271,6 +288,7 @@ class HW09 extends App {
 
 
         void runAutograder() {
+            root = new Node();
             System.out.print("[runAutograder] ");
             _grade(addWord("app"), true);
             _grade(addWord("a"), true);
@@ -388,7 +406,7 @@ class HW09 extends App {
         System.out.println("Press ? start querying (asking) whether words are in the _trie.");
         System.out.println("Type a word like you normally do.");
         System.out.println("Press Enter to add/remove/query a word.");
-        System.out.println("Press Space to print all the words in the _trie.");
+        System.out.println("Press Space to print all the words in the trie.");
         System.out.println("Press Escape to quit.");
         System.out.println();
     }

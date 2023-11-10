@@ -1,4 +1,4 @@
-![image](https://github.com/james-bern/CS136/assets/5091875/89241726-4973-4f50-b00e-6672a4e62713)
+<img width="480" alt="image" src="https://github.com/james-bern/CS136/assets/5091875/1c3f22d6-4fbe-4e0a-a9a8-80a59c50fe72">
 
 ## Implement breadth-first and (pre-order) depth-first traversal.
 
@@ -22,6 +22,35 @@ public static void main(String[] arguments) {
     tree.root.children.get(0).children.add(new Node(4));
     tree.root.children.get(0).children.add(new Node(5));
     tree.root.children.get(0).children.get(0).children.add(new Node(6));
+
+    System.out.println(tree.traverseBreadthFirst()); // [0 1 2 3 4 5 6]
+    System.out.println(tree.traversePreOrderDepthFirst()); // [0 1 4 6 5 2 3]
+}
+```
+</details>
+
+<details><summary>👀 Alternate Solution</summary>
+
+```java
+public static void main(String[] arguments) {
+    Tree tree; {
+        Node node0 = new Node(0);
+        Node node1 = new Node(1);
+        Node node2 = new Node(2);
+        Node node3 = new Node(3);
+        Node node4 = new Node(4);
+        Node node5 = new Node(5);
+        Node node6 = new Node(6);
+        node0.children.add(node1);
+        node0.children.add(node2);
+        node0.children.add(node3);
+        node1.children.add(node4);
+        node1.children.add(node5);
+        node4.children.add(node6);
+
+        Tree tree = new Tree();
+        tree.root = node0;
+    }
 
     System.out.println(tree.traverseBreadthFirst()); // [0 1 2 3 4 5 6]
     System.out.println(tree.traversePreOrderDepthFirst()); // [0 1 4 6 5 2 3]
