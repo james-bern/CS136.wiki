@@ -1,1 +1,225 @@
-![image](https://github.com/james-bern/CS136/assets/5091875/9186ce9b-bae2-4a48-97bf-6841d2fb1eba)
+```java
+import java.util.*;
+
+class HW10Starter {
+
+    static void runAutograder() {
+        // indices  0  1  2  3  4  5  6  7
+        int[] U = { 9, 4, 0, 1, 7, 6, 8, 3 }; // Unsorted
+        int[] S = { 0, 1, 3, 4, 6, 7, 8, 9 }; // Sorted
+        int[] N = { 0, 1, 3, 4, 6, 7, 8    }; // different Number
+        int[] V = { 0, 1, 3, 4, 5, 7, 8, 9 }; // different Values
+        int[] O = { 0 };                      // One element
+        int[] E = {};                         // Empty
+        System.out.println("NOTE: Many of the tests assume your areEqual(...) implementation is perfect.");
+
+        System.out.println("\nRUNNING AUTOGRADER");
+        System.out.print  ("------------------");
+
+        System.out.print("\nareEqual");
+        _grade(areEqual(S, S.clone()) == true);
+        _grade(areEqual(S, U) == false);
+        _grade(areEqual(S, V) == false);
+        _grade(areEqual(S, N) == false);
+        _grade(areEqual(S, E) == false);
+        _grade(areEqual(E, E) == true);
+
+        System.out.print("\nisSorted");
+        _grade(isSorted(S) == true);
+        _grade(isSorted(U) == false);
+        _grade(isSorted(O) == true);
+        _grade(isSorted(E) == true);
+
+        System.out.print("\nlinearSearch");
+        _grade(linearSearch(S, 0) == 0);
+        _grade(linearSearch(S, 6) == 4);
+        _grade(linearSearch(S, 9) == 7);
+        _grade(linearSearch(S, 5) == -1);
+        _grade(linearSearch(S, -10) == -1);
+        _grade(linearSearch(O, 0) == 0);
+        _grade(linearSearch(O, 5) == -1);
+        _grade(linearSearch(E, 5) == -1);
+        _grade(linearSearch(U, 9) == 0);
+
+        System.out.print("\nbinarySearch");
+        _grade(binarySearch(S, 0) == 0);
+        _grade(binarySearch(S, 6) == 4);
+        _grade(binarySearch(S, 9) == 7);
+        _grade(binarySearch(S, 5) == -1);
+        _grade(binarySearch(S, -10) == -1);
+        _grade(binarySearch(O, 0) == 0);
+        _grade(binarySearch(O, 5) == -1);
+        _grade(binarySearch(E, 5) == -1);
+
+
+        System.out.print("\nbubbleSort");
+        {
+            int[] U_clone = U.clone();
+            bubbleSort(U_clone);
+            _grade(areEqual(S, U_clone) == true);
+        }
+
+
+        System.out.print("\ntreeSort");
+        {
+            int[] U_clone = U.clone();
+            treeSort(U_clone);
+            _grade(areEqual(S, U_clone) == true);
+        }
+
+        System.out.print("\nheapSort");
+        {
+            int[] U_clone = U.clone();
+            heapSort(U_clone);
+            _grade(areEqual(S, U_clone) == true);
+        }
+    }
+
+
+    ////////////////////////////////////////////////////////////////////////////////
+    // YOUR CODE STARTS HERE ///////////////////////////////////////////////////////
+    ////////////////////////////////////////////////////////////////////////////////
+
+
+    public static void main(String[] arguments) {
+        // int[] array = { 9, 4, 0, 1, 7, 6, 8, 3 }; 
+        // System.out.println(Arrays.toString(array));
+
+        runAutograder();
+    }
+
+    // Get whether the arrays A and B have all the exact same elements
+    // in the exact same order.
+    // 
+    // Worst-case Time: O(?)
+    // Worst-case Space: O(?)
+    static boolean areEqual(int[] A, int[] B) {
+        // TODO
+
+        return false;
+    }
+
+    // Get whether the array is sorted.
+    // The empty array is considered to be sorted.
+    // NOTE: For us, sorted means "in ascending order."
+    // 
+    // Worst-case Time: O(?)
+    // Worst-case Space: O(?)
+    static boolean isSorted(int[] array) {
+        // TODO
+
+        return false;
+    }
+
+    // Get the index of the first element in array with this value.
+    // Returns -1 if no such element exists.
+    // 
+    // Worst-case Time: O(?)
+    // Worst-case Space: O(?)
+    static int linearSearch(int[] array, int value) {
+        // TODO
+
+        return -1;
+    }
+
+    // Get the index of the first element in array with this value.
+    // Returns -1 if no such element exists.
+    // NOTE!: array must be sorted; otherwise returns nonsense.
+    // 
+    // Worst-case Time: O(?)
+    // Worst-case Space: O(?)
+    static int binarySearch(int[] array, int value) {
+        // TODO
+
+        return -1;
+    }
+
+    // Sorts the array in-place using bubble sort.
+    // NOTE: Best-case runtime is better than worst-case runtime.
+    // 
+    // Worst-case Time: O(?)
+    // Best-case Time: O(?)
+    // Worst-case Space: O(?)
+    static void bubbleSort(int[] array) {
+        // TODO
+        // HINT: Look up bubble sort on Wikipedia.
+
+    }
+
+
+    // Sort the array using (out-of-place) tree sort.
+    //
+    // 1) Build a BinarySearchTree object out of the array.
+    //
+    //    No work-arounds allowed.
+    //    You MUST implement an add function, and use it like this:
+    //
+    //    for (int element : array) {
+    //        binarySearchTree.add(element);
+    //    }
+    //
+    // 2) Traverse the binary search tree
+    //    (using the appropriate traversal order)
+    //    to gather the elements in sorted order.
+    //
+    // NOTE: You can (and should) write more functions.
+    // NOTE: You must document all functions you write.
+    // 
+    // Worst-case Time: O(?)
+    // Worst-case Space: O(?)
+    static void treeSort(int[] array) {
+        // TODO
+
+    }
+
+    static class Node {
+        int value;
+        Node rightChild;
+        Node leftChild;
+    }
+
+    static class BinarySearchTree {
+        Node root;
+
+        void add(int value) {
+            // TODO
+
+        }
+    }
+
+
+    // Sort the array using out-of-place heap sort.
+    // (Actually build an explicit MaxBinaryHeap object that has a Node root.)
+    //
+    // 1) Build a max binary heap out of the array.
+    //
+    //    No work-arounds allowed.
+    //    You MUST implement an add function, and use it like this:
+    //
+    //    for (int element : array) {
+    //        maxBinaryHeap.add(element);
+    //    }
+    //
+    // 2) Deconstruct the heap (by repeatedly calling removeMax())
+    //    to gather the elements in sorted order.
+    // 
+    // Worst-case Time: O(?)
+    // Worst-case Space: O(?)
+    static void heapSort(int[] array) {
+        // TODO: You will need to implement your own MaxBinaryHeap class from scratch.
+        // NOTE: Please re-use the same Node class you used in BinarySearchTree.
+
+    }
+
+
+    ////////////////////////////////////////////////////////////////////////////////
+    // YOUR CODE ENDS HERE /////////////////////////////////////////////////////////
+    ////////////////////////////////////////////////////////////////////////////////
+
+
+    static void _grade(boolean shouldBeTrue) {
+        System.out.print(shouldBeTrue ? '+' : '-');
+    }
+
+}
+```
