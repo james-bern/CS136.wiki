@@ -11,6 +11,9 @@
     * ✅ All of the above.
     * ✅ Implement and document an in-place (implicit) heap sort. Only swaps allowed!
     * ✅ Implement and document an in-place quicksort.
+* **To get an S+:**
+    * ✅ All of the above.
+    * ✅ Using `Cow.java` create a maze generator that uses some sort of (randomized) depth first traversal.
 
 # Submission Instructions
 * ✅ Put the output of `runAutograder()` in a comment at the top of your code file.
