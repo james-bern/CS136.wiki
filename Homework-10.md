@@ -1,3 +1,22 @@
+# Specification
+* **To get a C:**
+    * ✅ Implement and document (fill in time space complexities of) the functions other than `treeSort` and `heapSort`.
+* **To get a B:**
+    * ✅ All of the above.
+    * ✅ Implement and document `treeSort`.
+* **To get a A:**
+    * ✅ All of the above.
+    * ✅ Implement and document explicit `heapSort`.
+* **To get an S:**
+    * ✅ All of the above.
+    * ✅ Implement and document an in-place (implicit) heap sort. Only swaps allowed!
+    * ✅ Implement and document an in-place quicksort.
+
+# Submission Instructions
+* ✅ Put the output of `runAutograder()` in a comment at the top of your code file.
+    * 🚨 You must do this. 
+
+# Starter Code
 ```java
 import java.util.*;
 
@@ -7,7 +26,7 @@ class HW10Starter {
         // indices  0  1  2  3  4  5  6  7
         int[] U = { 9, 4, 0, 1, 7, 6, 8, 3 }; // Unsorted
         int[] S = { 0, 1, 3, 4, 6, 7, 8, 9 }; // Sorted
-        int[] N = { 0, 1, 3, 4, 6, 7, 8    }; // different Number
+        int[] L = { 0, 1, 3, 4, 6, 7, 8    }; // different Length
         int[] V = { 0, 1, 3, 4, 5, 7, 8, 9 }; // different Values
         int[] O = { 0 };                      // One element
         int[] E = {};                         // Empty
@@ -20,7 +39,7 @@ class HW10Starter {
         _grade(areEqual(S, S.clone()) == true);
         _grade(areEqual(S, U) == false);
         _grade(areEqual(S, V) == false);
-        _grade(areEqual(S, N) == false);
+        _grade(areEqual(S, L) == false);
         _grade(areEqual(S, E) == false);
         _grade(areEqual(E, E) == true);
 
@@ -206,8 +225,9 @@ class HW10Starter {
     // Worst-case Time: O(?)
     // Worst-case Space: O(?)
     static void heapSort(int[] array) {
-        // TODO: You will need to implement your own MaxBinaryHeap class from scratch.
         // NOTE: Please re-use the same Node class you used in BinarySearchTree.
+        // NOTE: You will need to implement your own MaxBinaryHeap class from scratch.
+        // TODO
 
     }
 
