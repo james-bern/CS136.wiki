@@ -1,6 +1,6 @@
 # Specification
 * **To get a C:**
-    * ✅ Implement and document (fill in time space complexities of) the functions other than `treeSort` and `heapSort`.
+    * ✅ Implement and document (fill in the time space complexities of) all the functions other than `treeSort` and `heapSort`.
 * **To get a B:**
     * ✅ All of the above.
     * ✅ Implement and document `treeSort`.
