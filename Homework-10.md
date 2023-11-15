@@ -33,7 +33,10 @@ The lab will crescendo in two sorting algorithms that work by building data stru
             * ‼️ **Make sure you have the current `heapSort` Starter Code! Check the Starter Code at the bottom to be sure!**
             * ✨ https://en.wikipedia.org/wiki/Heap_%28data_structure%29
             * ✨ https://en.wikipedia.org/wiki/Heapsort
-            * ✨ You will want helper "indexing functions" like `int parent(int i) { return (i - 1) / 2; }`, `int leftChild(int i) { ... }`, `int rightChild(int i) { ... }`
+            * ✨ You will want helper "indexing functions" like
+                * `int parent(int i) { return (i - 1) / 2; }`
+                * `int leftChild(int i) { ... }`
+                * `int rightChild(int i) { ... }`
         * ✅ Using `Cow.java` create a maze generator that uses some sort of (randomized) depth first traversal.
 
 # Submission Instructions
