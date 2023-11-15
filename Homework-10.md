@@ -161,7 +161,7 @@ class HW10Starter {
         return -1;
     }
 
-    // Get the index of the an element in array with this value.
+    // Get the index of an element in array with this value.
     // Returns -1 if no such element exists.
     // NOTE!: array must be sorted; otherwise returns nonsense.
     // 
