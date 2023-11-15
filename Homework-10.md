@@ -268,7 +268,7 @@ class HW10Starter {
 
     static void printBinaryTree(Node root) {
         if (root == null) {
-            System.out.println();
+            System.out.println("root is null");
             return;
         }
 
