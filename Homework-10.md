@@ -1,3 +1,15 @@
+![image](https://github.com/james-bern/CS136/assets/5091875/75bd5f73-f778-4052-bcd3-69dc1bf27f4d)
+# README
+In this lab, you will get a feel for sorting and searching by implementing some little functions.
+
+The lab will crescendo in two sorting algorithms that work by building data structures.
+* To do **tree sort**...
+    1. Build a binary search tree (sorted binary tree).
+    2. Traverse it to read out the elements in sorted order (and store them in an array/list).
+* To do **heapsort**...
+    1. Build an (implicit) max binary heap.
+    2. Repeatedly remove the largest element to build up a sorted array.
+        * Recall that the max heap interface's `remove()` function removes and returns the *max* (largest) element in the heap.
 # Specification
 * **To get a B:**
     * ✅ Implement and document (fill in the time space complexities of) all the functions other than `treeSort`.
