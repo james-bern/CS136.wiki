@@ -30,6 +30,9 @@ The lab will crescendo in two sorting algorithms that work by building data stru
     * ✅ All of the above.
     * ✅ Do 1+ of...
         * ✅ (Highly Recommended) Implement and document implicit `heapSort`.
+            * ‼️ **Make sure you have the current `heapSort` Starter Code! Check the Starter Code at the bottom to be sure!
+            * ✨ https://en.wikipedia.org/wiki/Heap_%28data_structure%29
+            * ✨ https://en.wikipedia.org/wiki/Heapsort
         * ✅ Using `Cow.java` create a maze generator that uses some sort of (randomized) depth first traversal.
 
 # Submission Instructions
@@ -103,6 +106,7 @@ class HW10Starter {
         {
             int[] U_clone = U.clone();
             treeSort(U_clone);
+            // System.out.println(Arrays.toString(U_clone)); // Uncomment to print result
             _grade(areEqual(S, U_clone) == true);
         }
 
