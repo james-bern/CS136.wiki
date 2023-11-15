@@ -267,6 +267,11 @@ class HW10Starter {
     ////////////////////////////////////////////////////////////////////////////////
 
     static void printBinaryTree(Node root) {
+        if (root == null) {
+            System.out.println();
+            return;
+        }
+
         class MagicNode {
             boolean isNull;
             int value;
