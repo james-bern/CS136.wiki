@@ -205,26 +205,20 @@ class HW10Starter {
     }
 
 
-    // Sort the array using out-of-place heap sort.
-    // (Actually build an explicit MaxBinaryHeap object that has a Node root.)
+    // Sort the array using implicit heap sort (swaps only).
     //
-    // 1) Build a max binary heap out of the array.
+    // 1) "heapify" the array
+    //    (turn it into a max binary heap using swaps)
+    //    [ implicit heap ]
     //
-    //    No work-arounds allowed.
-    //    You MUST implement an add function, and use it like this:
-    //
-    //    for (int element : array) {
-    //        maxBinaryHeap.add(element);
-    //    }
-    //
-    // 2) Deconstruct the heap (by repeatedly calling remove())
-    //    to gather the elements in sorted order.
+    // 2) repeatedly swap the max element with the last element
+    //    (max element is "removed" into the right side of the array)
+    //    and then sink down the last element into the remaining heap
+    //    [ implicit heap | sorted array ]
     // 
     // Worst-case Time: O(?)
     // Worst-case Space: O(?)
     static void heapSort(int[] array) {
-        // NOTE: Please re-use the same Node class you used in BinarySearchTree.
-        // NOTE: You will need to implement your own MaxBinaryHeap class from scratch.
         // TODO
 
     }
