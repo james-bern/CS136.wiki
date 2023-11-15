@@ -14,7 +14,8 @@ The lab will crescendo in two sorting algorithms that work by building data stru
         * Recall that the max heap interface's `remove()` function removes and returns the *max* (largest) element in the heap.
 # Specification
 * **To get a B:**
-    * ✅ Implement and document (fill in the time space complexities of) all the functions other than `treeSort`.
+    * ✅ Implement and document (fill in the time space complexities of) all the functions other than `treeSort` and `heapSort`.
+
 * **To get a A:**
     * ✅ Implement and document (explicit)`treeSort`.
 
