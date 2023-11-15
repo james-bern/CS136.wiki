@@ -1,6 +1,8 @@
 ![image](https://github.com/james-bern/CS136/assets/5091875/75bd5f73-f778-4052-bcd3-69dc1bf27f4d)
 # README
 In this lab, you will get a feel for sorting and searching by implementing some little functions.
+* To **search** an array/list means to find the value in the array/list (and return its index; return `-1` if not there).
+* To **sort** an array/list means to rearrange its elements so they are in **ascending order** (get bigger as you go from left to right.)
 
 The lab will crescendo in two sorting algorithms that work by building data structures.
 * To do **tree sort**...
