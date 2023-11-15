@@ -195,6 +195,7 @@ class HW10Starter {
     //
     //    for (int element : array) {
     //        binarySearchTree.add(element);
+    //        printBinaryTree(binarySearchTree.root);
     //    }
     //
     // 2) Traverse the binary search tree
