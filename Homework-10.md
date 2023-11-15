@@ -1,15 +1,14 @@
 # Specification
-* **To get a C:**
-    * ✅ Implement and document (fill in the time space complexities of) all the functions other than `treeSort` and `heapSort`.
 * **To get a B:**
-    * ✅ All of the above.
-    * ✅ Implement and document (explicit)`treeSort`.
+    * ✅ Implement and document (fill in the time space complexities of) all the functions other than `treeSort`.
 * **To get a A:**
-    * ✅ All of the above.
-    * ✅ Implement and document implicit `heapSort`.
+    * ✅ Implement and document (explicit)`treeSort`.
+
 * **To get an S:**
     * ✅ All of the above.
-    * ✅ Using `Cow.java` create a maze generator that uses some sort of (randomized) depth first traversal.
+    * ✅ Do 1+ of...
+        * ✅ Implement and document implicit `heapSort`.
+        * ✅ Using `Cow.java` create a maze generator that uses some sort of (randomized) depth first traversal.
 
 # Submission Instructions
 * ✅ Put the output of `runAutograder()` in a comment at the top of your code file.
