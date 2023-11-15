@@ -207,14 +207,21 @@ class HW10Starter {
 
     // Sort the array using implicit heap sort (swaps only).
     //
-    // 1) "heapify" the array
-    //    (turn it into a max binary heap using swaps)
-    //    [ implicit heap ]
+    // 1) "Heapify" the array.
     //
-    // 2) repeatedly swap the max element with the last element
-    //    (max element is "removed" into the right side of the array)
-    //    and then sink down the last element into the remaining heap
-    //    [ implicit heap | sorted array ]
+    //    (Turn the array into an implicit max binary heap using swaps.)
+    //
+    //    [ implicit-heap ]
+    //
+    //
+    // 2) Repeatedly swap the last node/element of the heap with
+    //    the 0-th element/max element/root of the heap,
+    //    then sink it down into the remaining heap.
+    //
+    //    The max element is "removed" into the right side of the array,
+    //    where the sorted array is built up incrementally.
+    //
+    //    [ implicit-heap | sorted-array ]
     // 
     // Worst-case Time: O(?)
     // Worst-case Space: O(?)
