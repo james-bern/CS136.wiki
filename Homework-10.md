@@ -222,7 +222,7 @@ class HW10Starter {
     //        maxBinaryHeap.add(element);
     //    }
     //
-    // 2) Deconstruct the heap (by repeatedly calling removeMax())
+    // 2) Deconstruct the heap (by repeatedly calling remove())
     //    to gather the elements in sorted order.
     // 
     // Worst-case Time: O(?)
