@@ -3,15 +3,11 @@
     * ✅ Implement and document (fill in the time space complexities of) all the functions other than `treeSort` and `heapSort`.
 * **To get a B:**
     * ✅ All of the above.
-    * ✅ Implement and document `treeSort`.
+    * ✅ Implement and document (explicit)`treeSort`.
 * **To get a A:**
     * ✅ All of the above.
-    * ✅ Implement and document explicit `heapSort`.
+    * ✅ Implement and document implicit `heapSort`.
 * **To get an S:**
-    * ✅ All of the above.
-    * ✅ Implement and document an in-place (implicit) heap sort. Only swaps allowed!
-    * ✅ Implement and document an in-place quicksort.
-* **To get an S+:**
     * ✅ All of the above.
     * ✅ Using `Cow.java` create a maze generator that uses some sort of (randomized) depth first traversal.
 
