@@ -6,7 +6,7 @@
 
 * **To get an S:**
     * ✅ All of the above.
-    * ✅ **Do 1+ of...**
+    * ✅ Do 1+ of...
         * ✅ Implement and document implicit `heapSort`.
         * ✅ Using `Cow.java` create a maze generator that uses some sort of (randomized) depth first traversal.
 
