@@ -1,7 +1,7 @@
 ![image](https://github.com/james-bern/CS136/assets/5091875/75bd5f73-f778-4052-bcd3-69dc1bf27f4d)
 # README
 ## Background
-For an array/list with n elements...
+For an array/list with $n$ elements...
 * **time complexity** is how long an algorithm takes to run
 * **space complexity** is how much **extra** space an algorithm takes to run
     * if the algorithm is **in-place** (just uses swaps) then it is $O(1)$ space
