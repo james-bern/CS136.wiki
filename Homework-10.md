@@ -3,7 +3,7 @@
 ## Background
 For an array/list with $n$ elements...
 * **time complexity** is how long an algorithm takes to run
-* **space complexity** is how much **extra** space an algorithm takes to run
+* **space complexity** is how much **extra** space an algorithm takes to run (the input array does NOT count)
     * if the algorithm is **in-place** (just uses swaps) then it is $O(1)$ space
     * if we had to build a work array of $n$ elements then it is $O(n)$ space
 ## Overview
