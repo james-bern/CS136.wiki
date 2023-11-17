@@ -3,7 +3,7 @@
 ## Background
 For an array/list with $n$ elements...
 * **time complexity** is how long an algorithm takes to run
-* **space complexity** is how much **extra** space an algorithm takes to run
+* **space complexity** is **how much *extra* space** an algorithm takes to run (the input array does NOT count)
     * if the algorithm is **in-place** (just uses swaps) then it is $O(1)$ space
     * if we had to build a work array of $n$ elements then it is $O(n)$ space
 ## Overview
@@ -30,6 +30,13 @@ The lab will crescendo in two sorting algorithms that work by building data stru
     * ✅ All of the above.
     * ✅ Do 1+ of...
         * ✅ (Highly Recommended) Implement and document implicit `heapSort`.
+            * ‼️ **Make sure you have the current `heapSort` Starter Code! Check the Starter Code at the bottom to be sure!**
+            * ✨ https://en.wikipedia.org/wiki/Heap_%28data_structure%29
+            * ✨ https://en.wikipedia.org/wiki/Heapsort
+            * ✨ You will want helper "indexing functions" like
+                * `int parent(int i) { return (i - 1) / 2; }`
+                * `int leftChild(int i) { ... }`
+                * `int rightChild(int i) { ... }`
         * ✅ Using `Cow.java` create a maze generator that uses some sort of (randomized) depth first traversal.
 
 # Submission Instructions
@@ -103,6 +110,7 @@ class HW10Starter {
         {
             int[] U_clone = U.clone();
             treeSort(U_clone);
+            // System.out.println(Arrays.toString(U_clone)); // Uncomment to print result
             _grade(areEqual(S, U_clone) == true);
         }
 
@@ -161,7 +169,7 @@ class HW10Starter {
         return -1;
     }
 
-    // Get the index of the first element in array with this value.
+    // Get the index of an element in array with this value.
     // Returns -1 if no such element exists.
     // NOTE!: array must be sorted; otherwise returns nonsense.
     // 
@@ -195,6 +203,7 @@ class HW10Starter {
     //
     //    for (int element : array) {
     //        binarySearchTree.add(element);
+    //        printBinaryTree(binarySearchTree.root);
     //    }
     //
     // 2) Traverse the binary search tree
@@ -233,6 +242,8 @@ class HW10Starter {
     //
     //    (Turn the array into an implicit max binary heap using swaps.)
     //
+    //    [ unsorted-array]
+    //    [ implicit-head | unsorted-array ]
     //    [ implicit-heap ]
     //
     //
@@ -260,6 +271,117 @@ class HW10Starter {
 
     static void _grade(boolean shouldBeTrue) {
         System.out.print(shouldBeTrue ? '+' : '-');
+    }
+
+    ////////////////////////////////////////////////////////////////////////////////
+    // GROSS NOT GOOD CODE TO PRINT A BINARY TREE //////////////////////////////////
+    ////////////////////////////////////////////////////////////////////////////////
+
+    static void printBinaryTree(Node root) {
+        if (root == null) {
+            System.out.println("root is null");
+            return;
+        }
+
+        class MagicNode {
+            boolean isNull;
+            int value;
+            int depth;
+            Node leftChild;
+            Node rightChild;
+            MagicNode(Node node, int depth) {
+                if (node == null) {
+                    isNull = true;
+                } else {
+                    this.value = node.value;
+                    this.leftChild = node.leftChild;
+                    this.rightChild = node.rightChild;
+                }
+                this.depth = depth;
+            }
+        }
+
+        int maxDepth = _maxDepthHelper(root, 0);
+
+        System.out.println();
+
+        int[] numNodesAtDepth = new int[maxDepth + 1];
+        int depth = -1;
+        ArrayDeque<MagicNode> queue = new ArrayDeque<>();
+        queue.add(new MagicNode(root, 0));
+        while (!queue.isEmpty()) {
+            MagicNode curr = queue.remove();
+
+            boolean first = (curr.depth != depth);
+            if (first) depth = curr.depth;
+
+            int k = maxDepth - depth;
+            int pre   = (1 << (k + 1)) - 2;
+            int intra = (1 << (k + 2)) - 1;
+
+            if (first) {
+                System.out.println();
+                if (depth != 0) { // branches
+                                  // a b c b  a
+                    int a0 = (1 << (k + 2)) - 2; // FORNOW (pre(k + 1))
+                    int a = a0;
+                    int b = -1;
+                    int c = (1 << (k + 3)) - 1; // FORNOW (intra(k + 1))
+                    MagicNode[] _FORNOW = queue.toArray(new MagicNode[0]);
+                    ArrayList<MagicNode> FORNOW = new ArrayList<>();
+                    FORNOW.add(curr);
+                    for (MagicNode _fornow : _FORNOW) FORNOW.add(_fornow);
+                    while (b < a0 - 1) {
+                        --a;
+                        b += 2;
+                        c -= 2;
+                        _printSpaces(a);
+                        int i_FORNOW = 0;
+                        for (int rep = 0; rep < (1 << (depth - 1)); ++rep) {
+                            System.out.print((FORNOW.get(i_FORNOW++)).isNull ? ' ' : '/');
+                            _printSpaces(b);
+                            System.out.print((FORNOW.get(i_FORNOW++)).isNull ? ' ' : '\\');
+                            _printSpaces(c);
+                        }
+                        System.out.println();
+                    };
+                }
+                _printSpaces(pre); // pre
+            }
+
+            System.out.print((curr.isNull) ? " " : curr.value);
+            _printSpaces(intra - (_numDigits(curr.value) - 1)); // intra
+
+            if (curr.depth < maxDepth) {
+                queue.add(new MagicNode(curr.leftChild, curr.depth + 1));
+                queue.add(new MagicNode(curr.rightChild, curr.depth + 1));
+            }
+        }
+        System.out.println();
+    }
+    static int _maxDepthHelper(Node curr, int level) {
+        int left = (curr.leftChild != null) ? _maxDepthHelper(curr.leftChild, level + 1) : level;
+        int right = (curr.rightChild != null) ? _maxDepthHelper(curr.rightChild, level + 1) : level;
+        return Math.max(left, right);
+    }
+    static void _printSpaces(int numSpaces) {
+        String spaces = "";
+        for (int i = 0; i < numSpaces; ++i) spaces += " "; // FORNOW
+        System.out.print(spaces);
+    }
+    static int _numDigits(int n) {
+        if (n == 0) return 1;
+
+        int result = 0;
+        if (n < 0) {
+            ++result;
+            n = -n;
+        }
+        do {
+            ++result;
+            n /= 10;
+        } while (n != 0);
+        return result;
     }
 
 }
