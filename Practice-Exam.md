@@ -217,7 +217,7 @@ Week 07
 
 Week 08
 -------
-1. This problem uses the same singly linked list from HW-08. Draw the state of the list after the code below executes (for partial credit, draw intermediate steps). **⚠ Careful, the code below is tricky.**
+1. This problem uses the same singly linked list from HW-08. Draw the state of the list after the code below executes (for partial credit, draw intermediate steps). **⚠ Careful, the code is tricky.**
     ```java
     LinkedList list = new LinkedList();
     list.root = new Node(5);
