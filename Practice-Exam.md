@@ -151,9 +151,9 @@ Week 06
 1. What does this code print?
     ```java
     Stack<Integer> stack = new Stack<>();
+    stack.push(0);
     stack.push(1);
     stack.push(2);
-    stack.push(3);
     stack.pop();
     while (!stack.isEmpty()) {
         System.out.println(stack.pop());
@@ -170,8 +170,30 @@ Week 06
 1. What does this code print?
     ```java
     ArrayDeque<Integer> queue = new ArrayDeque<>();
+    queue.add(0);
     queue.add(1);
     queue.add(2);
+    queue.add(3);
+    queue.add(queue.remove());
+    while (!queue.isEmpty()) {
+        System.out.println(queue.remove());
+    }
+    ```
+    <details><summary>👀</summary>
+    
+    ```
+    1
+    2
+    3
+    0
+    ```
+    </details>
+
+1. What does this code print?
+    ```java
+    ArrayDeque<Integer> queue = new ArrayDeque<>();
+    queue.add(0);
+    queue.add);
     queue.add(3);
     queue.remove();
     while (!queue.isEmpty()) {
@@ -181,11 +203,8 @@ Week 06
     <details><summary>👀</summary>
     
     ```
-    2
-    3
     ```
     </details>
-
 Week 07
 -------
 
