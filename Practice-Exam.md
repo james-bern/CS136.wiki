@@ -229,7 +229,6 @@ Week 08
     list.root = node;
     ```
 
-    ```
     <details><summary>👀</summary>
     
     ```
