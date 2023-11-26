@@ -188,23 +188,6 @@ Week 06
     0
     ```
     </details>
-
-1. What does this code print?
-    ```java
-    ArrayDeque<Integer> queue = new ArrayDeque<>();
-    queue.add(0);
-    queue.add);
-    queue.add(3);
-    queue.remove();
-    while (!queue.isEmpty()) {
-        System.out.println(queue.remove());
-    }
-    ```
-    <details><summary>👀</summary>
-    
-    ```
-    ```
-    </details>
 Week 07
 -------
 
