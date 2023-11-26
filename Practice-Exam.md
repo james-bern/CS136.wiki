@@ -217,26 +217,33 @@ Week 07
 
 Week 08
 -------
-1. This problem uses the same singly linked list from HW-08. Draw the state of the list after the code below executes (for partial credit, draw intermediate steps). **⚠ Careful, the code is tricky.**
+1. This problem uses the same singly linked list from HW-08. What does this code print? **⚠ Careful, this problem is tricky.**
     ```java
     LinkedList list = new LinkedList();
-    list.root = new Node(5);
-    list.root.next = new Node(6);
-    list.root.next = new Node(7);
-    list.root.next.next = new Node(8);
+    System.out.println(list); // ?
+    list.head = new Node(5);
+    System.out.println(list); // ?
+    list.head.next = new Node(6);
+    System.out.println(list); // ?
+    list.head.next = new Node(7);
+    System.out.println(list); // ?
+    list.head.next.next = new Node(8);
+    System.out.println(list); // ?
     Node node = new Node(9);
-    node.next = list.root;
-    list.root = node;
+    node.next = list.head;
+    list.head = node;
+    System.out.println(list); // ?
     ```
 
     <details><summary>👀</summary>
     
     ```
+    null
     5
     5 -> 6
     5 -> 7
     5 -> 7 -> 8
-    9 -> 5 -> 7 -> 8 // Only this line is needed for points.
+    9 -> 5 -> 7 -> 8
     ```
     </details>
 Week 09
