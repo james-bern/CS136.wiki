@@ -217,7 +217,7 @@ Week 07
 
 Week 08
 -------
-1. This problem uses the same singly linked list from HW-08. What does this code print? **⚠ Careful, this problem is tricky.  **NOTE:** Print works the same way as on the homework, for example, the list with elements 1, 2, and then 3 would print as `1 -> 2 -> 3`. 
+1. This problem uses the same singly linked list from HW-08. What does this code print? **⚠ Careful, this problem is tricky.** **NOTE:** Print works the same way as on the homework, for example, the list with elements 1, 2, and then 3 would print as `1 -> 2 -> 3`. 
     ```java
     LinkedList list = new LinkedList();
     list.head = new Node(5);
