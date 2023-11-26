@@ -190,6 +190,30 @@ Week 06
     </details>
 Week 07
 -------
+1. What does this code print?
+    ```java
+    HashMap<String, Integer> map = new HashMap<>();
+    map.put("Hans", 4);
+    map.put("Parrot", 6);
+    map.put("Kahoot", 5);
+
+    String[] array = { "Hans", "The", "Parrot"};
+
+    int result = 0;
+    for (int i = 0; i < array.length; ++i) {
+        if (map.containsKey(array[i])) {
+            result += map.get(array[i]);
+        }
+    }
+    
+    System.out.println(result);
+    ```
+    <details><summary>👀</summary>
+    
+    ```
+    10
+    ```
+    </details>
 
 Week 08
 -------
