@@ -228,6 +228,7 @@ Week 08
     node.next = list.root;
     list.root = node;
     ```
+
     ```
     <details><summary>👀</summary>
     
