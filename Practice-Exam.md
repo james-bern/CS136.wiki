@@ -217,7 +217,28 @@ Week 07
 
 Week 08
 -------
-
+1. This problem uses the same singly linked list from HW-08. Draw the state of the list after the code below executes (for partial credit, draw intermediate steps). **⚠ Careful, the code below is tricky.**
+    ```java
+    LinkedList list = new LinkedList();
+    list.root = new Node(5);
+    list.root.next = new Node(6);
+    list.root.next = new Node(7);
+    list.root.next.next = new Node(8);
+    Node node = new Node(9);
+    node.next = list.root;
+    list.root = node;
+    ```
+    ```
+    <details><summary>👀</summary>
+    
+    ```
+    5
+    5 -> 6
+    5 -> 7
+    5 -> 7 -> 8
+    9 -> 5 -> 7 -> 8 // Only this line is needed for points.
+    ```
+    </details>
 Week 09
 -------
 
