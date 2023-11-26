@@ -1,6 +1,7 @@
 **Note:** This page has sample standalone questions to test your knowledge of core concepts and facts. The exams will also test your knowledge of the homework. To prepare for those questions, practice doing (or redoing) the homework independently.
 
 # Practice Midterm
+<details><summary>👀👀👀</summary>
 
 Week 01
 -------
@@ -141,11 +142,31 @@ Week 04
         foo.add(i);
     }
     ```
+</details>
 
 # Practice Final
 
 Week 06
 -------
+1. What does this code print?
+```java
+Stack<Integer> stack = new Stack<>();
+stack.push(1);
+stack.push(2);
+stack.push(3);
+stack.pop();
+while (!stack.isEmpty()) {
+    System.out.println(stack.pop);
+}
+```
+<details>
+<summary>👀</summary>
+
+```
+2
+1
+```
+</details>
 
 Week 07
 -------
