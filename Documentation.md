@@ -168,6 +168,7 @@ class ArrayList<ElementType> {
     void set(int index, ElementType element); // Set the element at a specific index. Similar to `array[index] = element;`
     void remove(int index); // Remove the element at a specific index. NOTE: Careful doing this while iterating over the list!
     int size(); // Get the number of elements currently in the list.
+    boolean isEmpty(); // Get whether the list is empty (size() == 0).
 }
 ```
 
@@ -196,6 +197,7 @@ class Stack<ElementType> extends ArrayList<ElementType> {
     ElementType pop(); // Pop (remove) the top element of the stack and returns it.
     ElementType peek(); // Peek (look) at the top element of the stack (without removing it) and return it.
     int size(); // Get the number of elements currently in the stack.
+    boolean isEmpty(); // Get whether the stack is empty (size() == 0).
 }
 ```
 ```java
@@ -220,6 +222,7 @@ class ArrayDeque<ElementType>  {
      ElementType remove(); // Remove (dequeue) the front element of the queue and return it.
      ElementType peek(); // Peek (look) at the front element of the queue (without removing it) and return it.
      int size(); // Get the number of elements currently in the queue.
+    boolean isEmpty(); // Get whether the queue is empty (size() == 0).
 }
 ```
 ```java
