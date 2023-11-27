@@ -162,8 +162,8 @@ Week 06
     <details><summary>👀</summary>
     
     ```
-    2
     1
+    0
     ```
     </details>
 
