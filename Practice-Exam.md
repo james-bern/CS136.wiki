@@ -276,7 +276,17 @@ Week 09
     ```
     </details>
 
+1. Which traversal order could be used to convert the following binary tree into the expression `*4 + 5 * 6 - 7`?
 
+    ```
+          *
+         / \
+        /   \
+       /     \ 
+      +       -
+     / \     / \ 
+    4   5   6   7
+    ```
 
 Week 10
 -------
