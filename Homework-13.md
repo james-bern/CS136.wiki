@@ -25,3 +25,35 @@
 1. Yes! And you can write a sudoku AI or automatic board generation if you have extra time!
 1. Store a board I found on the internet as a 2D array (`-1`'s for empty cells) and draw it to the Terminal using `System.out.println`.
 
+# "Starter Code" (this is just taken from the Documentation)
+```java
+class FinalProject extends App {
+    Vector2 chaserPosition;
+    double time;
+
+    void setup() {
+        chaserPosition = new Vector2();
+        time = 0.0;
+    }
+
+    void loop() {
+        if (!keyToggled('P')) { time += 0.0167; }
+        if (mouseHeld) {
+            chaserPosition = chaserPosition.plus(Vector2.directionVectorFrom(chaserPosition, mousePosition));
+        }
+        drawLine(chaserPosition, mousePosition, Vector3.white);
+        drawCircle(chaserPosition, 2.0, Vector3.rainbowSwirl(time));
+        drawCenterRectangle(mousePosition, new Vector2(4.0), Vector3.cyan);
+    }
+
+    public static void main(String[] arguments) {
+        App app = new FinalProject();
+        app.setWindowBackgroundColor(Vector3.black);
+        app.setWindowSizeInWorldUnits(64.0, 64.0);
+        app.setWindowCenterInWorldUnits(0.0, 0.0);
+        app.setWindowHeightInPixels(512);
+        app.setWindowTopLeftCornerInPixels(64, 64);
+        app.run();
+    }
+}
+```
