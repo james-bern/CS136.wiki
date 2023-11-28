@@ -258,10 +258,7 @@ Week 07
     <details><summary>👀</summary>
     
     ```
-    1
-    2
-    3
-    0
+    [[Apple=4, Fig=3], [Banana=2], [], [], []]
     ```
     </details>
 
