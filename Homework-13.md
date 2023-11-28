@@ -25,10 +25,6 @@
 1. Yes! And you can write a sudoku AI or automatic board generation if you have extra time!
 1. Store a board I found on the internet as a 2D array (`-1`'s for empty cells) and draw it to the Terminal using `System.out.println`.
 
-### Cow.java App reference
-
-![image](https://github.com/james-bern/CS136/assets/5091875/9a12a43d-604e-4a76-adc6-5d26d411ad56)
-
 ### "Starter Code" (this is just taken from our [Documentation](https://github.com/james-bern/CS136/wiki/Documentation#-app))
 ```java
 class HW13 extends App {
@@ -66,3 +62,7 @@ class HW13 extends App {
     }
 }
 ```
+
+### Cow.java App reference
+
+![image](https://github.com/james-bern/CS136/assets/5091875/9a12a43d-604e-4a76-adc6-5d26d411ad56)
