@@ -47,7 +47,7 @@ The lab will crescendo in two sorting algorithms that work by building data stru
 ```java
 import java.util.*;
 
-class HW10Starter {
+class HW10 {
 
     static void runAutograder() {
         // indices  0  1  2  3  4  5  6  7
