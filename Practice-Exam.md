@@ -426,7 +426,7 @@ Week 12
 
     <details><summary>👀</summary>
 
-    O(n); Adding two integers is a constant time operation; we do this `O(n)` times.
+    `O(n)`; Adding two integers is a constant time operation; we do this `O(n)` times.
     </details>
 1. What is the big O runtime in terms of `n`? Why?
     ```java
@@ -438,7 +438,7 @@ Week 12
 
     <details><summary>👀</summary>
 
-    O(n^2); Each `+=` creates a new String of length `O(n)`.
+    `O(n^2)`; Each `+=` creates a new String of length `O(n)`.
     </details>
 1. What is the big O runtime of calling `foo(n)?` Why?
     ```java
@@ -451,5 +451,5 @@ Week 12
 
     <details><summary>👀</summary>
 
-    O(n); We make `O(n)` function calls (each function just subtracts two numbers, which is a constant time operation).
+    `O(n)`; We make `O(n)` function calls (each function just subtracts two numbers, which is a constant time operation).
     </details>
