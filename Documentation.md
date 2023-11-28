@@ -77,6 +77,7 @@ class String {
     int length(); // number of characters in the string
     char charAt(int index); // character at index
     String substring(int beginIndexInclusive, int endIndexExclusive);
+    int indexOf(String sub); // get the index of the substring
     char[] toCharArray(); // NOTE: use sparingly, is O(n)
 }
 ```
@@ -87,6 +88,8 @@ System.out.println(string.length()); // 5
 System.out.println(string.charAt(1)); // 'e' 
 System.out.println(string.substring(0, 3)); // "Hel" (characters 0, 1, 2, but NOT 3)
 System.out.println(string.substring(1, 3)); // "el" (characters 1, 2, but NOT 3)
+System.out.println(string.indexOf("ell")); // 1 (substring "ell" starts at index 1)
+System.out.println(string.indexOf("Kahoot")); // -1 (substring "Kahoot" NOT found)
 ```
 ### the `+` operator for String concatenation and converstion
 **The `+` operator is oddly convenient.**
