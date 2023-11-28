@@ -65,4 +65,4 @@ class HW13 extends App {
 
 ### Cow.java App reference
 
-![image](https://github.com/james-bern/CS136/assets/5091875/4a1be655-f7ae-407c-b3fe-e720dd10d19d)
+![image](https://github.com/james-bern/CS136/assets/5091875/916de666-3c1b-48bf-9348-200decbdf3ca)
