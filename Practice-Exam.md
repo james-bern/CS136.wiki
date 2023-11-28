@@ -215,7 +215,55 @@ Week 07
     ```
     </details>
 
-1.
+1. Here is a hashmap (hashtable) implementation very similar to what we did together in class. **⚠ It uses a custom hashing function.**
+    ```java
+    static class ToyMap {
+        // buckets is an array of ArrayList's of KeyValuePair's.
+        // (A "bucket" is an ArrayList<KeyValuePair>.)
+        // NOTE: There are 5 buckets in the buckets array.
+        //       All buckets start out empty.
+        ArrayList<KeyValuePair>[] buckets;
+        ToyMap() {
+            buckets = (ArrayList<KeyValuePair>[]) new ArrayList[5];
+            for (int i = 0; i < buckets.length; ++i) {
+                buckets[i] = new ArrayList<>();
+            }
+        }
+    
+        void put(String key, Integer value) {
+            int bucketIndex = (key.charAt(0) - 'A') % buckets.length;
+            ArrayList<KeyValuePair> bucket = buckets[bucketIndex];
+            for (KeyValuePair pair : bucket) {
+                // update corresponding value if map already contains key
+                if (key.equals(pair.key)) {
+                    pair.value = value;
+                    return;
+                }
+            }
+            bucket.add(new KeyValuePair(key, value));
+        }
+    }
+    ```
+
+    **What does this code print?**
+
+    ```java
+    ToyMap map = new ToyMap();
+    map.put("Apple", 1);
+    map.put("Banana", 2);
+    map.put("Fig", 3);
+    map.put("Apple", 4);
+    System.out.println(Arrays.toString(map.buckets));
+    ```
+    <details><summary>👀</summary>
+    
+    ```
+    1
+    2
+    3
+    0
+    ```
+    </details>
 
 Week 08
 -------
