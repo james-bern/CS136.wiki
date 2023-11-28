@@ -1,6 +1,6 @@
-* The final project is effectively an open-ended Homework.
-    * You can use Cow.java or any of the past homework, but you do not have to.
-    * You must get permission beforehand if you want to use a language other than Java.
+The final project is effectively an open-ended Homework.
+* You can use Cow.java or any of the past homework, but you do not have to.
+* You must get permission beforehand if you want to use a language other than Java.
 
 You may do your final project on whatever you like, provided you can answer the following questions.
 
