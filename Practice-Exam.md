@@ -259,6 +259,7 @@ Week 09
      / \     / \ 
     4   5   6   7
 ```
+
     1. What is the order of nodes in a breadth-first (level (row)-order) traversal of this tree?
     1. What is the order of nodes in a pre-order (self, left, right) depth-first traversal of this tree?
     1. What is the order of nodes in a in-order (left, self, right) depth-first traversal of this tree?
