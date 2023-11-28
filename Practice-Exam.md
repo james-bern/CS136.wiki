@@ -249,8 +249,9 @@ Week 08
 
 Week 09
 -------
-1. Consider the following tree.
-```
+1. Consider the following binary tree.
+
+    ```
           1
          / \
         /   \
@@ -258,7 +259,7 @@ Week 09
       2       3
      / \     / \ 
     4   5   6   7
-```
+    ```
 
     1. What is the order of nodes in a breadth-first (level (row)-order) traversal of this tree?
     1. What is the order of nodes in a pre-order (self, left, right) depth-first traversal of this tree?
@@ -269,9 +270,9 @@ Week 09
     
     ```
     Breadth-First: 1, 2, 3, 4, 5, 6, 7
-    Pre-Order: 1, 2, 4, 5, 3, 6, 7
-    In-Order: 4, 2, 5, 1, 6, 3, 7
-    Post-Order: 4, 5, 2, 6, 3, 7, 1
+    Pre-Order:     1, 2, 4, 5, 3, 6, 7
+    In-Order:      4, 2, 5, 1, 6, 3, 7
+    Post-Order:    4, 5, 2, 6, 3, 7, 1
     ```
     </details>
 
