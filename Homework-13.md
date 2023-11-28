@@ -49,10 +49,15 @@ class HW13 extends App {
     public static void main(String[] arguments) {
         App app = new HW13();
         app.setWindowBackgroundColor(Vector3.black);
-        app.setWindowSizeInWorldUnits(64.0, 64.0);
-        app.setWindowCenterInWorldUnits(0.0, 0.0);
-        app.setWindowHeightInPixels(512);
-        app.setWindowTopLeftCornerInPixels(64, 64);
+
+        // The actual coordinate system of your game.
+        app.setWindowSizeInWorldUnits(64.0, 64.0); // The width and height of your window.
+        app.setWindowCenterInWorldUnits(0.0, 0.0); // The center of your window.
+
+        // NOT the actual coordinate system of your game.
+        app.setWindowHeightInPixels(512); // Number of pixels high the window is on your screen.
+        app.setWindowTopLeftCornerInPixels(64, 64); // Where the actual window pops up on you screen.
+
         app.run();
     }
 }
