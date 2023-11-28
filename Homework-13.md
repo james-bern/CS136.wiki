@@ -27,7 +27,7 @@
 
 ### "Starter Code" (this is just taken from the Documentation)
 ```java
-class FinalProject extends App {
+class HW13 extends App {
     Vector2 chaserPosition;
     double time;
 
@@ -47,7 +47,7 @@ class FinalProject extends App {
     }
 
     public static void main(String[] arguments) {
-        App app = new FinalProject();
+        App app = new HW13();
         app.setWindowBackgroundColor(Vector3.black);
         app.setWindowSizeInWorldUnits(64.0, 64.0);
         app.setWindowCenterInWorldUnits(0.0, 0.0);
