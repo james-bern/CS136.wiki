@@ -14,6 +14,7 @@
 1. What is the game/app that I am proposing? Who or what lives in it? What does it do? How does it *feel*?
 1. Will the viewer/player interact with my project? How so?
 1. Does Jim think my project is doable? What is my fallback plan if my project ends up being harder/more time-consuming than I expect? What extensions can I do if my project ends up being easier/less time-consuming than I expect?
+1. What is the very first thing I will implement? (Drawing "the data" is usually a good first step.)
 
 #### Here is a great example:
 
@@ -22,3 +23,5 @@
 1. A color sudoku board, that does a happy dance when you solve it.
 1. Click to select cells. Type numbers on the keyboard to fill in numbers.
 1. Yes! And you can write a sudoku AI or automatic board generation if you have extra time!
+1. Store a board as a 2D array and draw it to the Terminal using `System.out.println`.
+
