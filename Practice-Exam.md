@@ -297,13 +297,13 @@ Week 10
     <details><summary>👀</summary>
 
     ```java
-          5
+          8
          / \
         /   \
        /     \ 
-      8       4
+      3       5
      / \     / 
-    2   3   1   
+    2   1   4   
     ```
     </details>
 
