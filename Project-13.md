@@ -1,6 +1,10 @@
+![image](https://github.com/james-bern/CS136/assets/5091875/db77400f-951f-44e3-a106-69bcf2703b93)
+
 The final project is effectively an open-ended Homework.
 * You can use Cow.java or any of the past homework, but you do not have to.
 * You must get permission beforehand if you want to use a language other than Java.
+* You must get permission beforehand if you want to work with a partner.
+    * Note: Your project will have to be twice as good because there are two of you. 🙂👍
 
 You may do your final project on whatever you like, provided you can answer the following questions.
 
