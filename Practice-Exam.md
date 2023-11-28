@@ -440,6 +440,18 @@ Week 12
 
     `O(n^2)`; Each `+=` creates a new String of length `O(n)`.
     </details>
+1. What is the big O runtime in terms of `n`? Why?
+    ```java
+    String result = "asdf";
+    for (int i = 0; i < n; ++i) {
+        result += result;
+    }
+    ```
+
+    <details><summary>👀</summary>
+
+    `O(n * 2^n)`; Each `+=` creates a new String of length `O(2^n)`.
+    </details>
 1. What is the big O runtime of calling `foo(n)?` Why?
     ```java
     def void foo(int n){
