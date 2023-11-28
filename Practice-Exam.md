@@ -451,5 +451,5 @@ Week 12
 
     <details><summary>👀</summary>
 
-    `O(n)`; We make `O(n)` function calls (each function just subtracts two numbers, which is a constant time operation).
+    `O(n)`; We make `O(n)` function calls (each function really just subtracts two numbers, which is a constant time operation).
     </details>
