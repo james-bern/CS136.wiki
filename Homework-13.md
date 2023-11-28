@@ -23,5 +23,5 @@
 1. A color sudoku board, that does a happy dance when you solve it.
 1. Click to select cells. Type numbers on the keyboard to fill in numbers.
 1. Yes! And you can write a sudoku AI or automatic board generation if you have extra time!
-1. Store a board as a 2D array and draw it to the Terminal using `System.out.println`.
+1. Store a board I found on the internet as a 2D array (`-1`'s for empty cells) and draw it to the Terminal using `System.out.println`.
 
