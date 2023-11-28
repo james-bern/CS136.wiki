@@ -15,6 +15,7 @@ You may do your final project on whatever you like, provided you can answer the 
 4) Does Jim think my project is doable? What is my fallback plan if my project ends up being harder/more time-consuming than I expect?
 
 Here is a great example:
+
 0) Woo!-doku
 1) 2D array to represent the board.
 2) A color sudoku board, that does a happy dance when you solve it.
