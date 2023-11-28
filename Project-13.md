@@ -1,0 +1,18 @@
+* The final project is effectively an open-ended Homework.
+    * You can use Cow.java or any of the past homework, but you do not have to.
+    * You must get permission beforehand if you want to use a language other than Java.
+
+You may do your final project on whatever you like, provided you can answer the following questions.
+
+0) What is the title of my project?
+1) What data structures will I use? Note: Arrays count.
+2) What is the game/app that I am proposing? Who or what lives in it? What does it do? How does it *feel*?
+3) Will the viewer/player interact with my project? How so?
+4) Does Jim think my project is doable? What is my fallback plan if my project ends up being harder/more time-consuming than I expect?
+
+Here is a great example:
+0) Woo!-doku
+1) 2D array to represent the board.
+2) A color sudoku board, that does a happy dance when you solve it.
+3) Click to select cells. Type numbers on the keyboard to fill in numbers.
+4) Yes! And you can write a sudoku AI or automatic board generation if you have extra time!
