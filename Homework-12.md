@@ -5,8 +5,8 @@ This homework is shorter so you have a chance to get a jump start on your Final 
 
 # Specification
 * **To get a A:**
-    * ✅ Implement and document all the functions.
-        * ✨ Some functions are already implemented for you; you just have to finish documenting these functions. 🙂👍
+    * ✅ Implement and document (fill in big O runtime & explanation) all the functions.
+        * ✨ Some functions are already implemented for you; just document those ones. 🙂👍
 
 # Submission Instructions
 * ✅ Put your answers to the [Final Project questions](https://github.com/james-bern/CS136/wiki/Homework-13) at the top of your code file.
