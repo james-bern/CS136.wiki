@@ -416,4 +416,40 @@ Week 10
 
 Week 12
 -------
+1. What is the big O runtime in terms of `n`? Why?
+    ```java
+    int result = 0;
+    for (int i = 0; i < n; ++i) {
+        result += 1;
+    }
+    ```
 
+    <details><summary>👀</summary>
+
+    O(n); Adding two integers is a constant time operation; we do this `O(n)` times.
+    </details>
+1. What is the big O runtime in terms of `n`? Why?
+    ```java
+    String result = "";
+    for (int i = 0; i < n; ++i) {
+        result += "1";
+    }
+    ```
+
+    <details><summary>👀</summary>
+
+    O(n^2); Each `+=` creates a new String of length `O(n)`.
+    </details>
+1. What is the big O runtime of calling `foo(n)?` Why?
+    ```java
+    def void foo(int n){
+        if (n > 0) {
+            foo(n - 1);
+        }
+    }
+    ```
+
+    <details><summary>👀</summary>
+
+    O(n); We make `O(n)` function calls (each function just subtracts two numbers, which is a constant time operation).
+    </details>
