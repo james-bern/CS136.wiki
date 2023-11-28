@@ -264,7 +264,7 @@ Week 10
 
     <details><summary>👀</summary>
     
-    ```
+    ```java
                   5
                  / \
                 /   \
@@ -280,6 +280,54 @@ Week 10
       1       3       6       8
                \               \
                 4               9
+    ```
+    </details>
+
+1. Here is a max binary heap. Draw its state after calling `heap.remove()`.
+    ```java
+          9
+         / \
+        /   \
+       /     \ 
+      8       5
+     / \     / \ 
+    2   3   4   1
+    ```
+
+    <details><summary>👀</summary>
+
+    ```java
+          5
+         / \
+        /   \
+       /     \ 
+      8       4
+     / \     / 
+    2   3   1   
+    ```
+    </details>
+
+1. Here is a max binary heap. Draw its state after calling `heap.add(2)`.
+    ```java
+          6
+         / \
+        /   \
+       /     \ 
+      5       1
+     / \
+    4   3
+    ```
+
+    <details><summary>👀</summary>
+
+    ```java
+          6
+         / \
+        /   \
+       /     \ 
+      5       2
+     / \     /
+    4   3   1
     ```
     </details>
 
