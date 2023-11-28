@@ -215,9 +215,11 @@ Week 07
     ```
     </details>
 
+1.
+
 Week 08
 -------
-1. This problem uses the same singly linked list from HW-08. What does this code print? **⚠ Careful, this problem is tricky.** **NOTE:** Print works the same way as on the homework, for example, the list with elements 1, 2, and then 3 would print as `1 -> 2 -> 3`. 
+1. This problem uses the singly linked list from HW-08. What does this code print? **⚠ Careful, this problem is tricky.** **NOTE:** Print works the same way as on the homework, for example, the list with elements 1, 2, and then 3 would print as `1 -> 2 -> 3`. 
     ```java
     LinkedList list = new LinkedList();
     list.head = new Node(5);
@@ -244,11 +246,42 @@ Week 08
     9 -> 5 -> 7 -> 8
     ```
     </details>
+
 Week 09
 -------
 
 Week 10
 -------
+1. This problem uses the binary search tree from HW-10.What does this code print?
+    ```java
+    BinarySearchTree binarySearchTree = new BinarySearchTree();
+    int[] array = { 5, 2, 7, 8, 3, 9, 1, 6, 4 };
+    for (int i = 0; i < array.length; ++i) {
+        binarySearchTree.add(array[i]);
+    }
+    printBinaryTree(binarySearchTree.root);
+    ```
+
+    <details><summary>👀</summary>
+    
+    ```
+                  5
+                 / \
+                /   \
+               /     \
+              /       \
+             /         \
+            /           \
+           /             \
+          2               7
+         / \             / \
+        /   \           /   \
+       /     \         /     \
+      1       3       6       8
+               \               \
+                4               9
+    ```
+    </details>
 
 Week 12
 -------
