@@ -452,7 +452,7 @@ Week 12
 
     `O(2^n)`; The final `+=` creates a new String of length `O(2^n)`. (The strings before that are so much smaller that they don't actually change the big O runtime; `O(2 * 2^n) = O(2^n)`
     </details>
-1. What is the big O runtime of calling `foo(n)?` Why?
+1. What is the big O runtime of calling `foo(n)?` Why? **NOTE:** Assume `n` is positive.
     ```java
     def void foo(int n){
         if (n > 0) {
