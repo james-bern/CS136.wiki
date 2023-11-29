@@ -145,9 +145,7 @@ class HW12 {
     // 2 -> "10"
     // ...
     // NOTE: You must use recursion.
-    // HINT: You will eventually need to use a helper function.
-    //       This is the only way to avoid the "leading zero,"
-    //       (to get "1" instead of "01", "10" instead of "010", ...)
+    // HINT: You may eventually want to use a helper function.
     // Big O Runtime: O(?)
     // Big O Runtime Explanation: ???
     static String getInBinary(int n) {
