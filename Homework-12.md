@@ -3,6 +3,8 @@
 # README
 This homework is shorter so you have a chance to get a jump start on your Final Project!
 
+But be careful on the big O runtimes! Discuss with your friends! Ask questions!
+
 # Specification
 * **To get a A:**
     * ✅ Implement and document (fill in big O runtime & explanation) all the functions.
