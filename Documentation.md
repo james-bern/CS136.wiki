@@ -77,7 +77,7 @@ class String {
     int length(); // number of characters in the string
     char charAt(int index); // character at index
     String substring(int beginIndexInclusive, int endIndexExclusive);
-    int indexOf(String sub); // get the index of the substring
+    int indexOf(String sub); // get the index of the first occurrence of the substring (returns -1 if not found)
     char[] toCharArray(); // NOTE: use sparingly, is O(n)
 }
 ```
