@@ -1,4 +1,4 @@
-![image](https://github.com/james-bern/CS136/assets/5091875/db77400f-951f-44e3-a106-69bcf2703b93)
+[[https://github-production-user-asset-6210df.s3.amazonaws.com/5091875/286083112-db77400f-951f-44e3-a106-69bcf2703b93.png]]
 
 #### The final project is effectively an open-ended Homework.
 
@@ -65,4 +65,4 @@ class HW13 extends App {
 
 ### Cow.java App reference
 
-![image](https://github.com/james-bern/CS136/assets/5091875/916de666-3c1b-48bf-9348-200decbdf3ca)
+[[https://github-production-user-asset-6210df.s3.amazonaws.com/5091875/286314762-916de666-3c1b-48bf-9348-200decbdf3ca.png]]
