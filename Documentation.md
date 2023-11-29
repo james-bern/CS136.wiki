@@ -405,7 +405,6 @@ class App {
     void drawCornerRectangle(Vector2 cornerA, Vector2 cornerB, Vector3 color);
     void drawString(String string, Vector2 position, Vector3 color, int fontSize, boolean center);
 
-
     // window
     void setWindowBackgroundColor(double red, double green, double blue);
     void setWindowBackgroundColor(Vector3 color);
