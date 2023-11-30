@@ -42,7 +42,7 @@
 | 10   |     13 |     15 |    16 |     17 | [search and sort](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week10.pdf) | [](https://github.com/james-bern/CS136/wiki/Tutorial-10) | [Search & Sort](https://github.com/james-bern/CS136/wiki/Homework-10) | |
 | 11   |     20 |     🦃|      🦃|     🦃| [graphs](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week11.pdf) | 🦃[](https://github.com/james-bern/CS136/wiki/Tutorial-11) | 🦃[](https://github.com/james-bern/CS136/wiki/Homework-11) | |
 | 12   |     27 |     29 |    30 |     01 | [recursion & dynamic programing](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week12.pdf) | [Subset Sum](https://github.com/james-bern/CS136/wiki/Tutorial-12) | [Recursion](https://github.com/james-bern/CS136/wiki/Homework-12) | |
-| 13   | Dec 04 |     06 |    07 |     08 | [advanced Java](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week13.pdf) | [???](https://github.com/james-bern/CS136/wiki/Tutorial-13) | [Final Project](https://github.com/james-bern/CS136/wiki/Homework-13) | |
+| 13   | Dec 04 |     06 |    07 |     08 | [advanced Java](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week13.pdf) | [Grid-Based Games in Cow.java](https://github.com/james-bern/CS136/wiki/Tutorial-13) | [Final Project](https://github.com/james-bern/CS136/wiki/Homework-13) | |
 | | | | | | | [Practice Final<br>(available now!)](https://github.com/james-bern/CS136/wiki/Practice-Exam) | |
 
 * 👨‍🏫 Lecture (I'll introduce the major facts for the week)
