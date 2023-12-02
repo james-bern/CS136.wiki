@@ -1,7 +1,11 @@
-![image](https://github.com/james-bern/CS136/assets/5091875/c5c3d6c8-32df-4fd2-bc4b-3f20627c1bc9)
+[[https://github-production-user-asset-6210df.s3.amazonaws.com/5091875/286099051-c5c3d6c8-32df-4fd2-bc4b-3f20627c1bc9.png]]
 
 # README
 This homework is shorter so you have a chance to get a jump start on your Final Project!
+
+But be careful on the big O runtimes! Discuss with your friends! Ask questions!
+
+Recall that `stringA + stringB` is `O(length of the longer string)`.
 
 # Specification
 * **To get a A:**
@@ -141,9 +145,7 @@ class HW12 {
     // 2 -> "10"
     // ...
     // NOTE: You must use recursion.
-    // HINT: You will eventually need to use a helper function.
-    //       This is the only way to avoid the "leading zero,"
-    //       (to get "1" instead of "01", "10" instead of "010", ...)
+    // HINT: You may eventually want to use a helper function.
     // Big O Runtime: O(?)
     // Big O Runtime Explanation: ???
     static String getInBinary(int n) {

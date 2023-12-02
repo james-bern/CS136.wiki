@@ -77,7 +77,7 @@ class String {
     int length(); // number of characters in the string
     char charAt(int index); // character at index
     String substring(int beginIndexInclusive, int endIndexExclusive);
-    int indexOf(String sub); // get the index of the substring
+    int indexOf(String sub); // get the index of the first occurrence of the substring (returns -1 if not found)
     char[] toCharArray(); // NOTE: use sparingly, is O(n)
 }
 ```
@@ -403,6 +403,7 @@ class App {
     void drawCircle(Vector2 center, double radius, Vector3 color);
     void drawCenterRectangle(Vector2 center, Vector2 size, Vector3 color);
     void drawCornerRectangle(Vector2 cornerA, Vector2 cornerB, Vector3 color);
+    void drawString(String string, Vector2 position, Vector3 color, int fontSize, boolean center);
 
     // window
     void setWindowBackgroundColor(double red, double green, double blue);
