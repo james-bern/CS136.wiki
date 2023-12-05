@@ -402,6 +402,7 @@ class App {
     void drawLine(Vector2 pointA, Vector2 pointB, Vector3 color);
     void drawCircle(Vector2 center, double radius, Vector3 color);
     void drawCenterRectangle(Vector2 center, Vector2 size, Vector3 color);
+    // NOTE: cornerA and cornerB are any 2 opposite corners of the rectangle
     void drawCornerRectangle(Vector2 cornerA, Vector2 cornerB, Vector3 color);
     void drawString(String string, Vector2 position, Vector3 color, int fontSize, boolean center);
 
