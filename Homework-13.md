@@ -26,19 +26,121 @@
 1. Yes! And you can write a sudoku solver or automatic board generation if you have extra time!
 1. Store a board I found on the internet as a 2D array (`-1`'s for empty cells) and draw it to the Terminal using `System.out.println`.
 
-### Tutorial Code
+### Setting up Cow (README!)
 ```java
-class CowTutorial extends App {
+class HW13 extends App {
     // NxN grid
-    // each grid cell is 1 unit long (this part set up in main)
+    // each grid cell is 1 unit long (see main())
     static int N = 16;
 
-    // helper function for point-in-rectangle
-    boolean inBetween(double x, double x_min, double x_max) {
-        return (x > x_min) && (x < x_max);
+    void setup() {
+
     }
 
-    // "state" for parabolic motion
+    void loop() {
+
+    }
+
+    public static void main(String[] arguments) {
+        App app = new HW13();
+        app.setWindowBackgroundColor(Vector3.white);
+
+        // // the units of your game
+        // make world an N x N square
+        app.setWindowSizeInWorldUnits(N, N);
+        // put world origin in lower left corner of the screen
+        app.setWindowCenterInWorldUnits(N / 2, N / 2);
+
+        // // NOT the units of your game
+        // how much of your screen the window takes up
+        app.setWindowHeightInPixels(512);
+        // where the window spawns on your screen
+        app.setWindowTopLeftCornerInPixels(16, 16);
+
+        app.run();
+    }
+}
+```
+
+### Point in Rectangle
+```java
+class HW13 extends App {
+    static int N = 16;
+
+    void setup() {
+
+    }
+
+    void loop() {
+        Vector2 lowerLeftCorner = new Vector2(0.5, 0.5);
+        Vector2 upperRightCorner = new Vector2(1.7, 2.8);
+        drawCornerRectangle(lowerLeftCorner, upperRightCorner, Vector3.blue);
+
+        boolean isMouseInsideOfTheRectangle =
+            (lowerLeftCorner.x < mousePosition.x) && (mousePosition.x < upperRightCorner.x)
+            && (lowerLeftCorner.y < mousePosition.y) && (mousePosition.y < upperRightCorner.y);
+
+        Vector3 circleColor;
+        if (isMouseInsideOfTheRectangle) {
+            circleColor = Vector3.red;
+        } else {
+            circleColor = Vector3.green;
+        }
+
+        drawCircle(mousePosition, 0.1, circleColor);
+    }
+
+    public static void main(String[] arguments) {
+        App app = new HW13();
+        app.setWindowBackgroundColor(Vector3.white);
+        app.setWindowSizeInWorldUnits(N, N);
+        app.setWindowCenterInWorldUnits(N / 2, N / 2);
+        app.setWindowHeightInPixels(512);
+        app.setWindowTopLeftCornerInPixels(16, 16);
+        app.run();
+    }
+}
+```
+
+### Mouse in Grid
+```java
+class HW13 extends App {
+    static int N = 16;
+
+    void setup() {
+
+    }
+
+    void loop() {
+        // highlight square
+        int x = (int) mousePosition.x;
+        int y = (int) mousePosition.y;
+        drawCornerRectangle(new Vector2(x, y), new Vector2(x + 1, y + 1), Vector3.yellow);
+
+        // draw grid
+        for (int i = 0; i <= N; ++i) {
+            drawLine(new Vector2(0.0, i), new Vector2(N, i), Vector3.black);
+            drawLine(new Vector2(i, 0.0), new Vector2(i, N), Vector3.black);
+        }
+    }
+
+    public static void main(String[] arguments) {
+        App app = new HW13();
+        app.setWindowBackgroundColor(Vector3.white);
+        app.setWindowSizeInWorldUnits(N, N);
+        app.setWindowCenterInWorldUnits(N / 2, N / 2);
+        app.setWindowHeightInPixels(512);
+        app.setWindowTopLeftCornerInPixels(16, 16);
+        app.run();
+    }
+}
+```
+
+### Projectile Motion
+```java
+class HW13 extends App {
+    static int N = 16;
+
     Vector2 s; // position
     Vector2 v; // velocity
     Vector2 a; // acceleration
@@ -52,104 +154,57 @@ class CowTutorial extends App {
     }
 
     void loop() {
-        // highlight mouse's square in grid
-        if (true) {
-            // highlight square
-            int x = (int) mousePosition.x;
-            int y = (int) mousePosition.y;
-            drawCornerRectangle(new Vector2(x, y), new Vector2(x + 1, y + 1), Vector3.yellow);
-
-            // draw grid
-            for (int i = 0; i <= N; ++i) {
-                drawLine(new Vector2(0.0, i), new Vector2(N, i), Vector3.black);
-                drawLine(new Vector2(i, 0.0), new Vector2(i, N), Vector3.black);
-            }
-        }
-
-        // is mouse in rectangle?
-        if (true) {
-            Vector2 lowerLeftCorner = new Vector2(10.0, 40.0);
-            Vector2 upperRightCorner = new Vector2(30.0, 70.0);
-            drawCornerRectangle(lowerLeftCorner, upperRightCorner, Vector3.blue);
-
-            boolean isMouseInsideOfTheRectangle =
-                inBetween(mousePosition.x, lowerLeftCorner.x, upperRightCorner.x)
-                && inBetween(mousePosition.y, lowerLeftCorner.y, upperRightCorner.y);
-
-            Vector3 circleColor;
-            if (isMouseInsideOfTheRectangle) {
-                circleColor = Vector3.red;
-            } else {
-                circleColor = Vector3.green;
-            }
-
-            drawCircle(mousePosition, 0.1, circleColor);
-        }
-
-        // parabolic (projectile) motion
-        if (true) {
-            // explicit euler update
-            v = v.plus(a.times(h)); // v += h * a;
-            s = s.plus(v.times(h)); // s += h * v;
-            drawCircle(s, 0.2, Vector3.red);
-        }
+        // explicit euler update
+        v = v.plus(a.times(h)); // v += h * a;
+        s = s.plus(v.times(h)); // s += h * v;
+        drawCircle(s, 0.2, Vector3.black);
     }
 
     public static void main(String[] arguments) {
-        App app = new CowTutorial();
-
+        App app = new HW13();
         app.setWindowBackgroundColor(Vector3.white);
-
-        // // the units of your game
-        // make world an N x N square
         app.setWindowSizeInWorldUnits(N, N);
-        // put world origin in lower left corner of the screen
         app.setWindowCenterInWorldUnits(N / 2, N / 2);
-
-        // // NOT the units of your game
-        // how much of your screen the window takes up
-        app.setWindowHeightInPixels(1024);
-        // where the window spawns on your screen
+        app.setWindowHeightInPixels(512);
         app.setWindowTopLeftCornerInPixels(16, 16);
-
         app.run();
     }
 }
 ```
 
-### "Starter Code" (this is just taken from our [Documentation](https://github.com/james-bern/CS136/wiki/Documentation#-app))
+### Gradient
 ```java
 class HW13 extends App {
-    Vector2 chaserPosition;
-    double time;
+    static int N = 16;
+
+    Vector3 gradient[][];
 
     void setup() {
-        chaserPosition = new Vector2();
-        time = 0.0;
+        gradient = new Vector3[N][N];
+        for (int i = 0; i < N; ++i) {
+            for (int j = 0; j < N; ++j) {
+                double t = (double) (N * j + i) / (N * N);
+                gradient[i][j] = Vector3.rainbowSwirl(t);
+            }
+        }
     }
 
     void loop() {
-        if (!keyToggled('P')) { time += 0.0167; }
-        if (mouseHeld) {
-            chaserPosition = chaserPosition.plus(Vector2.directionVectorFrom(chaserPosition, mousePosition));
+        for (int i = 0; i < N; ++i) {
+            for (int j = 0; j < N; ++j) {
+                double t = (double) (N * i + j) / (N * N);
+                drawCornerRectangle(new Vector2(i, j), new Vector2(i + 1, j + 1), gradient[i][j]);
+            }
         }
-        drawLine(chaserPosition, mousePosition, Vector3.white);
-        drawCircle(chaserPosition, 2.0, Vector3.rainbowSwirl(time));
-        drawCenterRectangle(mousePosition, new Vector2(4.0), Vector3.cyan);
     }
 
     public static void main(String[] arguments) {
         App app = new HW13();
-        app.setWindowBackgroundColor(Vector3.black);
-
-        // The actual coordinate system of your game.
-        app.setWindowSizeInWorldUnits(64.0, 64.0); // The width and height of your window.
-        app.setWindowCenterInWorldUnits(0.0, 0.0); // The center of your window.
-
-        // NOT the actual coordinate system of your game.
-        app.setWindowHeightInPixels(512); // Number of pixels high the window is on your screen.
-        app.setWindowTopLeftCornerInPixels(64, 64); // Where the actual window pops up on you screen.
-
+        app.setWindowBackgroundColor(Vector3.white);
+        app.setWindowSizeInWorldUnits(N, N);
+        app.setWindowCenterInWorldUnits(N / 2, N / 2);
+        app.setWindowHeightInPixels(512);
+        app.setWindowTopLeftCornerInPixels(16, 16);
         app.run();
     }
 }
