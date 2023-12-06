@@ -29,6 +29,8 @@
 ## Example Programs
 
 ### Basic Setup
+<details><summary>👀</summary>
+
 ```java
 class HW13 extends App {
     // NxN grid
@@ -63,8 +65,11 @@ class HW13 extends App {
     }
 }
 ```
+</details>
 
 ### Point in Rectangle
+<details><summary>👀</summary>
+
 ```java
 class HW13 extends App {
     static int N = 16;
@@ -103,8 +108,11 @@ class HW13 extends App {
     }
 }
 ```
+</details>
 
 ### Mouse in Grid
+<details><summary>👀</summary>
+
 ```java
 class HW13 extends App {
     static int N = 16;
@@ -137,8 +145,11 @@ class HW13 extends App {
     }
 }
 ```
+</details>
 
 ### Projectile Motion
+<details><summary>👀</summary>
+
 ```java
 class HW13 extends App {
     static int N = 16;
@@ -173,8 +184,11 @@ class HW13 extends App {
     }
 }
 ```
+</details>
 
 ### Gradient
+<details><summary>👀</summary>
+
 ```java
 class HW13 extends App {
     static int N = 16;
@@ -211,6 +225,7 @@ class HW13 extends App {
     }
 }
 ```
+</details>
 
 ### Cow.java App reference
 
