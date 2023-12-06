@@ -231,6 +231,7 @@ class HW13 extends App {
     void loop() {
         for (int i = 0; i < N; ++i) {
             for (int j = 0; j < N; ++j) {
+                // NOTE: We have to cast the numerator to a double, otherwise an int divided by an int is an int!
                 double t = (double) (N * i + j) / (N * N);
                 drawCornerRectangle(new Vector2(i, j), new Vector2(i + 1, j + 1), gradient[i][j]);
             }
