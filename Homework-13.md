@@ -20,7 +20,7 @@
 #### Here is a great example:
 
 1. Woo!-doku
-1. 2D array to represent the board.
+1. 2D array of ints to represent the board. (`int[][] board = new int[9][9];`)
 1. A color sudoku board, that does a happy dance when you solve it.
 1. Click to select cells. Type numbers on the keyboard to fill in numbers.
 1. Yes! And you can write a sudoku solver or automatic board generation if you have extra time!
@@ -29,7 +29,7 @@
 ## Example Programs
 
 ### Basic Setup
-This sets up Cow to have the lower left corner of the window be (0, 0) and the upper right corner of the window be (N, N).
+This sets up Cow to have the lower left corner of the window be $(0, 0)$ and the upper right corner of the window be $(N, N)$.
 For grid-based games this can be very useful!
 <details><summary>👀</summary>
 
@@ -120,8 +120,8 @@ class HW13 extends App {
 ### Mouse in Grid
 Here we draw a grid and highlight the cell that the mouse is inside of.
 
-Because the grid is an integer grid (the corners of the cells are (0, 0), (1, 0), (0, 1), (2, 0), (1, 1), (0, 2), ...), we can find the lower left corner of the current cell by **casting** the x and y coordinates of the mouse's position to ints.
-The upper right corner is the lower left corner plus (1, 1).
+Because the grid is an integer grid (the corners of the cells are $(0, 0), (1, 0), (0, 1), (2, 0), (1, 1), (0, 2), ...$), we can find the lower left corner of the current cell by **casting** the x and y coordinates of the mouse's position to `int`'ss.
+The upper right corner is the lower left corner plus $(1, 1)$.
 <details><summary>👀</summary>
 
 ```java
