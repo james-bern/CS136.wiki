@@ -26,7 +26,9 @@
 1. Yes! And you can write a sudoku solver or automatic board generation if you have extra time!
 1. Store a board I found on the internet as a 2D array (`-1`'s for empty cells) and draw it to the Terminal using `System.out.println`.
 
-### Setting up Cow (README!)
+## Example Programs
+
+### Basic Setup
 ```java
 class HW13 extends App {
     // NxN grid
