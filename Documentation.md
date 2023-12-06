@@ -473,6 +473,12 @@ static int getIntFromUser() {
 }
 ```
 ```java
+static String getStringFromUser() {
+    Scanner scanner = new Scanner(System.in);
+    return scanner.next();
+}
+```
+```java
 // linearly interpolate between a and b
 static double lerp(double t, double a, double b) {
     return (1.0 - t) * a + t * b;
