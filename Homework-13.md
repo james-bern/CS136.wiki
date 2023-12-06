@@ -29,6 +29,8 @@
 ## Example Programs
 
 ### Basic Setup
+This sets up Cow to have the lower left corner of the window be (0, 0) and the upper right corner of the window be (N, N).
+For grid-based games this can be very useful!
 <details><summary>👀</summary>
 
 ```java
@@ -65,9 +67,12 @@ class HW13 extends App {
     }
 }
 ```
+
+[[https://github-production-user-asset-6210df.s3.amazonaws.com/5091875/286314762-916de666-3c1b-48bf-9348-200decbdf3ca.png]]
 </details>
 
-### Point in Rectangle
+### Mouse in Rectangle
+Here we ask if the mouse position is inside a rectangle.
 <details><summary>👀</summary>
 
 ```java
@@ -108,9 +113,15 @@ class HW13 extends App {
     }
 }
 ```
+
+<img height="256" alt="image" src="https://github.com/james-bern/CS136/assets/5091875/755119f3-41bc-4629-897e-1ec567faa014">
 </details>
 
 ### Mouse in Grid
+Here we draw a grid and highlight the cell that the mouse is inside of.
+
+Because the grid is an integer grid (the corners of the cells are (0, 0), (1, 0), (0, 1), (2, 0), (1, 1), (0, 2), ...), we can find the lower left corner of the current cell by **casting** the x and y coordinates of the mouse's position to ints.
+The upper right corner is the lower left corner plus (1, 1).
 <details><summary>👀</summary>
 
 ```java
@@ -148,6 +159,16 @@ class HW13 extends App {
 </details>
 
 ### Projectile Motion
+Here we simulate the physics of a cannonball.
+
+If the position of the ball is $\mathbf{s} = (x, y)^T$, the velocity is $\mathbf{v} = (v_x, v_y)^T$, and the acceleration is $\mathbf{a} = (0, -1)^T$, then the explicit euler update rule with timestep $h$ is
+
+$$\mathbf{s}_{k+1} = \mathbf{s}_k + h * \mathbf{v}_k$$
+
+$$\mathbf{v}_{k+1} = \mathbf{v}_k + h * \mathbf{a}_k$$
+
+**Note:** If we consider the **state** to be $(\mathbf{s}, \mathbf{v})^T$, then the update rule is just $\mathbf{\xi}_{k+1} = \mathbf{\xi}_k + h * \dot{\mathbf{\xi}}_k$, where $\dot{\mathbf{\xi}} = \frac{d\mathbf{\xi}}{dt}.$
+
 <details><summary>👀</summary>
 
 ```java
@@ -187,6 +208,8 @@ class HW13 extends App {
 </details>
 
 ### Gradient
+Here we store the color of each cell in the $N\times N$ grid.
+In `setup()`, we map the row and column of each cell to a double between $0$ and $1$, and then use the `Vector3` static method `rainbowSwirl` to turn that double into a color.
 <details><summary>👀</summary>
 
 ```java
@@ -226,7 +249,3 @@ class HW13 extends App {
 }
 ```
 </details>
-
-### Cow.java App reference
-
-[[https://github-production-user-asset-6210df.s3.amazonaws.com/5091875/286314762-916de666-3c1b-48bf-9348-200decbdf3ca.png]]
