@@ -55,7 +55,7 @@ class HW13 extends App {
         // make world an N x N square
         app.setWindowSizeInWorldUnits(N, N);
         // put world origin in lower left corner of the screen
-        app.setWindowCenterInWorldUnits(N / 2, N / 2);
+        app.setWindowCenterInWorldUnits(N / 2.0, N / 2.0);
 
         // // NOT the units of your game
         // how much of your screen the window takes up
@@ -106,7 +106,7 @@ class HW13 extends App {
         App app = new HW13();
         app.setWindowBackgroundColor(Vector3.white);
         app.setWindowSizeInWorldUnits(N, N);
-        app.setWindowCenterInWorldUnits(N / 2, N / 2);
+        app.setWindowCenterInWorldUnits(N / 2.0, N / 2.0);
         app.setWindowHeightInPixels(512);
         app.setWindowTopLeftCornerInPixels(16, 16);
         app.run();
@@ -149,7 +149,7 @@ class HW13 extends App {
         App app = new HW13();
         app.setWindowBackgroundColor(Vector3.white);
         app.setWindowSizeInWorldUnits(N, N);
-        app.setWindowCenterInWorldUnits(N / 2, N / 2);
+        app.setWindowCenterInWorldUnits(N / 2.0, N / 2.0);
         app.setWindowHeightInPixels(512);
         app.setWindowTopLeftCornerInPixels(16, 16);
         app.run();
@@ -198,7 +198,7 @@ class HW13 extends App {
         App app = new HW13();
         app.setWindowBackgroundColor(Vector3.white);
         app.setWindowSizeInWorldUnits(N, N);
-        app.setWindowCenterInWorldUnits(N / 2, N / 2);
+        app.setWindowCenterInWorldUnits(N / 2.0, N / 2.0);
         app.setWindowHeightInPixels(512);
         app.setWindowTopLeftCornerInPixels(16, 16);
         app.run();
@@ -242,7 +242,7 @@ class HW13 extends App {
         App app = new HW13();
         app.setWindowBackgroundColor(Vector3.white);
         app.setWindowSizeInWorldUnits(N, N);
-        app.setWindowCenterInWorldUnits(N / 2, N / 2);
+        app.setWindowCenterInWorldUnits(N / 2.0, N / 2.0);
         app.setWindowHeightInPixels(512);
         app.setWindowTopLeftCornerInPixels(16, 16);
         app.run();
