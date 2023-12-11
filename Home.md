@@ -7,6 +7,7 @@
   ||w--||      \___|___/ |_|____/ \___/                                    
 ```
 
+[Jim Bern](https://github.com/james-bern/website/wiki)
 
 ### Links
 * [Documentation](https://github.com/james-bern/CS136/wiki/Documentation)
