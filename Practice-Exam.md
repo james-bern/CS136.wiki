@@ -217,6 +217,18 @@ Week 07
 
 1. Here is a hashmap (hashtable) implementation very similar to what we did together in class. **⚠ It uses a custom hashing function.**
     ```java
+    static class KeyValuePair {
+        String key;
+        Integer value;
+        KeyValuePair(String key, int value) {
+            this.key = key;
+            this.value = value;
+        }
+        public String toString() {
+            return key + "=" + value;
+        }
+    }
+
     static class ToyMap {
         // buckets is an array of ArrayList's of KeyValuePair's.
         // (A "bucket" is an ArrayList<KeyValuePair>.)
