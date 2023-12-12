@@ -475,7 +475,7 @@ static int getIntFromUser() {
 ```java
 static String getStringFromUser() {
     Scanner scanner = new Scanner(System.in);
-    return scanner.next();
+    return scanner.nextLine();
 }
 ```
 ```java
