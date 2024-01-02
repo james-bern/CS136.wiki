@@ -12,6 +12,7 @@
 ### TODO
 - touch typing proficiency
 - reading comprehension
+- flower beds for array list (emoji story for each)
 
 ### Links
 * [Documentation](https://github.com/james-bern/CS136/wiki/Documentation)
