@@ -7,7 +7,11 @@
   ||w--||      \___|___/ |_|____/ \___/                                    
 ```
 
-[Jim Bern](https://github.com/james-bern/website/wiki) Fall 2023-24 @ Williams College
+[Jim Bern](https://github.com/james-bern/website/wiki) ???? 20??-?? @ Williams College
+
+### TODO
+- touch typing proficiency
+- reading comprehension
 
 ### Links
 * [Documentation](https://github.com/james-bern/CS136/wiki/Documentation)
