@@ -1,5 +1,6 @@
 ```diff
-! This website is in progress; it is NOT a record of a previous version of 136.
+! This website is an in-progress future version of CS136; it is NOT a record of a previous version of CS136.
+```
 ```
                                            .___,      
                           _ _____  __   ___('v')___  
