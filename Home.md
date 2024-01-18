@@ -13,6 +13,7 @@
 [Jim Bern](https://github.com/james-bern/website/wiki) ???? 20??-?? @ Williams College
 
 ### TODO
+- duplicate and archive repot
 - touch typing proficiency
 - reading comprehension
 - flower beds for array list (emoji story for each)
