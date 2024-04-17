@@ -17,6 +17,10 @@
 Adding an answer to help anyone else with a similar problem. OSX+Catalina on JetBrains/PyCharm was having closing all tabs when I lost focus on the application. When I came back the "Synchronization" action happened (top right circle arrow spins) and all windows are reset (many closed as a result). My fix was to disable in the settings. Appearance & Behavior > System Settings > Disable everything under the "Synchronization" section. You may need to seek out other "sync" options in settings.
 ```
 
+eclipse setup
+
+> Try Preferences > General > Workspace and select the Refresh using native hooks or polling check box.
+
 ### TODO
 - duplicate and archive repo
 - touch typing proficiency
