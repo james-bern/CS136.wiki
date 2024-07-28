@@ -35,7 +35,7 @@ eclipse setup
 * [Practice Exam](https://github.com/james-bern/CS136/wiki/Practice-Exam)
 
 
-# Syllabus
+# CS136
 
 ## What to Expect
 * The **lectures** will cover key points and thought-provoking examples. We may even Kahoot! 🦉
