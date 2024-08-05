@@ -1,3 +1,29 @@
+```
+0. 
+1. hello 136 (program structures line vs. loop; System.out.println, classes, Cow.java)
+2. textbox
+3. 
+
+make a face / hangman game
+
+building up from nothing for twin stick 
+
+simplify postscript api
+
+use nate's trie ui
+
+consider emma's paint homework
+
+paint (array -> conway) vs. drawing
+
+-. Vector2;
++. debugger, writing code on paper, reward fun fridays (you gotta earn it), quizzes in-class not for points -- help prepare you for tests make sure you're keeping up, typing/VIM
+?. conways game of life
+```
+
+
+
+
 ```diff
 ! This website is an in-progress future version of CS136; it is NOT a record of a previous version of CS136.
 ```
