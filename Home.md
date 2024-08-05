@@ -1,3 +1,9 @@
+# install instructions
+## Download Eclipse
+    * **Windows:** https://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/2021-12/R/eclipse-java-2021-12-R-win32-x86_64.zip
+    * **Mac:** click the Apple icon at the top left of your screen -> ```About This Mac```
+        * **M1 or M2 Chip:** https://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/2021-12/R/eclipse-java-2021-12-R-macosx-cocoa-aarch64.dmg
+        * **Intel Chip**: https://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/2021-12/R/eclipse-java-2021-12-R-macosx-cocoa-x86_64.dmg
 ```
 0. 
 1. hello 136 (program structures line vs. loop; System.out.println, classes, Cow.java)
