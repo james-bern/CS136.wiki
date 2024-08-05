@@ -1,3 +1,8 @@
+```diff
+- introduce 2 program structures (straight-shot-through-main/script and loop/game)
+- introduce Cow.java
+```
+
 ![image](https://github.com/james-bern/CS136/assets/5091875/d197a445-68c7-4ebd-893a-9bbbbc1621c8)
 # README (Before Lab)
 ## Play with this simple [number system converter app](https://www.rapidtables.com/convert/number/hex-dec-bin-converter.html)
