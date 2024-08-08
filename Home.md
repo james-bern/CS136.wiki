@@ -1,4 +1,4 @@
-[Submit HW](https://glow.williams.edu/courses/3980845)
+[Submit HW (Glow)](https://glow.williams.edu/courses/3980845)
 
 # 🍏 Mac
 * click the Apple icon at the top left of your screen -> ```About This Mac```
