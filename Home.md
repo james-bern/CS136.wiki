@@ -1,3 +1,5 @@
+[HW Submission (glow)](https://glow.williams.edu/courses/3980845/quizzes)
+
 # 🍏 Mac
 * click the Apple icon at the top left of your screen -> ```About This Mac```
     * [M1 or M2 Download Link](https://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/2021-12/R/eclipse-java-2021-12-R-macosx-cocoa-aarch64.dmg)
