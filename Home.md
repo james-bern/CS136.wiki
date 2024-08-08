@@ -1,4 +1,5 @@
-## CS136
+# CS136
+## Links
 * [Glow](https://glow.williams.edu/courses/3980845)
 * [Docs](https://github.com/james-bern/CS136/wiki/Documentation)
 * [Help Hours](https://docs.google.com/spreadsheets/d/1RMnAX-a_dZqIZU0KUKtYfLQkDUp_5aErHFWLoeoXJ4Y/edit?usp=sharing)
@@ -42,40 +43,31 @@
 * 🌞📚🦃 No Class (Holiday)
 
 ## What to Expect
-* **Lecture** will cover key points and thought-provoking examples. We may even Kahoot! 🦉
-* **Homework** will involve challenging programming in Java. The TA’s and I will be there to help you along the way.
-* **Exams** will test your grasp of the homework.
-    * If you fully understand all A- and A homework, the exams should be unsurprising and approachable.
-    * A+ homework is not explicitly tested on the exams, but may still be helpful for solidifying overall understanding.
-
-* Your **final grade** will be:
+* **Final Grade**
     + 40% Homework
     + 30% Midterm
     + 30% Final
-
-## Homework
-
-* Homework is graded on an A-, A, A+ scale. You must finish the A- part before attempting the A, and finish the A part before attempting the A+.
-
-* You are highly encouraged to collaborate on all homework provided you follow the spirit of the [50 ft rule](http://courses.cms.caltech.edu/cs171/materials/pdfs/50ft_policy.pdf).
-
-* You may use Google, StackOverflow, GeeksforGeeks, ChatGPT, etc. However, the 50ft rule applies. You are NOT allowed to copy and paste (or transcribe) code from any source or person (unless the code came from me 🙂👍). To make sure you're prepared for the exam, I recommend primarily relying on our official course Documentation. 
-
-* Don't ever post your homework solutions publicly.
-
-## Exams
-* The **midterm and final exams** will be in-person, on-paper exams with no notes permitted.
-    * The **final** is scheduled will be Wednesday, December 13, 9:30 am. <!--One student taking it 11th; two are taking it on the 15th-->
+* The **Homework** involves challenging programming in Java.
+    * Homework is graded on an A-, A, A+ scale.
+        * You must finish the A- part before attempting the A, and finish the A part before attempting the A+.
+    * You are highly encouraged to collaborate on all homework provided you follow the spirit of the [50 ft rule](http://courses.cms.caltech.edu/cs171/materials/pdfs/50ft_policy.pdf).
+    * You may use Google, StackOverflow, GeeksforGeeks, ChatGPT, etc. However, the 50ft rule applies. You are NOT allowed to copy and paste (or transcribe) code from any source or person (unless the code came from me 🙂👍). To make sure you're prepared for the exam, I recommend primarily relying on our official course Documentation. 
+    * Please don't ever post your homework solutions publicly.
+* The **Midterm** and **Final** test your understanding of the homework.
+    * All exams are in-person, on-paper with no notes permitted.
+    * If you fully understand all A- and A homework, the exams should be unsurprising and approachable.
+        * A+ homework is not explicitly tested on the exams, but may still be helpful for solidifying overall understanding.
     * A **practice exam** is linked on the course home page. You are encouraged to complete it as we go.
 <!--* The **midterm review session** will be Monday, October 9, from 8 - 9:30 pm (location to be announced). It will be recorded and posted to Glow immediately after.
     * The **midterm** will be Wednesday, October 11 2023 in TCL 202*, with two slots you can choose between:
         * from 6 - 7:30 pm
         * from 8 - 9:30 pm
         * **Alternate room is TBA; please arrive by 6 pm.*-->
-<!--- * You may submit **midterm corrections** for up to 50% of the missed points back.
-    * You must submit midterm corrections at least one week before the final.
-    * You must include an explanation of why the correct answer is correct, and, if appropriate, why your original answer was incorrect.
-    * You must physically hand your midterm corrections to Jim.--->
+
+
+
+
+
 
 ---
 
