@@ -1,11 +1,6 @@
 # CS136
 ## Links
-* [Glow](https://glow.williams.edu/courses/3980845)
-* [Docs](https://github.com/james-bern/CS136/wiki/Documentation)
-* [Help Hours](https://docs.google.com/spreadsheets/d/1RMnAX-a_dZqIZU0KUKtYfLQkDUp_5aErHFWLoeoXJ4Y/edit?usp=sharing)
-* [Practice Exam](https://github.com/james-bern/CS136/wiki/Practice-Exam)
-* [Lecture Recordings](https://glow.williams.edu/courses/3980845/external_tools/360731)
-
+### [Glow](https://glow.williams.edu/courses/3980845) &nbsp; [Docs](https://github.com/james-bern/CS136/wiki/Documentation) &nbsp; [Help Hours](https://docs.google.com/spreadsheets/d/1RMnAX-a_dZqIZU0KUKtYfLQkDUp_5aErHFWLoeoXJ4Y/edit?usp=sharing) &nbsp; [Practice Exam](https://github.com/james-bern/CS136/wiki/Practice-Exam) &nbsp; [Lecture Recordings](https://glow.williams.edu/courses/3980845/external_tools/360731)
 ## Calendar
 * **Homework** is released on Monday and is due on the following **Monday, at 10 pm** in Glow
 * **Lecture** is Monday, Wednesday, Friday in TPL 203
@@ -64,19 +59,26 @@
         * from 8 - 9:30 pm
         * **Alternate room is TBA; please arrive by 6 pm.*-->
 
+## Inclusivity
+
+* Williams College values an inclusive environment, and so do I. In this class, we welcome anyone regardless of age, background, beliefs, ethnicity, gender, gender identity, gender expression, national origin, religious affiliation, sexual orientation, and other visible and non visible categories. I am available to address any questions or concerns in person or over email.
+
+## Health and Accessibility Resources
+
+* Students with disabilities or disabling conditions who experience barriers in this course are encouraged to contact me to discuss options for access and full course participation. The Office of Accessible Education is also available to facilitate the removal of barriers and to ensure access and reasonable accommodations.  Students with documented disabilities or disabling conditions of any kind who may need accommodations for this course or who have questions about appropriate resources are encouraged to contact the Office of Accessible Education at [oaestaff@williams.edu](mailto:oaestaff@williams.edu).
 
 
 
 
 
----
+# Setup Guide
 
-# 🍏 Mac
+## 🍏 Mac
 * click the Apple icon at the top left of your screen -> ```About This Mac```
     * [M1 or M2 Download Link](https://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/2021-12/R/eclipse-java-2021-12-R-macosx-cocoa-aarch64.dmg)
     * [Intel Download Link](https://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/2021-12/R/eclipse-java-2021-12-R-macosx-cocoa-x86_64.dmg)
 
-# 🤷‍♂️ Windows
+## 🤷‍♂️ Windows
 * [Download Link](https://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/2021-12/R/eclipse-java-2021-12-R-win32-x86_64.zip)
 * TODO: unzip
 * TODO: put shortcut on desktop
@@ -120,14 +122,7 @@ paint (array -> conway) vs. drawing
 ```diff
 ! This website is an in-progress future version of CS136; it is NOT a record of a previous version of CS136.
 ```
-```
-                                           .___,      
-                          _ _____  __   ___('v')___  
-        (__)    ___ ___  / |___ / / /_  `"-\._./-"'  
-`\------('')   / __/ __| | | |_ \| '_ \     ^ ^      
-  ||    (oo)  | (__\__ \ | |___) | (_) |             
-  ||w--||      \___|___/ |_|____/ \___/                                    
-```
+
 
 [Jim Bern](https://github.com/james-bern/website/wiki) ???? 20??-?? @ Williams College
 
@@ -154,14 +149,5 @@ eclipse setup
 * [Practice Exam](https://github.com/james-bern/CS136/wiki/Practice-Exam)
 
 
-
-
-## Inclusivity
-
-* Williams College values an inclusive environment, and so do I. In this class, we welcome anyone regardless of age, background, beliefs, ethnicity, gender, gender identity, gender expression, national origin, religious affiliation, sexual orientation, and other visible and non visible categories. I am available to address any questions or concerns in person or over email.
-
-## Health and Accessibility Resources
-
-* Students with disabilities or disabling conditions who experience barriers in this course are encouraged to contact me to discuss options for access and full course participation. The Office of Accessible Education is also available to facilitate the removal of barriers and to ensure access and reasonable accommodations.  Students with documented disabilities or disabling conditions of any kind who may need accommodations for this course or who have questions about appropriate resources are encouraged to contact the Office of Accessible Education at [oaestaff@williams.edu](mailto:oaestaff@williams.edu).
 
 
