@@ -12,7 +12,7 @@
     * Section 05: Thursday, from 1 - 2:30 pm
     * Section 06: Thursday, from 2:30 - 4 pm
 
-| Week | Homework | Slides | 👨‍🏫 Mon    | 🧙+👩‍🔬 Wed    | 👨‍🔬 Thu     | 🦉✨ Fri     | Tutorial | Solution |
+| Week | Homework | Slides | 👨‍🏫 &nbsp; Mon    | 🧙+👩‍🔬 Wed    | 👨‍🔬 &nbsp; Thu     | 🦉✨ Fri     | Tutorial | Solution |
 | :--: | :--:   |  :--:   |  :--:    |  :--: | :--:  | :--: |  :--: | :--: |
 | **00** | [Text Adventure        ](https://github.com/james-bern/CS136/wiki/HW00) | [hello                         ](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/Week00.pdf) |    🇺🇸|     🌞 |    🌞  |    Sep 06 | [](https://github.com/james-bern/CS136/wiki/Tut00        ) | [](https://github.com/james-bern/CS136/wiki/Sol00) |
 | **01** | [FUNdaMENTALs          ](https://github.com/james-bern/CS136/wiki/HW01) | [Java basics                   ](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/Week01.pdf) | Sep 09 | Sep 11 | Sep 12 |    Sep 13 | [](https://github.com/james-bern/CS136/wiki/Practice-Exam) | [](https://github.com/james-bern/CS136/wiki/Sol01) |
