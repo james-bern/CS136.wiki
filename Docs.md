@@ -1,15 +1,15 @@
 ### 🐮 basics
-- `void beginFrame();` is used to create your event loop
-```java
-public static void main(String[] arguments) {
-    // setup
-    int i = 0;
-    while (beginFrame()) {
-        // loop
-        ++i;
+- `void beginFrame();` is used to create an app
+    ```java
+    public static void main(String[] arguments) {
+        // setup
+        int i = 0;
+        while (beginFrame()) {
+            // loop
+            ++i;
+        }
     }
-}
-```
+    ```
 
 ### 🎹 keyboard
 - `boolean keyPressed(char key);` returns whether `key` was pressed on your keyboard during the previous frame
