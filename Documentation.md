@@ -1,4 +1,7 @@
+# [THESE ARE THE DOCS FROM LAST YEAR, PLEASE CLICK THIS LINK FOR THE CURRENT DOCS](https://github.com/james-bern/CS136/wiki/Docs)
+
 # ☕️ Java
+
 **Java is an object-oriented, garbage-collected programming language.**
 
 ## ⚠️ How to read a Java compiler error
