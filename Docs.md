@@ -48,7 +48,7 @@
         - NOTE: if you're going to call it, put it above `while (beginFrame()) { ... }`
 
 ### 📏 arithmetic
-*These functions work on `int`'s and `double`'s.*
+*`Number` can be an integer (`int`) or a floating point number (`double`)*
 
 - `Number MIN(Number a, Number b);`
 - `Number MAX(Number a, Number b);`
