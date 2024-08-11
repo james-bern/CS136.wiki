@@ -1,5 +1,6 @@
 ### 🐮 basics
 - `void beginFrame();` is used to create an app
+
     ```java
     public static void main(String[] arguments) {
         // setup
