@@ -1,0 +1,65 @@
+### 🐮 basics
+- `void beginFrame();` is used to create your event loop
+```java
+public static void main(String[] arguments) {
+    // setup
+    int i = 0;
+    while (beginFrame()) {
+        // loop
+        ++i;
+    }
+}
+```
+
+### 🎹 keyboard
+- `boolean keyPressed(char key);` returns whether `key` was pressed on your keyboard during the previous frame
+    - NOTE: use `keyPressed('A')` for the key labeled `A` on your keyboard
+        - do NOT use `keyPressed('a')`; there is no `a` key on your keyboard
+        - for uppercase and lowercase  use `(keyHeld(SHIFT) && keyPressed('A'))` and `((!keyHeld(SHIFT)) && keyPressed('A'))`
+- `boolean keyHeld(char key);` returns whether `key` is currently held on your keyboard
+
+### 🔑 special keys
+- `char LEFT_ARROW_KEY`, `RIGHT_ARROW_KEY;`
+- `char BACKSPACE`, `DELETE`;
+- `char SHIFT, CONTROL, COMMAND, ALT;`
+- `char ENTER;`
+
+### 🐭 mouse
+- `double xMouse;` is the x-coordinate of the current mouse position
+    - $x$ increases as we move from left to right
+- `double yMouse;` is the y-coordinate of the current mouse position
+    - $y$ increases as we move from bottom to top
+- `boolean mousePressed;` is whether your left mouse button was pressed during the previous frame
+- `boolean mouseHeld;` is whether your left mouse button is currently held
+- `boolean mouseReleased;`
+
+### 🖼️ canvas
+- `canvasConfig(double left, double bottom, double right, double top, Color color, int maxDimensionInPixels)`;
+    - the left-bottom corner of the canvas is `(x_{left}, y_{bottom})` in "world units"
+    - the right-top corner of the canvas is `(x_{right}, y_{top})` in "world units"
+    - the canvas is cleared to `color` each `beginFrame()`
+    - the longer side of the canvas is `maxDimensionInPixels` pixels long on your screen
+    - NOTE: the `color` and `maxDimensionInPixels` arguments are optional
+    - NOTE: calling this function at all is optional
+        - NOTE: if you're going to call it, put it above `while (beginFrame()) { ... }`
+
+### 📏 arithmetic
+*These functions work on `int`'s and `double`'s.*
+
+- `Number MIN(Number a, Number b);`
+- `Number MAX(Number a, Number b);`
+- `Number ABS(Number a);`
+- `int MODULO(int a, int b);` is like `a % b` but does what you would expect for negative numbers (follows Python's behavior)
+
+### ✏️ draw
+*The style arguments `color` and `thickness` are optional*.
+
+- `void drawLine(double x1, double y1, double x2, double y2, Color color, double thickness);` draws a line connecting $(x_1, y_1)$ and $(x_2, y_2)$
+- `void drawCircle(double x, double y, double radius, Color color);` draws a circle with center $(x, y)$ and radius $r$
+- `void drawRectangle(double x1, double y1, double x2, double y2, Color color);` draws a rectangle with corners $(x_1, y_1)$ and $(x_2, y_2)$
+
+### 🎨 color
+*`class Color;` is Java's built-in color class. We won't worry about it too much; I'll just give you some useful colors you can use.*
+- `Color RED, ORANGE, YELLOW, GREEN, BLUE, PURPLE;`
+- `Color BLACK, GRAY, WHITE;`
+- `Color MAGENTA, CYAN, ORANGE, PINK;`
