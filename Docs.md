@@ -1,4 +1,4 @@
-### 🐮 basics
+### 🐮 cow
 - `void beginFrame();` is used to create an app
 
     ```java
@@ -11,6 +11,14 @@
         }
     }
     ```
+
+### 📏 arithmetic
+*`Number` can be an integer (`int`) or a floating point number (`double`)*
+
+- `Number MIN(Number a, Number b);`
+- `Number MAX(Number a, Number b);`
+- `Number ABS(Number a);`
+- `int MODULO(int a, int b);` is like `a % b` but does what you would expect for negative numbers (follows Python's behavior)
 
 ### 🎹 keyboard
 - `boolean keyPressed(char key);` returns whether `key` was pressed on your keyboard during the previous frame
@@ -37,24 +45,6 @@
 - `boolean mouseHeld;` is whether your left mouse button is currently held
 - `boolean mouseReleased;`
 
-### 🖼️ canvas
-- `canvasConfig(double left, double bottom, double right, double top, Color color, int maxDimensionInPixels)`;
-    - the left-bottom corner of the canvas is `(x_{left}, y_{bottom})` in "world units"
-    - the right-top corner of the canvas is `(x_{right}, y_{top})` in "world units"
-    - the canvas is cleared to `color` each `beginFrame()`
-    - the longer side of the canvas is `maxDimensionInPixels` pixels long on your screen
-    - NOTE: the `color` and `maxDimensionInPixels` arguments are optional
-    - NOTE: calling this function at all is optional
-        - NOTE: if you're going to call it, put it above `while (beginFrame()) { ... }`
-
-### 📏 arithmetic
-*`Number` can be an integer (`int`) or a floating point number (`double`)*
-
-- `Number MIN(Number a, Number b);`
-- `Number MAX(Number a, Number b);`
-- `Number ABS(Number a);`
-- `int MODULO(int a, int b);` is like `a % b` but does what you would expect for negative numbers (follows Python's behavior)
-
 ### ✏️ draw
 *The style arguments `color` and `thickness` are optional*.
 
@@ -67,3 +57,14 @@
 - `Color RED, ORANGE, YELLOW, GREEN, BLUE, PURPLE;`
 - `Color BLACK, GRAY, WHITE;`
 - `Color MAGENTA, CYAN, ORANGE, PINK;`
+
+### 🖼️ canvas
+- `canvasConfig(double left, double bottom, double right, double top, Color color, int maxDimensionInPixels)`;
+    - the left-bottom corner of the canvas is `(x_{left}, y_{bottom})` in "world units"
+    - the right-top corner of the canvas is `(x_{right}, y_{top})` in "world units"
+    - the canvas is cleared to `color` each `beginFrame()`
+    - the longer side of the canvas is `maxDimensionInPixels` pixels long on your screen
+    - NOTE: the `color` and `maxDimensionInPixels` arguments are optional
+    - NOTE: calling this function at all is optional
+        - NOTE: if you're going to call it, put it above `while (beginFrame()) { ... }`
+
