@@ -53,7 +53,7 @@
 - `void drawRectangle(double x1, double y1, double x2, double y2, Color color);` draws a rectangle with corners $(x_1, y_1)$ and $(x_2, y_2)$
 
 ### 🎨 color
-*`class Color;` is Java's built-in color class. We won't worry about it too much; I'll just give you some useful colors you can use.*
+*`class Color;` is Java's color class. We won't worry about it too much.
 - `Color RED, ORANGE, YELLOW, GREEN, BLUE, PURPLE;`
 - `Color BLACK, GRAY, WHITE;`
 - `Color MAGENTA, CYAN, ORANGE, PINK;`
