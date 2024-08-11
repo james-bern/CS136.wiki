@@ -18,6 +18,9 @@
         - do NOT use `keyPressed('a')`; there is no `a` key on your keyboard
         - for uppercase and lowercase  use `(keyHeld(SHIFT) && keyPressed('A'))` and `((!keyHeld(SHIFT)) && keyPressed('A'))`
 - `boolean keyHeld(char key);` returns whether `key` is currently held on your keyboard
+- `boolean keyReleased(char key);`
+- `boolean keyToggled(char key);` is useful for creating "toggle switches"
+    - `keyToggled('A')` will be `false` if `A` has never been pressed, `true` if it has been pressed once, `false if it has been pressed twice, ...
 
 ### 🔑 special keys
 - `char LEFT_ARROW_KEY`, `RIGHT_ARROW_KEY;`
