@@ -14,8 +14,8 @@
 
 ### 🎹 keyboard
 - `boolean keyPressed(char key);` returns whether `key` was pressed on your keyboard during the previous frame
-    - NOTE: use `keyPressed('A')` for the key labeled `A` on your keyboard
-        - do NOT use `keyPressed('a')`; there is no `a` key on your keyboard
+    - `keyPressed('A')` returns whether the key labeled `A` was just pressed on your keyboard
+        - do NOT use `keyPressed('a')` (there is no key labeled `a` on your keyboard)
         - for uppercase and lowercase  use `(keyHeld(SHIFT) && keyPressed('A'))` and `((!keyHeld(SHIFT)) && keyPressed('A'))`
 - `boolean keyHeld(char key);` returns whether `key` is currently held on your keyboard
 - `boolean keyReleased(char key);`
