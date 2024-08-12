@@ -96,7 +96,7 @@ It will be easier to read the course webpage in "light mode" (black text on whit
     * 🍏 `⌘ + A` (select all) then `⌘ + I` (auto indent)
     * 🤷‍♂️ `CONTROL + A` then `CONTROL + I`
 ### Run the Starter Code
-* Run HW00 by pressing the bug (🪲) or your computer's `F11` hotkey combination
+* Run HW00 by pressing the bug (🪲) or your computer's `F11` hotkey combination that you looked up earlier
 ### Compile Error
 * You should get an `Errors in Workspace` popup
 * Press `Cancel`
