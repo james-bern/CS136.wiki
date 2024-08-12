@@ -1,4 +1,5 @@
-### 🐮 cow
+# 🐮 Cow.java
+## 🐄 app
 - `void beginFrame();` is used to create an app
 
     ```java
@@ -12,7 +13,7 @@
     }
     ```
 
-### 📏 arithmetic
+## 📏 arithmetic
 *`Number` can be an integer (`int`) or a floating point number (`double`)*
 
 - `Number MIN(Number a, Number b);`
@@ -20,7 +21,7 @@
 - `Number ABS(Number a);`
 - `int MODULO(int a, int b);` is like `a % b` but does what you would expect for negative numbers (follows Python's behavior)
 
-### 🎹 keyboard
+## 🎹 keyboard
 - `boolean keyPressed(char key);` returns whether `key` was pressed on your keyboard during the previous frame
     - `keyPressed('A')` returns whether the key labeled `A` was just pressed on your keyboard
         - do NOT use `keyPressed('a')` (there is no key labeled `a` on your keyboard)
@@ -30,13 +31,13 @@
 - `boolean keyToggled(char key);` is useful for creating "toggle switches"
     - `keyToggled('A')` will be `false` if `A` has never been pressed, `true` if it has been pressed once, `false if it has been pressed twice, ...
 
-### 🔑 special keys
+## 🔑 special keys
 - `char LEFT_ARROW_KEY`, `RIGHT_ARROW_KEY;`
 - `char BACKSPACE`, `DELETE`;
 - `char SHIFT, CONTROL, COMMAND, ALT;`
 - `char ENTER;`
 
-### 🐭 mouse
+## 🐭 mouse
 - `double xMouse;` is the x-coordinate of the current mouse position
     - $x$ increases as we move from left to right
 - `double yMouse;` is the y-coordinate of the current mouse position
@@ -45,20 +46,20 @@
 - `boolean mouseHeld;` is whether your left mouse button is currently held
 - `boolean mouseReleased;`
 
-### ✏️ draw
+## ✏️ draw
 *The style arguments `color` and `thickness` are optional*.
 
 - `void drawLine(double x1, double y1, double x2, double y2, Color color, double thickness);` draws a line connecting $(x_1, y_1)$ and $(x_2, y_2)$
 - `void drawCircle(double x, double y, double radius, Color color);` draws a circle with center $(x, y)$ and radius $r$
 - `void drawRectangle(double x1, double y1, double x2, double y2, Color color);` draws a rectangle with corners $(x_1, y_1)$ and $(x_2, y_2)$
 
-### 🎨 color
+## 🎨 color
 *`class Color;` is Java's color class. We won't worry about it too much.
 - `Color RED, ORANGE, YELLOW, GREEN, BLUE, PURPLE;`
 - `Color BLACK, GRAY, WHITE;`
 - `Color MAGENTA, CYAN, ORANGE, PINK;`
 
-### 🖼️ canvas
+## 🖼️ canvas
 - `canvasConfig(double left, double bottom, double right, double top, Color color, int maxDimensionInPixels)`;
     - the left-bottom corner of the canvas is `(x_{left}, y_{bottom})` in "world units"
     - the right-top corner of the canvas is `(x_{right}, y_{top})` in "world units"
