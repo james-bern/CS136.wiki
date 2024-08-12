@@ -101,7 +101,7 @@ It will be easier to read the course webpage in "light mode" (black text on whit
 * You should get an `Errors in Workspace` popup
 * Press `Cancel`
 * Verify that you see a compile error in the `Problems` pane like this:
-![image](https://github.com/user-attachments/assets/1176d80e-a5e8-482c-94af-3550f6d128c5)
+![image](https://github.com/user-attachments/assets/c25bf15c-04ea-4bf9-a2e3-ceae9b822e14)
 * Add the missing semicolon and run again.
 ### Runtime Error
 * Verify that you see a resulting runtime error in the `Variables` pane like this:
