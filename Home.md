@@ -1,6 +1,6 @@
 # CS136
 ## Links
-### [Glow](https://glow.williams.edu/courses/3980845) &nbsp; [Docs](https://github.com/james-bern/CS136/wiki/Docs) &nbsp; [HelpHours](https://docs.google.com/spreadsheets/d/1RMnAX-a_dZqIZU0KUKtYfLQkDUp_5aErHFWLoeoXJ4Y/edit?usp=sharing) &nbsp; [PracticeExam](https://github.com/james-bern/CS136/wiki/Practice-Exam) &nbsp; [LectureRecordings](https://glow.williams.edu/courses/3980845/external_tools/360731) &nbsp; [Jim'sWebsite](https://github.com/james-bern/website/wiki/Home)
+### [Docs](https://github.com/james-bern/CS136/wiki/Docs) &nbsp; [Glow](https://glow.williams.edu/courses/3980845) &nbsp; [HelpHours](https://docs.google.com/spreadsheets/d/1RMnAX-a_dZqIZU0KUKtYfLQkDUp_5aErHFWLoeoXJ4Y/edit?usp=sharing) &nbsp; [PracticeExam](https://github.com/james-bern/CS136/wiki/Practice-Exam) [LectureRecordings](https://glow.williams.edu/courses/3980845/external_tools/360731) &nbsp; &nbsp; [Jim'sWebsite](https://github.com/james-bern/website/wiki/Home)
 ## Calendar
 * **Homework** is released on Monday and is due on the following **Monday, at 10 pm** in Glow
 * **Lecture** is Monday, Wednesday, Friday in TPL 203
