@@ -1,9 +1,11 @@
 # Setup Guide
 
 ## 🍏 Mac
-* click the Apple icon at the top left of your screen -> ```About This Mac```
-    * [M1 or M2 Download Link](https://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/2021-12/R/eclipse-java-2021-12-R-macosx-cocoa-aarch64.dmg)
-    * [Intel Download Link](https://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/2021-12/R/eclipse-java-2021-12-R-macosx-cocoa-x86_64.dmg)
+* download the right Eclipse 2021-12-R installer for your Mac
+    * click the Apple icon at the top left of your screen -> ```About This Mac```
+        * [M1 or M2 Download Link](https://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/2021-12/R/eclipse-java-2021-12-R-macosx-cocoa-aarch64.dmg)
+        * [Intel Download Link](https://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/2021-12/R/eclipse-java-2021-12-R-macosx-cocoa-x86_64.dmg)
+
 
 ## 🤷‍♂️ Windows
 * [Download Link](https://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/2021-12/R/eclipse-java-2021-12-R-win32-x86_64.zip)
