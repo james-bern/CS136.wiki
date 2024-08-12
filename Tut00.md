@@ -97,11 +97,11 @@ It will be easier to read the course webpage in "light mode" (black text on whit
 ## Compile Error
 * You should get an `Errors in Workspace` popup
 * Press `Cancel`
-* Verify that you see a compile error in the Problems pane like this:
+* Verify that you see a compile error in the `Problems` pane like this:
 ![image](https://github.com/user-attachments/assets/09f9f8a5-79ca-4836-99e6-c34cd913f031)
 * Add the missing semicolon and run again.
 ## Runtime Error
-* Verify that you see a resulting runtime error in the Variables pane like this:
+* Verify that you see a resulting runtime error in the `Variables` pane like this:
 ![image](https://github.com/user-attachments/assets/854ecb3d-bdb6-4721-af4c-84b880471fd1)
 * Press the red square (🟥) to terminate the debugging session
 * Delete the lines involving `foo` and go actually do HW00. 🙂👍
