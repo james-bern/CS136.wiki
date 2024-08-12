@@ -96,4 +96,4 @@ It will be easier to read the course webpage in "light mode" (black text on whit
 * IMPORTANT: If Eclipse ever offers to save your file before running, say YES 🙆‍♂️
 * Verify that you can see the resulting runtime error message like this:
 ![image](https://github.com/user-attachments/assets/854ecb3d-bdb6-4721-af4c-84b880471fd1)
-
+* Press the red square (🟥) to terminate the debugging session
