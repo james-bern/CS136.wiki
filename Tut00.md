@@ -66,7 +66,7 @@ It will be easier to read the course webpage in "light mode" (black text on whit
     * Click the `>` next to `(default package)`
     * Double-click `Hello136.java`
 
-# Run Project (in the Debugger)
+# Run Hello136 (in the Debugger)
 * Find the keyboard shortcut for `Run` -> `Debug`
 * Press the keyboard shortcut (something involving `F11`)
 * IMPORTANT: If Eclipse ever offers to switch its Perspective automatically, say NO 🙅‍♂️
@@ -80,6 +80,15 @@ It will be easier to read the course webpage in "light mode" (black text on whit
 
 # Start HW00
 * In the `Project Explorer`, right click `CS136` and press `New` -> `File`
+* Type `HW00.java`
+* Press `Finish`
+* Open the HW00 page from the menu on the right
+* Scroll down to the Starter Code
+* Copy the Starter Code by pressing the button in its right-top corner (⧉)
+* Paste the Starter Code into HW00.java by clicking inside of HW00.java and...
+    * 🍏 pressing `⌘ + V`
+    * 🤷‍♂️ pressing `CONTROL + V`
+* Run HW00
 
 ## Make Desktop Shortcut?
 
