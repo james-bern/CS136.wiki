@@ -25,7 +25,7 @@ It will be easier to read the course webpage in "light mode" (black text on whit
 * TODO
 
 # Clone The Codebase
-* In the Terminal, type `git clone https://github.com/james-bern/CS136.git` and press `ENTER`
+* In the Terminal at the Desktop (please make sure you're in the Desktop folder), type `git clone https://github.com/james-bern/CS136.git` and press `ENTER`
 
 # Install Eclipse
 ## 🍏 Mac
