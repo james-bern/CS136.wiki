@@ -70,6 +70,7 @@ It will be easier to read the course webpage in "light mode" (black text on whit
 * Find the keyboard shortcut for `Run` -> `Debug`
 * Press the keyboard shortcut (something involving `F11`)
 * IMPORTANT: If Eclipse ever offers to switch its Perspective automatically, say NO 🙅‍♂️
+* Amuse yourself with a rousing game of Tic Tac Toe
 
 # Configure Eclipse
 * Make your Eclipse looks like this.
