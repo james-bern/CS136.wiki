@@ -77,7 +77,7 @@ It will be easier to read the course webpage in "light mode" (black text on whit
     * NOTE: If you don't already have `Variables`, you can add it with `Window` -> `Show View` -> `Variables`
     * NOTE: You may need to drag the `Problem` pane's `Description` column separator over to the right to see anything.
     * NOTE: There is a `Maximize` button on the right-top (looks kinda like 💾) that will make the text editor bigger. Use `Restore` (⧉) to go back. 
-    ![image](https://github.com/user-attachments/assets/29dfdda4-7ff4-483d-8022-f13110fcf148)
+    ![image](https://github.com/user-attachments/assets/a2f2bc1d-c003-4d56-818b-cb3d6e967d21)
 
 # Start Working on HW00
 * In the `Project Explorer`, right click `CS136` and press `New` -> `File`
@@ -98,10 +98,10 @@ It will be easier to read the course webpage in "light mode" (black text on whit
 * You should get an `Errors in Workspace` popup
 * Press `Cancel`
 * Verify that you see a compile error in the `Problems` pane like this:
-![image](https://github.com/user-attachments/assets/09f9f8a5-79ca-4836-99e6-c34cd913f031)
+![image](https://github.com/user-attachments/assets/1176d80e-a5e8-482c-94af-3550f6d128c5)
 * Add the missing semicolon and run again.
 ## Runtime Error
 * Verify that you see a resulting runtime error in the `Variables` pane like this:
-![image](https://github.com/user-attachments/assets/854ecb3d-bdb6-4721-af4c-84b880471fd1)
+![image](https://github.com/user-attachments/assets/7ae3e21b-35b4-4a70-860f-d839f25c2d4b)
 * Press the red square (🟥) to terminate the debugging session
 * Delete the lines involving `foo` and go actually do HW00. 🙂👍
