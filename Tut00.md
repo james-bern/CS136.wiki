@@ -66,11 +66,15 @@ It will be easier to read the course webpage in "light mode" (black text on whit
     * Click the `>` next to `(default package)`
     * Double-click `Hello136.java`
 
+# Run Project (in the Debugger)
+* Find the keyboard shortcut for `Run` -> `Debug`
+* Press the keyboard shortcut (something involving `F11`)
+* IMPORTANT: If Eclipse ever offers to switch its Perspective automatically, say NO 🙅‍♂️
+
 # Configure Eclipse
 * Make your Eclipse looks like this.
     * NOTE: If you don't already have `Variables`, you can add it with `Window` -> `Show View` -> `Variables`
 ![image](https://github.com/user-attachments/assets/0f68ff04-8e0c-404c-9b3d-dd156c51cd88)
-
 
 ## Make Desktop Shortcut?
 
