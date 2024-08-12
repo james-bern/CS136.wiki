@@ -1,4 +1,4 @@
-# Configure GitHub
+# Make GitHub Light Mode
 It will be easier to read the course webpage in "light mode" (black text on white background).
 * **Option A (easier):** Set you system theme to a light mode
     * **Windows:** Press `⊞ Win`, type `Turn on light mode systemwide`, and press `Enter`; select `Light`
