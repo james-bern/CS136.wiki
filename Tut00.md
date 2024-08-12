@@ -75,7 +75,11 @@ It will be easier to read the course webpage in "light mode" (black text on whit
 # Configure Eclipse
 * Make your Eclipse looks like this.
     * NOTE: If you don't already have `Variables`, you can add it with `Window` -> `Show View` -> `Variables`
+    * NOTE: You may need to drag the `Description` column separator over to the right to see the `Problems`
 ![image](https://github.com/user-attachments/assets/0f68ff04-8e0c-404c-9b3d-dd156c51cd88)
+
+# Start HW00
+* In the `Project Explorer`, right click `CS136` and press `New` -> `File`
 
 ## Make Desktop Shortcut?
 
