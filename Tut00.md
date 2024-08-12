@@ -85,10 +85,11 @@ It will be easier to read the course webpage in "light mode" (black text on whit
 * Open the HW00 page from the menu on the right
 * Scroll down to the Starter Code
 * Copy the Starter Code by pressing the button in its right-top corner (⧉)
-* Paste the Starter Code into HW00.java by clicking inside of HW00.java and...
-    * 🍏 pressing `⌘ + V`
-    * 🤷‍♂️ pressing `CONTROL + V`
-* Run HW00
-
-## Make Desktop Shortcut?
-
+* Paste the Starter Code into HW00.java by clicking inside of HW00.java and pressing...
+    * 🍏 `⌘ + V`
+    * 🤷‍♂️ `CONTROL + V`
+* Auto-Indent the Starter Code (you want usually have to do this), by clicking inside of HW00.java and pressing
+    * 🍏 `⌘ + A` (select all) then `⌘ + I` (auto indent)
+    * 🤷‍♂️ `CONTROL + A` then `CONTROL + I`
+* Run HW00 by pressing the bug (🪲) or your computer's `F11` hotkey combination
+* IMPORTANT: If Eclipse ever offers to save your file before running, say YES 🙆‍♂️
