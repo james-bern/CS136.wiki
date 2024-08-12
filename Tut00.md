@@ -73,9 +73,9 @@ It will be easier to read the course webpage in "light mode" (black text on whit
 * Amuse yourself with a rousing game of Tic Tac Toe
 
 # Configure Eclipse
-* Make your Eclipse looks like this.
+* Make your Eclipse looks like this (you will need to spend ~5-10 minutes with dragging the panes around):
     * NOTE: If you don't already have `Variables`, you can add it with `Window` -> `Show View` -> `Variables`
-    * NOTE: You may need to drag the `Description` column separator over to the right to see the `Problems`
+    * NOTE: You may need to drag the `Problem` pane's `Description` column separator over to the right to see anything.
     * NOTE: There is a `Maximize` button on the right-top (looks kinda like 💾) that will make the text editor bigger. Use `Restore` (⧉) to go back. 
     ![image](https://github.com/user-attachments/assets/29dfdda4-7ff4-483d-8022-f13110fcf148)
 
