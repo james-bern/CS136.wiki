@@ -13,7 +13,7 @@
     }
     ```
 
-## 📏 arithmetic
+## 📏 math
 *`Number` can be an integer (`int`) or a floating point number (`double`)*
 
 - `Number MIN(Number a, Number b);`
