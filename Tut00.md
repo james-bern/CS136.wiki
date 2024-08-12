@@ -1,5 +1,33 @@
-# Setup Guide
+# Configure GitHub
+It will be easier to read the course webpage in "light mode" (black text on white background).
+* **Option A (easier):** Set you system theme to a light mode
+    * **Windows:** Press `⊞ Win`, type `Turn on light mode systemwide`, and press `Enter`; select `Light`
+    * **Mac:** Press `⌘ + SPACE` type `Appearance` and press `Enter`; select a light theme.
+* **Option B:** Change theme of Github only.
+    * Log in to Github (make an account if you don't already have one) and click the circular icon in the top right -> `Settings` -> `Appearance`; set `Theme mode` to `Single theme` and select `Light default`.
 
+# Open a Terminal and Navigate to the Desktop
+## 🍏 Mac
+* Open a Terminal by pressing `⌘ + SPACE`, typing `terminal`, and pressing `ENTER`
+* A Terminal should pop up in the home directory (denoted by a `~`)
+    * If not in the home directory, in the Terminal, type `cd ~` and press `ENTER` to **c**hange **d**irectory to the home directory
+* In the Terminal, type `cd Desktop` and press `ENTER`
+## 🤷‍♂️ Windows
+* TODO
+
+# Install Git
+## 🍏 Mac
+* Install Homebrew  
+    * In the Terminal, type `/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"` and press `ENTER`
+* Install Git
+    * In the Terminal, type `brew install git` and press `ENTER`
+## 🤷‍♂️ Windows
+* TODO
+
+# Clone The Codebase
+* In the Terminal, type `git clone https://github.com/james-bern/CS136.git` and press `ENTER`
+
+# Install Eclipse
 ## 🍏 Mac
 * Download the right Eclipse 2021-12-R installer for your Mac
     * Click the Apple icon at the top left of your screen -> ```About This Mac```
@@ -9,13 +37,11 @@
 * A Finder window should pop up
 * Click and drag Eclipse (🔮) into the Applications shortcut (📁)
 * Close the Finder window by clicking the red x (❌)
-* Eject the Eclipse virtual drive (⬜️) by right clicking the icon on your Desktop and pressing `Eject "Eclipse"`
+* There Eclipse installer (⬜️) is still on your Desktop; eject it by right clicking its icon and pressing `Eject "Eclipse"`
 * Open Eclipse by pressing `⌘ + SPACE`, typing `eclipse`, and pressing `ENTER`
 * A window titled `Eclipse IDE Launcher` should pop up
 * Check the box for `Use this as default and do not ask again`
 * Press `Launch`
-
-
 
 ## 🤷‍♂️ Windows
 * [Download Link](https://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/2021-12/R/eclipse-java-2021-12-R-win32-x86_64.zip)
@@ -28,6 +54,23 @@
 * TODO: git clone CS136
 * TODO: customize perspective (package explorer, console, variables, debug, and current document)
 
+
+# Open Project
+* In Eclipse, `File` -> `Open Projects from File System...`
+* `Directory...`
+* `Desktop` -> `CS136`
+* Press `Open`
+* Press `Finish`
+* In `Package Explorer` on the left...
+    * Click the `>` next to `CS136`
+    * Click the `>` next to `(default package)`
+    * Double-click `Hello136.java`
+
+# Configure Eclipse
+* Make your Eclipse looks like this.
+    * NOTE: If you don't already have `Variables`, you can add it with `Window` -> `Show View` -> `Variables`
+![image](https://github.com/user-attachments/assets/0f68ff04-8e0c-404c-9b3d-dd156c51cd88)
+
+
 ## Make Desktop Shortcut?
 
-## Configure Eclipse
