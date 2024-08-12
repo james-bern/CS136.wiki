@@ -31,7 +31,7 @@
 - `boolean keyToggled(char key);` is useful for creating "toggle switches"
     - `keyToggled('A')` will be `false` if `A` has never been pressed, `true` if it has been pressed once, `false if it has been pressed twice, ...
 
-## 🔑 special keys
+## 🔑 keys
 - `char LEFT_ARROW_KEY`, `RIGHT_ARROW_KEY;`
 - `char BACKSPACE`, `DELETE`;
 - `char SHIFT, CONTROL, COMMAND, ALT;`
@@ -46,7 +46,7 @@
 - `boolean mouseHeld;` is whether your left mouse button is currently held
 - `boolean mouseReleased;`
 
-## ✏️ draw
+## ✏️  draw
 *The style arguments `color` and `thickness` are optional*.
 
 - `void drawLine(double x1, double y1, double x2, double y2, Color color, double thickness);` draws a line connecting $(x_1, y_1)$ and $(x_2, y_2)$
