@@ -76,7 +76,8 @@ It will be easier to read the course webpage in "light mode" (black text on whit
 * Make your Eclipse looks like this.
     * NOTE: If you don't already have `Variables`, you can add it with `Window` -> `Show View` -> `Variables`
     * NOTE: You may need to drag the `Description` column separator over to the right to see the `Problems`
-![image](https://github.com/user-attachments/assets/688c9ffb-92d8-4364-8fa3-c6b1b168173a)
+    * NOTE: There is a `Maximize` button on the right-top (looks kinda like 💾) that will make the text editor bigger. Use `Restore` (⧉) to go back. 
+    ![image](https://github.com/user-attachments/assets/29dfdda4-7ff4-483d-8022-f13110fcf148)
 
 # Start Working on HW00
 * In the `Project Explorer`, right click `CS136` and press `New` -> `File`
