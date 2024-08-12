@@ -71,6 +71,7 @@ It will be easier to read the course webpage in "light mode" (black text on whit
 * Find the keyboard shortcut for `Run` -> `Debug`
 * Press the keyboard shortcut (something involving `F11`)
 * IMPORTANT: If Eclipse ever offers to switch its Perspective automatically, say NO 🙅‍♂️
+* IMPORTANT: If Eclipse ever offers to save your file before running, say YES 🙆‍♂️
 * Amuse yourself with a rousing game of Tic Tac Toe
 
 ## Configure Eclipse
@@ -81,6 +82,7 @@ It will be easier to read the course webpage in "light mode" (black text on whit
     ![image](https://github.com/user-attachments/assets/a2f2bc1d-c003-4d56-818b-cb3d6e967d21)
 
 ## Start Working on HW00
+### Create HW00.java
 * In the `Project Explorer`, right click `CS136` and press `New` -> `File`
 * Type `HW00.java`
 * Press `Finish`
@@ -93,8 +95,8 @@ It will be easier to read the course webpage in "light mode" (black text on whit
 * Auto-Indent the Starter Code (you want usually have to do this), by clicking inside of HW00.java and pressing
     * 🍏 `⌘ + A` (select all) then `⌘ + I` (auto indent)
     * 🤷‍♂️ `CONTROL + A` then `CONTROL + I`
+### Run the Starter Code
 * Run HW00 by pressing the bug (🪲) or your computer's `F11` hotkey combination
-* IMPORTANT: If Eclipse ever offers to save your file before running, say YES 🙆‍♂️
 ### Compile Error
 * You should get an `Errors in Workspace` popup
 * Press `Cancel`
