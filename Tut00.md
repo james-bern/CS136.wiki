@@ -78,7 +78,7 @@ It will be easier to read the course webpage in "light mode" (black text on whit
     * NOTE: You may need to drag the `Description` column separator over to the right to see the `Problems`
 ![image](https://github.com/user-attachments/assets/688c9ffb-92d8-4364-8fa3-c6b1b168173a)
 
-# Start HW00
+# Start Working on HW00
 * In the `Project Explorer`, right click `CS136` and press `New` -> `File`
 * Type `HW00.java`
 * Press `Finish`
