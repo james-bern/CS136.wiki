@@ -1,32 +1,37 @@
 # 🐮 Cow.java
 *In this class we will code in Cow.java, a simplified dialect of Java that should help prepare you for CS237*
 
+## 🆎 primitive types
+- `boolean` for truth values
+- `double` for real numbers
+- `int` for signed integers
+- `char` for characters
+- NOTE: do NOT use `byte`, `short`, `long`, or `float
+
+## 🖨️ print
+- `PRINT(thing);` is like `System.out.println(thing);` but actually works for arrays 🙂👍
+
+## 📏 math
+*`NumberType` can be an integer (`int`) or a floating point number (`double`)*
+
+- `NumberType MIN(NumberType a, NumberType b);`
+- `NumberType MAX(NumberType a, NumberType b);`
+- `NumberType ABS(NumberType a);`
+- `int MODULO(int a, int b);` is like `a % b` but works for negative numbers (follows Python's behavior 🐍)
+
 ## 🐄 app
 - `void beginFrame();` is used to create an app
 
     ```java
     public static void main(String[] arguments) {
         // setup
-        int i = 0;
+        ...
         while (beginFrame()) {
             // loop
-            ++i;
+            ...
         }
     }
     ```
-
-## 🖨️ print
-*Typing `System.out.println` gets old really fast. Fight carpal tunnel! Type less!*
-- `PRINT(thing);` is like `System.out.println(thing);` but actually works for arrays 🙂👍
-
-
-## 📏 math
-*`Number` can be an integer (`int`) or a floating point number (`double`)*
-
-- `Number MIN(Number a, Number b);`
-- `Number MAX(Number a, Number b);`
-- `Number ABS(Number a);`
-- `int MODULO(int a, int b);` is like `a % b` but works for negative numbers (follows Python's behavior 🐍)
 
 ## 🎹 keyboard
 - `boolean keyPressed(char key);` returns whether `key` was pressed on your keyboard during the previous frame
