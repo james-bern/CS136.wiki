@@ -13,16 +13,18 @@
 - `int MODULO(int a, int b);` is like `a % b` but works for negative numbers (like Python's `%` 🐍)
 
 ## 🐄 app
-- `void beginFrame();` is used to create an app
+- `void beginFrame();` is used like this to create a game/app with a setup-loop structure
 
     ```java
-    public static void main(String[] arguments) {
-        // setup
-        ...
-        while (beginFrame()) {
-            // loop
+    class MyApp extends Cow {
+        public static void main(String[] arguments) {
+            // setup
             ...
-        }
+            while (beginFrame()) {
+                // loop
+                ...
+            }
+        }   
     }
     ```
 
