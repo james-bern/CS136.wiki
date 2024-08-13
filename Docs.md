@@ -67,7 +67,7 @@
 - `Color MAGENTA, CYAN, ORANGE, PINK;`
 
 ## 🖼️ canvas
-- `canvasConfig(double left, double bottom, double right, double top, Color color, int maxDimensionInPixels)`;
+- `canvasConfig(double left, double bottom, double right, double top, Color color, int maxDimensionInPixels)`; can be used to set up the canvas coordinate system and size
     - the left-bottom corner of the canvas is $(x_\text{left}, y_\text{bottom})$ in "world units"
     - the right-top corner of the canvas is $(x_\text{right}, y_\text{top})$ in "world units"
     - the canvas is cleared to `color` each `beginFrame()`
