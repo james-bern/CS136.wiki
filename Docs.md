@@ -73,8 +73,8 @@
 
 ## 🖼️ canvas
 - `canvasConfig(double left, double bottom, double right, double top, Color color, int maxDimensionInPixels)`;
-    - the left-bottom corner of the canvas is $(x_{left}, y_{bottom})$ in "world units"
-    - the right-top corner of the canvas is $(x_{right}, y_{top})$ in "world units"
+    - the left-bottom corner of the canvas is $(x_\text{left}, y_\text{bottom})$ in "world units"
+    - the right-top corner of the canvas is $(x_\text{right}, y_\text{top})$ in "world units"
     - the canvas is cleared to `color` each `beginFrame()`
     - the longer side of the canvas is `maxDimensionInPixels` pixels long on your screen
     - NOTE: the `color` and `maxDimensionInPixels` arguments are optional
