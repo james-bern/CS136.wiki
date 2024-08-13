@@ -66,7 +66,7 @@
 *`class Color;` is Java's color class. We won't worry about it too much.*
 - `Color RED, ORANGE, YELLOW, GREEN, BLUE, PURPLE;`
 - `Color BLACK, GRAY, WHITE;`
-- `Color MAGENTA, CYAN, ORANGE, PINK;`
+- `Color MAGENTA, CYAN, ORANGE, PINK, BROWN;`
 
 ## 🖼️ canvas
 - `canvasConfig(double left, double bottom, double right, double top, Color color, int maxDimensionInPixels)`; can be used to set up the canvas coordinate system and size
