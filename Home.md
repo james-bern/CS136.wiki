@@ -39,9 +39,9 @@
 
 ## What to Expect
 * **Final Grade**
-    + 40% Homework
-    + 30% Midterm
-    + 30% Final
+    + 30% Homework
+    + 35% Midterm
+    + 35% Final
 * The **Homework** involves challenging programming in Java.
     * Homework is graded on an A-, A, A+ scale.
         * You must finish the A- part before attempting the A, and finish the A part before attempting the A+.
