@@ -28,6 +28,21 @@ It will be easier to read the course webpage in "light mode" (black text on whit
 ## Clone The Codebase
 * In the Terminal at the Desktop (please make sure you're in the Desktop folder), type `git clone https://github.com/james-bern/CS136.git` and press `ENTER`
 
+## Uninstall Java
+Uninstall any versions of Java already on your computer.
+* Open a Terminal and run `java -version`
+* **If you get an error (command java not found):** You have no Java! Please continue to the next step 🙂👍
+* **If a recent-ish Java version (e.g., Java 17) is installed:** This is actually probably fine. Continue to the next step for now 🙂👍
+* **If an ancient Java version (e.g., 1.8) is installed:** We need to uninstall Java!
+    * **Windows:** Press `⊞ Win`, type `add or remove programs`, and press `Enter`; Uninstall Java
+    * **Mac:**
+        * Open a Terminal and run the following commands (you can copy and paste them all in at once by clicking the icon in the top right (⧉))
+            ```
+            sudo rm -rf /Library/Internet\ Plug-Ins/JavaAppletPlugin.plugin
+            sudo rm -rf /Library/PreferencePanes/JavaControlPanel.prefPane
+            sudo rm -rf /Library/Application\ Support/Oracle/Java/
+            sudo rm -rf /Library/Java/JavaVirtualMachines
+            ```
 ## Install Eclipse
 ### 🍏 Mac
 * Download the right Eclipse 2021-12-R installer for your Mac
