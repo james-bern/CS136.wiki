@@ -14,7 +14,7 @@
 
 | Week | Homework | Slides | 👨‍🏫 &nbsp; Mon    | 🧙+👩‍🔬 Wed    | 👨‍🔬 &nbsp; Thu     | 🦉✨ Fri     | Tutorial |
 | :--: | :--:   |  :--:   |  :--:    |  :--: | :--:  | :--: |  :--: |
-| **00** | [        ](https://github.com/james-bern/CS136/wiki/HW00) | [types                         ](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/Week00.pdf) |    🇺🇸|     🌞 |    🌞  |    Sep06 | [Setup](https://github.com/james-bern/CS136/wiki/Tut00        ) |
+| **00** | [        ](https://github.com/james-bern/CS136/wiki/HW00) | [types and scope               ](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/Week00.pdf) |    🇺🇸|     🌞 |    🌞  |    Sep06 | [Setup](https://github.com/james-bern/CS136/wiki/Tut00        ) |
 | **01** | [         ](https://github.com/james-bern/CS136/wiki/HW01) | [control flow                  ](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/Week01.pdf) | Sep09 | Sep11 | Sep12 |    Sep13 | [](https://github.com/james-bern/CS136/wiki/Practice-Exam) |
 | **02** | [Text Box              ](https://github.com/james-bern/CS136/wiki/HW02) | [arrays                        ](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/Week02.pdf) | Sep16 | Sep18 | Sep19 |    Sep20 | [](https://github.com/james-bern/CS136/wiki/Tut02        ) |
 | **03** | [Twin-Stick    ](https://github.com/james-bern/CS136/wiki/HW03) | [classes                     ](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/Week03.pdf) | Sep23 | Sep25 | Sep28 |    Sep27 | [](https://github.com/james-bern/CS136/wiki/Tut03        ) |

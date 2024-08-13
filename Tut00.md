@@ -108,3 +108,4 @@ It will be easier to read the course webpage in "light mode" (black text on whit
 ![image](https://github.com/user-attachments/assets/7ae3e21b-35b4-4a70-860f-d839f25c2d4b)
 * Press the red square (🟥) to terminate the debugging session
 * Delete the lines involving `foo` and go actually do HW00. 🙂👍
+### Runtime Error
