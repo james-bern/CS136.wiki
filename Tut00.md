@@ -89,6 +89,9 @@ Uninstall any versions of Java already on your computer.
 * Amuse yourself with a rousing game of Tic Tac Toe
 
 ## Configure Eclipse
+* Disable Content Assist Auto Activation
+    * `Eclipse` -> `Settings...` -> `Java` -> `Editor` -> `Content Assist`
+    * Uncheck the box for `Enable auto activation`
 * Make your Eclipse looks like this (you will need to spend ~5-10 minutes with dragging the panes around):
     * NOTE: If you don't already have `Variables`, you can add it with `Window` -> `Show View` -> `Variables`
     * NOTE: You may need to drag the `Problem` pane's `Description` column separator over to the right to see anything.
