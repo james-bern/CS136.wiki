@@ -110,7 +110,7 @@ Uninstall any versions of Java already on your computer.
 * Paste the Starter Code into HW00.java by clicking inside of HW00.java and pressing...
     * 🍏 `⌘ + V`
     * 🤷‍♂️ `CONTROL + V`
-* Auto-Indent the Starter Code (you want usually have to do this), by clicking inside of HW00.java and pressing
+### Auto-Indent the Starter Code (you want usually have to do this), by clicking inside of HW00.java and pressing
     * 🍏 `⌘ + A` (select all) then `⌘ + I` (auto indent)
     * 🤷‍♂️ `CONTROL + A` then `CONTROL + I`
 ### Run the Starter Code
