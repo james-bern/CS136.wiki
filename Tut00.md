@@ -100,16 +100,18 @@ It will be easier to read the course webpage in "light mode" (black text on whit
 ### Compile Error
 * You should get an `Errors in Workspace` popup
 * Press `Cancel`
-* Verify that you can read the compile error in the `Problems` pane like this:
+* Verify that you can read the compile error (missing semicolon) in the `Problems` pane like this:
 ![image](https://github.com/user-attachments/assets/11fc0995-1244-4c1e-9bbd-ad3a61d83553)
 * Add the missing semicolon and run again.
 ### Runtime Error
-* Verify that you can read the runtime error in the `Variables` pane like this:
+* Verify that you can read the runtime error (division by zero) in the `Variables` pane like this:
+    * NOTE: You will need to click on `main() is throwing`
 ![image](https://github.com/user-attachments/assets/2f72180e-f635-46d2-8aa5-955f37fa3752)
 * Press the red square (🟥) to terminate the debugging session
 * Replace `0` with `6` and run again.
 ### Assert Error
-* Verify that you can read the assert error in the `Debug` pane like this (you will need to click one call below the `ASSERT(...)` call in the stack trace):
+* Verify that you can read the assert error (`2 + 2 == 5`) in the `Debug` pane like this:
+    * NOTE: You will need to click one call below the `ASSERT(...)` call in the stack trace
     * NOTE: A message will also be printed to the `Console`.
 ![image](https://github.com/user-attachments/assets/04b2c58b-3d4f-425c-b331-30f2d31bb0d6)
 * Press the red square (🟥) to terminate the debugging session
