@@ -32,7 +32,7 @@ It will be easier to read the course webpage in "light mode" (black text on whit
 Uninstall any versions of Java already on your computer.
 * Open a Terminal and run `java -version`
 * **If you get an error (command java not found):** You have no Java! Please continue to the next step 🙂👍
-* **If a recent-ish Java version (e.g., Java 17) is installed:** This is actually probably fine. Continue to the next step for now 🙂👍
+* **If a recent-ish Java version (e.g., Java 17) is installed:** This is actually probably fine. Continue to the next step 🙂👍
 * **If an ancient Java version (e.g., 1.8) is installed:** We need to uninstall Java!
     * **Windows:** Press `⊞ Win`, type `add or remove programs`, and press `Enter`; Uninstall Java
     * **Mac:** Open a Terminal and run the following commands (you can copy and paste them all in at once by clicking the icon in the top right (⧉))
