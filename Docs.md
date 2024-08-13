@@ -14,9 +14,9 @@
     ```
 
 ## 🖨️ print
-*Typing `System.out.println` gets old really fast. Fight carpal tunnel! Type less!`*
-- `PRINT(thing);` is like `System.out.println(thing);` but actually works for arrays 🙂
-    - 
+*Typing `System.out.println` gets old really fast. Fight carpal tunnel! Type less!*
+- `PRINT(thing);` is like `System.out.println(thing);` but actually works for arrays 🙂👍
+
 
 ## 📏 math
 *`Number` can be an integer (`int`) or a floating point number (`double`)*
