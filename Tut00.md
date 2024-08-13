@@ -104,7 +104,7 @@ It will be easier to read the course webpage in "light mode" (black text on whit
 ![image](https://github.com/user-attachments/assets/11fc0995-1244-4c1e-9bbd-ad3a61d83553)
 * Add the missing semicolon and run again.
 ### Runtime Error
-* Verify that you can read the runtime error (`Java.lang. ArithmeticException: / by zero`) in the `Variables` pane like this:
+* Verify that you can read the runtime error (divide by zero) in the `Variables` pane like this:
     * NOTE: You will need to click on `main() is throwing`
 ![image](https://github.com/user-attachments/assets/3e49c198-add1-4a09-b3a9-d3d9471978fd)
 * Press the red square (🟥) to terminate the debugging session
