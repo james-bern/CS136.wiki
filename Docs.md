@@ -10,7 +10,7 @@
 
 ## 📏 math
 - `MIN(a, b)`, `MAX(a, b)`, and `ABS(a)` work for `int`'s and `double`'s
-- `int MODULO(int a, int b);` is like `a % b` but works for negative numbers (follows Python's behavior 🐍)
+- `int MODULO(int a, int b);` is like `a % b` but works for negative numbers (like Python's `%` 🐍)
 
 ## 🐄 app
 - `void beginFrame();` is used to create an app
