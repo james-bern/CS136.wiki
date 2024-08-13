@@ -9,11 +9,7 @@
 - `PRINT(thing);` is like `System.out.println(thing);` but works for arrays
 
 ## 📏 math
-*`NumberType` can be an integer (`int`) or a floating point number (`double`)*
-
-- `NumberType MIN(NumberType a, NumberType b);`
-- `NumberType MAX(NumberType a, NumberType b);`
-- `NumberType ABS(NumberType a);`
+- `MIN(a, b);`, `MAX(a, b);`, and `ABS(a);` work for `int`'s and `double`'s
 - `int MODULO(int a, int b);` is like `a % b` but works for negative numbers (follows Python's behavior 🐍)
 
 ## 🐄 app
