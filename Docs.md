@@ -1,4 +1,6 @@
 # 🐮 Cow.java
+*In this class we will code in Cow.java, a simplified dialect of Java that should help prepare you for CS237*
+
 ## 🐄 app
 - `void beginFrame();` is used to create an app
 
@@ -24,7 +26,7 @@
 - `Number MIN(Number a, Number b);`
 - `Number MAX(Number a, Number b);`
 - `Number ABS(Number a);`
-- `int MODULO(int a, int b);` is like `a % b` but does what you would expect for negative numbers (follows Python's behavior)
+- `int MODULO(int a, int b);` is like `a % b` but works for negative numbers (follows Python's behavior 🐍)
 
 ## 🎹 keyboard
 - `boolean keyPressed(char key);` returns whether `key` was pressed on your keyboard during the previous frame
