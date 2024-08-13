@@ -13,6 +13,10 @@
     }
     ```
 
+## 🖨️ print
+*Typing `System.out.println` gets old really fast. Fight carpal tunnel! Type less!`
+- `PRINT(Thing thing);` calls `System.out.println(thing)`;
+
 ## 📏 math
 *`Number` can be an integer (`int`) or a floating point number (`double`)*
 
