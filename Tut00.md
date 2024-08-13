@@ -106,7 +106,7 @@ It will be easier to read the course webpage in "light mode" (black text on whit
 ### Runtime Error
 * Verify that you can read the runtime error (division by zero) in the `Variables` pane like this:
     * NOTE: You will need to click on `main() is throwing`
-![image](https://github.com/user-attachments/assets/2f72180e-f635-46d2-8aa5-955f37fa3752)
+![image](https://github.com/user-attachments/assets/3e49c198-add1-4a09-b3a9-d3d9471978fd)
 * Press the red square (🟥) to terminate the debugging session
 * Replace `0` with `6` and run again.
 ### Assert Error
