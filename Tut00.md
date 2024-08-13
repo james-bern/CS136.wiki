@@ -102,20 +102,29 @@ It will be easier to read the course webpage in "light mode" (black text on whit
 * Press `Cancel`
 * Verify that you can read the compile error (missing semicolon) in the `Problems` pane like this:
 ![image](https://github.com/user-attachments/assets/11fc0995-1244-4c1e-9bbd-ad3a61d83553)
-* Add the missing semicolon and run again.
+* Add the missing semicolon
+* Run again
 ### Runtime Error
-* Verify that you can read the runtime error (divide by zero) in the `Variables` pane like this:
+* Read the runtime error (divide by zero) in the `Variables` pane like this:
     * NOTE: You will need to click on `main() is throwing`
 ![image](https://github.com/user-attachments/assets/3e49c198-add1-4a09-b3a9-d3d9471978fd)
 * Press the red square (🟥) to terminate the debugging session
-* Replace `0` with `6` and run again.
+* Replace `0` with `6`
+* Run again
 ### Assert Error
-* Verify that you can read the assert error (`2 + 2 == 5`) in the `Debug` pane like this:
+* Read the assert error (`2 + 2 == 5`) in the `Debug` pane like this:
     * NOTE: You will need to click one call below the `ASSERT(...)` call in the stack trace
     * NOTE: A message will also be printed to the `Console`.
 ![image](https://github.com/user-attachments/assets/04b2c58b-3d4f-425c-b331-30f2d31bb0d6)
 * Press the red square (🟥) to terminate the debugging session
-* Replace `5` with `4` and run again.
+* Replace `5` with `4`
+* Run again
 ### Console Message
-* Verify that you can read the console message (`7`) in the `Console` pane like this:
+* Read the console message (`7`) in the `Console` pane like this:
 ![image](https://github.com/user-attachments/assets/16e02d30-a2fa-4fc3-8c0f-170701b211d8)
+### Remove the Warning
+* Read the warning (`Comparing identical expressions`) in the `Problems` pane like this:
+![image](https://github.com/user-attachments/assets/19406357-ff0b-4f75-ba96-897b8dc9ebea)
+* Delete the very silly `ASSERT(2 + 2 == 4);`
+* Run again
+* 🙂👍
