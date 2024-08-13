@@ -1,5 +1,5 @@
 # 🐮 Cow.java
-*In this class we will code in Cow.java, a simplified dialect of Java that should help prepare you for CS237*
+*In this class we will code in Cow.java; it is designed to get you ready for CS237.*
 
 ## 🆎 primitive types
 - Use `boolean` for truth values, `double` for real numbers, `int` for (signed) integers, and `char` for characters
