@@ -3,7 +3,7 @@
 
 ## 🆎 primitive types
 - Use `boolean` for truth values, `double` for real numbers, `int` for (signed) integers, and `char` for characters
-- NOTE: do NOT use `byte`, `short`, `long`, or `float`
+    - NOTE: do NOT use `byte`, `short`, `long`, or `float`
 
 ## 🖨️ print
 - `PRINT(thing);` is like `System.out.println(thing);` but works for arrays
