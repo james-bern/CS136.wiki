@@ -86,7 +86,7 @@ It will be easier to read the course webpage in "light mode" (black text on whit
 * In the `Project Explorer`, right click `CS136` and press `New` -> `File`
 * Type `HW00.java`
 * Press `Finish`
-* Open the HW00 page from the menu on the right
+* Open the [HW00](HW00) page from the menu on the right
 * Scroll down to the Starter Code
 * Copy the Starter Code by pressing the button in its right-top corner (⧉)
 * Paste the Starter Code into HW00.java by clicking inside of HW00.java and pressing...
