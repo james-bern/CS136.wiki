@@ -10,6 +10,8 @@
 
 ## 📏 math
 - `MIN(a, b)`, `MAX(a, b)`, and `ABS(a)` work for `int`'s and `double`'s
+    - `ABS(a)` returns $|a|$
+- `double SQRT(double a);` returns $\sqrt{a}$
 - `int MODULO(int a, int b);` is like `a % b` but works for negative numbers (like Python's `%` 🐍)
 
 ## 🐄 app
