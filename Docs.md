@@ -6,7 +6,7 @@
 - NOTE: do NOT use `byte`, `short`, `long`, or `float`
 
 ## 🖨️ print
-- `PRINT(thing);` is like `System.out.println(thing);` but actually works for arrays 🙂👍
+- `PRINT(thing);` is like `System.out.println(thing);` but works for arrays
 
 ## 📏 math
 *`NumberType` can be an integer (`int`) or a floating point number (`double`)*
