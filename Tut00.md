@@ -1,5 +1,5 @@
 # Setup
-## Make GitHub Light Mode
+## Put GitHub into Light Mode
 It will be easier to read the course webpage in "light mode" (black text on white background).
 * **Option A (easier):** Set you system theme to a light mode
     * **Windows:** Press `⊞ Win`, type `Turn on light mode systemwide`, and press `Enter`; select `Light`
@@ -28,6 +28,20 @@ It will be easier to read the course webpage in "light mode" (black text on whit
 ## Clone The Codebase
 * In the Terminal at the Desktop (please make sure you're in the Desktop folder), type `git clone https://github.com/james-bern/CS136.git` and press `ENTER`
 
+## Uninstall Java
+Uninstall any versions of Java already on your computer.
+* Open a Terminal and run `java -version`
+* **If you get an error (command java not found):** You have no Java! Please continue to the next step 🙂👍
+* **If a recent-ish Java version (e.g., Java 17) is installed:** This is actually probably fine. Continue to the next step 🙂👍
+* **If an ancient Java version (e.g., 1.8) is installed:** We need to uninstall Java!
+    * **Windows:** Press `⊞ Win`, type `add or remove programs`, and press `Enter`; Uninstall Java
+    * **Mac:** Open a Terminal and run the following commands (you can copy them all at once by clicking the icon in the top right (⧉))
+        ```
+        sudo rm -rf /Library/Internet\ Plug-Ins/JavaAppletPlugin.plugin
+        sudo rm -rf /Library/PreferencePanes/JavaControlPanel.prefPane
+        sudo rm -rf /Library/Application\ Support/Oracle/Java/
+        sudo rm -rf /Library/Java/JavaVirtualMachines
+        ```
 ## Install Eclipse
 ### 🍏 Mac
 * Download the right Eclipse 2021-12-R installer for your Mac
@@ -75,6 +89,10 @@ It will be easier to read the course webpage in "light mode" (black text on whit
 * Amuse yourself with a rousing game of Tic Tac Toe
 
 ## Configure Eclipse
+* Disable Content Assist Auto Activation
+    * `Eclipse` -> `Settings...` -> `Java` -> `Editor` -> `Content Assist`
+    * Uncheck the box for `Enable auto activation`
+    * Press `Apply and Close`
 * Make your Eclipse looks like this (you will need to spend ~5-10 minutes with dragging the panes around):
     * NOTE: If you don't already have `Variables`, you can add it with `Window` -> `Show View` -> `Variables`
     * NOTE: You may need to drag the `Problem` pane's `Description` column separator over to the right to see anything.
@@ -86,13 +104,13 @@ It will be easier to read the course webpage in "light mode" (black text on whit
 * In the `Project Explorer`, right click `CS136` and press `New` -> `File`
 * Type `HW00.java`
 * Press `Finish`
-* Open the HW00 page from the menu on the right
+* Open the [HW00](HW00) page from the menu on the right
 * Scroll down to the Starter Code
 * Copy the Starter Code by pressing the button in its right-top corner (⧉)
 * Paste the Starter Code into HW00.java by clicking inside of HW00.java and pressing...
     * 🍏 `⌘ + V`
     * 🤷‍♂️ `CONTROL + V`
-* Auto-Indent the Starter Code (you want usually have to do this), by clicking inside of HW00.java and pressing
+### Auto-Indent the Starter Code (you want usually have to do this), by clicking inside of HW00.java and pressing
     * 🍏 `⌘ + A` (select all) then `⌘ + I` (auto indent)
     * 🤷‍♂️ `CONTROL + A` then `CONTROL + I`
 ### Run the Starter Code
@@ -102,20 +120,29 @@ It will be easier to read the course webpage in "light mode" (black text on whit
 * Press `Cancel`
 * Verify that you can read the compile error (missing semicolon) in the `Problems` pane like this:
 ![image](https://github.com/user-attachments/assets/11fc0995-1244-4c1e-9bbd-ad3a61d83553)
-* Add the missing semicolon and run again.
+* Add the missing semicolon
+* Run again
 ### Runtime Error
-* Verify that you can read the runtime error (divide by zero) in the `Variables` pane like this:
+* Read the runtime error (divide by zero) in the `Variables` pane like this:
     * NOTE: You will need to click on `main() is throwing`
 ![image](https://github.com/user-attachments/assets/3e49c198-add1-4a09-b3a9-d3d9471978fd)
 * Press the red square (🟥) to terminate the debugging session
-* Replace `0` with `6` and run again.
+* Replace `0` with `6`
+* Run again
 ### Assert Error
-* Verify that you can read the assert error (`2 + 2 == 5`) in the `Debug` pane like this:
+* Read the assert error (`2 + 2 == 5`) in the `Debug` pane like this:
     * NOTE: You will need to click one call below the `ASSERT(...)` call in the stack trace
     * NOTE: A message will also be printed to the `Console`.
 ![image](https://github.com/user-attachments/assets/04b2c58b-3d4f-425c-b331-30f2d31bb0d6)
 * Press the red square (🟥) to terminate the debugging session
-* Replace `5` with `4` and run again.
+* Replace `5` with `4`
+* Run again
 ### Console Message
-* Verify that you can read the console message (`7`) in the `Console` pane like this:
+* Read the console message (`7`) in the `Console` pane like this:
 ![image](https://github.com/user-attachments/assets/16e02d30-a2fa-4fc3-8c0f-170701b211d8)
+### Warning
+* Read the warning (`Comparing identical expressions`) in the `Problems` pane like this:
+![image](https://github.com/user-attachments/assets/19406357-ff0b-4f75-ba96-897b8dc9ebea)
+* Delete the very silly `ASSERT(2 + 2 == 4);`
+* Run again
+* 🙂👍
