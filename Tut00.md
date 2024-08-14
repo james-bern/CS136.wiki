@@ -35,7 +35,7 @@ Uninstall any versions of Java already on your computer.
 * **If a recent-ish Java version (e.g., Java 17) is installed:** This is actually probably fine. Continue to the next step 🙂👍
 * **If an ancient Java version (e.g., 1.8) is installed:** We need to uninstall Java!
     * **Windows:** Press `⊞ Win`, type `add or remove programs`, and press `Enter`; Uninstall Java
-    * **Mac:** Open a Terminal and run the following commands (you can copy and paste them all in at once by clicking the icon in the top right (⧉))
+    * **Mac:** Open a Terminal and run the following commands (you can copy them all at once by clicking the icon in the top right (⧉))
         ```
         sudo rm -rf /Library/Internet\ Plug-Ins/JavaAppletPlugin.plugin
         sudo rm -rf /Library/PreferencePanes/JavaControlPanel.prefPane
@@ -140,7 +140,7 @@ Uninstall any versions of Java already on your computer.
 ### Console Message
 * Read the console message (`7`) in the `Console` pane like this:
 ![image](https://github.com/user-attachments/assets/16e02d30-a2fa-4fc3-8c0f-170701b211d8)
-### Remove the Warning
+### Warning
 * Read the warning (`Comparing identical expressions`) in the `Problems` pane like this:
 ![image](https://github.com/user-attachments/assets/19406357-ff0b-4f75-ba96-897b8dc9ebea)
 * Delete the very silly `ASSERT(2 + 2 == 4);`
