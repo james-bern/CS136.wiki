@@ -15,7 +15,7 @@
 | Week | Homework | Slides | 👨‍🏫 &nbsp; Mon    | 🧙+👩‍🔬 Wed    | 👨‍🔬 &nbsp; Thu     | 🦉✨ Fri     | Tutorial |
 | :--: | :--:   |  :--:   |  :--:    |  :--: | :--:  | :--: |  :--: |
 | **00** | [        ](HW00) | [types and scope               ](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/Week00.pdf) |    🇺🇸|     🌞 |    🌞  |    Sep06 | [Setup](Tut00) |
-| **01** | [         ](HW01) | [control flow                  ](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/Week01.pdf) | Sep09 | Sep11 | Sep12 |    Sep13 | [](Tut11) |
+| **01** | [         ](HW01) | [control flow                  ](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/Week01.pdf) | Sep09 | Sep11 | Sep12 |    Sep13 | [](Tut01) |
 | **02** | [Text Box              ](HW02) | [arrays                        ](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/Week02.pdf) | Sep16 | Sep18 | Sep19 |    Sep20 | [Game of Life](Tut02) |
 | **03** | [Twin-Stick    ](HW03) | [classes                     ](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/Week03.pdf) | Sep23 | Sep25 | Sep28 |    Sep27 | [](Tut03) |
 | **04** | [Flip Book             ](HW04) | [array lists                   ](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/Week04.pdf) | Sep30 | Oct02 | Oct03 | 🏔 | [](Tut04) |
