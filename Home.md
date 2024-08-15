@@ -14,8 +14,8 @@
 
 | Week | Homework | Slides | 👨‍🏫 &nbsp; Mon    | 🧙+👩‍🔬 Wed    | 👨‍🔬 &nbsp; Thu     | 🦉✨ Fri     | Tutorial |
 | :--: | :--:   |  :--:   |  :--:    |  :--: | :--:  | :--: |  :--: |
-| **00** | [        ](HW00) | [types and scope               ](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/Week00.pdf) |    🇺🇸|     🌞 |    🌞  |    Sep06 | [Setup](Tut00) |
-| **01** | [         ](HW01) | [control flow                  ](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/Week01.pdf) | Sep09 | Sep11 | Sep12 |    Sep13 | [](Tut01) |
+| **00** | [Hello Java](HW00) | [types & scope               ](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/Week00.pdf) |    🇺🇸|     🌞 |    🌞  |    Sep06 | [Setup](Tut00) |
+| **01** | [Mini Game](HW01) | [control flow                  ](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/Week01.pdf) | Sep09 | Sep11 | Sep12 |    Sep13 | [](Tut01) |
 | **02** | [Text Box              ](HW02) | [arrays                        ](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/Week02.pdf) | Sep16 | Sep18 | Sep19 |    Sep20 | [Game of Life](Tut02) |
 | **03** | [Twin-Stick    ](HW03) | [classes                     ](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/Week03.pdf) | Sep23 | Sep25 | Sep28 |    Sep27 | [](Tut03) |
 | **04** | [Flip Book             ](HW04) | [array lists                   ](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/Week04.pdf) | Sep30 | Oct02 | Oct03 | 🏔 | [](Tut04) |
@@ -24,9 +24,9 @@
 | **07** | [Text Generator        ](HW07) | [maps                          ](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/Week07.pdf) | Oct21 | Oct23 | Oct24 |    Oct25 | [](Tut07) |
 | **08** | [Linked Lists          ](HW08) | [linked lists                  ](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/Week08.pdf) | Oct28 | Oct30 | Oct31 |    Nov01 | [](Tut08) |
 | **09** | [Trie                  ](HW09) | [trees                         ](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/Week09.pdf) | Nov04 | Nov05 | Nov07 |    Nov08 | [](Tut09) |
-| **10** | [Search & Sort         ](HW10) | [search and sort               ](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/Week10.pdf) | Nov11 | Nov13 | Nov14 |    Nov15 | [](Tut10) |
-| **11** | [Recursion             ](HW11) | [graphs                        ](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/Week11.pdf) | Nov18 | Nov20 | Nov21 |    Nov22 | [](Tut11) |
-| **12** |                       [](HW12) | [dynamic programming](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/Week12.pdf) | Nov25 |    🦃 |    🦃 |       🦃 | [](Tut12        ) |
+| **10** | [Search & Sort         ](HW10) | [search & sort               ](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/Week10.pdf) | Nov11 | Nov13 | Nov14 |    Nov15 | [](Tut10) |
+| **11** | [Recursion & Dynamic Programming](HW11) | [recursion & dynamic programming](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/Week11.pdf) | Nov18 | Nov20 | Nov21 |    Nov22 | [](Tut11) |
+| **12** |                       [](HW12) | [](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/Week12.pdf) | Nov25 |    🦃 |    🦃 |       🦃 | [](Tut12        ) |
 | **13** | [Final Project         ](HW13) | [final review                  ](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/Week13.pdf) | Dec02 | Dec04 | Dec05 |    Dec06 | [](Tut13) |
 
 * 👨‍🏫 Lecture (I'll introduce the major facts for the week)
