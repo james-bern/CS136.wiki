@@ -152,8 +152,8 @@ Uninstall any versions of Java already on your computer.
     * 🍏 `⌘ + V`
     * 🤷‍♂️ `CONTROL + V`
 ### Auto-Indent the Starter Code (you want usually have to do this), by clicking inside of HW00.java and pressing
-    * 🍏 `⌘ + A` (select all) then `⌘ + I` (auto indent)
-    * 🤷‍♂️ `CONTROL + A` then `CONTROL + I`
+* 🍏 `⌘ + A` (select all) then `⌘ + I` (auto indent)
+* 🤷‍♂️ `CONTROL + A` then `CONTROL + I`
 ### Run the Starter Code
 * Run HW00 by pressing the bug (🪲) or your computer's `F11` hotkey combination that you looked up earlier
 ### Compile Error
