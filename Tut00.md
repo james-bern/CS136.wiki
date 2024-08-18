@@ -1,4 +1,6 @@
 # Background
+## Definitions
+- A **window** is made up of **panes**
 ## How to copy and paste
 ### 🍏 Mac
 - Highlight text by clicking and dragging the mouse
@@ -102,6 +104,10 @@ Uninstall any versions of Java already on your computer.
 * A window titled `Eclipse IDE Launcher` should pop up
 * Check the box for `Use this as default and do not ask again`
 * Press `Launch`
+* A webpage may open (for...some reason)
+    * Close it
+* Close the `Welcome` pane
+* IMPORTANT: Never update Eclipse
 
 ## Open Project
 * In Eclipse, `File` -> `Open Projects from File System...`
