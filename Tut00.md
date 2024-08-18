@@ -14,7 +14,7 @@ It will be easier to read the course webpage in "light mode" (black text on whit
     * If not in the home directory, in the Terminal, type `cd ~` and press `ENTER` to **c**hange **d**irectory to the home directory
 * In the Terminal, type `cd Desktop` and press `ENTER`
 ### 🤷‍♂️ Windows
-* TODO
+* Open a Terminal by pressing `⊞ Win`, type `cmd`, and pressing `Enter`
 
 ## Install Git
 ### 🍏 Mac
