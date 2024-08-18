@@ -125,18 +125,22 @@ Uninstall any versions of Java already on your computer.
 * Press the keyboard shortcut (something involving `F11`)
 * IMPORTANT: If Eclipse ever offers to switch its Perspective automatically, say NO 🙅‍♂️
 * IMPORTANT: If Eclipse ever offers to save your file before running, say YES 🙆‍♂️
+* IMPORTANT: If Eclipse wants say it needs to go around your firewall, ALLOW 🙂👍
 * Amuse yourself with a rousing game of Tic Tac Toe
 
 ## Configure Eclipse
 * Disable Content Assist Auto Activation
     * Open the settings
-        * 🍏 `Eclipse` -> `Settings...` -> clicm `>` by `Java` -> click `>` by `Editor` -> `Content Assist`
+        * 🍏 `Eclipse` -> `Settings...` -> click `>` by `Java` -> click `>` by `Editor` -> `Content Assist`
         * 🤷‍♂️ `Window` -> `Preferences` -> click `>` by `Java` -> click `>` by `Editor` -> `Content Assist`
     * Uncheck the box for `Enable auto activation`
     * Press `Apply and Close`
 * Make your Eclipse looks like this (you will need to spend ~5-10 minutes with dragging the panes around):
-    * NOTE: If you don't already have `Variables`, you can add it with `Window` -> `Show View` -> `Variables`
-    * NOTE: You may need to drag the `Problem` pane's `Description` column separator over to the right to see anything.
+    * NOTE: If you don't already have the `Variables` and `Debug` panes, you can add them with something like...
+        * 🍏 `Window` -> `Show View` -> `Variables`
+        * 🤷‍♂️ `Window` -> `Show View` -> click `>` by `Debug` -> `Variables` -> `Open`
+    * NOTE: If you don't already have the `Console` pane, try `Window` -> `Show View` -> `Console`
+    * 🍏 NOTE: You may need to drag the `Problem` pane's `Description` column separator over to the right to see anything.
     * NOTE: There is a `Maximize` button on the right-top (looks kinda like 💾) that will make the text editor bigger. Use `Restore` (⧉) to go back. 
     ![image](https://github.com/user-attachments/assets/a2f2bc1d-c003-4d56-818b-cb3d6e967d21)
 
