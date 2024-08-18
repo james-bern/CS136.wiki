@@ -1,20 +1,35 @@
+# Background
+## How to copy and paste
+### 🍏 Mac
+- Highlight text by clicking and dragging the mouse
+- Press `⌘ + C` to copy
+- Press `⌘ + V` to paste
+- NOTE: There is also `⌘ + X` to "cut," which copies the text and deletes it
+### 🤷‍♂️ Windows
+- Highlight text by clicking and dragging the mouse
+- Press `CONTROL + C` to copy
+- Press `CONTROL + V` to paste
+- NOTE: There is also `CONTROL + X` to "cut," which copies the text and deletes it
+
 # Setup
 ## Put GitHub into Light Mode
 It will be easier to read the course webpage in "light mode" (black text on white background).
 * **Option A (easier):** Set you system theme to a light mode
-    * **Windows:** Press `⊞ Win`, type `Turn on light mode systemwide`, and press `Enter`; select `Light`
-    * **Mac:** Press `⌘ + SPACE` type `Appearance` and press `Enter`; select a light theme.
+    * 🍏 Mac: Press `⌘ + SPACE` type `Appearance` and press `Enter`; select a light theme.
+    * 🤷‍♂️ Windows: Press `⊞ Win`, type `Turn on light mode systemwide`, and press `Enter`; select `Light`
 * **Option B:** Change theme of Github only.
     * Log in to Github (make an account if you don't already have one) and click the circular icon in the top right -> `Settings` -> `Appearance`; set `Theme mode` to `Single theme` and select `Light default`.
 
-## Open a Terminal and Navigate to the Desktop
+## Open a Terminal/Command Prompt and Navigate to the Desktop
 ### 🍏 Mac
 * Open a Terminal by pressing `⌘ + SPACE`, typing `terminal`, and pressing `ENTER`
 * A Terminal should pop up in the home directory (denoted by a `~`)
     * If not in the home directory, in the Terminal, type `cd ~` and press `ENTER` to **c**hange **d**irectory to the home directory
 * In the Terminal, type `cd Desktop` and press `ENTER`
 ### 🤷‍♂️ Windows
-* Open a Terminal by pressing `⊞ Win`, type `cmd`, and pressing `Enter`
+* Open a Command Prompt by pressing `⊞ Win`, type `cmd`, and pressing `Enter`
+* A Command Prompt should pop up in the home directory (mine is `C:\Users\jbern`)
+* In the Command Prompt, type `cd Desktop` and press `ENTER`
 
 ## Install Git
 ### 🍏 Mac
@@ -23,7 +38,21 @@ It will be easier to read the course webpage in "light mode" (black text on whit
 * Install Git
     * In the Terminal, type `brew install git` and press `ENTER`
 ### 🤷‍♂️ Windows
-* TODO
+* [Download Installer](https://github.com/git-for-windows/git/releases/download/v2.46.0.windows.1/Git-2.46.0-64-bit.exe)
+* Click the downloaded file (it can be found by clicking the ⬇️ button at the right-top corner of Edge)
+* You may get a `User Account Control` popup
+    * Press 'Yes'
+* Click `Next`
+* Click `Next`
+* `Select Components` window
+    * Uncheck all boxes
+* Click `Next`
+* Click `Next`
+* `Choosing the default editor used by Git` window
+    * Choose `Use Notepad as Git's default editor`
+* Mash `Next`/`Install` until it starts actually installing
+* Congratulations, you have installed Git
+* NOTE: To do the next step, you will need to close the Command Prompt and reopen it (you will need to `cd Desktop` again) 🤷‍♂️
 
 ## Clone The Codebase
 * In the Terminal at the Desktop (please make sure you're in the Desktop folder), type `git clone https://github.com/james-bern/CS136.git` and press `ENTER`
@@ -31,7 +60,7 @@ It will be easier to read the course webpage in "light mode" (black text on whit
 ## Uninstall Java
 Uninstall any versions of Java already on your computer.
 * Open a Terminal and run `java -version`
-* **If you get an error (command java not found):** You have no Java! Please continue to the next step 🙂👍
+* **If you get an error (command java not found or similar):** You have no Java! Please continue to the next step 🙂👍
 * **If a recent-ish Java version (e.g., Java 17) is installed:** This is actually probably fine. Continue to the next step 🙂👍
 * **If an ancient Java version (e.g., 1.8) is installed:** We need to uninstall Java!
     * **Windows:** Press `⊞ Win`, type `add or remove programs`, and press `Enter`; Uninstall Java
