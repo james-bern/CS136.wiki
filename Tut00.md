@@ -130,8 +130,8 @@ Uninstall any versions of Java already on your computer.
 ## Configure Eclipse
 * Disable Content Assist Auto Activation
     * Open the settings
-        * 🍏 `Eclipse` -> `Settings...` -> `>` dropdown by `Java` -> `>` dropdown by `Editor` -> `Content Assist`
-        * 🤷‍♂️ `Window` -> `Preferences` -> `>` dropdown by `Java` -> `>` dropdown by `Editor` -> `Content Assist`
+        * 🍏 `Eclipse` -> `Settings...` -> clicm `>` by `Java` -> click `>` by `Editor` -> `Content Assist`
+        * 🤷‍♂️ `Window` -> `Preferences` -> click `>` by `Java` -> click `>` by `Editor` -> `Content Assist`
     * Uncheck the box for `Enable auto activation`
     * Press `Apply and Close`
 * Make your Eclipse looks like this (you will need to spend ~5-10 minutes with dragging the panes around):
