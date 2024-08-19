@@ -1,12 +1,15 @@
 # Background
 ## Definitions
 - A **window** is made up of **panes**
+
 ## How to copy and paste
+
 ### 🍏 Mac
 - Highlight text by clicking and dragging the mouse
 - Press `⌘ + C` to copy
 - Press `⌘ + V` to paste
 - NOTE: There is also `⌘ + X` to "cut," which copies the text and deletes it
+
 ### 🤷‍♂️ Windows
 - Highlight text by clicking and dragging the mouse
 - Press `CONTROL + C` to copy
@@ -14,6 +17,7 @@
 - NOTE: There is also `CONTROL + X` to "cut," which copies the text and deletes it
 
 # Setup
+
 ## Put GitHub into Light Mode
 It will be easier to read the course webpage in "light mode" (black text on white background).
 * **Option A (easier):** Set you system theme to a light mode
@@ -23,22 +27,26 @@ It will be easier to read the course webpage in "light mode" (black text on whit
     * Log in to Github (make an account if you don't already have one) and click the circular icon in the top right -> `Settings` -> `Appearance`; set `Theme mode` to `Single theme` and select `Light default`.
 
 ## Open a Terminal/Command Prompt and Navigate to the Desktop
+
 ### 🍏 Mac
 * Open a Terminal by pressing `⌘ + SPACE`, typing `terminal`, and pressing `ENTER`
 * A Terminal should pop up in the home directory (denoted by a `~`)
     * If not in the home directory, in the Terminal, type `cd ~` and press `ENTER` to **c**hange **d**irectory to the home directory
 * In the Terminal, type `cd Desktop` and press `ENTER`
+
 ### 🤷‍♂️ Windows
 * Open a Command Prompt by pressing `⊞ Win`, type `cmd`, and pressing `Enter`
 * A Command Prompt should pop up in the home directory (mine is `C:\Users\jbern`)
 * In the Command Prompt, type `cd Desktop` and press `ENTER`
 
 ## Install Git
+
 ### 🍏 Mac
 * Install Homebrew  
     * In the Terminal, type `/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"` and press `ENTER`
 * Install Git
     * In the Terminal, type `brew install git` and press `ENTER`
+
 ### 🤷‍♂️ Windows
 * [Download Installer](https://github.com/git-for-windows/git/releases/download/v2.46.0.windows.1/Git-2.46.0-64-bit.exe)
 * Open the downloaded file (it can be found by clicking the ⬇️ button at the right-top corner of Edge)

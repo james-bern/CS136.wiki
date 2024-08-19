@@ -1,46 +1,51 @@
-**Note:** This page has sample standalone questions to test your knowledge of core concepts and facts. The exams will also test your knowledge of the homework. To prepare for those questions, practice doing (or redoing) the homework independently from scratch.
+**NOTE:** This page has sample standalone questions to test your knowledge of core concepts and facts. The exams will also test your knowledge of the homework. To prepare for those questions, practice doing (or redoing) the homework independently from scratch.
 
 # Practice Midterm
-<details><summary>👀👀👀</summary>
 
-Week 01
--------
+## Week 01
 
 1. What is the value of `i` after this code runs?
     ```java
     int i = 7 / 2;
     ```
+
 1. What is the value of `i` after this code runs?
     ```java
     int i = 7 % 2;
     ```
+
 1. What is the value of `i` after this code runs?
     ```java
     int i = 'C' - 'A';
     ```
+
 1. What is the value of `i` after **each line of** this code runs?
    ```java
-   int i = 0; // i <- 0
-   ++i;       // i <- ?
-   i++;       // i <- ?
-   i *= 2;    // i <- ?
-   i %= 3;    // i <- ?
-   i /= i;    // i <- ?
+   int i = 0; // 0
+   ++i;       // ?
+   i++;       // ?
+   i *= 2;    // ?
+   i %= 3;    // ?
+   i /= i;    // ?
    ```
+
 1. What is the value of `b` after this code runs?
    ```java
    boolean b = (2 + 2 == 5);
    ```
+
 1. What is the value of `b` after this code runs?
    ```java
    boolean b = (2 + 2 == 5) || false;
    b = !b;
    ```
+
 1. What is the value of `b` after this code runs?
    ```java
    boolean b = ('f' >= 'a') && (2 + 2 == 4);
    b = b && b;
    ```
+
 1. What is the value of `string` after this code runs?
    ```java
    String string = "";
@@ -50,13 +55,16 @@ Week 01
        }
    }
    ```
+
 1. What does this code print?
    ```java
    for (char c = 'a'; c <= 'f'; ++c) {
        System.out.print(c);
    }
    ```
-1. Your friend tells you that in Java you can increment a `double` using either of the `++` operators. Write a small program (or sequence of commands for the `Interactions` pane) that you can run to test whether your friend is telling the truth.
+
+1. Your friend tells you that in Java you can increment a `double` using either of the `++` operators. Write a small program that you can run to test whether your friend is telling the truth.
+
 1. What does this code print?
     ```java
     for (int i = 0; i < 10; ++i) {
@@ -66,6 +74,7 @@ Week 01
         System.out.println(i);
     }
     ```
+
 1. What does this code print?
     ```java
     for (int i = 0; i < 10; ++i) {
@@ -75,6 +84,7 @@ Week 01
         System.out.println(i);
     }
     ```
+
 1. Does this code compile? Why or why not?
    ```java
    class Main {
@@ -86,8 +96,8 @@ Week 01
        }
    }
    ```
-Week 02
--------
+
+## Week 02
 
 1. Write a function `double sum(double[] array) { ... }` that returns the sum of the elements in `array`.
 1. Write a function `int indexOfMaximumElement(double[] array) { ... }` that returns the index of the maximum element in `array`.
@@ -106,8 +116,7 @@ Week 02
     * **Hint:** Bubble sort is an in-place algorithm; you will need to use swaps.
 
 
-Week 03
--------
+## Week 03
 
 1. What will this code print?
     ```java
@@ -125,8 +134,8 @@ Week 03
     System.out.println(bar);
     ```
 
-Week 04
--------
+## Week 04
+
 1. What will this code print (do NOT include `null`'s / "empty slots")?  **Note:** Don't worry about "(a, b, c, ...)" versus "[a, b, c, ...]"; just get the elements right.
     ```java
     ArrayList<Integer> foo = new ArrayList<>();
@@ -142,12 +151,11 @@ Week 04
         foo.add(i);
     }
     ```
-</details>
 
 # Practice Final
 
-Week 06
--------
+## Week 06
+
 1. What does this code print?
     ```java
     Stack<Integer> stack = new Stack<>();
@@ -188,8 +196,8 @@ Week 06
     0
     ```
     </details>
-Week 07
--------
+## Week 07
+
 1. What does this code print?
     ```java
     HashMap<String, Integer> map = new HashMap<>();
@@ -274,8 +282,8 @@ Week 07
     ```
     </details>
 
-Week 08
--------
+## Week 08
+
 1. This problem uses the singly linked list from HW-08. What does this code print? **⚠ Careful, this problem is tricky.** **NOTE:** Print works the same way as on the homework, for example, the list with elements 1, 2, and then 3 would print as `1 -> 2 -> 3`. 
     ```java
     LinkedList list = new LinkedList();
@@ -304,8 +312,8 @@ Week 08
     ```
     </details>
 
-Week 09
--------
+## Week 09
+
 1. Consider the following binary tree.
 
     ```
@@ -345,8 +353,8 @@ Week 09
     4   5   6   7
     ```
 
-Week 10
--------
+## Week 10
+
 1. This problem uses the binary search tree from HW-10.What does this code print?
     ```java
     BinarySearchTree binarySearchTree = new BinarySearchTree();
@@ -426,8 +434,8 @@ Week 10
     ```
     </details>
 
-Week 12
--------
+## Week 12
+
 1. What is the big O runtime in terms of `n`? Why?
     ```java
     int result = 0;

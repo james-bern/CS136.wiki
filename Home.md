@@ -52,7 +52,7 @@
     * All exams are in-person, on-paper with no notes permitted.
     * If you fully understand all A- and A homework, the exams should be unsurprising and approachable.
         * A+ homework is not explicitly tested on the exams, but may still be helpful for solidifying overall understanding.
-    * A **practice exam** is linked on the course home page. You are encouraged to complete it as we go.
+    * A [**Practice Exam**](Practice-Exam) is available. You are encouraged to complete it as we go.
 <!--* The **midterm review session** will be Monday, October 9, from 8 - 9:30 pm (location to be announced). It will be recorded and posted to Glow immediately after.
     * The **midterm** will be Wednesday, October 11 2023 in TCL 202*, with two slots you can choose between:
         * from 6 - 7:30 pm
