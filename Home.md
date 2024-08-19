@@ -12,7 +12,7 @@
     * Section 05: Thursday, from 1 - 2:30 pm
     * Section 06: Thursday, from 2:30 - 4 pm
 
-| Week | Homework | Slides | 👨‍🏫 &nbsp; Mon    | 🧙+👩‍🔬 Wed    | 👨‍🔬 &nbsp; Thu     | 🦉✨ Fri     | Tutorial |
+| Week | Homework | Slides (you may need to refresh the page after clicking a link) | 👨‍🏫 &nbsp; Mon    | 🧙+👩‍🔬 Wed    | 👨‍🔬 &nbsp; Thu     | 🦉✨ Fri     | Tutorial |
 | :--: | :--:   |  :--:   |  :--:    |  :--: | :--:  | :--: |  :--: |
 | **00** | [Hello Java](HW00) | [types & scope](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/Week00.pdf) |    🇺🇸|     🌞 |    🌞  |    Sep06 | [Setup](Tut00) |
 | **01** | [Mini Game](HW01) | [control flow](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/Week01.pdf) | Sep09 | Sep11 | Sep12 |    Sep13 | [Debugging](Tut01) |
