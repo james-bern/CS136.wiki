@@ -128,7 +128,7 @@ Uninstall any versions of Java already on your computer.
 * IMPORTANT: If Eclipse wants say it needs to go around your firewall, ALLOW 🙂👍
 * Amuse yourself with a rousing game of Tic Tac Toe
 
-## Configure Eclipse
+## Configure Eclipse Prefences
 * Open the Preferences
     * 🍏 `Eclipse` -> `Settings...`
     * 🤷‍♂️ `Window` -> `Preferences`
@@ -142,6 +142,9 @@ Uninstall any versions of Java already on your computer.
     * Make sure all other boxes are unchecked (you should have to uncheck two boxes)
 * Close the Preferences
     * Press Preferences
+
+## Configure Eclipse Panes
+
 * Make your Eclipse looks like this (you will need to spend ~5-10 minutes with dragging the panes around):
     * NOTE: If you don't already have the `Variables` and `Debug` panes, you can add them with something like...
         * 🍏 `Window` -> `Show View` -> `Variables`
