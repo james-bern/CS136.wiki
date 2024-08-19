@@ -97,7 +97,8 @@ Uninstall any versions of Java already on your computer.
     * NOTE: If you don't already have `Variables`, you can add it with `Window` -> `Show View` -> `Variables`
     * NOTE: You may need to drag the `Problem` pane's `Description` column separator over to the right to see anything.
     * NOTE: There is a `Maximize` button on the right-top (looks kinda like 💾) that will make the text editor bigger. Use `Restore` (⧉) to go back. 
-    ![image](https://github.com/user-attachments/assets/a2f2bc1d-c003-4d56-818b-cb3d6e967d21)
+
+![image](https://github.com/user-attachments/assets/a2f2bc1d-c003-4d56-818b-cb3d6e967d21)
 
 ## Start Working on HW00
 ### Create HW00.java
@@ -110,39 +111,55 @@ Uninstall any versions of Java already on your computer.
 * Paste the Starter Code into HW00.java by clicking inside of HW00.java and pressing...
     * 🍏 `⌘ + V`
     * 🤷‍♂️ `CONTROL + V`
+
 ### Auto-Indent the Starter Code (you want usually have to do this), by clicking inside of HW00.java and pressing
-    * 🍏 `⌘ + A` (select all) then `⌘ + I` (auto indent)
-    * 🤷‍♂️ `CONTROL + A` then `CONTROL + I`
+* 🍏 `⌘ + A` (select all) then `⌘ + I` (auto indent)
+* 🤷‍♂️ `CONTROL + A` then `CONTROL + I`
+
 ### Run the Starter Code
 * Run HW00 by pressing the bug (🪲) or your computer's `F11` hotkey combination that you looked up earlier
+
 ### Compile Error
 * You should get an `Errors in Workspace` popup
 * Press `Cancel`
 * Verify that you can read the compile error (missing semicolon) in the `Problems` pane like this:
+
 ![image](https://github.com/user-attachments/assets/11fc0995-1244-4c1e-9bbd-ad3a61d83553)
+
 * Add the missing semicolon
 * Run again
+
 ### Runtime Error
 * Read the runtime error (divide by zero) in the `Variables` pane like this:
     * NOTE: You will need to click on `main() is throwing`
+
 ![image](https://github.com/user-attachments/assets/3e49c198-add1-4a09-b3a9-d3d9471978fd)
+
 * Press the red square (🟥) to terminate the debugging session
 * Replace `0` with `6`
 * Run again
+
 ### Assert Error
 * Read the assert error (`2 + 2 == 5`) in the `Debug` pane like this:
     * NOTE: You will need to click one call below the `ASSERT(...)` call in the stack trace
     * NOTE: A message will also be printed to the `Console`.
+
 ![image](https://github.com/user-attachments/assets/04b2c58b-3d4f-425c-b331-30f2d31bb0d6)
+
 * Press the red square (🟥) to terminate the debugging session
 * Replace `5` with `4`
 * Run again
+
 ### Console Message
 * Read the console message (`7`) in the `Console` pane like this:
+
 ![image](https://github.com/user-attachments/assets/16e02d30-a2fa-4fc3-8c0f-170701b211d8)
+
 ### Warning
 * Read the warning (`Comparing identical expressions`) in the `Problems` pane like this:
+
 ![image](https://github.com/user-attachments/assets/19406357-ff0b-4f75-ba96-897b8dc9ebea)
+
 * Delete the very silly `ASSERT(2 + 2 == 4);`
 * Run again
 * 🙂👍
