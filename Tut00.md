@@ -1,20 +1,37 @@
+# Background
+## Definitions
+- A **window** is made up of **panes**
+## How to copy and paste
+### 🍏 Mac
+- Highlight text by clicking and dragging the mouse
+- Press `⌘ + C` to copy
+- Press `⌘ + V` to paste
+- NOTE: There is also `⌘ + X` to "cut," which copies the text and deletes it
+### 🤷‍♂️ Windows
+- Highlight text by clicking and dragging the mouse
+- Press `CONTROL + C` to copy
+- Press `CONTROL + V` to paste
+- NOTE: There is also `CONTROL + X` to "cut," which copies the text and deletes it
+
 # Setup
 ## Put GitHub into Light Mode
 It will be easier to read the course webpage in "light mode" (black text on white background).
 * **Option A (easier):** Set you system theme to a light mode
-    * **Windows:** Press `⊞ Win`, type `Turn on light mode systemwide`, and press `Enter`; select `Light`
-    * **Mac:** Press `⌘ + SPACE` type `Appearance` and press `Enter`; select a light theme.
+    * 🍏 Mac: Press `⌘ + SPACE` type `Appearance` and press `Enter`; select a light theme.
+    * 🤷‍♂️ Windows: Press `⊞ Win`, type `Turn on light mode systemwide`, and press `Enter`; select `Light`
 * **Option B:** Change theme of Github only.
     * Log in to Github (make an account if you don't already have one) and click the circular icon in the top right -> `Settings` -> `Appearance`; set `Theme mode` to `Single theme` and select `Light default`.
 
-## Open a Terminal and Navigate to the Desktop
+## Open a Terminal/Command Prompt and Navigate to the Desktop
 ### 🍏 Mac
 * Open a Terminal by pressing `⌘ + SPACE`, typing `terminal`, and pressing `ENTER`
 * A Terminal should pop up in the home directory (denoted by a `~`)
     * If not in the home directory, in the Terminal, type `cd ~` and press `ENTER` to **c**hange **d**irectory to the home directory
 * In the Terminal, type `cd Desktop` and press `ENTER`
 ### 🤷‍♂️ Windows
-* TODO
+* Open a Command Prompt by pressing `⊞ Win`, type `cmd`, and pressing `Enter`
+* A Command Prompt should pop up in the home directory (mine is `C:\Users\jbern`)
+* In the Command Prompt, type `cd Desktop` and press `ENTER`
 
 ## Install Git
 ### 🍏 Mac
@@ -23,7 +40,21 @@ It will be easier to read the course webpage in "light mode" (black text on whit
 * Install Git
     * In the Terminal, type `brew install git` and press `ENTER`
 ### 🤷‍♂️ Windows
-* TODO
+* [Download Installer](https://github.com/git-for-windows/git/releases/download/v2.46.0.windows.1/Git-2.46.0-64-bit.exe)
+* Open the downloaded file (it can be found by clicking the ⬇️ button at the right-top corner of Edge)
+* You may get a `User Account Control` popup
+    * Press 'Yes'
+* Click `Next`
+* Click `Next`
+* `Select Components` window
+    * Uncheck all boxes
+* Click `Next`
+* Click `Next`
+* `Choosing the default editor used by Git` window
+    * Choose `Use Notepad as Git's default editor`
+* Mash `Next`/`Install` until it starts actually installing
+* Congratulations, you have installed Git
+* NOTE: To do the next step, you will need to close the Command Prompt and reopen it (you will need to `cd Desktop` again) 🤷‍♂️
 
 ## Clone The Codebase
 * In the Terminal at the Desktop (please make sure you're in the Desktop folder), type `git clone https://github.com/james-bern/CS136.git` and press `ENTER`
@@ -31,7 +62,7 @@ It will be easier to read the course webpage in "light mode" (black text on whit
 ## Uninstall Java
 Uninstall any versions of Java already on your computer.
 * Open a Terminal and run `java -version`
-* **If you get an error (command java not found):** You have no Java! Please continue to the next step 🙂👍
+* **If you get an error (command java not found or similar):** You have no Java! Please continue to the next step 🙂👍
 * **If a recent-ish Java version (e.g., Java 17) is installed:** This is actually probably fine. Continue to the next step 🙂👍
 * **If an ancient Java version (e.g., 1.8) is installed:** We need to uninstall Java!
     * **Windows:** Press `⊞ Win`, type `add or remove programs`, and press `Enter`; Uninstall Java
@@ -42,7 +73,7 @@ Uninstall any versions of Java already on your computer.
         sudo rm -rf /Library/Application\ Support/Oracle/Java/
         sudo rm -rf /Library/Java/JavaVirtualMachines
         ```
-## Install Eclipse
+## Installing and Opening Eclipse
 ### 🍏 Mac
 * Download the right Eclipse 2021-12-R installer for your Mac
     * Click the Apple icon at the top left of your screen -> ```About This Mac```
@@ -50,25 +81,33 @@ Uninstall any versions of Java already on your computer.
         * [Intel Download Link](https://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/2021-12/R/eclipse-java-2021-12-R-macosx-cocoa-x86_64.dmg)
 * Double-click the downloaded file (it can be found by clicking the ⬇️ button at the right-top corner of Safari)
 * A Finder window should pop up
-* Click and drag Eclipse (🔮) into the Applications shortcut (📁)
-* Close the Finder window by clicking the red x (❌)
+* Click and drag Eclipse (🔮) into the Applications shortcut (📁) to install Eclipse
+* Click the red x (❌) to close the Finder window by c
 * There Eclipse installer (⬜️) is still on your Desktop; eject it by right clicking its icon and pressing `Eject "Eclipse"`
-* Open Eclipse by pressing `⌘ + SPACE`, typing `eclipse`, and pressing `ENTER`
+* Press `⌘ + SPACE`, type `eclipse`, and press `ENTER` to open Eclipse
+
+### 🤷‍♂️ Windows
+* [Download Zip Folder](https://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/2021-12/R/eclipse-java-2021-12-R-win32-x86_64.zip)
+* Open the downloaded file (it can be found by clicking the ⬇️ button at the right-top corner of Edge)
+* Click `Extract all`
+* Make sure `Show extracted files when complete` box is checked
+* Click `Extract`
+* The unzipped folder should pop up
+* Click and drag the inner `eclipse` folder to your `Desktop`
+* Close the `File Explorer` window
+* Double-click the `eclipse` folder to open it
+* Hold the `ALT` key and drag `eclipse.exe` onto your `Desktop` to make a desktop shortcut
+* Close the `File Explorer` window
+* Double-click `eclipse.exe - Shortcut` to open Eclipse
+
+## Launching Eclipse
 * A window titled `Eclipse IDE Launcher` should pop up
 * Check the box for `Use this as default and do not ask again`
 * Press `Launch`
-
-### 🤷‍♂️ Windows
-* [Download Link](https://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/2021-12/R/eclipse-java-2021-12-R-win32-x86_64.zip)
-* TODO: unzip
-* TODO: put shortcut on desktop
-* TODO: check box to not see popup again and use default workspace
-* TODO: check box to not switch to the Debug Perspective and use current perspective
-* TODO: consider updateCow.bat
-* TODO: install git
-* TODO: git clone CS136
-* TODO: customize perspective (package explorer, console, variables, debug, and current document)
-
+* A webpage may open (for...some reason)
+    * Close it
+* Close the `Welcome` pane
+* IMPORTANT: Never update Eclipse
 
 ## Open Project
 * In Eclipse, `File` -> `Open Projects from File System...`
@@ -86,16 +125,22 @@ Uninstall any versions of Java already on your computer.
 * Press the keyboard shortcut (something involving `F11`)
 * IMPORTANT: If Eclipse ever offers to switch its Perspective automatically, say NO 🙅‍♂️
 * IMPORTANT: If Eclipse ever offers to save your file before running, say YES 🙆‍♂️
+* IMPORTANT: If Eclipse wants say it needs to go around your firewall, ALLOW 🙂👍
 * Amuse yourself with a rousing game of Tic Tac Toe
 
 ## Configure Eclipse
 * Disable Content Assist Auto Activation
-    * `Eclipse` -> `Settings...` -> `Java` -> `Editor` -> `Content Assist`
+    * Open the settings
+        * 🍏 `Eclipse` -> `Settings...` -> click `>` by `Java` -> click `>` by `Editor` -> `Content Assist`
+        * 🤷‍♂️ `Window` -> `Preferences` -> click `>` by `Java` -> click `>` by `Editor` -> `Content Assist`
     * Uncheck the box for `Enable auto activation`
     * Press `Apply and Close`
 * Make your Eclipse looks like this (you will need to spend ~5-10 minutes with dragging the panes around):
-    * NOTE: If you don't already have `Variables`, you can add it with `Window` -> `Show View` -> `Variables`
-    * NOTE: You may need to drag the `Problem` pane's `Description` column separator over to the right to see anything.
+    * NOTE: If you don't already have the `Variables` and `Debug` panes, you can add them with something like...
+        * 🍏 `Window` -> `Show View` -> `Variables`
+        * 🤷‍♂️ `Window` -> `Show View` -> click `>` by `Debug` -> `Variables` -> `Open`
+    * NOTE: If you don't already have the `Console` pane, try `Window` -> `Show View` -> `Console`
+    * 🍏 NOTE: You may need to drag the `Problem` pane's `Description` column separator over to the right to see anything.
     * NOTE: There is a `Maximize` button on the right-top (looks kinda like 💾) that will make the text editor bigger. Use `Restore` (⧉) to go back. 
 
 ![image](https://github.com/user-attachments/assets/a2f2bc1d-c003-4d56-818b-cb3d6e967d21)
@@ -134,8 +179,7 @@ Uninstall any versions of Java already on your computer.
     * NOTE: You will need to click on `main() is throwing`
 
 ![image](https://github.com/user-attachments/assets/3e49c198-add1-4a09-b3a9-d3d9471978fd)
-
-* Press the red square (🟥) to terminate the debugging session
+* Press the `Resume` button (yellow and green icon kinda like ⏯️) to crash the program (and terminate the debugging session)
 * Replace `0` with `6`
 * Run again
 
@@ -145,8 +189,7 @@ Uninstall any versions of Java already on your computer.
     * NOTE: A message will also be printed to the `Console`.
 
 ![image](https://github.com/user-attachments/assets/04b2c58b-3d4f-425c-b331-30f2d31bb0d6)
-
-* Press the red square (🟥) to terminate the debugging session
+* Press the `Resume` button (yellow and green icon kinda like ⏯️) to crash the program (and terminate the debugging session)
 * Replace `5` with `4`
 * Run again
 
