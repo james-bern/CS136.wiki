@@ -14,7 +14,7 @@
 
 | Week | Homework | Slides | 👨‍🏫 &nbsp; Mon    | 🧙+👩‍🔬 Wed    | 👨‍🔬 &nbsp; Thu     | 🦉✨ Fri     | Tutorial |
 | :--: | :--:   |  :--:   |  :--:    |  :--: | :--:  | :--: |  :--: |
-| **00** | [Hello Java](HW00) | [types & scope](http://mozilla.github.com/pdf.js/web/viewer.html?url=file=https://github.com/james-bern/CS136/wiki/slides/Week00.pdf) |    🇺🇸|     🌞 |    🌞  |    Sep06 | [Setup](Tut00) |
+| **00** | [Hello Java](HW00) | [types & scope](http://mozilla.github.com/pdf.js/web/viewer.html?url=https://github.com/james-bern/CS136/wiki/slides/Week00.pdf) |    🇺🇸|     🌞 |    🌞  |    Sep06 | [Setup](Tut00) |
 | **01** | [Mini Game](HW01) | [control flow](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/Week01.pdf) | Sep09 | Sep11 | Sep12 |    Sep13 | [Debugging](Tut01) |
 | **02** | [Text Box](HW02) | [arrays](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/Week02.pdf) | Sep16 | Sep18 | Sep19 |    Sep20 | [Game of Life](Tut02) |
 | **03** | [Twin-Stick](HW03) | [classes](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/Week03.pdf) | Sep23 | Sep25 | Sep28 |    Sep27 | [](Tut03) |
