@@ -129,12 +129,19 @@ Uninstall any versions of Java already on your computer.
 * Amuse yourself with a rousing game of Tic Tac Toe
 
 ## Configure Eclipse
+* Open the Preferences
+    * 🍏 `Eclipse` -> `Settings...`
+    * 🤷‍♂️ `Window` -> `Preferences`
 * Disable Content Assist Auto Activation
-    * Open the settings
-        * 🍏 `Eclipse` -> `Settings...` -> click `>` by `Java` -> click `>` by `Editor` -> `Content Assist`
-        * 🤷‍♂️ `Window` -> `Preferences` -> click `>` by `Java` -> click `>` by `Editor` -> `Content Assist`
+    * `Java` -> `Editor` -> `Content Assist`
+        * NOTE: You will need to click the `>`'s to drop down the menus
     * Uncheck the box for `Enable auto activation`
-    * Press `Apply and Close`
+* Disable Initial Folding
+    * `Java` -> `Editor` -> `Folding`
+    * Make sure `Enable folding` is checked (leave it alone)
+    * Make sure all other boxes are unchecked (you should have to uncheck two boxes)
+* Close the Preferences
+    * Press Preferences
 * Make your Eclipse looks like this (you will need to spend ~5-10 minutes with dragging the panes around):
     * NOTE: If you don't already have the `Variables` and `Debug` panes, you can add them with something like...
         * 🍏 `Window` -> `Show View` -> `Variables`
