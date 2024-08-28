@@ -126,9 +126,9 @@ Uninstall any versions of Java already on your computer.
 * In `Package Explorer` on the left...
     * Click the `>` next to `CS136`
     * Click the `>` next to `(default package)`
-    * Double-click `Hello136.java`
+    * Double-click `HelloCow.java`
 
-## Run Hello136 (in the Debugger)
+## Run HelloCow (in the Debugger)
 * Find the keyboard shortcut for `Run` -> `Debug`
 * Press the keyboard shortcut (something involving `F11`)
 * IMPORTANT: If Eclipse ever offers to switch its Perspective automatically, say NO 🙅‍♂️
