@@ -1,7 +1,6 @@
 ![image](https://github.com/user-attachments/assets/e60fbb63-5633-45b5-a4e3-e3992a38e302)
 
 # README
-⚠️⚠️⚠️ **NOTE: If you are working on a Lab Machine, please skip to [Here](https://github.com/james-bern/CS136/wiki/Tut00#clone-the-codebase).**
 
 This tutorial will set you up to write code in CS136.
 It will also fill in gaps in your knowledge of computer basics.
@@ -33,18 +32,7 @@ Take your time; feel free to ask questions. 🙂👍
 ## How to right click on a Macbook
 - Click the trackpad with two fingers
 
-
-# Basic Setup (NOT Necessary on Lab Machines)
-
-## Put GitHub into Light Mode
-It will be easier to read the course webpage in "light mode" (black text on white background).
-* **Option A (easier):** Set you system theme to a light mode
-    * 🍏 Mac: Press `⌘ + SPACE` type `Appearance` and press `Enter`; select a light theme.
-    * 🤷‍♂️ Windows: Press `⊞ Win`, type `Turn on light mode systemwide`, and press `Enter`; select `Light`
-* **Option B:** Change theme of Github only.
-    * Log in to Github (make an account if you don't already have one) and click the circular icon in the top right -> `Settings` -> `Appearance`; set `Theme mode` to `Single theme` and select `Light default`.
-
-## Open a Terminal/Command Prompt and Navigate to the Desktop
+## How to open a Terminal/Command Prompt and Navigate to the Desktop
 
 ### 🍏 Mac
 * Open a Terminal by pressing `⌘ + SPACE`, typing `terminal`, and pressing `ENTER`
@@ -56,6 +44,18 @@ It will be easier to read the course webpage in "light mode" (black text on whit
 * Open a Command Prompt by pressing `⊞ Win`, type `cmd`, and pressing `Enter`
 * A Command Prompt should pop up in the home directory (mine is `C:\Users\jbern`)
 * In the Command Prompt, type `cd Desktop` and press `ENTER`
+
+## How to Put GitHub into Light Mode
+It will be easier to read the course webpage in "light mode" (black text on white background).
+* **Option A (easier):** Set you system theme to a light mode
+    * 🍏 Mac: Press `⌘ + SPACE` type `Appearance` and press `Enter`; select a light theme.
+    * 🤷‍♂️ Windows: Press `⊞ Win`, type `Turn on light mode systemwide`, and press `Enter`; select `Light`
+* **Option B:** Change theme of Github only.
+    * Log in to Github (make an account if you don't already have one) and click the circular icon in the top right -> `Settings` -> `Appearance`; set `Theme mode` to `Single theme` and select `Light default`.
+
+# Basic Setup (NOT Necessary on Lab Machines)
+
+🧑‍🔬 **NOTE: If you are working on a Lab Machine, please skip to [Clone the Codebase](https://github.com/james-bern/CS136/wiki/Tut00#clone-the-codebase).**
 
 ## Install Git
 
@@ -97,16 +97,8 @@ Uninstall any versions of Java already on your computer.
         sudo rm -rf /Library/Java/JavaVirtualMachines
         ```
 
-# Clone The Codebase
-* Open a Terminal
-* Navigate to the Desktop
-* Type `git clone https://github.com/james-bern/CS136.git`
-* Press `ENTER`
-
-# Eclipse Setup
-
-## Installing and Opening Eclipse
-### 🍏 Mac
+# Eclipse Install
+## 🍏 Mac
 * Download the right Eclipse 2021-12-R installer for your Mac
     * Click the Apple icon at the top left of your screen -> ```About This Mac```
         * [M1 or M2 Download Link](https://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/2021-12/R/eclipse-java-2021-12-R-macosx-cocoa-aarch64.dmg)
@@ -116,9 +108,8 @@ Uninstall any versions of Java already on your computer.
 * Click and drag Eclipse (🔮) into the Applications shortcut (📁) to install Eclipse
 * Click the red x (❌) to close the Finder window by c
 * There Eclipse installer (⬜️) is still on your Desktop; eject it by right clicking its icon and pressing `Eject "Eclipse"`
-* Press `⌘ + SPACE`, type `eclipse`, and press `ENTER` to open Eclipse
 
-### 🤷‍♂️ Windows
+## 🤷‍♂️ Windows
 * [Download Zip Folder](https://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/2021-12/R/eclipse-java-2021-12-R-win32-x86_64.zip)
 * Open the downloaded file (it can be found by clicking the ⬇️ button at the right-top corner of Edge)
 * Click `Extract all`
@@ -130,10 +121,18 @@ Uninstall any versions of Java already on your computer.
 * Double-click the `eclipse` folder to open it
 * Hold the `ALT` key and drag `eclipse.exe` onto your `Desktop` to make a desktop shortcut
 * Close the `File Explorer` window
-* Double-click `eclipse.exe - Shortcut` to open Eclipse
 
-## Launching Eclipse
+# Clone The Codebase
+* Open a Terminal
+* Navigate to the Desktop
+* Type `git clone https://github.com/james-bern/CS136.git`
+* Press `ENTER`
+
+# Launch Eclipse
 * ⚠️ **IMPORTANT:** Never update Eclipse
+* Open Eclipse
+    * 🍏 Press `⌘ + SPACE`, type `eclipse`, and press `ENTER` to open Eclipse
+    * 🤷‍♂️ Double-click `eclipse.exe - Shortcut` to open Eclipse
 * A window titled `Eclipse IDE Launcher` should pop up
 * Check the box for `Use this as default and do not ask again`
 * Press `Launch`
