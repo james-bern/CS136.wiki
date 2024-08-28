@@ -16,6 +16,10 @@
 - Press `CONTROL + V` to paste
 - NOTE: There is also `CONTROL + X` to "cut," which copies the text and deletes it
 
+## How to right click on a Macbook
+- Click the trackpad with two fingers
+
+
 # Setup
 
 ## Put GitHub into Light Mode
