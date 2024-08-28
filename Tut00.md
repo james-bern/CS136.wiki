@@ -133,8 +133,9 @@ Uninstall any versions of Java already on your computer.
     * Double-click `HelloCow.java`
 
 ## Run HelloCow (in the Debugger)
-* ⚠️ **IMPORTANT:** If Eclipse ever offers to switch its Perspective automatically, say NO 🙅‍♂️
-* ⚠️ **IMPORTANT:** If Eclipse ever offers to save your file before running, say YES 🙆‍♂️
+* ⚠️ **IMPORTANT:** If Eclipse ever offers to switch its Perspective automatically, check `Remember my decision` and say NO 🙅‍♂️
+    - If you mess this (or any other stuff) up, just lemme know 🙂👍
+* ⚠️ **IMPORTANT:** If Eclipse ever offers to save your file before running, check `Remember my decision` and say YES 🙆‍♂️
 * ⚠️ **IMPORTANT:** If Eclipse wants say it needs to go around your firewall, ALLOW 🙂👍
 * **Option A:** Press the `Debug` button (🪲)
 * **Option B:** Press the keyboard shortcut for `Debug`
