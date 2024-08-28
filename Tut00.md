@@ -1,8 +1,8 @@
-<img width="360" alt="image" src="https://github.com/user-attachments/assets/9855abb0-9628-4fdf-9b2d-939a5d717e61">
+``<img width="360" alt="image" src="https://github.com/user-attachments/assets/9855abb0-9628-4fdf-9b2d-939a5d717e61">
 
 # README
 
-This tutorial will set you up to write code in CS136.
+This tutorial will get you ready to code.
 It will also fill in gaps in your knowledge of computer basics.
 Take your time; feel free to ask questions. 🙂👍
 
