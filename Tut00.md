@@ -5,7 +5,7 @@ This tutorial will set you up to write code in CS136.
 It will also fill in gaps in your knowledge of computer basics.
 Take your time; feel free to ask questions. 🙂👍
 
-NOTE: If you are working on a Lab Machine, skip to [Here]()
+⚠️⚠️⚠️ **NOTE: If you are working on a Lab Machine, please skip to [Here](https://github.com/james-bern/CS136/wiki/Tut00#clone-the-codebase).**
 
 ## Definitions
 - A **window** is made up of **[panes](https://en.wikipedia.org/wiki/Paned_window_%28computing%29)**
