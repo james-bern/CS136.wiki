@@ -1,3 +1,5 @@
+![image](https://github.com/user-attachments/assets/e60fbb63-5633-45b5-a4e3-e3992a38e302)
+
 # Background
 ## Definitions
 - A **window** is made up of **[panes](https://en.wikipedia.org/wiki/Paned_window_%28computing%29)**
