@@ -1,7 +1,5 @@
 ![image](https://github.com/user-attachments/assets/e60fbb63-5633-45b5-a4e3-e3992a38e302)
 
-TODO: tell mac shell script to run in that folder
-
 # README
 This tutorial will set you up to write code in CS136.
 It will also fill in gaps in your knowledge of computer basics.
