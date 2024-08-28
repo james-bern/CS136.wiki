@@ -34,7 +34,7 @@ Take your time; feel free to ask questions. 🙂👍
 - Click the trackpad with two fingers
 
 
-# Github, Git, and Java
+# Basic Setup (NOT Necessary on Lab Machines)
 
 ## Put GitHub into Light Mode
 It will be easier to read the course webpage in "light mode" (black text on white background).
@@ -82,9 +82,6 @@ It will be easier to read the course webpage in "light mode" (black text on whit
 * Congratulations, you have installed Git
 * NOTE: To do the next step, you will need to close the Command Prompt and reopen it (you will need to `cd Desktop` again) 🤷‍♂️
 
-## Clone The Codebase
-* In the Terminal at the Desktop (please make sure you're in the Desktop folder), type `git clone https://github.com/james-bern/CS136.git` and press `ENTER`
-
 ## Uninstall Java
 Uninstall any versions of Java already on your computer.
 * Open a Terminal and run `java -version`
@@ -99,6 +96,12 @@ Uninstall any versions of Java already on your computer.
         sudo rm -rf /Library/Application\ Support/Oracle/Java/
         sudo rm -rf /Library/Java/JavaVirtualMachines
         ```
+
+# Clone The Codebase
+* Open a Terminal
+* Navigate to the Desktop
+* Type `git clone https://github.com/james-bern/CS136.git`
+* Press `ENTER`
 
 # Eclipse Setup
 
