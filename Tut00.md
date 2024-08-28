@@ -97,7 +97,7 @@ Uninstall any versions of Java already on your computer.
         sudo rm -rf /Library/Java/JavaVirtualMachines
         ```
 
-# Eclipse Install
+# Install Eclipse
 ## 🍏 Mac
 * Download the right Eclipse 2021-12-R installer for your Mac
     * Click the Apple icon at the top left of your screen -> ```About This Mac```
