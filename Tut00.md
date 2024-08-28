@@ -129,7 +129,9 @@ Uninstall any versions of Java already on your computer.
     * Double-click `HelloCow.java`
 
 ## Run HelloCow (in the Debugger)
-* Find the keyboard shortcut for `Run` -> `Debug`
+* **Option A:** Press the `Debug` button (🪲)
+* **Option B:** Press the keyboard shortcut for `Debug`
+    * NOTE: You can find it in the top menu under `Run` -> `Debug`
     * NOTE: On a laptop, you may `F11` may actually be `Fn + F11`
 * Press the keyboard shortcut (something involving `F11`)
 * IMPORTANT: If Eclipse ever offers to switch its Perspective automatically, say NO 🙅‍♂️
