@@ -189,7 +189,7 @@ Uninstall any versions of Java already on your computer.
 
 ![image](https://github.com/user-attachments/assets/a2f2bc1d-c003-4d56-818b-cb3d6e967d21)
 
-# Eclipse Tutorial
+# How to use Eclipse
 
 ## Create HW00.java
 * In the `Project Explorer`, right click `CS136` and press `New` -> `File`
