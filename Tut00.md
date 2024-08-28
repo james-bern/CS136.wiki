@@ -1,6 +1,6 @@
 # Background
 ## Definitions
-- A **window** is made up of **panes**
+- A **window** is made up of **[panes](https://en.wikipedia.org/wiki/Paned_window_%28computing%29)**
 
 ## How to copy and paste
 
