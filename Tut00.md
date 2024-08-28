@@ -53,7 +53,7 @@ It will be easier to read the course webpage in "light mode" (black text on whit
 * **Option B:** Change theme of Github only.
     * Log in to Github (make an account if you don't already have one) and click the circular icon in the top right -> `Settings` -> `Appearance`; set `Theme mode` to `Single theme` and select `Light default`.
 
-# Basic Setup (NOT Necessary on Lab Machines)
+# Misc Setup
 
 🧑‍🔬 **NOTE: If you are working on a Lab Machine, please skip to [Clone the Codebase](https://github.com/james-bern/CS136/wiki/Tut00#clone-the-codebase).**
 
