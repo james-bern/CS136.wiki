@@ -1,10 +1,10 @@
 ![image](https://github.com/user-attachments/assets/e60fbb63-5633-45b5-a4e3-e3992a38e302)
 
+# README
 This tutorial will set you up to write code in CS136.
 It will also fill in gaps in your knowledge of computer basics.
 Take your time; feel free to ask questions. 🙂👍
 
-# Background
 ## Definitions
 - A **window** is made up of **[panes](https://en.wikipedia.org/wiki/Paned_window_%28computing%29)**
 - A **[GUI](https://en.wikipedia.org/wiki/Graphical_user_interface)** (pronounced "gooey") lets you interact with a computer program using the mouse (includes checkboxes, buttons, icons, etc.)
@@ -32,7 +32,7 @@ Take your time; feel free to ask questions. 🙂👍
 - Click the trackpad with two fingers
 
 
-# Setup
+# Github, Git, and Java
 
 ## Put GitHub into Light Mode
 It will be easier to read the course webpage in "light mode" (black text on white background).
@@ -97,6 +97,9 @@ Uninstall any versions of Java already on your computer.
         sudo rm -rf /Library/Application\ Support/Oracle/Java/
         sudo rm -rf /Library/Java/JavaVirtualMachines
         ```
+
+# Eclipse Setup
+
 ## Installing and Opening Eclipse
 ### 🍏 Mac
 * Download the right Eclipse 2021-12-R installer for your Mac
@@ -182,8 +185,9 @@ Uninstall any versions of Java already on your computer.
 
 ![image](https://github.com/user-attachments/assets/a2f2bc1d-c003-4d56-818b-cb3d6e967d21)
 
-## Start Working on HW00
-### Create HW00.java
+# Eclipse Tutorial
+
+## Create HW00.java
 * In the `Project Explorer`, right click `CS136` and press `New` -> `File`
 * Type `HW00.java`
 * Press `Finish`
@@ -194,14 +198,14 @@ Uninstall any versions of Java already on your computer.
     * 🍏 `⌘ + V`
     * 🤷‍♂️ `CONTROL + V`
 
-### Auto-Indent the Starter Code (you want usually have to do this), by clicking inside of HW00.java and pressing
+## Auto-Indent the Starter Code (you want usually have to do this), by clicking inside of HW00.java and pressing
 * 🍏 `⌘ + A` (select all) then `⌘ + I` (auto indent)
 * 🤷‍♂️ `CONTROL + A` then `CONTROL + I`
 
-### Run the Starter Code
+## Run the Starter Code
 * Run HW00 by pressing the bug (🪲) or your computer's `F11` hotkey combination that you looked up earlier
 
-### Compile Error
+## Compile Error
 * You should get an `Errors in Workspace` popup
 * Press `Cancel`
 * Verify that you can read the compile error (missing semicolon) in the `Problems` pane like this:
@@ -211,7 +215,7 @@ Uninstall any versions of Java already on your computer.
 * Add the missing semicolon
 * Run again
 
-### Runtime Error
+## Runtime Error
 * Read the runtime error (divide by zero) in the `Variables` pane like this:
     * NOTE: You will need to click on `main() is throwing`
 
@@ -220,7 +224,7 @@ Uninstall any versions of Java already on your computer.
 * Replace `0` with `6`
 * Run again
 
-### Assert Error
+## Assert Error
 * Read the assert error (`2 + 2 == 5`) in the `Debug` pane like this:
     * NOTE: You will need to click one call below the `ASSERT(...)` call in the stack trace
     * NOTE: A message will also be printed to the `Console`.
@@ -230,12 +234,12 @@ Uninstall any versions of Java already on your computer.
 * Replace `5` with `4`
 * Run again
 
-### Console Message
+## Console Message
 * Read the console message (`7`) in the `Console` pane like this:
 
 ![image](https://github.com/user-attachments/assets/16e02d30-a2fa-4fc3-8c0f-170701b211d8)
 
-### Warning
+## Warning
 * Read the warning (`Comparing identical expressions`) in the `Problems` pane like this:
 
 ![image](https://github.com/user-attachments/assets/19406357-ff0b-4f75-ba96-897b8dc9ebea)
