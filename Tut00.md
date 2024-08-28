@@ -109,13 +109,13 @@ Uninstall any versions of Java already on your computer.
 * Double-click `eclipse.exe - Shortcut` to open Eclipse
 
 ## Launching Eclipse
+* ⚠️ **IMPORTANT:** Never update Eclipse
 * A window titled `Eclipse IDE Launcher` should pop up
 * Check the box for `Use this as default and do not ask again`
 * Press `Launch`
 * A webpage may open (for...some reason)
     * Close it
 * Close the `Welcome` pane
-* IMPORTANT: Never update Eclipse
 
 ## Open Project
 * In Eclipse, `File` -> `Open Projects from File System...`
@@ -129,15 +129,15 @@ Uninstall any versions of Java already on your computer.
     * Double-click `HelloCow.java`
 
 ## Run HelloCow (in the Debugger)
+* ⚠️ **IMPORTANT:** If Eclipse ever offers to switch its Perspective automatically, say NO 🙅‍♂️
+* ⚠️ **IMPORTANT:** If Eclipse ever offers to save your file before running, say YES 🙆‍♂️
+* ⚠️ **IMPORTANT:** If Eclipse wants say it needs to go around your firewall, ALLOW 🙂👍
 * **Option A:** Press the `Debug` button (🪲)
 * **Option B:** Press the keyboard shortcut for `Debug`
     * NOTE: You can find it in the top menu under `Run` -> `Debug`
     * NOTE: On a laptop, you may `F11` may actually be `Fn + F11`
 * Press the keyboard shortcut (something involving `F11`)
-* IMPORTANT: If Eclipse ever offers to switch its Perspective automatically, say NO 🙅‍♂️
-* IMPORTANT: If Eclipse ever offers to save your file before running, say YES 🙆‍♂️
-* IMPORTANT: If Eclipse wants say it needs to go around your firewall, ALLOW 🙂👍
-* Amuse yourself with a rousing game of Tic Tac Toe
+* 🥳 Amuse yourself with a rousing game of Tic Tac Toe
 
 ## Configure Eclipse Prefences
 * Open the Preferences
