@@ -170,7 +170,7 @@ Uninstall any versions of Java already on your computer.
 * In the `Project Explorer`, right click `CS136` and press `New` -> `File`
 * Type `HW00.java`
 * Press `Finish`
-* Open the [HW00](HW00) page from the menu on the right
+* Open [HW00](HW00) in a new window or tab (right-click on the link for options)
 * Scroll down to the Starter Code
 * Copy the Starter Code by pressing the button in its right-top corner (⧉)
 * Paste the Starter Code into HW00.java by clicking inside of HW00.java and pressing...
