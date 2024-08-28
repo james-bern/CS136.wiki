@@ -1,4 +1,4 @@
-![image](https://github.com/user-attachments/assets/e60fbb63-5633-45b5-a4e3-e3992a38e302)
+<img width="360" alt="image" src="https://github.com/user-attachments/assets/e9686364-da32-425b-b6fd-aef920a2ede1">
 
 # README
 
