@@ -151,8 +151,7 @@ Uninstall any versions of Java already on your computer.
     * `Java` -> `Editor` -> `Folding`
     * Make sure `Enable folding` is checked (leave it alone)
     * Make sure all other boxes are unchecked (you should have to uncheck two boxes)
-* Close the Preferences
-    * Press Preferences
+* Press `Apply and Close`
 
 ## Configure Eclipse Panes
 
