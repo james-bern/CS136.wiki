@@ -1,6 +1,12 @@
 # Background
 ## Definitions
 - A **window** is made up of **[panes](https://en.wikipedia.org/wiki/Paned_window_%28computing%29)**
+- A **[GUI](https://en.wikipedia.org/wiki/Graphical_user_interface)** (pronounced "gooey") lets you interact with a computer program using the mouse (includes checkboxes, buttons, icons, etc.)
+    - Most programs you use have a GUI, but some, like the Terminal/Command Prompt, do not
+- A **[text editor](https://en.wikipedia.org/wiki/Text_editor)** lets you edit text
+- A **[debugger](https://en.wikipedia.org/wiki/Debugger)** helps you find bugs in your code
+    - A "graphical debugger" has a GUI, and is usually a lot easier to use than a pure "command-line debugger"
+- An **[IDE](https://en.wikipedia.org/wiki/Integrated_development_environment)** is a text editor plus other stuff (debugger, etc.)
 
 ## How to copy and paste
 
