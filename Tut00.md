@@ -154,7 +154,7 @@ Uninstall any versions of Java already on your computer.
 * ⚠️ **IMPORTANT:** If Eclipse ever offers to switch its Perspective automatically, check `Remember my decision` and say NO 🙅
     - If you mess this (or any other stuff) up, just lemme know 🙂👍
 * ⚠️ **IMPORTANT:** If Eclipse ever offers to save your file before running, check `Remember my decision` and say YES 🙆
-* ⚠️ **IMPORTANT:** If Eclipse wants say it needs to go around your firewall, ALLOW 🙂👍
+* ⚠️ **IMPORTANT:** If Eclipse wants say it needs to go around your firewall, ALLOW 🙆
 * **Option A:** Press the `Debug` button (🪲)
 * **Option B:** Press the keyboard shortcut for `Debug`
     * NOTE: You can find it in the top menu under `Run` -> `Debug`
