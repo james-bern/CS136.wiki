@@ -4,7 +4,7 @@
 
 * This tutorial will get you ready to code.
 * It will also fill in gaps in your knowledge of computer basics.
-* NOTE: Take your time; feel free to ask questions. If you have problems feel free to email Jim and/or we'll fix them together on the first day of class. 🙂👍
+* NOTE: Take your time; feel free to ask questions. If you have problems feel free to email Jim or we can fix them together on the first day of class. 🙂👍
 
 ## Definitions
 - A **window** is made up of **[panes](https://en.wikipedia.org/wiki/Paned_window_%28computing%29)**
