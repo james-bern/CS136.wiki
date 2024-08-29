@@ -7,7 +7,7 @@
 * NOTE: If you have any problems feel free to email Jim or we can fix them together on the first day of class 🙂👍
 
 ## Definitions
-- A **window** is made up of **[panes](https://en.wikipedia.org/wiki/Paned_window_%28computing%29)**
+- A **[window](https://en.wikipedia.org/wiki/Window_(computing))** is made up of **[panes](https://en.wikipedia.org/wiki/Paned_window_%28computing%29)**
 - A **[GUI](https://en.wikipedia.org/wiki/Graphical_user_interface)** (pronounced "gooey") lets you interact with a computer program using the mouse (includes checkboxes, buttons, icons, etc.)
     - Most programs you use have a GUI, but some, like the Terminal/Command Prompt, do not
 - A **[text editor](https://en.wikipedia.org/wiki/Text_editor)** lets you edit text
