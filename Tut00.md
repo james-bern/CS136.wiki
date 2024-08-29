@@ -80,7 +80,6 @@ It will be easier to read the course webpage in "light mode" (black text on whit
     * Choose `Use Notepad as Git's default editor`
 * Mash `Next`/`Install` until it starts actually installing
 * Congratulations, you have installed Git
-* NOTE: To do the next step, you will need to close the Command Prompt and reopen it (you will need to `cd Desktop` again) 🤷‍♂️
 
 ## Uninstall Java
 Uninstall any versions of Java already on your computer.
@@ -123,7 +122,7 @@ Uninstall any versions of Java already on your computer.
 * Close the `File Explorer` window
 
 # Clone The Codebase
-* Open a Terminal
+* Open a new Terminal
 * Navigate to the Desktop
 * Type `git clone https://github.com/james-bern/CS136.git`
 * Press `ENTER`
