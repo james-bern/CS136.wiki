@@ -105,7 +105,7 @@ Uninstall any versions of Java already on your computer.
 * Double-click the downloaded file (it can be found by clicking the ⬇️ button at the right-top corner of Safari)
 * A Finder window should pop up
 * Click and drag Eclipse (🔮) into the Applications shortcut (📁) to install Eclipse
-* Click the red x (❌) to close the Finder window by c
+* Click the red x (❌) to close the Finder window
 * There Eclipse installer (⬜️) is still on your Desktop; eject it by right clicking its icon and pressing `Eject "Eclipse"`
 
 ## 🤷‍♂️ Windows
