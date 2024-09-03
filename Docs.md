@@ -6,7 +6,7 @@
     - NOTE: do NOT use `byte`, `short`, `long`, or `float`
 
 ## 🖨️ print
-- `PRINT(thing);` is like `System.out.println(thing);` but can actually prints arrays, prints `char`'s like `'A'`, and prints the 0 char like `'\0'`
+- `PRINT(thing);` is like `System.out.println(thing);` but can actually print arrays, prints `char`'s like `'A'`, and prints the null/0 char like `'\0'`
 
 ## 📏 math
 - `Number MIN(Number a, Number b);` returns the lesser of the two arguments (can be `int` or `double`)
