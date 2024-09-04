@@ -63,6 +63,8 @@ It will be easier to read the course webpage in "light mode" (black text on whit
 ### 🍏 Mac
 * Install Homebrew  
     * In the Terminal, type `/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"` and press `ENTER`
+    * Read the bottom of the message that brew prints to your Terminal. 
+        * If there are additional instructions there, follow them as well. 🙂👍
 * Install Git
     * In the Terminal, type `brew install git` and press `ENTER`
 
