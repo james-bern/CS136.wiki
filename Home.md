@@ -39,11 +39,11 @@
 
 ## What to Expect
 * **Final Grade**
-    + 30% Homework
-    + 35% Midterm
-    + 35% Final
+    + 1/3 Homework
+    + 1/3 Midterm
+    + 1/3 Final
 * The **Homework** involves challenging programming in Java.
-    * Homework is graded on an A- (??), A (??), A+ (??) scale.
+    * Homework is graded on an A- (90), A (95), A+ (100) scale.
         * You must finish the A- part before attempting the A, and finish the A part before attempting the A+.
     * You are highly encouraged to collaborate on all homework provided you follow the spirit of the [50 ft rule](http://courses.cms.caltech.edu/cs171/materials/pdfs/50ft_policy.pdf).
     * You may use Google, StackOverflow, GeeksforGeeks, ChatGPT, etc. However, the 50ft rule applies. You are NOT allowed to copy and paste (or transcribe) code from any source or person (unless the code came from me 🙂👍). To make sure you're prepared for the exam, I recommend primarily relying on our official course Documentation. 
