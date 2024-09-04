@@ -1,5 +1,5 @@
-# 🐮 Cow.java
-*Cow.java is a simple Java dialect and game library designed to prepare you to program in C*
+# 🐮 Cow.Java
+*Cow.Java is a simple Java dialect and game library designed to prepare you to program in C*
 
 ## 🆎 primitive types
 - Use `boolean` for truth values, `double` for real numbers, `int` for (signed) integers, and `char` for characters
