@@ -2,7 +2,8 @@
 
 # README
 
-* This somewhat terrifying tutorial will get you ready to code Java in the Eclipse IDE!
+* This somewhat terrifying tutorial will get you ready to code Java in the (relatively) simple Eclipse IDE!
+    * Learning how to use your IDE is a really good time investment 🙂👍
 * We will also fill in some gaps in your knowledge of computer basics
 * NOTE: If you have any problems feel free to email Jim or we can fix them together on the first day of class 🙂👍
 
