@@ -72,6 +72,7 @@ Simple drawing functions.
 - `void drawLine(double x1, double y1, double x2, double y2, Color color, double thickness);` draws a line connecting $(x_1, y_1)$ and $(x_2, y_2)$; `thickness` is in something like pixels
 - `void drawCircle(double x, double y, double radius, Color color);` draws a circle with center $(x, y)$ and radius $r$
 - `void drawRectangle(double x1, double y1, double x2, double y2, Color color);` draws a rectangle with corners $(x_1, y_1)$ and $(x_2, y_2)$
+- `void drawTriangle(double x1, double y1, double x2, double y2, double x3, double y3, Color color);` draws a triangle with vertices $(x_1, y_1)$, $(x_2, y_2)$ and $(x_3, y_3)$
 - NOTE: The style arguments `color` and `thickness` are optional (they default to BLACK and a reasonable thickness).
 
 ## 🎨 color
