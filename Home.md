@@ -17,7 +17,7 @@
 | **00** | [Hello Java](HW00) | [types & scope](https://docs.google.com/viewer?url=https://raw.githubusercontent.com/james-bern/CS136-SLIDES/main/Week00.pdf) |    🇺🇸|     🌞 |    🌞  |    Sep06 | [Setup](Tut00) |
 | **01** | [The Circle](HW01) | [operators, control flow & Cow.Java](https://docs.google.com/viewer?url=https://raw.githubusercontent.com/james-bern/CS136-SLIDES/main/Week01.pdf) | Sep09 | Sep11 | Sep12 |    Sep13 | [Debugging](Tut01) |
 | **02** | [Text Box](HW02) | [arrays](https://docs.google.com/viewer?url=https://raw.githubusercontent.com/james-bern/CS136-SLIDES/main/Week02.pdf) | Sep16 | Sep18 | Sep19 |    Sep20 | [Game of Life](Tut02) |
-| **03** | [Twin-Stick](HW03) | [classes](https://docs.google.com/viewer?url=https://raw.githubusercontent.com/james-bern/CS136-SLIDES/main/Week03.pdf) | Sep23 | Sep25 | Sep26 |    Sep27 | [](Tut03) |
+| **03** | [Twin-Stick](HW03) | [functions & classes](https://docs.google.com/viewer?url=https://raw.githubusercontent.com/james-bern/CS136-SLIDES/main/Week03.pdf) | Sep23 | Sep25 | Sep26 |    Sep27 | [](Tut03) |
 | **04** | [Flip Book](HW04) | [array lists](https://docs.google.com/viewer?url=https://raw.githubusercontent.com/james-bern/CS136-SLIDES/main/Week04.pdf) | Sep30 | Oct02 | Oct03 | 🏔 | [](Tut04) |
 | **05** | [](HW05) | [midterm review](https://docs.google.com/viewer?url=https://raw.githubusercontent.com/james-bern/CS136-SLIDES/main/Week05.pdf) |    📚 |    ✏️  |    ✏️  | 🏔 | [](https://github.com/james-bern/CS136/wiki/Practice-Exam) |
 | **06** | [PostScript](HW06) | [stacks & queues](https://docs.google.com/viewer?url=https://raw.githubusercontent.com/james-bern/CS136-SLIDES/main/Week06.pdf) | Oct14 | Oct16 | Oct17 | 🏔 | [](Tut06) |
