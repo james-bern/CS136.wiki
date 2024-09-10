@@ -22,7 +22,7 @@
 - `void beginFrame();` can be used to create a game/app with the classic setup-loop structure
 
     ```java
-    class ExampleApp extends Cow {
+    class HWXX extends Cow {
         public static void main(String[] arguments) {
 
             // setup
