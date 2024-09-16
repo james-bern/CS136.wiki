@@ -48,7 +48,7 @@
 - `boolean keyReleased(char key);`
 - `boolean keyToggled(char key);` is useful for creating "toggle switches"
     - NOTE: `keyToggled('A')` will be `false` if `A` has never been pressed, `true` if it has been pressed once, `false if it has been pressed twice, ...
-- `boolean keyAnyKeyPressed;` is whether any key was pressed during the previous frame
+- `boolean keyAnyPressed;` is whether any key was pressed during the previous frame
 
 
 ## 🔑 keys
