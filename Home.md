@@ -19,8 +19,8 @@
 | **02** | [Text Box](HW02) | [arrays](https://docs.google.com/viewer?url=https://raw.githubusercontent.com/james-bern/CS136-SLIDES/main/Week02.pdf) | Sep16 | Sep18 | Sep19 |    Sep20 | [Game of Life](Tut02) |
 | **03** | [Twin-Stick](HW03) | [functions & classes](https://docs.google.com/viewer?url=https://raw.githubusercontent.com/james-bern/CS136-SLIDES/main/Week03.pdf) | Sep23 | Sep25 | Sep26 |    Sep27 | [](Tut03) |
 | **04** | [Flip Book](HW04) | [array lists](https://docs.google.com/viewer?url=https://raw.githubusercontent.com/james-bern/CS136-SLIDES/main/Week04.pdf) | Sep30 | Oct02 | Oct03 | 🏔 | [](Tut04) |
-| **05** | [](HW05) | [midterm review](https://docs.google.com/viewer?url=https://raw.githubusercontent.com/james-bern/CS136-SLIDES/main/Week05.pdf) |    📚 |    ✏️  |    ✏️  | 🏔 | [](https://github.com/james-bern/CS136/wiki/Practice-Exam) |
-| **06** | [PostScript](HW06) | [stacks & queues](https://docs.google.com/viewer?url=https://raw.githubusercontent.com/james-bern/CS136-SLIDES/main/Week06.pdf) | Oct14 | Oct16 | Oct17 | 🏔 | [](Tut06) |
+| **05** | [](HW05) | [midterm review](https://docs.google.com/viewer?url=https://raw.githubusercontent.com/james-bern/CS136-SLIDES/main/Week05.pdf) | Oct 07 |  Oct09  | Oct16 | 🏔 | [](https://github.com/james-bern/CS136/wiki/Practice-Exam) |
+| **06** | [PostScript](HW06) | [stacks & queues](https://docs.google.com/viewer?url=https://raw.githubusercontent.com/james-bern/CS136-SLIDES/main/Week06.pdf) | 📚 | ✏️ | ✏️ | 🏔 | [](Tut06) |
 | **07** | [Text Generator](HW07) | [maps](https://docs.google.com/viewer?url=https://raw.githubusercontent.com/james-bern/CS136-SLIDES/main/Week07.pdf) | Oct21 | Oct23 | Oct24 |    Oct25 | [](Tut07) |
 | **08** | [Linked Lists](HW08) | [linked lists](https://docs.google.com/viewer?url=https://raw.githubusercontent.com/james-bern/CS136-SLIDES/main/Week08.pdf) | Oct28 | Oct30 | Oct31 |    Nov01 | [](Tut08) |
 | **09** | [Trie](HW09) | [trees](https://docs.google.com/viewer?url=https://raw.githubusercontent.com/james-bern/CS136-SLIDES/main/Week09.pdf) | Nov04 | Nov05 | Nov07 |    Nov08 | [](Tut09) |
