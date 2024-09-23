@@ -83,7 +83,7 @@ My simple color class. We will just use the constants it provides in our calls t
 - `Color BLACK, BLUE, BROWN, CYAN, GREEN, MAGENTA, ORANGE, PURPLE, RED, YELLOW, WHITE;`
 - `Color colorRainbowSwirl(double time);` is a cyclic rainbow color map.
 
-☠️ If you want to make a new Color object, you can call `new Color(double r, double g, double b)`, where `r`,`g`, and `b` are the red, green, and blue components respectively, and each ranges from 0.0 to 1.0
+☠️ If you want to make a new Color object, you can call `new Color(double red, double green, double blue)`, where each component ranges from 0.0 to 1.0
 
 ## 🖼️ canvas
 - `canvasConfig(double left, double bottom, double right, double top, Color color, int maxDimensionInPixels)`; can be used to set up the canvas coordinate system and size
