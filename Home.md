@@ -4,11 +4,11 @@
 #### [PracticeExamQuestions](Practice-Exam-Questions) &nbsp; [Midterm2023](https://docs.google.com/viewer?url=https://raw.githubusercontent.com/james-bern/CS136-SLIDES/main/Midterm2023.pdf) &nbsp; [Final2023](https://docs.google.com/viewer?url=https://raw.githubusercontent.com/james-bern/CS136-SLIDES/main/Final2023.pdf)
 
 ## Announcements
-* The **midterm exam** will be Wednesday, October 11 2023 in Bronfman Auditorium (NSB B11), with two slots you can choose between:
+* The 1.5 hour **midterm exam** will be Wednesday, October 11 2023 in Bronfman Auditorium (NSB B11), with two slots you can choose between:
     * from 6 - 7:30 pm
     * from 8 - 9:30 pm
     * **Alternate room is TBA; please arrive by 6 pm.** 
-* The **final exam** will be Sunday, December 15, 01:30 PM.
+* The 2 hour **final exam** will be Sunday, December 15, 01:30 PM.
 
 ## Calendar
 * **Homework** is released on Monday and is due on the following **Monday, at 10 pm** in Glow
