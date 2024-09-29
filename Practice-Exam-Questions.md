@@ -1,6 +1,6 @@
 **NOTE:** This page has sample standalone questions to test your knowledge of core concepts and facts. The exams will also test your knowledge of the homework. To prepare for those questions, practice doing (or redoing) the homework independently from scratch.
 
-# Practice Midterm
+# Practice Midterm Questions
 
 ## Week 01
 
@@ -152,7 +152,7 @@
     }
     ```
 
-# Practice Final
+# Practice Final Questions
 
 ## Week 06
 
