@@ -1,3 +1,142 @@
+# 🔨 java.util.*
+*Generic data structures from Java's standard library*
+
+## 💪 ArrayList
+**An automatically-expanding array, aka a stretchy buffer, dynamic array, vector, ... Internally, this is an array.**
+* ⚠️ **Be very careful removing elements from an array list while you are iterating over it!** (If you find yourself wanting to do this, there is probably a different (better) approach!
+* ⚠️ **You can only call `list.set(index, ...);` if `list`'s size is at least `index + 1`.** Otherwise you will get an out of bounds error just like if you have called `array[index] = ...;`
+```java
+class ArrayList<ElementType> {
+    void add(ElementType element); // Adds a new element to the back of the list.
+    void add(int index, ElementType element); // Add (insert) a new element into the list at a specific index.
+    ElementType get(int index); // Get the element at a specific index. Similar to `array[index]`.
+    void set(int index, ElementType element); // Set the element at a specific index. Similar to `array[index] = element;`
+    void remove(int index); // Remove the element at a specific index. NOTE: Careful doing this while iterating over the list!
+    int size(); // Get the number of elements currently in the list.
+    boolean isEmpty(); // Get whether the list is empty (size() == 0).
+}
+```
+
+```java
+ArrayList<String> list = new ArrayList<>();
+PRINT(list);          // []
+list.add("Hello");
+list.add("World");
+PRINT(list);          // [Hello, World]
+list.add(1, "Cruel");
+PRINT(list);          // [Hello, Cruel, World]
+PRINT(list.size());   // 3
+PRINT(list.get(1));   // Cruel
+list.remove(0);
+PRINT(list);          // [Cruel, World]
+list.set(1, "Summer");
+PRINT(list);          // [Cruel, Summer]
+```
+
+## 🥞 Stack
+**A basic stack. Push to the top. Pop from the top. (Peek at the top.) This extends ArrayList (ish).**
+* ⚠️ **I find the output of `PRINT(stack);` very confusing (feels "upside-down"). Careful printing stacks; see example code below to understand what happens.**
+```java
+class Stack<ElementType> extends ArrayList<ElementType> {
+    void push(ElementType element); // Push (add) a new element to the top of the stack.
+    ElementType pop(); // Pop (remove) the top element of the stack and returns it.
+    ElementType peek(); // Peek (look) at the top element of the stack (without removing it) and return it.
+    int size(); // Get the number of elements currently in the stack.
+    boolean isEmpty(); // Get whether the stack is empty (size() == 0).
+}
+```
+```java
+Stack<String> stack = new Stack<>();
+stack.push("Hello");
+stack.push("Cruel");
+stack.push("World");
+PRINT("BOTTOM " + stack + " <-> TOP"); // BOTTOM [Hello, Cruel, World] <-> TOP
+PRINT(stack.peek()); // World
+PRINT(stack.size()); // 3
+PRINT(stack.pop()); // World
+PRINT(stack.pop()); // Cruel
+PRINT(stack.pop()); // Hello
+```
+
+## 🎢 Queue
+**A basic First In First Out queue. Add to the back. Remove from the front. (Also peek at the front.)**
+* **(Java doesn't actually have this data structure, so I'm using something more complicated and leaving out a bunch of functions so we can pretend.)**
+```java
+class ArrayDeque<ElementType>  {
+    void add(ElementType element); // Add (enqueue) a new element to the back of the queue.
+     ElementType remove(); // Remove (dequeue) the front element of the queue and return it.
+     ElementType peek(); // Peek (look) at the front element of the queue (without removing it) and return it.
+     int size(); // Get the number of elements currently in the queue.
+    boolean isEmpty(); // Get whether the queue is empty (size() == 0).
+}
+```
+```java
+ArrayDeque<String> queue = new ArrayDeque<>();
+queue.add("Hello");
+queue.add("Cruel");
+queue.add("World");
+PRINT("FRONT <- " + queue + " <- BACK"); // FRONT <- [Hello, Cruel, World] <- BACK
+PRINT(queue.peek()); // Hello
+PRINT(queue.size()); // 3
+PRINT(queue.remove()); // Hello
+PRINT(queue.remove()); // Cruel
+PRINT(queue.remove()); // World
+```
+
+## 🗺️ HashMap
+**A map/dictionary (similar to Python or Lua's dictionary). Internally, this is an array.**
+```java
+class HashMap<KeyType, ValueType> {
+    // Put (add, insert) a new key-value pair into the map.
+    // NOTE: Can also be used to update a key's value.
+    void put(KeyType key, ValueType value); 
+    
+    // Get (lookup) a key's value in the map.
+    // NOTE: Returns null if map doesn't contain key.
+    Value get(KeyType key);
+
+    // Get the (unordered) set of all keys.
+    // NOTE: Use this to iterate through all keys.
+    //       for (KeyType key : map.keySet()) { ... }
+    Set<KeyType> keySet(); 
+
+    // Get the number of key-value pairs currently in the hash map.
+    int size();
+
+    // Return whether the map contains a key-value pair with the specified key.
+    boolean containsKey(KeyType key);
+
+    // Return whether the map contains a key-value pair with the specified value.
+    boolean containsValue(ValueType value);
+}
+```
+
+```c
+HashMap<String, Integer> map = new HashMap<String, Integer>();
+map.put("Ekans", 23);
+map.put("Arbok", 24);
+map.put("Jigglypuff", -1);
+map.put("Jigglypuff", 39);
+PRINT(map.get("Jigglypuff")); // 39
+PRINT(map.get("Ash Ketchum")); // null
+PRINT(map.size()); // 3
+for (String key : map.keySet()) {
+    PRINT(key);
+}
+// Jigglypuff
+// Arbok
+// Ekans
+```
+
+
+
+
+
+
+
+
+
+
 # 🐮 Cow.Java
 *Cow.Java is a simple Java dialect and game library designed to prepare you to program in C*
 
