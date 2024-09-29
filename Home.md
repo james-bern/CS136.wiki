@@ -7,7 +7,7 @@
 * The **midterm exam** will be Wednesday, October 11 2023 in NSB B11 - Bronfman Auditoriumt*, with two slots you can choose between:
     * from 6 - 7:30 pm
     * from 8 - 9:30 pm
-    * **Alternate room is TBA; please arrive by 6 pm.*6:00 PM - 9:30 PM CSCI 136 Midterm (Web Request) 
+    * **Alternate room is TBA; please arrive by 6 pm.** 
 * The **final exam** will be Sunday, December 15, 01:30 PM.
 
 ## Calendar
