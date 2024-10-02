@@ -206,6 +206,7 @@ For most keys, you can use a `char`, such as `'A'` for "the A key" and `' '` for
 - `boolean mousePressed;` is whether your left mouse button was pressed during the previous frame
 - `boolean mouseHeld;` is whether your left mouse button is currently held
 - `boolean mouseReleased;`
+- `double mouseScrollAmount;` is the how far the user scrolled on the mouse wheel (or trackpad) during the previous frame
 
 ## ✏️  draw
 Simple drawing functions.
