@@ -58,7 +58,7 @@ class Tut04 extends Cow {
 }
 ```
 
----
+# Solution
 
 <details><summary>👀</summary>
 
