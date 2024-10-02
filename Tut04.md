@@ -58,6 +58,8 @@ class Tut04 extends Cow {
 }
 ```
 
+---
+
 <details><summary>👀</summary>
 
 ```java
