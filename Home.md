@@ -1,5 +1,8 @@
 # CS136
+<!--
 **TODO (Jim):** Post solutions
+**TODO (Jim):** Quiz
+-->
 ## Links
 ### [Docs](Docs) &nbsp; [Glow](https://glow.williams.edu/courses/3980845) &nbsp; [HelpHoursCalendar](https://docs.google.com/spreadsheets/d/1RMnAX-a_dZqIZU0KUKtYfLQkDUp_5aErHFWLoeoXJ4Y/edit?usp=sharing) &nbsp; [Jim'sWebsite](https://github.com/james-bern/website/wiki/Home) &nbsp; [LectureRecordings](https://williams.hosted.panopto.com/Panopto/Pages/EmbeddedList.aspx?embedded=1&folderID=c76b50d6-cb46-459f-9e1f-b1c601511e0e&isLTIEmbed=true&nomobileprompt=true)
 #### [PracticeExamQuestions](Practice-Exam-Questions) &nbsp; [Midterm2023](https://docs.google.com/viewer?url=https://raw.githubusercontent.com/james-bern/CS136-SLIDES/main/Midterm2023.pdf) &nbsp; [Final2023](https://docs.google.com/viewer?url=https://raw.githubusercontent.com/james-bern/CS136-SLIDES/main/Final2023.pdf)
