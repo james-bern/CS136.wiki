@@ -1,35 +1,37 @@
 ```java
 import java.util.Arrays;
-class XArrayList extends Cow { 
+class Tut04 extends Cow { 
 
-	int length;
-	String[] internalArray;
+	static class XArrayList {
+		int length;
+		String[] internalArray;
 
-	XArrayList() {
-		this.length = 0;
-		this.internalArray = new String[2];
-	}
-
-	void add(String element) {
-		// TODO
-	}
-
-	void add(int index, String element) {
-		// TODO
-	}
-
-	// This function is called when we print.
-	public String toString() {
-		String result = "";
-		result += "[";
-		for (int i = 0; i < this.length; ++i) {
-			result += this.internalArray[i];
-			if (i != (this.length - 1)) result += ", ";
+		XArrayList() {
+			this.length = 0;
+			this.internalArray = new String[2];
 		}
-		result += "]";
-		result += " // ";
-		result += Arrays.toString(this.internalArray);
-		return result;
+
+		void add(String element) {
+			// TODO
+		}
+
+		void add(int index, String element) {
+			// TODO
+		}
+
+		// This function is called when we print.
+		public String toString() {
+			String result = "";
+			result += "[";
+			for (int i = 0; i < this.length; ++i) {
+				result += this.internalArray[i];
+				if (i != (this.length - 1)) result += ", ";
+			}
+			result += "]";
+			result += " // ";
+			result += Arrays.toString(this.internalArray);
+			return result;
+		}
 	}
 
 	public static void main(String[] arguments) {
