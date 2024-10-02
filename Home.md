@@ -9,7 +9,7 @@
     * **Option A:** 6 - 7:30 pm
     * **Option B:** 8 - 9:30 pm
     * *Alternate room is TBA; please arrive by 6 pm.*
-* The 2 hour **final exam** will be Sunday, December 15, 01:30 PM
+* The 2 hour **final exam** will be Sunday, December 15, 1:30 PM
 
 ## Calendar
 * **Homework** is released on Monday and is due on the following **Monday, at 10 pm** in Glow
