@@ -8,8 +8,7 @@ class Tut04 extends Cow {
 		int length;
 		String[] internalArray;
 
-		// Constructor
-		XArrayList() {
+		XArrayList() { // constructor
 			this.length = 0;
 			this.internalArray = new String[2];
 		}
