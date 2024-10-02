@@ -1,3 +1,5 @@
+**NOTE:** If you finish early, implement `remove(int index)` and add more test code 🙂👍 You can also implement `bubbleSort()` and `quickSort()`.
+
 ```java
 import java.util.Arrays;
 class Tut04 extends Cow { 
