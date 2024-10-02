@@ -1,6 +1,7 @@
 # CS136
 <!--
 **TODO (Jim):** Post solutions
+**TODO (Jim):** Write more practice problems
 **TODO (Jim):** Quiz
 -->
 ## Links
