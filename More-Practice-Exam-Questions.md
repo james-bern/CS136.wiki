@@ -28,7 +28,7 @@ These are longer standalone questions, representative of the harder standalone o
     PRINT(list);
     ```
 
-1. Implement this function.
+1. Implement this function:
     ```java
     // Returns the difference between the largest and smallest numbers in the array.
     // NOTE: Returns 0.0 if array has length 1
@@ -41,5 +41,18 @@ These are longer standalone questions, representative of the harder standalone o
     }
     ```
 
+1. Implement this function.
+    ```java
+    // Does an update of Pascal's triangle:
+    // NOTE: Don't modify the input array, return a new array.
+    //
+    // Example: { 1 }          -> { 1, 1 }
+    // Example: { 1, 1 }       -> { 1, 2, 1 }
+    // Example: { 1, 2, 1 }    -> { 1, 3, 3, 1 }
+    // Example: { 1, 3, 3, 1 } -> { 1, 4, 6, 4, 1 }
+    int[] pascalIteration(int[] array) {
+        ...
+    }
+    ```
 
 
