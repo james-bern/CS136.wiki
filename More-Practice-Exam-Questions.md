@@ -78,7 +78,7 @@ These are longer standalone questions, representative of the harder standalone o
     //     and 3rd element (8) are even
     //
     // { 7, 1, 5 } -> {} because no elements are even
-    ArrayList<Integer> indicesOfEvenNumbers(int[] array) {
+    ArrayList<Integer> getIndicesOfEvenNumbers(int[] array) {
         ...
     }
     ```
