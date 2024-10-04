@@ -205,7 +205,9 @@ For most keys, you can use a `char`, such as `'A'` for "the A key" and `' '` for
 - `double mouseY;` is the y-coordinate of the current mouse position
     - NOTE: $y$ increases as we move from bottom to top
 - `boolean mousePressed;` is whether your left mouse button was pressed during the previous frame
+    - NOTE: This is true for exactly **one** frame after you press the mouse
 - `boolean mouseHeld;` is whether your left mouse button is currently held
+    - NOTE: This starts being true on the same frame as `mousePressed`
 - `boolean mouseReleased;`
 - `double mouseScrollAmount;` is the how far the user scrolled on the mouse wheel (or trackpad) during the previous frame
 
