@@ -44,21 +44,21 @@ These are longer standalone questions, representative of the harder standalone o
 
 1. Implement this function:
     ```java
-    // Does an update of Pascal's triangle:
+    // Returns the result of doing an update of the type used in Pascal's triangle:
     // NOTE: Don't modify the input array; return a new array.
     //
     // EXAMPLE: { 1 }          -> { 1, 1 }
     // EXAMPLE: { 1, 1 }       -> { 1, 2, 1 }
     // EXAMPLE: { 1, 2, 1 }    -> { 1, 3, 3, 1 }
     // EXAMPLE: { 1, 3, 3, 1 } -> { 1, 4, 6, 4, 1 }
-    int[] pascalIteration(int[] array) {
+    int[] pascalUpdate(int[] array) {
         ...
     }
     ```
 
 1. Implement this function.
     ```java
-    // Add the corresponding elements of the two input arrays.
+    // Returns the result of adding the corresponding elements of the two input arrays.
     // NOTE: Don't modify the input arrays; return a new array.
     //
     // EXAMPLE: ({ 1, 2, 3 }, { 1, 2, 3 }) -> { 2, 4, 6 }
