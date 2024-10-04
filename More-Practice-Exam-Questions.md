@@ -34,8 +34,8 @@ These are longer standalone questions, representative of the harder standalone o
     // NOTE: Returns 0.0 if array has length 1
     // NOTE: Crashes if array is null or has length 0
     //
-    // Example: findRange({ 1.0, 5.0, -10.0 }) -> 15.0
-    // Example: findRange({ 1.0, 1.0, 1.0 }) -> 0.0
+    // EXAMPLE: findRange({ 1.0, 5.0, -10.0 }) -> 15.0
+    // EXAMPLE: findRange({ 1.0, 1.0, 1.0 }) -> 0.0
     double findRange(double[] array) {
         ...
     }
@@ -46,10 +46,10 @@ These are longer standalone questions, representative of the harder standalone o
     // Does an update of Pascal's triangle:
     // NOTE: Don't modify the input array, return a new array.
     //
-    // Example: { 1 }          -> { 1, 1 }
-    // Example: { 1, 1 }       -> { 1, 2, 1 }
-    // Example: { 1, 2, 1 }    -> { 1, 3, 3, 1 }
-    // Example: { 1, 3, 3, 1 } -> { 1, 4, 6, 4, 1 }
+    // EXAMPLE: { 1 }          -> { 1, 1 }
+    // EXAMPLE: { 1, 1 }       -> { 1, 2, 1 }
+    // EXAMPLE: { 1, 2, 1 }    -> { 1, 3, 3, 1 }
+    // EXAMPLE: { 1, 3, 3, 1 } -> { 1, 4, 6, 4, 1 }
     int[] pascalIteration(int[] array) {
         ...
     }
