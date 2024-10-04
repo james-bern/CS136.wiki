@@ -1,0 +1,33 @@
+These are longer standalone questions, representative of the harder standalone on my exams.
+
+1. What does this code print?
+```java
+int[] array = { 2, 3, 4 };
+
+ArrayList<Integer> list = new ArrayList<>();
+for (int i = 0; i < array.length; ++i) {
+    for (int repetition = 0; repetition < 3; ++repetition) {
+          list.add(array[i]);
+    }
+}
+PRINT(list);
+
+for (int i = 0; i < list.size() / 2; ++i) {
+     int j = (list.size() - 1) - i;
+     int tmp = list.get(i);
+     list.set(i, list.get(j));
+     list.set(j, tmp);
+}
+
+PRINT(list);
+
+for (int i = 0; i < list.size(); ++i) {
+     list.set(i, list.get(list.get(i))); // <- Read this carefully!
+}
+
+PRINT(list);
+```
+
+1. 
+
+
