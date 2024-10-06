@@ -9,7 +9,7 @@
 #### [PracticeExamQuestions](Practice-Exam-Questions) &nbsp; [MorePracticeExamQuestions](More-Practice-Exam-Questions) &nbsp; [Midterm2023](https://docs.google.com/viewer?url=https://raw.githubusercontent.com/james-bern/CS136-SLIDES/main/Midterm2023.pdf) &nbsp; [Final2023](https://docs.google.com/viewer?url=https://raw.githubusercontent.com/james-bern/CS136-SLIDES/main/Final2023.pdf)
 
 ## Announcements
-* The 1.5 hour **midterm exam** will be Wednesday, October 16 2024 in Bronfman Auditorium (NSB B11), with two slots you can choose between:
+* The 1.5 hour **midterm exam** will be **Wed Oct 16 in Bronfman Auditorium (NSB B11)**, with two slots you can choose between:
     * **Option A:** 6 - 7:30 pm
     * **Option B:** 8 - 9:30 pm
     * *Alternate room is TBA; please arrive by 6 pm.*
