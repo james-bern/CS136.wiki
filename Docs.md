@@ -5,7 +5,7 @@
 
 ## 🅰️ array
 **A fixed-size sequence of elements of the same type.** 
-```c
+```java
 class ElementType[] {
     final int length;
 }
@@ -17,11 +17,11 @@ class ElementType[] {
 * ```foo = array[i];``` gets the i-th element of an array (and, in this case, assigns it to foo)
 * `PRINTS(array);` prints an array (it calls `System.out.println(Arrays.toString(array));`)
 
-```c
+```java
 int[] array = { 3, 9, 81 };
 ```
 
-```c
+```java
 int[] array = new int[8];
 for (int i = 0; i < array.length; ++i) {
     array[i] = i;
@@ -29,7 +29,7 @@ for (int i = 0; i < array.length; ++i) {
 PRINT(array); // { 0, 1, 2, 3, 4, 5, 6, 7, }
 ```
 
-```c
+```java
 int[] array = { 1, 2, 3, 4, 5 };
 
 // reverse array in place
@@ -45,7 +45,7 @@ PRINT(array); // { 5, 4, 3, 2, 1, }
 
 ## 🧵 String
 **Internally, this is an array of characters.**
-```c
+```java
 class String {
     int length(); // Number of characters in the string
     char charAt(int index); // Get character at index (like array[index])
@@ -54,7 +54,7 @@ class String {
 }
 ```
 
-```c
+```java
 String string = "Hello"; // makes a new String
 PRINT(string.length()); // 5 
 PRINT(string.charAt(1)); // 'e' 
