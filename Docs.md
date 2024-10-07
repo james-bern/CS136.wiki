@@ -77,7 +77,7 @@ System.out.println("You have been asleep for " + numberOfDaysInRoom + " days.");
 # 🔨 java.util.*
 *Generic data structures from Java's standard library*
 
-## 💪 ArrayList
+## 🧑‍🌾🥕 ArrayList
 **An automatically-expanding array, aka a stretchy buffer, dynamic array, vector, ... Internally, this is an array.**
 * ⚠️ **Be very careful removing (or adding) elements from/to an array list while you are iterating over it!** (If you find yourself wanting to do this, there is probably a different (better) approach!
     * (If you must delete while iterating, iterate backwards.)
@@ -110,7 +110,7 @@ list.set(1, "Summer");
 PRINT(list);          // [Cruel, Summer]
 ```
 
-## 🚁🐨 Stack
+## 🚁🐨🐷🐮 Stack
 **A basic stack. Push to the top. Pop from the top. (Peek at the top.) This extends ArrayList (ish).**
 * ⚠️ **I find the output of `PRINT(stack);` very confusing (feels "upside-down"). Careful printing stacks; see example code below to understand what happens.**
 ```java
@@ -160,7 +160,7 @@ PRINT(queue.remove()); // Cruel
 PRINT(queue.remove()); // World
 ```
 
-## 🗺️ HashMap
+## 👮🦜🦉🐥 HashMap
 **A map/dictionary (similar to Python or Lua's dictionary). Internally, this is an array.**
 ```java
 class HashMap<KeyType, ValueType> {
