@@ -51,7 +51,6 @@ class String {
     char charAt(int index); // Get character at index (like array[index])
     String substring(int start, int onePastEnd); // Get substring (like for (int i = start; i < onePastEnd; ++i))
     int indexOf(String str); // Get index of the first occurrence of the substring (returns -1 if not found)
-    char[] toCharArray(); // Convert the String to a char[]; NOTE: is O(n), use sparingly
 }
 ```
 
