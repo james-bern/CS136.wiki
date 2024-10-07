@@ -1,3 +1,81 @@
+# ☕️ Java
+
+**Java is an object-oriented, statically typed, garbage-collected programming language.**
+
+
+## 🅰️ array
+**A fixed-size sequence of elements of the same type.** 
+```c
+class ElementType[] {
+    final int length;
+}
+```
+
+* ```int[] array = new int[16];``` creates and zero-initializes a new array (in this case, of 16 ints)
+* ```double[] array = { 42.0, 0.0, -1.0 };``` creates and initializes an array (in this case, of 3 doubles)
+* ```array[i] = foo;``` sets the i-th element of an array (in this case, to foo)
+* ```foo = array[i];``` gets the i-th element of an array (and, in this case, assigns it to foo)
+* `PRINTS(array);` prints an array (it calls `System.out.println(Arrays.toString(array));`)
+
+```c
+int[] array = { 3, 9, 81 };
+```
+
+```c
+int[] array = new int[8];
+for (int i = 0; i < array.length; ++i) {
+    array[i] = i;
+}
+PRINT(array); // { 0, 1, 2, 3, 4, 5, 6, 7, }
+```
+
+```c
+int[] array = { 1, 2, 3, 4, 5 };
+
+// reverse array in place
+for (int i = 0; i < array.length / 2; ++i) {
+    int j = (array.length - 1) - i;
+    int tmp = array[i];
+    array[i] = array[j];
+    array[j] = tmp;
+}
+
+PRINT(array); // { 5, 4, 3, 2, 1, }
+```
+
+## 🧵 String
+**Internally, this is an array of characters.**
+```c
+class String {
+    int length(); // Number of characters in the string
+    char charAt(int index); // Get character at index (like array[index])
+    String substring(int start, int onePastEnd); // Get substring (like for (int i = start; i < onePastEnd; ++i))
+    int indexOf(String str); // Get index of the first occurrence of the substring (returns -1 if not found)
+    char[] toCharArray(); // Convert the String to a char[]; NOTE: is O(n), use sparingly
+}
+```
+
+```c
+String string = "Hello"; // makes a new String
+PRINT(string.length()); // 5 
+PRINT(string.charAt(1)); // 'e' 
+PRINT(string.substring(0, 3)); // "Hel" (characters 0, 1, 2, but NOT 3)
+PRINT(string.substring(1, 3)); // "el" (characters 1, 2, but NOT 3)
+PRINT(string.indexOf("ell")); // 1 (substring "ell" starts at index 1)
+PRINT(string.indexOf("Kahoot")); // -1 (substring "Kahoot" NOT found)
+```
+### the `+` operator for String concatenation and converstion
+**The `+` operator is oddly convenient.**
+```java
+String string = "Hello" + 3; // "Hello3"
+```
+```java
+String string = "" + 3; // "3"
+```
+```java
+System.out.println("You have been asleep for " + numberOfDaysInRoom + " days.");
+```
+
 # 🔨 java.util.*
 *Generic data structures from Java's standard library*
 
