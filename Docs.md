@@ -111,7 +111,7 @@ list.set(1, "Summer");
 PRINT(list);          // [Cruel, Summer]
 ```
 
-## 🥞 Stack
+## 🚁🐨 Stack
 **A basic stack. Push to the top. Pop from the top. (Peek at the top.) This extends ArrayList (ish).**
 * ⚠️ **I find the output of `PRINT(stack);` very confusing (feels "upside-down"). Careful printing stacks; see example code below to understand what happens.**
 ```java
