@@ -2,7 +2,6 @@
 
 **Java is an object-oriented, statically typed, garbage-collected programming language.**
 
-
 ## 🅰️ array
 **A fixed-size sequence of elements of the same type.** 
 ```java
@@ -136,7 +135,7 @@ PRINT(stack.pop()); // Cruel
 PRINT(stack.pop()); // Hello
 ```
 
-## 🎢 Queue
+## 🧍🧍🏻‍♀️🧍‍♂️🎢 Queue
 **A basic First In First Out queue. Add to the back. Remove from the front. (Also peek at the front.)**
 * **(Java doesn't actually have this data structure, so I'm using something more complicated and leaving out a bunch of functions so we can pretend.)**
 ```java
