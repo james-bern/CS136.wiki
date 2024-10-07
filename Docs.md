@@ -63,10 +63,10 @@ PRINT(string.substring(1, 3)); // "el" (characters 1, 2, but NOT 3)
 PRINT(string.indexOf("ell")); // 1 (substring "ell" starts at index 1)
 PRINT(string.indexOf("Kahoot")); // -1 (substring "Kahoot" NOT found)
 ```
-### the `+` operator for String concatenation and converstion
-**The `+` operator is oddly convenient.**
+### the `+` operator for String concatenation and conversion
+**The `+` operator is oddly convenient (though also slow; consider StringBuilder if concatenating a lot of large String's)**
 ```java
-String string = "Hello" + 3; // "Hello3"
+String string = "Hello" + 3; // "Hello3" (calls "Hello".concat(Integer.toString(3)))
 ```
 ```java
 String string = "" + 3; // "3"
