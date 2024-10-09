@@ -24,23 +24,23 @@ class Tut05 extends Cow {
 		}
 
 
-		// Runtime: O(?)
+		// Worst-Case Runtime: O(?)
 		int size() {
 			return list.size();
 		}
 
-		// Runtime: O(?)
+		// Worst-Case Runtime: O(?)
 		void push(String element) {
 			// TODO
 		}
 
-		// Runtime: O(?)
+		// Worst-Case Runtime: O(?)
 		String pop() {
 			// TODO
 			return null;
 		}
 
-		// Runtime: O(?)
+		// Worst-Case Runtime: O(?)
 		String peek() {
 			// TODO
 			return null;
@@ -64,23 +64,23 @@ class Tut05 extends Cow {
 		}
 
 
-		// Runtime: O(?)
+		// Worst-Case Runtime: O(?)
 		int size() {
 			return list.size();
 		}
 
-		// Runtime: O(?)
+		// Worst-Case Runtime: O(?)
 		void add(String element) {
 			// TODO
 		}
 
-		// Runtime: O(?)
+		// Worst-Case Runtime: O(?)
 		String remove() {
 			// TODO
 			return null;
 		}
 
-		// Runtime: O(?)
+		// Worst-Case Runtime: O(?)
 		String peek() {
 			// TODO
 			return null;
