@@ -1,4 +1,6 @@
-Implement an stack and a queue. In each case, use an array list. Additionally, fill in the `?` for the big O runtime in the comments.
+* Implement a stack using an array list.
+* Implement a queue using an array list.
+* Fill in the `?` for the big O runtime in the comments.
 
 ```java
 import java.util.ArrayList;
