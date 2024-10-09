@@ -1,3 +1,5 @@
+Implement an stack and a queue. In each case, use an array list. Additionally, fill in the `?` for the big O runtime in the comments.
+
 ```java
 import java.util.ArrayList;
 class Tut05 extends Cow {
@@ -10,24 +12,30 @@ class Tut05 extends Cow {
 			list = new ArrayList<>();
 		}
 
+		// This function is called by PRINT(...)
+		// NOTE: Make sure to indicate top and bottom of stack
 		public String toString() {
 			return "TODO (XStack): Implement toString()";
 		}
 
 
+		// Runtime: O(?)
 		int size() {
 			return list.size();
 		}
 
+		// Runtime: O(?)
 		void push(String element) {
 			// TODO
 		}
 
+		// Runtime: O(?)
 		String pop() {
 			// TODO
 			return null;
 		}
 
+		// Runtime: O(?)
 		String peek() {
 			// TODO
 			return null;
@@ -44,24 +52,30 @@ class Tut05 extends Cow {
 			list = new ArrayList<>();
 		}
 
+		// This function is called by PRINT(...)
+		// NOTE: Make sure to indicate back and front of queue
 		public String toString() {
 			return "TODO (XQueue): Implement toString()";
 		}
 
 
+		// Runtime: O(?)
 		int size() {
 			return list.size();
 		}
 
+		// Runtime: O(?)
 		void add(String element) {
 			// TODO
 		}
 
+		// Runtime: O(?)
 		String remove() {
 			// TODO
 			return null;
 		}
 
+		// Runtime: O(?)
 		String peek() {
 			// TODO
 			return null;
