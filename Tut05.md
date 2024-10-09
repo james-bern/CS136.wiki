@@ -17,7 +17,10 @@ class Tut05 extends Cow {
 		// This function is called by PRINT(...)
 		// NOTE: Make sure to indicate top and bottom of stack
 		public String toString() {
-			return "TODO (XStack): Implement toString()";
+			// TODO: Choose between options (a) and (b)
+			//       for how you will store your stack
+			// (a) return "BOTTOM" + list.toString() + "TOP";
+			// (b) return "TOP" + list.toString() + "BOTTOM";
 		}
 
 
