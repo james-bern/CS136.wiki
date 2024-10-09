@@ -17,7 +17,7 @@
     * *Alternate room is TBA; please arrive by 6 pm.*
     * ⚠️ **If you cannot make either time slot, you must email me ASAP.**
 
-* **NOTE:** Stacks and Queues will be tested on the midterm, but the PostScript lab will not (it may be tested on the final)
+* **NOTE:** Stacks and Queues may be tested on the midterm, but the PostScript lab will not (it may be tested on the final)
 
 * The 2 hour **final exam** will be Sunday, December 15, 1:30 PM
 
