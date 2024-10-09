@@ -19,8 +19,8 @@ class Tut05 extends Cow {
 		public String toString() {
 			// TODO: Choose between options (a) and (b)
 			//       for how you will store your stack
-			// (a) return "BOTTOM" + list.toString() + "TOP";
-			// (b) return "TOP" + list.toString() + "BOTTOM";
+			// (a) return "BOTTOM" + list + "TOP";
+			// (b) return "TOP" + list + "BOTTOM";
 		}
 
 
