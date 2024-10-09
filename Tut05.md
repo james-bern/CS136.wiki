@@ -30,6 +30,7 @@ class Tut05 extends Cow {
 		}
 
 		// Worst-Case Runtime: O(?)
+		// Amortized  Runtime: O(?)
 		void push(String element) {
 			// TODO
 		}
