@@ -27,14 +27,14 @@ These are longer standalone questions, representative of the harder standalone o
     
     PRINT(list);
     ```
-<details><summary>👀</summary>
+    <details><summary>👀</summary>
 
-```
-[2, 2, 2, 3, 3, 3, 4, 4, 4]
-[4, 4, 4, 3, 3, 3, 2, 2, 2]
-[3, 3, 3, 3, 3, 3, 3, 3, 3] 
-```
-</details>
+    ```
+    [2, 2, 2, 3, 3, 3, 4, 4, 4]
+    [4, 4, 4, 3, 3, 3, 2, 2, 2]
+    [3, 3, 3, 3, 3, 3, 3, 3, 3] 
+    ```
+    </details>
 
 1. Implement this function:
     ```java
