@@ -77,11 +77,25 @@
    b = !b;
    ```
 
+   <details><summary>👀</summary>
+   
+   ```
+   true
+   ```
+   </details>
+
 1. What is the value of `b` after this code runs?
    ```java
    boolean b = ('f' >= 'a') && (2 + 2 == 4);
    b = b && b;
    ```
+
+   <details><summary>👀</summary>
+    
+   ```
+   true
+   ```
+   </details>
 
 1. What is the value of `string` after this code runs?
    ```java
@@ -215,7 +229,7 @@
     int foo = 1;
     int bar = foo;
     ++foo;
-    System.out.println(bar);
+    PRINT(bar);
     ```
 
 1. What will this code print? **Note:** Don't worry about "(x, y)" versus "[x, y]"; just get the numbers right.
@@ -223,7 +237,7 @@
     Vector2 foo = new Vector2(0.0, 0.0);
     Vector2 bar = foo;
     foo.x = 1.0;
-    System.out.println(bar);
+    PRINT(bar);
     ```
 
 ## Week 04
@@ -234,7 +248,7 @@
     foo.add(1);
     ArrayList<Integer> bar = foo;
     bar.add(2);
-    System.out.println(bar);
+    PRINT(bar);
     ```
 1. Assume `ArrayList`'s private array is initially `[ null, null, null, null ]` (capacity = 4) and its `add(ElementType element)` method doubles the length of the private array if there's no room to add `element`. Draw the contents **of the private array** (including `null`'s / "empty slots") of the array list referenced by `foo` after this code runs.
     ```java
