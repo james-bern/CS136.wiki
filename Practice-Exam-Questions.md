@@ -8,17 +8,36 @@
     ```java
     int i = 7 / 2;
     ```
-
+    
+    <details><summary>👀</summary>
+    
+    ```
+    3
+    ```
+    </details>
 1. What is the value of `i` after this code runs?
     ```java
     int i = 7 % 2;
     ```
+
+    <details><summary>👀</summary>
+    
+    ```
+    1
+    ```
+    </details>
 
 1. What is the value of `i` after this code runs?
     ```java
     int i = 'C' - 'A';
     ```
 
+    <details><summary>👀</summary>
+    
+    ```
+    2
+    ```
+    </details>
 1. What is the value of `i` after **each line of** this code runs?
    ```java
    int i = 0; // 0
@@ -29,11 +48,29 @@
    i /= i;    // ?
    ```
 
+    <details><summary>👀</summary>
+    
+    ```
+    0
+    1
+    2
+    4
+    1
+    1
+    ```
+    </details>
+
 1. What is the value of `b` after this code runs?
    ```java
    boolean b = (2 + 2 == 5);
    ```
 
+    <details><summary>👀</summary>
+    
+    ```
+    false
+    ```
+    </details>
 1. What is the value of `b` after this code runs?
    ```java
    boolean b = (2 + 2 == 5) || false;
@@ -56,14 +93,40 @@
    }
    ```
 
+    <details><summary>👀</summary>
+    
+    ```
+    "0369"
+    ```
+    </details>
 1. What does this code print?
    ```java
    for (char c = 'a'; c <= 'f'; ++c) {
-       System.out.print(c);
+       PRINT(c);
    }
    ```
+    <details><summary>👀</summary>
+    
+    ```
+    a
+    b
+    c
+    d
+    e
+    f
+    ```
+    </details>
 
 1. Your friend tells you that in Java you can increment a `double` using either of the `++` operators. Write a small program that you can run to test whether your friend is telling the truth.
+
+    <details><summary>👀</summary>
+    
+    ```
+    double a = 0.0;
+    a++;
+    PRINT(a);
+    ```
+    </details>
 
 1. What does this code print?
     ```java
@@ -71,9 +134,18 @@
         if (i == 3) {
             break;
         }
-        System.out.println(i);
+        PRINT(i);
     }
     ```
+
+    <details><summary>👀</summary>
+    
+    ```
+    0
+    1
+    2
+    ```
+    </details>
 
 1. What does this code print?
     ```java
@@ -81,9 +153,24 @@
         if (i == 3) {
             continue;
         }
-        System.out.println(i);
+        PRINT(i);
     }
     ```
+
+    <details><summary>👀</summary>
+    
+    ```
+    0
+    1
+    2
+    4
+    5
+    6
+    7
+    8
+    9
+    ```
+    </details>
 
 1. Does this code compile? Why or why not?
    ```java
@@ -92,10 +179,15 @@
            {
                int a = 0;
            }
-           System.out.println(a);
+           PRINT(a);
        }
    }
    ```
+
+    <details><summary>👀</summary>
+    
+    No. `a` is out of scope when `PRINT(a)` is called.
+    </details>
 
 ## Week 02
 
