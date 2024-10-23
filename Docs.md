@@ -185,6 +185,10 @@ class HashMap<KeyType, ValueType> {
 
     // Return whether the map contains a key-value pair with the specified value.
     boolean containsValue(ValueType value);
+
+    // Get (lookup) a key's value in the map.
+    // NOTE: Returns default value if map doesn't contain key.
+    ValueType getOrDefault(KeyType key, ValueType default);
 }
 ```
 
