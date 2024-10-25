@@ -41,7 +41,7 @@
 | **04** | [Flipbook](HW04) | [array lists](https://docs.google.com/viewer?url=https://raw.githubusercontent.com/james-bern/CS136-SLIDES/main/Week04.pdf) | Sep30 | Oct02 | Oct03 | 🥲 | [XArrayList](Tut04) |
 | **05** | [PostScript](HW05) | [stacks & queues](https://docs.google.com/viewer?url=https://raw.githubusercontent.com/james-bern/CS136-SLIDES/main/Week05.pdf) | Oct07 |  Oct09  | Oct10 | 🏔 | [XStack & XQueue](Tut05) |
 | **06** | [](HW06) | [midterm review](https://docs.google.com/viewer?url=https://raw.githubusercontent.com/james-bern/CS136-SLIDES/main/Week06.pdf) | 📚 | ✏️ | ✏️ | 🏔 | [](Tut06) |
-| **07** | [Text Generator](HW07) | [maps](https://docs.google.com/viewer?url=https://raw.githubusercontent.com/james-bern/CS136-SLIDES/main/Week07.pdf) | Oct21 | Oct23 | Oct24 |    Oct25 | [](Tut07) |
+| **07** | [Text Generator](HW07) | [maps](https://docs.google.com/viewer?url=https://raw.githubusercontent.com/james-bern/CS136-SLIDES/main/Week07.pdf) | Oct21 | Oct23 | Oct24 |    Oct25 | [XHashMap](Tut07) |
 | **08** | [Linked Lists](HW08) | [linked lists](https://docs.google.com/viewer?url=https://raw.githubusercontent.com/james-bern/CS136-SLIDES/main/Week08.pdf) | Oct28 | Oct30 | Oct31 |    Nov01 | [](Tut08) |
 | **09** | [Trie](HW09) | [trees](https://docs.google.com/viewer?url=https://raw.githubusercontent.com/james-bern/CS136-SLIDES/main/Week09.pdf) | Nov04 | Nov05 | Nov07 |    Nov08 | [](Tut09) |
 | **10** | [Search & Sort](HW10) | [search & sort](https://docs.google.com/viewer?url=https://raw.githubusercontent.com/james-bern/CS136-SLIDES/main/Week10.pdf) | Nov11 | Nov13 | Nov14 |    Nov15 | [](Tut10) |
