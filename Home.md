@@ -46,7 +46,7 @@
 | **06** | [](HW06) | [midterm review](https://docs.google.com/viewer?url=https://raw.githubusercontent.com/james-bern/CS136-SLIDES/main/Week06.pdf) | 📚 | ✏️ | ✏️ | 🏔 | [](Tut06) |
 | **07** | [Text Generator](HW07) | [maps](https://docs.google.com/viewer?url=https://raw.githubusercontent.com/james-bern/CS136-SLIDES/main/Week07.pdf) | Oct21 | Oct23 | Oct24 |    Oct25 | [XHashMap](Tut07) |
 | **08** | [Linked Lists](HW08) | [linked lists](https://docs.google.com/viewer?url=https://raw.githubusercontent.com/james-bern/CS136-SLIDES/main/Week08.pdf) | Oct28 | Oct30 | Oct31 |    Nov01 | [](Tut08) |
-| **09** | [Trie](HW09) | [trees](https://docs.google.com/viewer?url=https://raw.githubusercontent.com/james-bern/CS136-SLIDES/main/Week09.pdf) | Nov04 | Nov05 | Nov07 |    Nov08 | [](Tut09) |
+| **09** | [Trie](HW09) | [trees](https://docs.google.com/viewer?url=https://raw.githubusercontent.com/james-bern/CS136-SLIDES/main/Week09.pdf) | Nov04 | Nov05 | Nov07 |    Nov08 | [Tree](Tut09) |
 | **10** | [Search & Sort](HW10) | [search & sort](https://docs.google.com/viewer?url=https://raw.githubusercontent.com/james-bern/CS136-SLIDES/main/Week10.pdf) | Nov11 | Nov13 | Nov14 |    Nov15 | [](Tut10) |
 | **11** | [Recursion & Dynamic Programming](HW11) | [recursion & dynamic programming](https://docs.google.com/viewer?url=https://raw.githubusercontent.com/james-bern/CS136-SLIDES/main/Week11.pdf) | Nov18 | Nov20 | Nov21 |    Nov22 | [](Tut11) |
 | **12** | [](HW12) | [](https://docs.google.com/viewer?url=https://raw.githubusercontent.com/james-bern/CS136-SLIDES/main/Week12.pdf) | Nov25 |    🦃 |    🦃 |       🦃 | [](Tut12) |
