@@ -21,7 +21,7 @@
 * **NOTE:** Stacks and Queues may be tested on the midterm, but the PostScript lab (HW05) will not (it may be tested on the final)
 -->
 
-* The 2 hour **final exam** will be Sunday, December 15, 1:30 PM
+* The 2 hour **final exam** will be Sunday, December 15, 1:30 PM in TCL 123 (Wege).
     * 🚨 **If you have a time conflict, you must let me know ASAP** 🙂👍
 
 ## Calendar
