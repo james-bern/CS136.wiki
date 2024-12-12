@@ -23,6 +23,7 @@
 
 * The 2 hour **final exam** will be Sunday, December 15, 1:30 PM in TCL 123 (Wege).
     * 🚨 **If you have a time conflict, you must let me know ASAP** 🙂👍
+    * The alternate exam slot is exactly 24 hours earlier in Wachenheim 116.
 
 ## Calendar
 * **Homework** is released on Monday and is due on the following **Monday, at 10 pm** in Glow
