@@ -76,7 +76,7 @@ I have structured the course so that you can learn without worrying about AI ðŸ™
 
 * Grading
     * Your final grade is 100% Homework.
-    * All homework is graded via oral exam. During the oral exam, I will ask you to make changes to the homework you emailed me.
+    * All homework is graded via oral exam. During the oral exam, I will ask you to make (simple) changes to the homework that you emailed me. You will code these changes live while I watch.
         * For example, _"Right now your app displays a blue circle. Please make it red."_
 
 <!--
