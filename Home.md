@@ -1,39 +1,11 @@
 # CS136
-<!--
-**TODO (Jim):** Post solutions
-**TODO (Jim):** Write more practice problems
-**TODO (Jim):** Quiz
--->
 ## Links
-### [Docs](Docs) &nbsp; [Glow](https://glow.williams.edu/courses/3980845) &nbsp; [HelpHoursCalendar](https://docs.google.com/spreadsheets/d/1RMnAX-a_dZqIZU0KUKtYfLQkDUp_5aErHFWLoeoXJ4Y/edit?usp=sharing) &nbsp; [Jim'sWebsite](https://james-bern.github.io) &nbsp; [LectureRecordings](https://williams.hosted.panopto.com/Panopto/Pages/EmbeddedList.aspx?embedded=1&folderID=c76b50d6-cb46-459f-9e1f-b1c601511e0e&isLTIEmbed=true&nomobileprompt=true)
-<!--
-#### [PracticeExamQuestions](Practice-Exam-Questions) &nbsp; [MorePracticeExamQuestions](More-Practice-Exam-Questions) &nbsp; [Midterm2023](https://docs.google.com/viewer?url=https://raw.githubusercontent.com/james-bern/CS136-SLIDES/main/Midterm2023.pdf) &nbsp; [Final2023](https://docs.google.com/viewer?url=https://raw.githubusercontent.com/james-bern/CS136-SLIDES/main/Final2023.pdf)
--->
-
-<!--
-## Announcements
-
-* HW05 is due Oct21 (one week later than usual)
-
-* The 1.5 hour **midterm exam** will be **Wed Oct 16 in Bronfman Auditorium (NSB B11)**, with two slots you can choose between:
-    * **Option A:** 6 - 7:30 pm
-    * **Option B:** 8 - 9:30 pm
-    * *Alternate room is TBA; please arrive by 6 pm.*
-    * ⚠️ **If you cannot make either time slot, you must email me ASAP.**
-
-* **NOTE:** Stacks and Queues may be tested on the midterm, but the PostScript lab (HW05) will not (it may be tested on the final)
-
-
-* The 2 hour **final exam** will be Sunday, December 15, 1:30 PM in TCL 123 (Wege).
-    * 🚨 **If you have a time conflict, you must let me know ASAP** 🙂👍
-    * The alternate exam slot is exactly 24 hours earlier in Wachenheim 116.
-
--->
+### [Docs](Docs) &nbsp; [FAQ](FAQ) &nbsp; [HelpHoursCalendar](https://docs.google.com/spreadsheets/d/1RMnAX-a_dZqIZU0KUKtYfLQkDUp_5aErHFWLoeoXJ4Y/edit?usp=sharing) &nbsp; [Jim'sWebsite](https://james-bern.github.io) &nbsp; [LectureRecordings](https://williams.hosted.panopto.com/Panopto/Pages/EmbeddedList.aspx?embedded=1&folderID=c76b50d6-cb46-459f-9e1f-b1c601511e0e&isLTIEmbed=true&nomobileprompt=true)
 
 ## Calendar
 * **Homework** is released on Monday and is due on the following **Monday, at 10 pm** in Jim's email inbox
-    * Please use the subject line `CS136 HW[TWO_DIGIT_NUMBER] [FIRST_NAME] [LAST_NAME]`
-        * For example, `CS136 HW02 JAMES BERN`
+    * Use this Subject Line: `CS136 HW<TWO_DIGIT_HW_NUMBER> <YOUR_FIRST_NAME> <YOUR_LAST_NAME>`
+        * For example, `CS136 HW07 ADA LOVELACE`
 * **Lecture** is Monday, Wednesday, Friday in TPL 203
     * Section 01: 9 - 9:50 am
     * Section 02: 10 - 10:50 am
@@ -69,15 +41,48 @@
 ## What to Expect
 I have structured the course so that you can learn without worrying about AI. 🙂👍
 
-* Policies
-    * **AI:** No AI is allowed. This includes, but is not limited to, Google, VSCode, ChatGPT, Codex, Claude, Claude Code, Cursor, and Gemini.
-    * **Internet:** No websites are allowed except this one.
-    * **Other computer programs:** No other computer programs are allowed except DrJava.
+### AI / Internet Policy
+* **AI:** No AI is allowed. This includes, but is not limited to, Google, VSCode, ChatGPT, Codex, Claude, Claude Code, Cursor, and Gemini.
+* **Internet:** No websites are allowed except this one.
+* **Other computer programs:** No other computer programs are allowed except DrJava.
 
-* Grading
-    * Your final grade is 100% Homework.
-    * Each homework will be graded via oral exam. During each oral exam, I will ask you to make (simple) changes to the homework that you emailed me. You will code these changes live while I watch and take notes.
-        * For example, I might ask _"Right now your app displays a blue circle. Please make it red."_ You would then go to Line 74 and change `RED` to `BLUE`.
+### Resources
+* This website has [documentation](Docs) and [frequently asked questions](FAQ).
+* You can go to [TA help hours](HelpHoursCalendar).
+* You can go to [my office hours](HelpHoursCalendar).
+* You can [email me](https://james-bern.github.io).
+    * Please follow this email format (I will not be offended by your brevity I swear 🙂👍):
+    * **Email Subject Line:** `<PROBLEM> <EMOJI OF EMOTIONAL STATE>`
+    * **Email Body:** `<SCREENSHOT_OF_PROBLEM>`
+    * **Attachment:** `<YOUR .java HW FILE>`
+
+### Grading
+* Your final grade is 100% Homework.
+* Each homework will be graded via oral exam. During each oral exam, I will ask you to make (simple) changes to the homework that you emailed me. You will code these changes live while I watch and take notes.
+    * For example, I might ask _"Right now your app displays a blue circle. Please make it red."_ You would then go to Line 74 and change `RED` to `BLUE`.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 <!--
 
@@ -117,4 +122,32 @@ Students with disabilities or disabling conditions who experience barriers in th
 
 -->
 
+
+
+
+<!--
+## Announcements
+
+* HW05 is due Oct21 (one week later than usual)
+
+* The 1.5 hour **midterm exam** will be **Wed Oct 16 in Bronfman Auditorium (NSB B11)**, with two slots you can choose between:
+    * **Option A:** 6 - 7:30 pm
+    * **Option B:** 8 - 9:30 pm
+    * *Alternate room is TBA; please arrive by 6 pm.*
+    * ⚠️ **If you cannot make either time slot, you must email me ASAP.**
+
+* **NOTE:** Stacks and Queues may be tested on the midterm, but the PostScript lab (HW05) will not (it may be tested on the final)
+
+
+* The 2 hour **final exam** will be Sunday, December 15, 1:30 PM in TCL 123 (Wege).
+    * 🚨 **If you have a time conflict, you must let me know ASAP** 🙂👍
+    * The alternate exam slot is exactly 24 hours earlier in Wachenheim 116.
+
+-->
+
+
+
+<!--
+#### [PracticeExamQuestions](Practice-Exam-Questions) &nbsp; [MorePracticeExamQuestions](More-Practice-Exam-Questions) &nbsp; [Midterm2023](https://docs.google.com/viewer?url=https://raw.githubusercontent.com/james-bern/CS136-SLIDES/main/Midterm2023.pdf) &nbsp; [Final2023](https://docs.google.com/viewer?url=https://raw.githubusercontent.com/james-bern/CS136-SLIDES/main/Final2023.pdf)
+-->
 
