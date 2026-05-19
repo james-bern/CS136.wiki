@@ -43,8 +43,8 @@ I have structured the course so that you can learn without worrying about AI. ðŸ
 
 ### AI / Internet Policy
 * **AI:** No AI is allowed. This includes, but is not limited to, Google, VSCode, ChatGPT, Codex, Claude, Claude Code, Cursor, and Gemini.
-* **Internet:** No websites are allowed except this one.
-* **Other computer programs:** No other computer programs are allowed except DrJava.
+* **Internet:** You may use a web browser to visit this website and Gmail to email me. No other websites are allowed. This includes, but is not limited to, Google, GeeksForGeeks, and StackOverflow.
+* **Other computer programs:** In addition to your web browser, you may use DrJava to do your homework. No other computer programs are allowed.
 
 ### Resources
 * This website has [documentation](Docs) and [frequently asked questions](FAQ).
