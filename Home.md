@@ -67,7 +67,7 @@
 * 🏔 Mountain Day?
 
 ## What to Expect
-I have structured the course so that you can learn without worrying about AI 🙂👍
+I have structured the course so that you can learn without worrying about AI. 🙂👍
 
 * Policies
     * **AI:** No AI is allowed. This includes, but is not limited to, Google, VSCode, ChatGPT, Codex, Claude, Claude Code, Cursor, and Gemini.
