@@ -3,7 +3,7 @@
 ### [Docs](Docs) &nbsp; [FAQ](FAQ) &nbsp; [HelpHoursCalendar](https://docs.google.com/spreadsheets/d/1RMnAX-a_dZqIZU0KUKtYfLQkDUp_5aErHFWLoeoXJ4Y/edit?usp=sharing) &nbsp; [Jim'sWebsite](https://james-bern.github.io) &nbsp; [LectureRecordings](https://williams.hosted.panopto.com/Panopto/Pages/EmbeddedList.aspx?embedded=1&folderID=c76b50d6-cb46-459f-9e1f-b1c601511e0e&isLTIEmbed=true&nomobileprompt=true)
 
 ## Calendar
-* **Homework** is released on Monday and is due on the following **Monday, at 10 pm** in Jim's email inbox
+* **Homework** is released on Monday and is due on the following **Monday, at 10 pm** in Jim's email inbox: jmb15@williams.edu
     * Use this Subject Line: `CS136 HW<TWO_DIGIT_HW_NUMBER> <YOUR_FIRST_NAME> <YOUR_LAST_NAME>`
         * For example, `CS136 HW07 ADA LOVELACE`
 * **Lecture** is Monday, Wednesday, Friday in TPL 203
@@ -47,10 +47,10 @@ I have structured the course so that you can learn without worrying about AI. �
 * **Other computer programs:** In addition to your web browser, you may use DrJava to do your homework. No other computer programs are allowed.
 
 ### Resources
-* This website has [documentation](Docs) and [frequently asked questions](FAQ).
-* You can go to [TA help hours](HelpHoursCalendar).
-* You can go to [my office hours](HelpHoursCalendar).
-* You can email me at jmb15@williams.edu
+* This website has [documentation](Docs) and [frequently asked questions](FAQ)
+* You can go to [TA help hours](HelpHoursCalendar)
+* You can go to [my office hours](HelpHoursCalendar)
+* You can email me here: jmb15@williams.edu
     * Please follow this email format (I will not be offended by your brevity I swear 🙂👍):
     * **Email Subject Line:** `<PROBLEM> <EMOJI OF EMOTIONAL STATE>`
     * **Email Body:** `<SCREENSHOT_OF_PROBLEM>`
