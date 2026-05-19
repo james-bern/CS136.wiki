@@ -4,7 +4,7 @@
 
 ## Calendar
 * **Homework** is released on Monday and is due on the following **Monday, at 10 pm** in Jim's email inbox: jmb15@williams.edu
-    * Use this Subject Line: `CS136 HW<TWO_DIGIT_HW_NUMBER> <YOUR_FIRST_NAME> <YOUR_LAST_NAME>`
+    * Use this Subject Line: `CS136 HW<TWO_DIGIT_WEEK_NUMBER> <YOUR_FIRST_NAME> <YOUR_LAST_NAME>`
         * For example, `CS136 HW07 ADA LOVELACE`
 * **Lecture** is Monday, Wednesday, Friday in TPL 203
     * Section 01: 9 - 9:50 am
