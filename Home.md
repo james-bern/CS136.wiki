@@ -50,7 +50,7 @@ I have structured the course so that you can learn without worrying about AI. �
 * This website has [documentation](Docs) and [frequently asked questions](FAQ).
 * You can go to [TA help hours](HelpHoursCalendar).
 * You can go to [my office hours](HelpHoursCalendar).
-* You can email me (jmb15@williams.edu).
+* You can email me at jmb15@williams.edu
     * Please follow this email format (I will not be offended by your brevity I swear 🙂👍):
     * **Email Subject Line:** `<PROBLEM> <EMOJI OF EMOTIONAL STATE>`
     * **Email Body:** `<SCREENSHOT_OF_PROBLEM>`
