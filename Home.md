@@ -46,6 +46,11 @@ I have structured the course so that you can learn without worrying about AI. ðŸ
 * **Internet:** You may use a web browser to use this website. You may use Gmail to email me. No other websites are allowed. This includes, but is not limited to, Google, GeeksForGeeks, and StackOverflow.
 * **Other computer programs:** In addition to your web browser, you may use DrJava to do your homework. No other computer programs are allowed.
 
+### Grading
+* Your final grade is 100% Homework.
+* Each homework will be graded via oral exam. During each oral exam, I will ask you to make (simple) changes to the homework that you emailed me. You will code these changes live while I watch and take notes.
+    * For example, I might ask _"Right now your app displays a blue circle. Please make it red."_ You would then go to Line 74 and change `RED` to `BLUE`.
+
 ### Resources
 * This website has [documentation](Docs) and [frequently asked questions](FAQ)
 * You can go to [TA help hours](HelpHoursCalendar)
@@ -56,10 +61,6 @@ I have structured the course so that you can learn without worrying about AI. ðŸ
     * **Email Body:** `<SCREENSHOT_OF_PROBLEM>`
     * **Attachment:** `<YOUR .java HW FILE>`
 
-### Grading
-* Your final grade is 100% Homework.
-* Each homework will be graded via oral exam. During each oral exam, I will ask you to make (simple) changes to the homework that you emailed me. You will code these changes live while I watch and take notes.
-    * For example, I might ask _"Right now your app displays a blue circle. Please make it red."_ You would then go to Line 74 and change `RED` to `BLUE`.
 
 
 
