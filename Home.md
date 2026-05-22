@@ -1,5 +1,6 @@
-# CS136
-### [Docs](Docs) &nbsp; [FAQ](FAQ) &nbsp; [HelpHoursCalendar](https://docs.google.com/spreadsheets/d/1RMnAX-a_dZqIZU0KUKtYfLQkDUp_5aErHFWLoeoXJ4Y/edit?usp=sharing) &nbsp; [LectureRecordings](https://williams.hosted.panopto.com/Panopto/Pages/EmbeddedList.aspx?embedded=1&folderID=c76b50d6-cb46-459f-9e1f-b1c601511e0e&isLTIEmbed=true&nomobileprompt=true)
+# 🦜 CS136 
+### [Docs](Docs) &nbsp; [FAQ](FAQ) &nbsp; [HelpHoursCalendar](https://docs.google.com/spreadsheets/d/1RMnAX-a_dZqIZU0KUKtYfLQkDUp_5aErHFWLoeoXJ4Y/edit?usp=sharing) &nbsp; [LectureRecordings](https://williams.hosted.panopto.com/Panopto/Pages/EmbeddedList.aspx?embedded=1&folderID=c76b50d6-cb46-459f-9e1f-b1c601511e0e&isLTIEmbed=true&nomobileprompt=true) 
+
 
 ## Calendar
 * **👷 Homework** is released on Monday and is due on the following **Monday, at 10 pm** in Jim's email inbox: jmb15@williams.edu
