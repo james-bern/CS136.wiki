@@ -31,7 +31,7 @@
 |**13**|[                               ](HW13)|                                  |Dec07|Dec09|Dec11 |[             ](Tut13)|
 
 ## What to Expect
-I have structured the course so that you can learn without worrying about AI. 🙂👍
+I have structured the course so that you can learn without worrying about AI 🙂👍
 
 ### AI / Internet Policy
 * **AI:** No AI is allowed. This includes, but is not limited to, Google, VSCode, ChatGPT, Codex, Claude, Claude Code, Cursor, and Gemini.
@@ -40,18 +40,26 @@ I have structured the course so that you can learn without worrying about AI. �
 
 ### Grading
 * Your final grade is 100% Homework.
-* Each homework will be graded via oral exam. During each oral exam, I will ask you to make (simple) changes to the homework that you emailed me. You will code these changes live while I watch and take notes.
-    * For example, I might ask _"Right now your app displays a blue circle. Please make it red."_ You would then go to Line 74 and change `RED` to `BLUE`.
+* Each homework will be graded via oral exam. During each oral exam, I will ask you to make (simple) changes to the homework that you emailed me. You will code these changes live while I watch and take notes. I may also delete parts of your code and have you recreate them, ask you to rearrange parts of your code, etc.
+    * For example, I might ask _"Right now your app displays a blue circle. Please make it red."_ You might then go to Line 74 and change `RED` to `BLUE`.
 
 ### Resources
 * This website has [documentation](Docs) and [frequently asked questions](FAQ)
 * You can go to [TA help hours](HelpHoursCalendar)
 * You can go to [my office hours](HelpHoursCalendar)
 * You can email me here: jmb15@williams.edu
-    * Please follow this email format (I will not be offended by your brevity I swear 🙂👍):
+    * Please follow this email format (I will not be offended by your brevity I swear):
     * **Email Subject Line:** `<PROBLEM> <EMOJI OF EMOTIONAL STATE>`
     * **Email Body:** `<SCREENSHOT_OF_PROBLEM>`
     * **Attachment:** `<YOUR .java HW FILE>`
+
+### Collaboration Policy
+* You can collaborate with whoever you want, provided that you both follow the spirit of the 50 foot rule. You may not compare your and your friend's code line by line, read your code aloud while your friend transcribes it, etc.
+
+<img height="380" alt="image" src="https://github.com/user-attachments/assets/8323f8e9-4fa9-4066-8df1-c2a9efbcd807" />
+
+_Source: [https://www.dna.caltech.edu/courses/cs191/50ft_policy.pdf](https://www.dna.caltech.edu/courses/cs191/50ft_policy.pdf)_
+
 
 ---
 
