@@ -60,16 +60,16 @@ I have structured the course so that you can learn without worrying about AI ðŸ™
 
 _Source: [https://www.dna.caltech.edu/courses/cs191/50ft_policy.pdf](https://www.dna.caltech.edu/courses/cs191/50ft_policy.pdf)_
 
+## Inclusivity
 
----
+* I want this course to be accessible to all of you. I will teach Java and data structures from the ground up.
+* I want you all to feel comfortable asking questions. I like answering questions.
+
+# College Resources
 
 ## Tutoring
 
 Individual content tutoring is readily available for this class for free. Content tutoring is a resource for you to practice your knowledge of course material and ask questions of students who learned it recently. Find more information about individual tutoring at [bit.ly/indivtutoring](http://bit.ly/indivtutoring). Reach out to Madison Kelsey ([mjk5@williams.edu](mailto:mjk5@williams.edu)) with any questions.
-
-## Inclusivity
-
-Williams College values an inclusive environment, and so do I. In this class, we welcome anyone regardless of age, background, beliefs, ethnicity, gender, gender identity, gender expression, national origin, religious affiliation, sexual orientation, and other visible and non visible categories. I am available to address any questions or concerns in person or over email.
 
 ## Health and Accessibility Resources
 
