@@ -65,7 +65,7 @@ _Source: [https://www.dna.caltech.edu/courses/cs191/50ft_policy.pdf](https://www
 * I want this course to be accessible to all of you. I will teach Java and data structures from the ground up.
 * I want you all to feel comfortable asking questions. I like answering questions.
 
-# College Resources
+# 🐮 College Resources
 
 ## Tutoring
 
