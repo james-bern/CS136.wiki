@@ -40,8 +40,10 @@ I have structured the course so that you can learn without worrying about AI ðŸ™
 
 ### Grading
 * Your final grade is 100% Homework.
-* Each homework will be graded via oral exam. During each oral exam, I will ask you to make (simple) changes to the homework that you emailed me. You will code these changes live while I watch and take notes. I may also delete parts of your code and have you recreate them, ask you to rearrange parts of your code, etc.
-    * For example, I might ask _"Right now your app displays a blue circle. Please make it red."_ You might then go to Line 74 and change `RED` to `BLUE`.
+* Each homework is graded via oral exam.
+    * During each oral exam, I may ask you to make (simple) changes to the homework that you emailed me. You will code these changes live while I watch and take notes. 
+        * For example, I might ask _"Right now your app displays a blue circle. Please make it red."_ You might then go to Line 74 and change `RED` to `BLUE`.
+    * I may also delete parts of your code and have you recreate them, ask you to rearrange parts of your code, etc.
 
 ### Resources
 * This website has [documentation](Docs) and [frequently asked questions](FAQ)
