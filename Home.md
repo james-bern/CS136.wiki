@@ -62,7 +62,7 @@ I have structured the course so that you can learn without worrying about AI ðŸ™
 
 _Source: [https://www.dna.caltech.edu/courses/cs191/50ft_policy.pdf](https://www.dna.caltech.edu/courses/cs191/50ft_policy.pdf)_
 
-## Inclusivity
+### Inclusivity
 
 * I want this course to be accessible to all of you. I will teach Java and data structures from the ground up.
 * I want you all to feel comfortable asking questions. I like answering questions.
