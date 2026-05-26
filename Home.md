@@ -40,10 +40,12 @@ I have structured the course so that you can learn without worrying about AI ðŸ™
 
 ### Grading
 * Your final grade is 100% Homework.
-* Each homework is graded via a 1-1 proctored exam.
-    * During each exam, I may ask you to make (simple) changes to the homework that you emailed me. You will code these changes live while I watch and take notes. 
-        * For example, I might ask _"Right now your app displays a blue circle. Please make it red."_ You might then go to Line 74 and change `RED` to `BLUE`.
-    * I may also delete parts of your code and have you recreate them, ask you to rearrange parts of your code, etc.
+* Each homework is graded via a 1-1 proctored exam with no notes or access to anything except your code.
+    * During each exam, I may ask you to make changes to the homework that you emailed me. You will code these changes live while I watch and take notes. 
+        * For example, I might ask _"Right now your code draws a blue circle. Please make it red."_ You might then go to Line 74 and change `RED` to `BLUE`.
+    * I may also ask you to explain parts of your code.
+        * For example, I might ask _"Why does your code initialize `j` to be `array.length - 1`?"_
+    * I may also delete parts of your code and have you recreate them.
 
 ### Resources
 * This website has [documentation](Docs) and [frequently asked questions](FAQ)
