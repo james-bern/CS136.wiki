@@ -46,7 +46,7 @@ I have structured the course so that you can learn without worrying about AI ðŸ™
     * During each exam, I may have you make changes to the homework that you emailed me. You will code these changes live while I watch and take notes. 
         * For example, I might say _"Right now your code draws a blue circle. Please make it red."_ You might then go to Line 74 and change `RED` to `BLUE`.
     * I may also ask you to explain parts of your code.
-        * For example, I might ask _"Why does your code initialize `j` to be `array.length - 1`?"_
+        * For example, I might ask _"Why does your code initialize `j` to be `array.length - 1`?"_ You might then say, _"I want to iterate backwards, and length minus one is the index of the last element of the array."
     * I may also delete parts of your code and have you recreate them.
 
 ### Resources
