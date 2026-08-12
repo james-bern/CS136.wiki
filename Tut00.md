@@ -40,7 +40,7 @@ Notes:
     * Download the Installer.
         * **Windows:** https://corretto.aws/downloads/latest/amazon-corretto-8-x64-windows-jdk.msi
         * **Mac:** click the Apple icon at the top left of your screen -> ```About This Mac```
-            * **M1 or M2 Chip:** https://corretto.aws/downloads/latest/amazon-corretto-8-aarch64-macos-jdk.pkg
+            * **M Chip (M1, M2, etc.):** https://corretto.aws/downloads/latest/amazon-corretto-8-aarch64-macos-jdk.pkg
             * **Intel Chip**: https://corretto.aws/downloads/latest/amazon-corretto-8-x64-macos-jdk.pkg
     * Run the Installer.
         * Click the file that you just downloaded (on Mac, it will be in your Downloads) and then click all the way through the Installer.
