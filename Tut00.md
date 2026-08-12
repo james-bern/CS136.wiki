@@ -1,3 +1,5 @@
+<img height="128" alt="image" src="https://github.com/user-attachments/assets/d89dae5d-899c-4588-a7a3-b3d7c8a6f13e" /> 
+
 ![image](https://github.com/james-bern/CS136/assets/5091875/a7afb581-7290-492d-b726-087e965f2639) is the best IDE ever. It comes with a working `Debug Mode`, easy to click `Compile` and `Run` buttons, an `Interactions` pane for easy experimentation, and the simplest automatic indentation in the business (just highlight your code and press `Tab`). Meanwhile, VS Code is clocking in with...what? Agentic Dark Mode and psychic tab complete? Pffff... 🙄 Don't believe the hype. DrJava is where it's at. 🩺☕🔥
 
 # Install Software on Your Laptop
