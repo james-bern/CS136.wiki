@@ -131,16 +131,16 @@ Notes:
 * Click and drag the bottom pane up a bit so you can see more lines inside `Interactions`, etc.
 * `Edit` -> `Preferences`
     * `Miscellaneous`
-        * 🚨 `Indent Level` -> `4`
+        * 🚨 `Indent Level` -> Make sure is `4`
         * `Keep Emacs-style Backup Files` -> Uncheck box.
     * `Display Options`
-        * 🚨 `Show All Line Numbers` -> Check box.
+        * 🚨 `Show All Line Numbers` -> Make sure box is checked.
         * **Mac:** (Optional) `Look and Feel` -> Select `Nimbus`.
     * `Fonts`
         * Set all font sizes to `14` (or a bigger number if `14` is too small for you to read comfortably)
         * **Windows:** Set top two fonts to `Consolas`.
         * **Windows:** Set bottom three fonts to `Arial`.
-        * **Mac:** Set bottom three fonts to `Helvetica`.
+        * **Mac:** Make sure bottom three fonts are set to `Helvetica`.
 
 ## Github
 It will probably be easier for you to read the webpages for this course in "light mode" (black text on white background).
