@@ -29,7 +29,7 @@ Notes:
     * **If a more recent Java version (e.g., Java 19) is installed:** We need to uninstall Java!
         * **Windows:** Press `⊞ Win`, type `add or remove programs`, and press `Enter`; Uninstall Java.
         * **Mac:**
-            * Open a Terminal and run the following commands (you can copy and paste them all in at once.)
+            * Open a Terminal and run the following commands (you can copy and paste them all in at once.) To copy a code block on GitHub, press the little icon with the two overlapping squares.
                 ```
                 sudo rm -rf /Library/Internet\ Plug-Ins/JavaAppletPlugin.plugin
                 sudo rm -rf /Library/PreferencePanes/JavaControlPanel.prefPane
