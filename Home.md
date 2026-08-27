@@ -46,7 +46,7 @@ I have structured the course so that you can learn without worrying about AI ðŸ™
     * 30% final
 * All interviews / exams are meant to be straight-forward and unsurprising.
 * Every other homework is graded via a **homework interview** (oral exam).
-    * You will have 5 interviews during the semester; you can drop your lowest scoring exam.
+    * You will have 5 interviews during the semester; you can drop your lowest scoring 1.
     * I will use a rubric.
     * The interview will be scored as
         * **high pass** 	â€“ all the points for your level, plus a sticker
