@@ -38,10 +38,13 @@ I have structured the course so that you can learn without worrying about AI ðŸ™
 * **Internet:** You may use a web browser to use this website. You may use Gmail to email me. No other websites are allowed. This includes, but is not limited to, Google, GeeksForGeeks, and StackOverflow.
 * **Other computer programs:** In addition to your web browser, you may use DrJava to do your homework. No other computer programs are allowed.
 
-<!--
+
 ### Grading
-* Your final grade is 100% Homework.
-* Each homework is graded via a 1-1 proctored exam.
+* Your final grade is
+    * 40% homework interviews
+    * 30% midterm
+    * 30% final
+* Every other homework is graded via a **homework interview** (oral exam).
     * I will use a rubric.
     * You will only have access to the code you emailed me. (No notes, no Internet, etc.)
     * During each exam, I may have you make changes to the homework that you emailed me. You will code these changes live while I watch and take notes. 
@@ -49,7 +52,8 @@ I have structured the course so that you can learn without worrying about AI ðŸ™
     * I may also ask you to explain parts of your code.
         * For example, I might ask _"Why does your code initialize `j` to be `array.length - 1`?"_ You might then say, _"I want to iterate backwards, and length minus one is the index of the last element of the array."_
     * I may also delete parts of your code and have you recreate them.
--->
+* All exams are meant to be straight-forward and unsurprising.
+
 
 ### Resources
 * This website has [documentation](Docs) and [frequently asked questions](FAQ)
