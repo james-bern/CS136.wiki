@@ -44,6 +44,7 @@ I have structured the course so that you can learn without worrying about AI ðŸ™
     * 40% homework interviews
     * 30% midterm
     * 30% final
+* All interviews / exams are meant to be straight-forward and unsurprising.
 * Every other homework is graded via a **homework interview** (oral exam).
     * I will use a rubric.
     * You will only have access to the code you emailed me. (No notes, no Internet, etc.)
@@ -52,7 +53,6 @@ I have structured the course so that you can learn without worrying about AI ðŸ™
     * I may also ask you to explain parts of your code.
         * For example, I might ask _"Why does your code initialize `j` to be `array.length - 1`?"_ You might then say, _"I want to iterate backwards, and length minus one is the index of the last element of the array."_
     * I may also delete parts of your code and have you recreate them.
-* All exams are meant to be straight-forward and unsurprising.
 
 
 ### Resources
