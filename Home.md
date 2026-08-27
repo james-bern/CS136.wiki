@@ -44,6 +44,7 @@ I have structured the course so that you can learn without worrying about AI ðŸ™
     * 40% homework interviews
     * 30% midterm
     * 30% final
+* Your final grade may be curved, but only up (the curve cannot make your grade worse).
 * All interviews / exams are meant to be straight-forward and unsurprising.
 * Every other homework is graded via a **homework interview** (oral exam).
     * You will have 5 interviews during the semester; you can drop your lowest scoring 1.
