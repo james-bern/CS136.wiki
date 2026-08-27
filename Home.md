@@ -46,7 +46,13 @@ I have structured the course so that you can learn without worrying about AI �
     * 30% final
 * All interviews / exams are meant to be straight-forward and unsurprising.
 * Every other homework is graded via a **homework interview** (oral exam).
+    * You will have 5 interviews during the semester; you can drop your lowest scoring exam.
     * I will use a rubric.
+        * high pass 	– all the points for your level, plus a sticker
+        * pass		– all the points for your level
+        * low pass 	– 80
+        * fail 		– 50
+
     * You will only have access to the code you emailed me. (No notes, no Internet, etc.)
     * During each exam, I may have you make changes to the homework that you emailed me. You will code these changes live while I watch and take notes. 
         * For example, I might say _"Right now your code draws a blue circle. Please make it red."_ You might then go to Line 74 and change `RED` to `BLUE`.
