@@ -69,7 +69,7 @@ I have structured the course so that you can learn without worrying about AI ðŸ™
 * You can go to [TA help hours](HelpHoursCalendar)
 * You can go to [my office hours](HelpHoursCalendar)
 * You can email me here: jmb15@williams.edu
-    * Please follow this email format (I will not be offended by your brevity I swear):
+    * Please follow this email format (I will not be offended by your brevity I swear; also please don't use AI to write your email):
     * **Email Subject Line:** `<PROBLEM> <EMOJI OF EMOTIONAL STATE>`
     * **Email Body:** `<SCREENSHOT_OF_PROBLEM>`
     * **Attachment:** `<YOUR .java HW FILE>`
