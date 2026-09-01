@@ -79,7 +79,7 @@ Notes:
 1. (If you get an annoying pop-up) In `Check for New Versions of DrJava`, select `Check for:` -> `none (disabled)`; press `Close`.
 1. Help DrJava find the JDK we downloaded.
     * Please click `Compiler Output` at the bottom of the screen.
-    * **If `Compiler` is `JDK 8.0_372`, `JDK 8.0_492` (the case on my Mac), or `JDK 8.0_382` (usually the case on Windows):** The JDK was found automatically. Please continue to the next step.
+    * **If `Compiler` is `JDK 8.0_372`, `JDK 8.0_492` (the case on my Mac), or `JDK 8.0_382` (usually the case on Windows), or anything besides `JDK 8.0_222`:** The JDK was likely found automatically. Please continue to the next step.
     * **If `Compiler` is `JDK 8.0_222` (usually the case on Mac):** We're going to need to tell DrJava where to look.
         * `Edit` -> `Preferences...`
         * `Resource Locations` -> `Tools.jar Location` -> `...`
