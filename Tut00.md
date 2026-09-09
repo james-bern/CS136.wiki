@@ -60,7 +60,7 @@ Notes:
 ## DrJava
 1. Download [drjava.jar](https://drive.google.com/file/d/14n-QncsVEq3lpa_zRUj56RX7DG6YGKPp/view?usp=drive_link) **to your Desktop.** (The rest of this tutorial assumes you have put drjava.jar on your Desktop.)
     * ✨ If you need help getting drjava.jar moved onto your Desktop, please raise your hand.
-    * **If that link doesn't work (give it a couple minutes before giving up):** Click `Download Jar File` on this website: https://drjava.sourceforge.net
+    * **If that link doesn't work (give it a couple minutes before giving up):** Click `Download Jar File` on this website: https://drjava.sourceforge.net (make sure to rename it to drjava.jar)
 1. Run DrJava.
     * **Windows:** Double-click `drjava.jar`
     * **Mac:**
