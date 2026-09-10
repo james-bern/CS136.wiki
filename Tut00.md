@@ -38,15 +38,15 @@ Alright, let's get you set up to work from the comfort of you laptop!
     * If not in the home directory, in the Terminal, type `cd ~` and press `ENTER` to **c**hange **d**irectory to the home directory
 * In the Terminal, type `cd Desktop` and press `ENTER`
 ### 🤷‍♂️ Windows
-* Open a Command Prompt by pressing `⊞ Win`, type `cmd`, and pressing `ENTER `
-* A Command Prompt should pop up in the home directory (mine is `C:\Users\jbern`)
-* In the Command Prompt, type `cd Desktop` and press `ENTER`
+* Open a Command Prompt by pressing `⊞ Win`, type `cmd`, and pressing `ENTER`.
+* A Command Prompt should pop up in the home directory (mine is `C:\Users\jbern`).
+* In the Command Prompt, type `cd Desktop` and press `ENTER`.
 
 ## How to open a File Explorer / Finder _from_ a Terminal
 * **Windows:**
-    * In the folder of your dreams, type `start .` and press `ENTER `.
+    * In the folder of your dreams, type `start .` and press `ENTER`.
 * **Mac:**
-    * In the folder of your dreams, type `open .` and press `ENTER `.
+    * In the folder of your dreams, type `open .` and press `ENTER`.
 
 
 # 🩺 DrJava Setup
