@@ -109,7 +109,7 @@ Alright, let's get you set up to work from the comfort of you laptop!
         * `Edit` -> `Preferences...`
         * `Resource Locations` -> `Tools.jar Location` -> `...`
             * **Mac:** Copy and paste this in -> `/Library/Java/JavaVirtualMachines/amazon-corretto-8.jdk/Contents/Home/lib/tools.jar`
-            * **Windows:** Copy and paste this in -> `C:\Program Files\Amazon Corretto\jdk1.8.0_372\lib\tools.jar`
+            * **Windows:** Copy and paste this in -> `C:\Program Files\Amazon Corretto\jdk1.8.0_504\lib\tools.jar`
         * Close DrJava.
         * Open DrJava.
         * If `Compiler` is now NOT `JDK 8.0_222`, please continue to the next step. Otherwise, please ask for help.
