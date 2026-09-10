@@ -123,7 +123,7 @@ Alright, let's get you set up to work from the comfort of you laptop!
     * Press `Save`.
     * Highlight the following code by clicking and dragging.
         ```java
-         class Main {
+         class Tut00 {
                       public static void main(String[] arguments) {
             System.out.println("Hello World");
               }
