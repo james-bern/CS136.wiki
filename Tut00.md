@@ -4,9 +4,7 @@
 
 ![image](https://github.com/james-bern/CS136/assets/5091875/a7afb581-7290-492d-b726-087e965f2639) is the best IDE ever. It comes with a working `Debug Mode`, easy to click `Compile` and `Run` buttons, an `Interactions` pane for easy experimentation, and the simplest automatic indentation in the business (just highlight your code and press `Tab`). Meanwhile, VS Code is clocking in with...what? Agentic Dark Mode and Psychic Tab Complete? Pffff... 🙄 Don't believe the hype. DrJava is where it's at. 🩺☕🔥
 
-# Install Software on Your Laptop
-
-Let's get you set up to work from the comfort of you laptop!
+Alright, let's get you set up to work from the comfort of you laptop!
 
 (The lab Mac's are already set up if you ever want to use 'em instead.)
 
@@ -15,6 +13,8 @@ Notes:
 * **🚨 Please follow the instructions _exactly_. Otherwise it's not gon' work. 😬**
 * Take your time! Ask for help! Everything is going to be okay! 🙂👍
 
+
+# 🩺 DrJava Setup
 ## Practice Opening Terminals and File Explorers / Finders
 ### Open a Terminal from the Desktop
 * **Windows:** press `⊞ Win`; type `cmd`; press `Enter`
@@ -130,6 +130,8 @@ Notes:
 * Type `2 / 3` and press `Enter`
 * Type `42 / 0` and press `Enter`
 * Type `-(-1)` and press `Enter`
+
+# 🐮 Get Cow.Java Running
 
 # Configure Your Settings
 ## DrJava
