@@ -8,7 +8,7 @@ Alright, let's get you set up to work from the comfort of you laptop!
 
 (The lab Mac's are already set up if you ever want to use 'em instead.)
 
-Notes:
+**NOTE:**
 
 * **🚨 Please follow the instructions _exactly_. Otherwise it's not gon' work. 😬**
 * Take your time! Ask for help! Everything is going to be oooookay! 🙂👍
@@ -20,12 +20,12 @@ Notes:
 - Highlight text by clicking and dragging the mouse
 - Press `⌘ + C` to copy
 - Press `⌘ + V` to paste
-- NOTE: There is also `⌘ + X` to "cut," which copies the text and deletes it
+- **NOTE:** There is also `⌘ + X` to "cut," which copies the text and deletes it
 ### 🤷‍♂️ Windows
 - Highlight text by clicking and dragging the mouse
 - Press `CONTROL + C` to copy
 - Press `CONTROL + V` to paste
-- NOTE: There is also `CONTROL + X` to "cut," which copies the text and deletes it
+- **NOTE:** There is also `CONTROL + X` to "cut," which copies the text and deletes it
 
 ## How to right click
 ### 🍏 Mac
