@@ -141,7 +141,7 @@ Alright, let's get you set up to work from the comfort of you laptop!
     * Press `Compile` (you may have to make the DrJava window wider in order for this button to appear)
     * Press `Run`
         * **If you see a green `Hello World` in `Interactions`:** You did it! 😃
-        * **You get an error:** Please ask for help. Don't give up we can do this. 🙂👍   
+        * **You get an error:** Please ask for help. Don't give up we can do this. 🙂💪 
 1. You can go ahead and delete `Tut00.java` from your Desktop (we won't need it again)
   
 ## Experiment in the ✨Interactions Pane✨
