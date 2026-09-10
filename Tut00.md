@@ -78,14 +78,14 @@ Notes:
 1. (Optional) Check whether we were successful by opening a Terminal and running `java -version` (On Windows, you will need to open a brand new Terminal.)
     * **If Java prints out its version...**
         * **...and it includes the word "Corretto":** Continue onto next step.
-        * **...and it does NOT include the word "Corretto":** You may have failed to uninstall existing versions of Java? Please raise your hand.
+        * **...and it does NOT include the word "Corretto":** You may have failed to uninstall existing versions of Java? Please ask for help.
     * **If you get an error...**
-        * **...and you're on Windows:** We may need to add Java to your path? Please raise your hand.
-        * **...and you're on Mac:** Perhaps you didn't actually run the installer? Please raise your hand.
+        * **...and you're on Windows:** We may need to add Java to your path? Please ask for help.
+        * **...and you're on Mac:** Perhaps you didn't actually run the installer? Please ask for help.
 
 ## Install DrJava
 1. Download [drjava.jar](https://drive.google.com/file/d/14n-QncsVEq3lpa_zRUj56RX7DG6YGKPp/view?usp=drive_link) **to your Desktop.** (The rest of this tutorial assumes you have put drjava.jar on your Desktop.)
-    * ✨ If you need help getting drjava.jar moved onto your Desktop, please raise your hand.
+    * ✨ If you need help getting drjava.jar moved onto your Desktop, please ask for help.
     * **If that link doesn't work (give it a couple minutes before giving up):** Click `Download Jar File` on this website: https://drjava.sourceforge.net
 1. Run DrJava.
     * **Windows:** Double-click `drjava.jar`
@@ -113,13 +113,13 @@ Notes:
             * **Mac:** Copy and paste this in -> `/Library/Java/JavaVirtualMachines/amazon-corretto-8.jdk/Contents/Home/lib/tools.jar`
         * Close DrJava.
         * Open DrJava.
-        * If `Compiler` is now `JDK 8.0_372` or `JDK 8.0_382`, please continue to the next step. Otherwise, please raise your hand.
+        * If `Compiler` is now `JDK 8.0_372` or `JDK 8.0_382`, please continue to the next step. Otherwise, please ask for help.
 
 ## Write Your First Java Program
 1. Open DrJava.
 1. Create a file and paste code into it.
     * `File` -> `Save As...`
-    * Navigate to the Desktop (on Windows, pressing the 🏠 button should work; if you have trouble on Mac, please raise your hand)
+    * Navigate to the Desktop (on Windows, pressing the 🏠 button should work; if you have trouble on Mac, please ask for help)
     * In the box next to `File Name:` type `Tut00.java`
     * Press `Save`.
     * Highlight the following code by clicking and dragging.
@@ -146,7 +146,9 @@ Notes:
     * Press `Compile` (you may have to make the DrJava window wider in order for this button to appear)
     * Press `Run`
         * **If you see a green `Hello World` in `Interactions`:** You did it! 😃
-        * **You get an error:** Please raise your hand. Don't give up we can do this. 🙂👍     
+        * **You get an error:** Please ask for help. Don't give up we can do this. 🙂👍   
+1. You can go ahead and delete `Tut00.java` from your Desktop (we won't need it again)
+  
 ## Experiment in the ✨Interactions Pane✨
 * Click on `Interactions`
 * Type `2 + 2` and press `Enter`
