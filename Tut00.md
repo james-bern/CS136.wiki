@@ -13,20 +13,45 @@ Notes:
 * **🚨 Please follow the instructions _exactly_. Otherwise it's not gon' work. 😬**
 * Take your time! Ask for help! Everything is going to be okay! 🙂👍
 
+# 🤖 Computer Basics
+
+## How to copy and paste
+### 🍏 Mac
+- Highlight text by clicking and dragging the mouse
+- Press `⌘ + C` to copy
+- Press `⌘ + V` to paste
+- NOTE: There is also `⌘ + X` to "cut," which copies the text and deletes it
+### 🤷‍♂️ Windows
+- Highlight text by clicking and dragging the mouse
+- Press `CONTROL + C` to copy
+- Press `CONTROL + V` to paste
+- NOTE: There is also `CONTROL + X` to "cut," which copies the text and deletes it
+
+## How to right click
+### 🍏 Mac
+- Click the trackpad with two fingers
+
+## How to open a Terminal/Command Prompt and Navigate to the Desktop
+### 🍏 Mac
+* Open a Terminal by pressing `⌘ + SPACE`, typing `terminal`, and pressing `ENTER`
+* A Terminal should pop up in the home directory (denoted by a `~`)
+    * If not in the home directory, in the Terminal, type `cd ~` and press `ENTER` to **c**hange **d**irectory to the home directory
+* In the Terminal, type `cd Desktop` and press `ENTER`
+### 🤷‍♂️ Windows
+* Open a Command Prompt by pressing `⊞ Win`, type `cmd`, and pressing `ENTER `
+* A Command Prompt should pop up in the home directory (mine is `C:\Users\jbern`)
+* In the Command Prompt, type `cd Desktop` and press `ENTER`
+
+## How to open a File Explorer / Finder _from_ a Terminal
+* **Windows:**
+    * In the folder of your dreams, type `start .` and press `ENTER `.
+* **Mac:**
+    * In the folder of your dreams, type `open .` and press `ENTER `.
+
 
 # 🩺 DrJava Setup
-## Practice Opening Terminals and File Explorers / Finders
-### Open a Terminal from the Desktop
-* **Windows:** press `⊞ Win`; type `cmd`; press `Enter`
-* **Mac:** type `⌘ + Space`; type `terminal`; press `Enter`
-### Go to the Desktop folder using the terminal
-* **Windows:** type `cd Desktop`; press `Enter`
-* **Mac:** type `cd ~/Desktop`; press `Enter`
-### Open a File Explorer / Finder _from_ a Terminal
-* **Windows:** `start .`
-* **Mac:** `open .`
 
-## Java Development Kit (JDK)
+## Install Java Development Kit (JDK)
 1. Uninstall any versions of Java already on your computer.
     * Open a Terminal and run `java -version`
     * **If you get an error (command java not found):** You have no Java! Please continue to the next step. 🙂👍
@@ -58,7 +83,7 @@ Notes:
         * **...and you're on Windows:** We may need to add Java to your path? Please raise your hand.
         * **...and you're on Mac:** Perhaps you didn't actually run the installer? Please raise your hand.
 
-## DrJava
+## Install DrJava
 1. Download [drjava.jar](https://drive.google.com/file/d/14n-QncsVEq3lpa_zRUj56RX7DG6YGKPp/view?usp=drive_link) **to your Desktop.** (The rest of this tutorial assumes you have put drjava.jar on your Desktop.)
     * ✨ If you need help getting drjava.jar moved onto your Desktop, please raise your hand.
     * **If that link doesn't work (give it a couple minutes before giving up):** Click `Download Jar File` on this website: https://drjava.sourceforge.net
@@ -90,7 +115,7 @@ Notes:
         * Open DrJava.
         * If `Compiler` is now `JDK 8.0_372` or `JDK 8.0_382`, please continue to the next step. Otherwise, please raise your hand.
 
-# Write Your First Java Program
+## Write Your First Java Program
 1. Open DrJava.
 1. Create a file and paste code into it.
     * `File` -> `Save As...`
@@ -122,7 +147,7 @@ Notes:
     * Press `Run`
         * **If you see a green `Hello World` in `Interactions`:** You did it! 😃
         * **You get an error:** Please raise your hand. Don't give up we can do this. 🙂👍     
-# Experiment in the ✨Interactions Pane✨
+## Experiment in the ✨Interactions Pane✨
 * Click on `Interactions`
 * Type `2 + 2` and press `Enter`
 * Type `"Foo" + "Bar"` and press `Enter`
@@ -131,10 +156,39 @@ Notes:
 * Type `42 / 0` and press `Enter`
 * Type `-(-1)` and press `Enter`
 
-# 🐮 Get Cow.Java Running
+# 🐮 Cow.Java Setup
+## Install Git
+### 🍏 Mac
+* Install Homebrew  
+    * In the Terminal, type `/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"` and press `ENTER`
+    * Read the bottom of the message that brew prints to your Terminal. 
+        * If there are additional instructions there, follow them as well. 🙂👍
+* Install Git
+    * In the Terminal, type `brew install git` and press `ENTER`
+### 🤷‍♂️ Windows
+* [Download Installer](https://github.com/git-for-windows/git/releases/download/v2.55.0.windows.5/Git-2.55.0.5-64-bit.exe)
+* Open the downloaded file (it can be found by clicking the ⬇️ button at the right-top corner of Edge)
+* You may get a `User Account Control` popup
+    * Press 'Yes'
+* Click `Next`
+* Click `Next`
+* `Select Components` window
+    * Uncheck all boxes
+* Click `Next`
+* Click `Next`
+* `Choosing the default editor used by Git` window
+    * Choose `Use Notepad as Git's default editor`
+* Mash `Next`/`Install` until it starts actually installing
+* Congratulations, you have installed Git
 
-# Configure Your Settings
-## DrJava
+## Clone our Codebase
+* Open a new Terminal
+* Navigate to the Desktop
+* Type `git clone https://github.com/james-bern/CS136.git`
+* Press `Enter`
+
+# ✨ Final Touches
+## Configure DrJava
 * Click and drag the bottom pane up a bit so you can see more lines inside `Interactions`, etc.
 * `Edit` -> `Preferences`
     * `Miscellaneous`
@@ -149,7 +203,7 @@ Notes:
         * **Windows:** Set bottom three fonts to `Arial`.
         * **Mac:** Make sure bottom three fonts are set to `Helvetica`.
 
-## Github
+## Configure Github
 It will probably be easier for you to read the webpages for this course in "light mode" (black text on white background).
 * **Option A (easier):** Set you system theme to a light mode
     * **Windows:** Press `⊞ Win`, type `Turn on light mode systemwide`, and press `Enter`; select `Light`
