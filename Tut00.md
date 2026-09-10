@@ -44,9 +44,9 @@ Alright, let's get you set up to work from the comfort of you laptop!
 
 ## How to open a File Explorer / Finder _from_ a Terminal
 ### 🍏 Mac
-    * In the folder of your dreams, type `open .` and press `ENTER`.
+* In the folder of your dreams, type `open .` and press `ENTER`.
 ### 🤷‍♂️ Windows
-    * In the folder of your dreams, type `start .` and press `ENTER`.
+* In the folder of your dreams, type `start .` and press `ENTER`.
 
 # 🩺 DrJava Setup
 
