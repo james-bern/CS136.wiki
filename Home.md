@@ -66,8 +66,8 @@ I have structured the course so that you can learn without worrying about AI ðŸ™
 
 ### Resources
 * This website has [documentation](Docs) and [frequently asked questions](FAQ)
-* You can go to [TA help hours](HelpHoursCalendar)
-* You can go to [my office hours](HelpHoursCalendar)
+* You can go to [TA help hours](https://docs.google.com/spreadsheets/d/1RMnAX-a_dZqIZU0KUKtYfLQkDUp_5aErHFWLoeoXJ4Y/edit?usp=sharing)
+* You can go to [my office hours](https://docs.google.com/spreadsheets/d/1RMnAX-a_dZqIZU0KUKtYfLQkDUp_5aErHFWLoeoXJ4Y/edit?usp=sharing)
 * You can email me here: jmb15@williams.edu
     * Please follow this email format (I will not be offended by your brevity I swear; also please don't use AI to write your email):
     * **Email Subject Line:** `<PROBLEM> <EMOJI OF EMOTIONAL STATE>`
