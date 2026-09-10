@@ -77,7 +77,7 @@ I have structured the course so that you can learn without worrying about AI ðŸ™
 ### Collaboration Policy
 * You can collaborate with whoever you want, provided that you both follow the spirit of the 50 foot rule. You may not compare your and your friend's code line by line, read your code aloud while your friend transcribes it, etc.
 
-<img height="380" alt="image" src="https://github.com/user-attachments/assets/8323f8e9-4fa9-4066-8df1-c2a9efbcd807" />
+<img height="380" width="auto" alt="image" src="https://github.com/user-attachments/assets/8323f8e9-4fa9-4066-8df1-c2a9efbcd807" />
 
 _Source: [https://www.dna.caltech.edu/courses/cs191/50ft_policy.pdf](https://www.dna.caltech.edu/courses/cs191/50ft_policy.pdf)_
 
