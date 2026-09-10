@@ -187,6 +187,16 @@ Notes:
 * Type `git clone https://github.com/james-bern/CS136.git`
 * Press `Enter`
 
+## Compile and Run HelloCow
+- Open DrJava.
+- Press `Open`
+- Navigate to `CS136` folder (the one you just cloned, which should be on your Desktop)
+- Click `HelloCow.java` and press `Open` to open `HelloCow.java`
+- Press `Compile`
+- Press `Run`
+- Enjoy an invigorating game of tic-tac-toe
+
+
 # ✨ Final Touches
 ## Configure DrJava
 * Click and drag the bottom pane up a bit so you can see more lines inside `Interactions`, etc.
