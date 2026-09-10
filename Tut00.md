@@ -84,8 +84,8 @@ Alright, let's get you set up to work from the comfort of you laptop!
         * **...and you're on Mac:** Perhaps you didn't actually run the installer? Please ask for help.
 
 ## Install DrJava
-1. Download [drjava.jar](https://drive.google.com/file/d/14n-QncsVEq3lpa_zRUj56RX7DG6YGKPp/view?usp=drive_link) **to your Desktop.** (The rest of this tutorial assumes you have put drjava.jar on your Desktop.)
-    * ✨ If you need help getting drjava.jar moved onto your Desktop, please ask for help.
+1. Download [drjava.jar](https://drive.google.com/file/d/14n-QncsVEq3lpa_zRUj56RX7DG6YGKPp/view?usp=drive_link) **to your Desktop.** 
+    * ✨ The rest of this tutorial assumes you have put drjava.jar on your Desktop -- If you need help getting drjava.jar moved onto your Desktop, please ask for help.
     * **If that link doesn't work (give it a couple minutes before giving up):** Click `Download Jar File` on this website: https://drjava.sourceforge.net
 1. Run DrJava.
     * **Windows:** Double-click `drjava.jar`
