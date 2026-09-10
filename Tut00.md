@@ -17,26 +17,26 @@ Alright, let's get you set up to work from the comfort of you laptop!
 
 ## How to copy and paste
 ### 🍏 Mac
-- Highlight text by clicking and dragging the mouse
-- Press `⌘ + C` to copy
-- Press `⌘ + V` to paste
-- **NOTE:** There is also `⌘ + X` to "cut," which copies the text and deletes it
+- Highlight text by clicking and dragging the mouse.
+- Press `⌘ + C` to copy.
+- Press `⌘ + V` to paste.
+- **NOTE:** There is also `⌘ + X` to "cut," which copies the text and deletes it.
 ### 🤷‍♂️ Windows
-- Highlight text by clicking and dragging the mouse
-- Press `CONTROL + C` to copy
-- Press `CONTROL + V` to paste
-- **NOTE:** There is also `CONTROL + X` to "cut," which copies the text and deletes it
+- Highlight text by clicking and dragging the mouse.
+- Press `CONTROL + C` to copy.
+- Press `CONTROL + V` to paste.
+- **NOTE:** There is also `CONTROL + X` to "cut," which copies the text and deletes it.
 
 ## How to right click
 ### 🍏 Mac
-- Click the trackpad with two fingers
+- Click the trackpad with two fingers.
 
 ## How to open a Terminal/Command Prompt and Navigate to the Desktop
 ### 🍏 Mac
-* Open a Terminal by pressing `⌘ + SPACE`, typing `terminal`, and pressing `ENTER`
-* A Terminal should pop up in the home directory (denoted by a `~`)
-    * If not in the home directory, in the Terminal, type `cd ~` and press `ENTER` to **c**hange **d**irectory to the home directory
-* In the Terminal, type `cd Desktop` and press `ENTER`
+* Open a Terminal by pressing `⌘ + SPACE`, typing `terminal`, and pressing `ENTER`.
+* A Terminal should pop up in the home directory (denoted by a `~`).
+    * If not in the home directory, in the Terminal, type `cd ~` and press `ENTER` to **c**hange **d**irectory to the home directory.
+* In the Terminal, type `cd Desktop` and press `ENTER`.
 ### 🤷‍♂️ Windows
 * Open a Command Prompt by pressing `⊞ Win`, type `cmd`, and pressing `ENTER`.
 * A Command Prompt should pop up in the home directory (mine is `C:\Users\jbern`).
@@ -57,8 +57,7 @@ Alright, let's get you set up to work from the comfort of you laptop!
     * **If you get an error (command java not found):** You have no Java! Please continue to the next step. 🙂👍
     * **If an ancient Java version (e.g., 1.8) is installed:** This is actually probably fine, especially if you're on a Windows laptop. Continue to the next step for now. 🙂👍
     * **If a more recent Java version (e.g., Java 19) is installed:** We need to uninstall Java!
-        * **Windows:** Press `⊞ Win`, type `add or remove programs`, and press `Enter`; Uninstall Java.
-        * **Mac:**
+        * **🍏 Mac:**
             * Open a Terminal and run the following commands (you can copy and paste them all in at once.) To copy a code block on GitHub, press the little icon with the two overlapping squares.
                 ```
                 sudo rm -rf /Library/Internet\ Plug-Ins/JavaAppletPlugin.plugin
@@ -66,12 +65,13 @@ Alright, let's get you set up to work from the comfort of you laptop!
                 sudo rm -rf /Library/Application\ Support/Oracle/Java/
                 sudo rm -rf /Library/Java/JavaVirtualMachines
                 ```
+        * **🤷‍♂️ Windows:** Press `⊞ Win`, type `add or remove programs`, and press `Enter`; Uninstall Java.
 1. Download and Install the Amazon Corretto 8 JDK.
     * Download the Installer.
-        * **Windows:** https://corretto.aws/downloads/latest/amazon-corretto-8-x64-windows-jdk.msi
-        * **Mac:** click the Apple icon at the top left of your screen -> ```About This Mac```
+        * **🍏 Mac:** click the Apple icon at the top left of your screen -> ```About This Mac```
             * **M Chip (M1, M2, etc.):** https://corretto.aws/downloads/latest/amazon-corretto-8-aarch64-macos-jdk.pkg
             * **Intel Chip**: https://corretto.aws/downloads/latest/amazon-corretto-8-x64-macos-jdk.pkg
+        * **🤷‍♂️ Windows:** https://corretto.aws/downloads/latest/amazon-corretto-8-x64-windows-jdk.msi
     * Run the Installer.
         * Click the file that you just downloaded (on Mac, it will be in your Downloads) and then click all the way through the Installer.
 
@@ -80,16 +80,15 @@ Alright, let's get you set up to work from the comfort of you laptop!
         * **...and it includes the word "Corretto":** Continue onto next step.
         * **...and it does NOT include the word "Corretto":** You may have failed to uninstall existing versions of Java? Please ask for help.
     * **If you get an error...**
-        * **...and you're on Windows:** We may need to add Java to your path? Please ask for help.
-        * **...and you're on Mac:** Perhaps you didn't actually run the installer? Please ask for help.
+        * **🍏 ...and you're on Mac:** Perhaps you didn't actually run the installer? Please ask for help.
+        * **🤷‍♂️ ...and you're on Windows:** We may need to add Java to your path? Please ask for help.
 
 ## Install DrJava
 1. Download [drjava.jar](https://drive.google.com/file/d/14n-QncsVEq3lpa_zRUj56RX7DG6YGKPp/view?usp=drive_link) **to your Desktop.** 
     * ✨ The rest of this tutorial assumes you have put drjava.jar on your Desktop -- If you need help getting drjava.jar moved onto your Desktop, please ask for help.
     * **If that link doesn't work (give it a couple minutes before giving up):** Click `Download Jar File` on this website: https://drjava.sourceforge.net
 1. Run DrJava.
-    * **Windows:** Double-click `drjava.jar`
-    * **Mac:**
+    * **🍏 Mac:**
         * Do the following setup (you only have to do it the first time).
             * Configure your Terminal to not pop up weird windows.
                 * Open a Terminal.
@@ -102,6 +101,7 @@ Alright, let's get you set up to work from the comfort of you laptop!
                 chmod +x runDrJava
                ```
         * Double-click the `runDrJava` script on your Desktop.
+    * **🤷‍♂️ Windows:** Double-click `drjava.jar`
 1. (If you get an annoying pop-up) In `Check for New Versions of DrJava`, select `Check for:` -> `none (disabled)`; press `Close`.
 1. Help DrJava find the JDK we downloaded.
     * Please click `Compiler Output` at the bottom of the screen.
@@ -109,8 +109,8 @@ Alright, let's get you set up to work from the comfort of you laptop!
     * **If `Compiler` is `JDK 8.0_222` (usually the case on Mac):** We're going to need to tell DrJava where to look.
         * `Edit` -> `Preferences...`
         * `Resource Locations` -> `Tools.jar Location` -> `...`
-            * **Windows:** Copy and paste this in -> `C:\Program Files\Amazon Corretto\jdk1.8.0_372\lib\tools.jar`
             * **Mac:** Copy and paste this in -> `/Library/Java/JavaVirtualMachines/amazon-corretto-8.jdk/Contents/Home/lib/tools.jar`
+            * **Windows:** Copy and paste this in -> `C:\Program Files\Amazon Corretto\jdk1.8.0_372\lib\tools.jar`
         * Close DrJava.
         * Open DrJava.
         * If `Compiler` is now NOT `JDK 8.0_222`, please continue to the next step. Otherwise, please ask for help.
@@ -131,16 +131,12 @@ Alright, let's get you set up to work from the comfort of you laptop!
                              }
         ```
     * Copy the code.
-        * **Windows:** `Ctrl + C`
-        * **Mac:** `⌘ + C`
     * Click into DrJava's document (click on the giant white box on the right hand side).
     * Paste the code.
-        * **Windows:** `Ctrl + V`
-        * **Mac:** `⌘ + V`
     * Automatically indent the code.
         * Highlight all your code.
-            * **Windows:** `Ctrl + A`
-            * **Mac:** `⌘ + A`
+            * **🍏 Mac:** `⌘ + A`
+            * **🤷‍♂️ Windows:** `Ctrl + A`
         * Press `Tab`
 1. Compile and Run
     * Press `Compile` (you may have to make the DrJava window wider in order for this button to appear)
@@ -218,7 +214,7 @@ Alright, let's get you set up to work from the comfort of you laptop!
 ## Configure Github
 It will probably be easier for you to read the webpages for this course in "light mode" (black text on white background).
 * **Option A (easier):** Set you system theme to a light mode
-    * **Windows:** Press `⊞ Win`, type `Turn on light mode systemwide`, and press `Enter`; select `Light`
-    * **Mac:** Press `⌘ + Space` type `Appearance` and press `Enter`; select a light theme.
+    * **🍏 Mac:** Press `⌘ + Space` type `Appearance` and press `Enter`; select a light theme.
+    * **🤷‍♂️ Windows:** Press `⊞ Win`, type `Turn on light mode systemwide`, and press `Enter`; select `Light`
 * **Option B:** Change theme of Github only.
     * Log in to Github (make an account if you don't already have one) and click the circular icon in the top right -> `Settings` -> `Appearance`; set `Theme mode` to `Single theme` and select `Light default`.
