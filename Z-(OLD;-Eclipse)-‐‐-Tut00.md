@@ -69,7 +69,7 @@ It will be easier to read the course webpage in "light mode" (black text on whit
     * In the Terminal, type `brew install git` and press `ENTER`
 
 ### 🤷‍♂️ Windows
-* [Download Installer](https://github.com/git-for-windows/git/releases/download/v2.46.0.windows.1/Git-2.46.0-64-bit.exe)
+* [Download Installer](https://github.com/git-for-windows/git/releases/download/v2.55.0.windows.5/Git-2.55.0.5-64-bit.exe)
 * Open the downloaded file (it can be found by clicking the ⬇️ button at the right-top corner of Edge)
 * You may get a `User Account Control` popup
     * Press 'Yes'
