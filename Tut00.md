@@ -43,11 +43,10 @@ Alright, let's get you set up to work from the comfort of you laptop!
 * In the Command Prompt, type `cd Desktop` and press `ENTER`.
 
 ## How to open a File Explorer / Finder _from_ a Terminal
-* **Windows:**
-    * In the folder of your dreams, type `start .` and press `ENTER`.
-* **Mac:**
+### 🍏 Mac
     * In the folder of your dreams, type `open .` and press `ENTER`.
-
+### 🤷‍♂️ Windows
+    * In the folder of your dreams, type `start .` and press `ENTER`.
 
 # 🩺 DrJava Setup
 
