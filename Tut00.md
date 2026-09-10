@@ -19,8 +19,9 @@ Notes:
 ### Open a Terminal from the Desktop
 * **Windows:** press `⊞ Win`; type `cmd`; press `Enter`
 * **Mac:** type `⌘ + Space`; type `terminal`; press `Enter`
-### Navigate using the terminal
-* TODO
+### Go to the Desktop folder using the terminal
+* **Windows:** type `cd Desktop`; press `Enter`
+* **Mac:** type `cd ~/Desktop`; press `Enter`
 ### Open a File Explorer / Finder _from_ a Terminal
 * **Windows:** `start .`
 * **Mac:** `open .`
