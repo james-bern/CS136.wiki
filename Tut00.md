@@ -41,6 +41,7 @@ Alright, let's get you set up to work from the comfort of you laptop!
 * Open a Command Prompt by pressing `⊞ Win`, type `cmd`, and pressing `ENTER`.
 * A Command Prompt should pop up in the home directory (mine is `C:\Users\jbern`).
 * In the Command Prompt, type `cd Desktop` and press `ENTER`.
+    * **NOTE:** You may need to use `cd OneDrive\Desktop` instead; please ask Jim about this if applicable.
 
 ## How to open a File Explorer / Finder _from_ a Terminal
 ### 🍏 Mac
