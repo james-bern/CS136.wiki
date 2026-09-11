@@ -109,8 +109,8 @@ Alright, let's get you set up to work from the comfort of you laptop!
     * **If `Compiler` is `JDK 8.0_222` (usually the case on Mac):** We're going to need to tell DrJava where to look.
         * `Edit` -> `Preferences...`
         * `Resource Locations` -> `Tools.jar Location` -> `...`
-            * **Mac:** Copy and paste this in -> `/Library/Java/JavaVirtualMachines/amazon-corretto-8.jdk/Contents/Home/lib/tools.jar`
-            * **Windows:** Copy and paste this in -> `C:\Program Files\Amazon Corretto\jdk1.8.0_504\lib\tools.jar`
+            * **🍏 Mac:** Copy and paste this in -> `/Library/Java/JavaVirtualMachines/amazon-corretto-8.jdk/Contents/Home/lib/tools.jar`
+            * **🤷‍♂️ Windows:** Copy and paste this in -> `C:\Program Files\Amazon Corretto\jdk1.8.0_504\lib\tools.jar`
         * Close DrJava.
         * Open DrJava.
         * If `Compiler` is now NOT `JDK 8.0_222`, please continue to the next step. Otherwise, please ask for help.
@@ -147,12 +147,12 @@ Alright, let's get you set up to work from the comfort of you laptop!
   
 ## Experiment in the ✨Interactions Pane✨
 * Click on `Interactions`
-* Type `2 + 2` and press `Enter`
-* Type `"Foo" + "Bar"` and press `Enter`
-* Type `1 + "Foo"` and press `Enter`
-* Type `2 / 3` and press `Enter`
-* Type `42 / 0` and press `Enter`
-* Type `-(-1)` and press `Enter`
+* Type `2 + 2` and press `ENTER`
+* Type `"Foo" + "Bar"` and press `ENTER`
+* Type `1 + "Foo"` and press `ENTER`
+* Type `2 / 3` and press `ENTER`
+* Type `42 / 0` and press `ENTER`
+* Type `-(-1)` and press `ENTER`
 
 # 🐮 Cow.Java Setup
 ## Install Git
@@ -183,7 +183,7 @@ Alright, let's get you set up to work from the comfort of you laptop!
 * Open a new Terminal
 * Navigate to the Desktop
 * Type `git clone https://github.com/james-bern/CS136.git`
-* Press `Enter`
+* Press `ENTER`
 
 ## Compile and Run HelloCow
 - Open DrJava.
@@ -204,17 +204,17 @@ Alright, let's get you set up to work from the comfort of you laptop!
         * `Keep Emacs-style Backup Files` -> Uncheck box.
     * `Display Options`
         * 🚨 `Show All Line Numbers` -> Make sure box is checked.
-        * **Mac:** (Optional) `Look and Feel` -> Select `Nimbus`.
+        * **🍏 Mac:** (Optional) `Look and Feel` -> Select `Nimbus`.
     * `Fonts`
         * Set all font sizes to `14` (or a bigger number if `14` is too small for you to read comfortably)
-        * **Windows:** Set top two fonts to `Consolas`.
-        * **Windows:** Set bottom three fonts to `Arial`.
-        * **Mac:** Make sure bottom three fonts are set to `Helvetica`.
+        * **🤷‍♂️ Windows:** Set top two fonts to `Consolas`.
+        * **🤷‍♂️ Windows:** Set bottom three fonts to `Arial`.
+        * **🍏 Mac:** Make sure bottom three fonts are set to `Helvetica`.
 
 ## Configure Github
 It will probably be easier for you to read the webpages for this course in "light mode" (black text on white background).
 * **Option A (easier):** Set you system theme to a light mode
-    * **🍏 Mac:** Press `⌘ + Space` type `Appearance` and press `Enter`; select a light theme.
-    * **🤷‍♂️ Windows:** Press `⊞ Win`, type `Turn on light mode systemwide`, and press `Enter`; select `Light`
+    * **🍏 Mac:** Press `⌘ + Space` type `Appearance` and press `ENTER`; select a light theme.
+    * **🤷‍♂️ Windows:** Press `⊞ Win`, type `Turn on light mode systemwide`, and press `ENTER`; select `Light`
 * **Option B:** Change theme of Github only.
     * Log in to Github (make an account if you don't already have one) and click the circular icon in the top right -> `Settings` -> `Appearance`; set `Theme mode` to `Single theme` and select `Light default`.
