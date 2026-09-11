@@ -4,7 +4,7 @@
 
 ![image](https://github.com/james-bern/CS136/assets/5091875/a7afb581-7290-492d-b726-087e965f2639) is the best IDE ever. It comes with a working `Debug Mode`, easy to click `Compile` and `Run` buttons, an `Interactions` pane for easy experimentation, and the simplest automatic indentation in the business (just highlight your code and press `Tab`). Meanwhile, VS Code is clocking in with...what? Agentic Dark Mode and Psychic Tab Complete? Pffff... 🙄 Don't believe the hype. DrJava is where it's at. 🩺☕🔥
 
-Alright, let's get you set up to work from the comfort of you laptop!
+Alright, let's get you set up to work from the comfort of your laptop!
 
 (The lab Mac's are already set up if you ever want to use 'em instead.)
 
@@ -38,7 +38,7 @@ Alright, let's get you set up to work from the comfort of you laptop!
     * If not in the home directory, in the Terminal, type `cd ~` and press `ENTER` to **c**hange **d**irectory to the home directory.
 * In the Terminal, type `cd Desktop` and press `ENTER`.
 ### 🤷‍♂️ Windows
-* Open a Command Prompt by pressing `⊞ Win`, type `cmd`, and pressing `ENTER`.
+* Open a Command Prompt by pressing `⊞ Win`, typing `cmd`, and pressing `ENTER`.
 * A Command Prompt should pop up in the home directory (mine is `C:\Users\jbern`).
 * In the Command Prompt, type `cd Desktop` and press `ENTER`.
     * **NOTE:** You may need to use `cd OneDrive\Desktop` instead; please ask Jim about this if applicable.
@@ -177,7 +177,7 @@ Alright, let's get you set up to work from the comfort of you laptop!
 * `Choosing the default editor used by Git` window
     * Choose `Use Notepad as Git's default editor`
 * Mash `Next`/`Install` until it starts actually installing
-* Congratulations, you have installed Git
+* Congratulations, you have installed Git.
 
 ## Clone our Codebase
 * Open a new Terminal
@@ -211,10 +211,10 @@ Alright, let's get you set up to work from the comfort of you laptop!
         * **🤷‍♂️ Windows:** Set bottom three fonts to `Arial`.
         * **🍏 Mac:** Make sure bottom three fonts are set to `Helvetica`.
 
-## Configure Github
+## Configure GitHub
 It will probably be easier for you to read the webpages for this course in "light mode" (black text on white background).
-* **Option A (easier):** Set you system theme to a light mode
+* **Option A (easier):** Set your system theme to a light mode
     * **🍏 Mac:** Press `⌘ + Space` type `Appearance` and press `ENTER`; select a light theme.
     * **🤷‍♂️ Windows:** Press `⊞ Win`, type `Turn on light mode systemwide`, and press `ENTER`; select `Light`
-* **Option B:** Change theme of Github only.
-    * Log in to Github (make an account if you don't already have one) and click the circular icon in the top right -> `Settings` -> `Appearance`; set `Theme mode` to `Single theme` and select `Light default`.
+* **Option B:** Change theme of GitHub only.
+    * Log in to GitHub (make an account if you don't already have one) and click the circular icon in the top right -> `Settings` -> `Appearance`; set `Theme mode` to `Single theme` and select `Light default`.
