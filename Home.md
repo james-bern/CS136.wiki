@@ -46,7 +46,7 @@ I have structured the course so that you can learn without worrying about AI ðŸ™
     * 25% final
     * 10% free points (get these just by emailing me your homework)
 * Your final grade may be curved, but only up (the curve cannot make your grade worse).
-* All interviews / exams are meant to be straight-forward and unsurprising.
+* The midterm and final are in-person, on-paper, proctored, no-notes.
 * Every other homework is graded via a **homework interview** (oral exam).
     * You will have 5 interviews during the semester; you can drop your lowest scoring 1.
     * I will use a rubric.
@@ -62,7 +62,7 @@ I have structured the course so that you can learn without worrying about AI ðŸ™
     * I may also ask you to explain parts of your code.
         * For example, I might ask _"Why does your code initialize `j` to be `array.length - 1`?"_ You might then say, _"I want to iterate backwards, and length minus one is the index of the last element of the array."_
     * I may also delete parts of your code and have you recreate them.
-* The midterm and final are in-person, on-paper, proctored, no-notes.
+* All interviews / exams are meant to be straight-forward and unsurprising.
 
 
 ### Resources
