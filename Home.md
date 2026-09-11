@@ -30,7 +30,7 @@
 |**12**|[                               ](HW12)|                                  |Nov30|Dec02|Dec04 |[             ](Tut12)|
 |**13**|[                               ](HW13)|                                  |Dec07|Dec09|Dec11 |[             ](Tut13)|
 
-## What to Expect
+## Syllabus (What to Expect)
 I have structured the course so that you can learn without worrying about AI 🙂👍
 
 ### AI / Internet Policy
