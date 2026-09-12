@@ -6,6 +6,8 @@
 * **👷 Homework** is released Monday and is due the following **Monday, at 10 pm** in Jim's email inbox: jmb15@williams.edu
     * Subject Line: `CS136 HW<TWO_DIGIT_WEEK_NUMBER> <YOUR_FIRST_NAME> <YOUR_LAST_NAME>`
         * For example, `CS136 HW07 ADA LOVELACE`
+    * Attachment: your HW .java file
+    * (No need to write anything in the email body; no need to include any screenshots, etc.)
 * **👨‍🏫 Lecture** is Monday, Wednesday, Friday in Schow 030B
     * Section 01: 9 - 9:50 am
     * Section 02: 10 - 10:50 am
