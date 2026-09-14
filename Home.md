@@ -15,9 +15,9 @@
     * Section A: Wednesday, from 1 - 2:30 pm
     * Section B: Wednesday, from 2:30 - 4 pm 
 
-|Week  |Homework                               |Topics                            |👨‍🏫 Mon |👩‍🏫👩‍🔬 Wed |🧑‍🏫 Fri | Tut                  |
+|Week  |Homework                               |Slides                            |👨‍🏫 Mon |👩‍🏫👩‍🔬 Wed |🧑‍🏫 Fri | Tut                  |
 |:--:  |:--:                                   |:--:                              |:--: |:--: |:--:  |:--:                  |
-|**00**|[HelloJava                      ](HW00)|types & scope                     |🌞   |🌞  |Sep11 |[Setup        ](Tut00)|
+|**00**|[HelloJava                      ](HW00)|[types & scope](https://drive.google.com/file/d/1-rzBgLR7qUjLTx_S9U2xs8fpyR-Wqc5n/view?usp=share_link)                     |🌞   |🌞  |Sep11 |[Setup        ](Tut00)|
 |**01**|[TheCircle                      ](HW01)|operators, control flow & Cow.Java|Sep14|Sep16|Sep18 |[             ](Tut01)|
 |**02**|[TextBox                        ](HW02)|arrays                            |Sep21|Sep23|Sep25 |[             ](Tut02)|
 |**03**|[Gungeon                        ](HW03)|functions & classes               |Sep28|Sep30|Oct02?|[             ](Tut03)|
