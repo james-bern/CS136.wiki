@@ -17,8 +17,8 @@
 
 |Week  |Homework                               |Slides                            |👨‍🏫 Mon |👩‍🏫👩‍🔬 Wed |🧑‍🏫 Fri | Tut                  |
 |:--:  |:--:                                   |:--:                              |:--: |:--: |:--:  |:--:                  |
-|**00**|[HelloJava                      ](HW00)|[types & scope](https://drive.google.com/file/d/1-rzBgLR7qUjLTx_S9U2xs8fpyR-Wqc5n/view?usp=share_link)                     |🌞   |🌞  |Sep11 |[Setup        ](Tut00)|
-|**01**|[TheCircle                      ](HW01)|operators, control flow & Cow.Java|Sep14|Sep16|Sep18 |[             ](Tut01)|
+|**00**|[HelloJava                      ](HW00)|types & scope                |🌞   |🌞  |Sep11 |[Setup        ](Tut00)|
+|**01**|[TheCircle                      ](HW01)|[operators, control flow & Cow.Java]((https://drive.google.com/file/d/1-rzBgLR7qUjLTx_S9U2xs8fpyR-Wqc5n/view?usp=share_link))|Sep14|Sep16|Sep18 |[             ](Tut01)|
 |**02**|[TextBox                        ](HW02)|arrays                            |Sep21|Sep23|Sep25 |[             ](Tut02)|
 |**03**|[Gungeon                        ](HW03)|functions & classes               |Sep28|Sep30|Oct02?|[             ](Tut03)|
 |**04**|[Flipbook                       ](HW04)|array lists                       |Oct05|Oct07|Oct09?|[XArrayList   ](Tut04)|
