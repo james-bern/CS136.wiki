@@ -35,6 +35,11 @@
 ## Syllabus (What to Expect)
 I have structured the course so that you can learn without worrying about AI 🙂👍
 
+### Physical and Mental Health
+* It is much more important to me that you are healthy than that you do all the homework. 
+* Please follow medical advice on things like concussions.
+* If you are struggling, please feel free to let me know and we can make a plan together. 
+
 ### AI / Internet Policy
 * **AI:** No AI is allowed. This includes, but is not limited to, Google, VSCode, ChatGPT, Codex, Claude, Claude Code, Cursor, and Gemini.
 * **Internet:** You may use a web browser to use this website. You may use Gmail to email me. No other websites are allowed. This includes, but is not limited to, Google, GeeksForGeeks, and StackOverflow.
