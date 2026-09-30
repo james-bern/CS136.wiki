@@ -25,7 +25,7 @@ foo[0] foo[1] foo[2] foo[3] foo[4]
 
 ##  How can I add sound?
 
-```
+```java
 import javax.sound.sampled.*;
 
 //https://stackoverflow.com/questions/3780406/how-to-play-a-sound-alert-in-a-java-application
