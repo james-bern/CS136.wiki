@@ -237,6 +237,7 @@ for (String key : map.keySet()) {
 - `int MODULO(int a, int b);` is like `a % b` but works for negative numbers (like Python's `%` 🐍)
 - `int ROUND(double a);` rounds $a$ to the nearest integer
 - `boolean ARE_EQUAL(double a, double b);` checks whether $a \approx b$ (allows for "floating point error"); returns $(|a - b| < \varepsilon)$ for a small $\varepsilon$
+- `double RANDOM_DOUBLE(double a, double b);` returns a random double in the range $[a, b]$.
 
 ## 🐄 app
 - `void beginFrame();` can be used to create a game/app with the classic setup-loop structure
