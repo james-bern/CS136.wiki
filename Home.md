@@ -23,7 +23,7 @@
 |**03**|[Gungeon                        ](HW03)|[functions & classes](https://drive.google.com/file/d/13ik3OOImMauZH_dIea4WfbQ1pEUEwW8r/view?usp=share_link)               |Sep28|Sep30|Oct02|[             ](Tut03)|
 |**04**|[Flipbook                       ](HW04)|[array lists](https://drive.google.com/file/d/1Z2MyZBiwFFiHqX9a_e9ePSUz-SQ-KRsT/view?usp=share_link)                       |Oct05|Oct07|Oct09?|[XArrayList   ](Tut04)|
 |**05**|[PostScript                     ](HW05)|stacks & queues                   |📚   |Oct14|Oct16?|[XStack&XQueue](Tut05)|
-|**06**|[                               ](HW06)|midtermreview                     |Oct19|Oct21|Oct23 |[             ](Tut06)|
+|**06**|[                               ](HW06)|midterm review                     |Oct19|Oct21|Oct23 |[             ](Tut06)|
 |**07**|[TextGenerator                  ](HW07)|maps                              |Oct26|Oct28|Oct30 |[XHashMap     ](Tut07)|
 |**08**|[LinkedLists                    ](HW08)|linked lists                      |Nov02|Nov04|Nov06 |[             ](Tut08)|
 |**09**|[Trie                           ](HW09)|trees                             |Nov09|Nov11|Nov13 |[Tree         ](Tut09)|
