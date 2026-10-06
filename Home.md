@@ -1,6 +1,13 @@
 # 🦜 CS136 
 ### [Docs](Docs) &nbsp; [FAQ](FAQ) &nbsp; [HelpHoursCalendar](https://docs.google.com/spreadsheets/d/1RMnAX-a_dZqIZU0KUKtYfLQkDUp_5aErHFWLoeoXJ4Y/edit?usp=sharing) &nbsp; [LectureRecordings](https://williams.hosted.panopto.com/Panopto/Pages/EmbeddedList.aspx?embedded=1&folderID=c76b50d6-cb46-459f-9e1f-b1c601511e0e&isLTIEmbed=true&nomobileprompt=true) &nbsp; [Midterm2024](https://drive.google.com/file/d/1cLGHK7HN6AZOGqemBrlwm0tdePU3Goot/view?usp=share_link)
 
+## Announcements
+
+HW05 (PostScript) is due Oct21 (one week later than usual)
+
+** The 1.5 hour midterm exam will be Wed Oct 21 during lab.** Please arrive on time 🙂👍
+- **NOTE:** Stacks and Queues may be tested on the midterm, but the PostScript lab will not (it may be tested on the final)
+
 
 ## Calendar
 * **👷 Homework** is released Monday and is due the following **Monday, at 10 pm** in Jim's email inbox: jmb15@williams.edu
