@@ -7,6 +7,7 @@
     - We will start exactly on time 🙂👍
     - **NOTE:** Stacks and Queues may be tested on the midterm, but the PostScript lab will not (it may be tested on the final)
 - HW05 (PostScript) is due Mon, Oct26 (one week later than usual)
+- The final exam for CSCI 136 has been scheduled on Sunday, December 20 at 1:30 PM.
 
 
 
