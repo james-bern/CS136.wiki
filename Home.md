@@ -5,7 +5,7 @@
 
 HW05 (PostScript) is due Oct21 (one week later than usual)
 
-** The 1.5 hour midterm exam will be Wed Oct 21 during lab.** Please arrive on time 🙂👍
+**The 1.5 hour midterm exam will be Wed Oct 21 during lab.** Please arrive on time 🙂👍
 - **NOTE:** Stacks and Queues may be tested on the midterm, but the PostScript lab will not (it may be tested on the final)
 
 
