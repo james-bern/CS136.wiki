@@ -13,11 +13,11 @@ class Tut04 extends Cow {
 			this.internalArray = new String[2];
 		}
 
-		void add(String element) {
+		void add(String element) { // append
 			// TODO
 		}
 
-		void add(int index, String element) {
+		void add(int index, String element) { // insert
 			// TODO
 		}
 
