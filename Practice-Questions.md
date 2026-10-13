@@ -234,7 +234,7 @@
 
 1. What will this code print? **Note:** Don't worry about "(x, y)" versus "[x, y]"; just get the numbers right.
     ```java
-    Point foo = new Vector2(0.0, 0.0);
+    Point foo = new Point(0.0, 0.0);
     Point bar = foo;
     foo.x = 1.0;
     PRINT(bar);
