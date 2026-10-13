@@ -1,4 +1,4 @@
-These are longer standalone questions, representative of the harder standalone on my exams.
+These are longer standalone questions.
 
 1. What does this code print?
     ```java
