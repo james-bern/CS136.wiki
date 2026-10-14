@@ -257,9 +257,6 @@
         foo.add(i);
     }
     ```
-
-# Practice Final Questions
-
 ## Week 06
 
 1. What does this code print?
@@ -302,6 +299,10 @@
     0
     ```
     </details>
+
+
+# Practice Final Questions
+
 ## Week 07
 
 1. What does this code print?
