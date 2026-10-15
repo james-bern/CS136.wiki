@@ -1,4 +1,7 @@
-* **Warmup Questions:** Can you implement a stack using a queue? Can you implement a queue using a stack?--What about with two stacks?
+* **Warmup Questions:**
+    * Can you implement a stack using a queue?
+    * Can you implement a queue using a stack?
+        * What about with two stacks?
 * Implement a stack using an array list.
 * Implement a queue using an array list.
 * Fill in the `?` for the big O runtime in the comments.
