@@ -1,6 +1,8 @@
+* **Warmup Questions:** Can you implement a stack using a queue? Can you implement a queue using a stack?--What about with two stacks?
 * Implement a stack using an array list.
 * Implement a queue using an array list.
 * Fill in the `?` for the big O runtime in the comments.
+* Extra Time: Use your stack class to implement a Cow app of the [Towers of Hanoi](https://en.wikipedia.org/wiki/Tower_of_Hanoi)!
 
 ```java
 import java.util.ArrayList;
