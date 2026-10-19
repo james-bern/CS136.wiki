@@ -141,9 +141,9 @@ PRINT(stack.pop()); // Hello
 ```java
 class ArrayDeque<ElementType>  {
     void add(ElementType element); // Add (enqueue) a new element to the back of the queue.
-     ElementType remove(); // Remove (dequeue) the front element of the queue and return it.
-     ElementType peek(); // Peek (look) at the front element of the queue (without removing it) and return it.
-     int size(); // Get the number of elements currently in the queue.
+    ElementType remove(); // Remove (dequeue) the front element of the queue and return it.
+    ElementType peek(); // Peek (look) at the front element of the queue (without removing it) and return it.
+    int size(); // Get the number of elements currently in the queue.
     boolean isEmpty(); // Get whether the queue is empty (size() == 0).
 }
 ```
