@@ -8,8 +8,10 @@
 0
 ```
 
-<img height="256" alt="image" src="https://github.com/user-attachments/assets/a5d55eb5-7533-474c-afc5-722ee15a4093" />
 **Charizard is #6**
+
+<img height="256" alt="image" src="https://github.com/user-attachments/assets/a5d55eb5-7533-474c-afc5-722ee15a4093" />
+
 
 
 # TODO's
