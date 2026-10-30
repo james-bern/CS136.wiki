@@ -2,23 +2,29 @@
 
 ## How do I iterate over pairs of indices?
 
-### If I want `(i, j)` but not `(j, i)` for all `i < `j
+### If I want `(i, j)` but not `(j, i)` for all `i < j`
+
 ```java
 for (int i = 0; i < n; ++i) {
     for (int j = i + 1; j < n; ++j) {
         ...
     }
 }
+```
 
-### If I want `(i, j)` but not `(j, i)` for all `i > `j
+### If I want `(i, j)` but not `(j, i)` for all `i > j`
+
 ```java
 for (int i = 0; i < n; ++i) {
     for (int j = 0; j < i; ++j) {
         ...
     }
 }
+```
 
 ### If I want both `(i, j)` but NOT `(j, i)` for all `i != j`
+
+```java
 for (int i = 0; i < n; ++i) {
     for (int j = ; j < n; ++j) {
         if (i != j) {
@@ -26,6 +32,7 @@ for (int i = 0; i < n; ++i) {
         }
     }
 }
+```
 
 
 ##  `ArrayIndexOutOfBoundsException`
