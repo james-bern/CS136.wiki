@@ -2,7 +2,7 @@
 
 ## How do I iterate over pairs of indices?
 
-### If I want `(i, j)` but NOT `(j, i)` for all `i < j`
+### If I want `(i, j)` but NOT `(j, i)` for all `i < j`, i.e., $\\{(i, j) | i < j\\}$
 
 ```java
 for (int i = 0; i < n; ++i) {
@@ -12,7 +12,7 @@ for (int i = 0; i < n; ++i) {
 }
 ```
 
-### If I want `(i, j)` but NOT `(j, i)` for all `i > j`
+### If I want `(i, j)` but NOT `(j, i)` for all `i > j`, i.e., $\\{(i, j) | i > j\\}$
 
 ```java
 for (int i = 0; i < n; ++i) {
@@ -22,7 +22,7 @@ for (int i = 0; i < n; ++i) {
 }
 ```
 
-### If I want both `(i, j)` AND `(j, i)` for all `i != j`
+### If I want both `(i, j)` AND `(j, i)` for all `i != j`, i.e., $\\{(i, j) | i \neq j\\}$
 
 ```java
 for (int i = 0; i < n; ++i) {
