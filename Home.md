@@ -34,7 +34,7 @@
 |**05**|[PostScript                     ](HW05)|[stacks & queues](https://drive.google.com/file/d/1KEoKYn2A3mfEBAn5VVrE5bQxLHHYZCeX/view?usp=share_link)                   |📚   |Oct14|Oct16|[XStack&XQueue](Tut05)|
 |**06**|[                               ](HW06)|[mid-semester wrap-up](https://drive.google.com/file/d/1xj1K7-DLYecULavB7pr3KWUGAuQd0ryd/view?usp=share_link)                     |Oct19|😶|Oct23 |[             ](Tut06)|
 |**07**|[TextGenerator                  ](HW07)|[maps](https://drive.google.com/file/d/1SPhKuS8LUPqjIDIecU596mcL7DmHLSQP/view?usp=share_link)                              |Oct26|Oct28|Oct30 |[XHashMap     ](Tut07)|
-|**08**|[LinkedLists                    ](HW08)|linked lists                      |Nov02|Nov04|Nov06 |[             ](Tut08)|
+|**08**|[LinkedLists                    ](HW08)|[linked lists](https://drive.google.com/file/d/1R3lkMtf91q8W4WWIgiZ9chZnwpplq7VQ/view?usp=share_link)                      |Nov02|Nov04|Nov06 |[             ](Tut08)|
 |**09**|[Trie                           ](HW09)|trees                             |Nov09|Nov11|Nov13 |[Tree         ](Tut09)|
 |**10**|[Search & Sort                  ](HW10)|search & sort                     |Nov16|Nov18|Nov20 |[             ](Tut10)|
 |**11**|[Recursion & Dynamic Programming](HW11)|recursion & dynamic programming   |Nov23|🦃   |🦃    |[             ](Tut11)|
