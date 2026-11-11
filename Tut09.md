@@ -99,6 +99,9 @@ void _traversePreOrderDepthFirstHelper(XNode curr, ArrayList<XNode> result) {
 ```
 </details>
 
+### (Bonus) Implement `traversePreOrderDepthFirst2` that doesn't use recursion ("bring you own stack")
+
+
 ## Starter Code
 
 ```java
