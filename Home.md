@@ -35,7 +35,7 @@
 |**06**|[                               ](HW06)|[mid-semester wrap-up](https://drive.google.com/file/d/1xj1K7-DLYecULavB7pr3KWUGAuQd0ryd/view?usp=share_link)                     |Oct19|😶|Oct23 |[             ](Tut06)|
 |**07**|[TextGenerator                  ](HW07)|[maps](https://drive.google.com/file/d/1SPhKuS8LUPqjIDIecU596mcL7DmHLSQP/view?usp=share_link)                              |Oct26|Oct28|Oct30 |[XHashMap     ](Tut07)|
 |**08**|[LinkedLists                    ](HW08)|[linked lists](https://drive.google.com/file/d/1R3lkMtf91q8W4WWIgiZ9chZnwpplq7VQ/view?usp=share_link)                      |Nov02|Nov04|Nov06 |[             ](Tut08)|
-|**09**|[Trie                           ](HW09)|[trees](https://drive.google.com/file/d/1C7MG2QLFazU9Bjf6Bc7xU-QrouybY0Cf/view?usp=share_link)                             |Nov09|Nov11|Nov13 |[Tree         ](Tut09)|
+|**09**|[Trie                           ](HW09)|[trees](https://drive.google.com/file/d/1C7MG2QLFazU9Bjf6Bc7xU-QrouybY0Cf/view?usp=share_link)                             |Nov09|Nov11|Nov13 |[XTree         ](Tut09)|
 |**10**|[Search & Sort                  ](HW10)|search & sort                     |Nov16|Nov18|Nov20 |[             ](Tut10)|
 |**11**|[Recursion & Dynamic Programming](HW11)|recursion & dynamic programming   |Nov23|🦃   |🦃    |[             ](Tut11)|
 |**12**|[                               ](HW12)|                                  |Nov30|Dec02|Dec04 |[             ](Tut12)|
