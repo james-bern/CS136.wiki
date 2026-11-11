@@ -104,65 +104,65 @@ void _traversePreOrderDepthFirstHelper(XNode curr, ArrayList<XNode> result) {
 ```java
 import java.util.*;
 class Tut09 extends Cow {
-
-	static class XTree {
-		XNode root;
-
-		// HINT: A queue (ArrayDeque from Docs) will be helpful.
-		ArrayList<XNode> traverseBreadthFirst() {
-			ArrayList<XNode> result = new ArrayList<>();
-			// TODO
-
-			return result;
-		}
-
-
-		// HINT: Recursion will be helpful.
-		ArrayList<XNode> traversePreOrderDepthFirst() {
-			ArrayList<XNode> result = new ArrayList<>();
-			_traversePreOrderDepthFirstHelper(root, result);
-			return result;
-		}
-
-		void _traversePreOrderDepthFirstHelper(XNode curr, ArrayList<XNode> result) {
-			// TODO
-
-		}
-	}
-
-	static class XNode {
-		int value;
-		ArrayList<XNode> children;
-
-		XNode(int value) {
-			this.value = value;
-			this.children = new ArrayList<>();
-		}
-
-		public String toString() {
-			return "" + value;
-		}
-	}
-
-
-	public static void main(String[] arguments) {
-		//            0   
-		//          / | \ 
-		//         1  2  3
-		//        / \     
-		//       4   5    
-		//       |        
-		//       6        
-
-		XTree tree = new XTree();
-		tree.root = new XNode(0);
-		// TODO: Set up tree to match the picture above.
-		// NOTE: root.children should be [1, 2, 3] (same order left-to-right)
-
-
-		PRINT(tree.traverseBreadthFirst()); // [0 1 2 3 4 5 6]
-		PRINT(tree.traversePreOrderDepthFirst()); // [0 1 4 6 5 2 3]
-	}
-
+    
+    static class XTree {
+        XNode root;
+        
+        // HINT: A queue (ArrayDeque from Docs) will be helpful.
+        ArrayList<XNode> traverseBreadthFirst() {
+            ArrayList<XNode> result = new ArrayList<>();
+            // TODO
+            
+            return result;
+        }
+        
+        
+        // HINT: Recursion will be helpful.
+        ArrayList<XNode> traversePreOrderDepthFirst() {
+            ArrayList<XNode> result = new ArrayList<>();
+            _traversePreOrderDepthFirstHelper(root, result);
+            return result;
+        }
+        
+        void _traversePreOrderDepthFirstHelper(XNode curr, ArrayList<XNode> result) {
+            // TODO
+            
+        }
+    }
+    
+    static class XNode {
+        int value;
+        ArrayList<XNode> children;
+        
+        XNode(int value) {
+            this.value = value;
+            this.children = new ArrayList<>();
+        }
+        
+        public String toString() {
+            return "" + value;
+        }
+    }
+    
+    
+    public static void main(String[] arguments) {
+        //            0   
+        //          / | \ 
+        //         1  2  3
+        //        / \     
+        //       4   5    
+        //       |        
+        //       6        
+        
+        XTree tree = new XTree();
+        tree.root = new XNode(0);
+        // TODO: Set up tree to match the picture above.
+        // NOTE: root.children should be [1, 2, 3] (same order left-to-right)
+        
+        
+        PRINT(tree.traverseBreadthFirst()); // [0 1 2 3 4 5 6]
+        PRINT(tree.traversePreOrderDepthFirst()); // [0 1 4 6 5 2 3]
+    }
+    
 } 
 ```
