@@ -14,14 +14,14 @@ public static void main(String[] arguments) {
     //       4   5    
     //       |        
     //       6        
-    Tree tree = new Tree();
-    tree.root = new Node(0);
-    tree.root.children.add(new Node(1));
-    tree.root.children.add(new Node(2));
-    tree.root.children.add(new Node(3));
-    tree.root.children.get(0).children.add(new Node(4));
-    tree.root.children.get(0).children.add(new Node(5));
-    tree.root.children.get(0).children.get(0).children.add(new Node(6));
+    XTree tree = new XTree();
+    tree.root = new XNode(0);
+    tree.root.children.add(new XNode(1));
+    tree.root.children.add(new XNode(2));
+    tree.root.children.add(new XNode(3));
+    tree.root.children.get(0).children.add(new XNode(4));
+    tree.root.children.get(0).children.add(new XNode(5));
+    tree.root.children.get(0).children.get(0).children.add(new XNode(6));
 
     PRINT(tree.traverseBreadthFirst()); // [0 1 2 3 4 5 6]
     PRINT(tree.traversePreOrderDepthFirst()); // [0 1 4 6 5 2 3]
@@ -33,14 +33,14 @@ public static void main(String[] arguments) {
 
 ```java
 public static void main(String[] arguments) {
-    Tree tree; {
-        Node node0 = new Node(0);
-        Node node1 = new Node(1);
-        Node node2 = new Node(2);
-        Node node3 = new Node(3);
-        Node node4 = new Node(4);
-        Node node5 = new Node(5);
-        Node node6 = new Node(6);
+    XTree tree; {
+        XNode node0 = new XNode(0);
+        XNode node1 = new XNode(1);
+        XNode node2 = new XNode(2);
+        XNode node3 = new XNode(3);
+        XNode node4 = new XNode(4);
+        XNode node5 = new XNode(5);
+        XNode node6 = new XNode(6);
         node0.children.add(node1);
         node0.children.add(node2);
         node0.children.add(node3);
@@ -48,7 +48,7 @@ public static void main(String[] arguments) {
         node1.children.add(node5);
         node4.children.add(node6);
 
-        Tree tree = new Tree();
+        XTree tree = new XTree();
         tree.root = node0;
     }
 
@@ -62,15 +62,15 @@ public static void main(String[] arguments) {
 <details><summary>👀 Solution</summary>
 
 ```java
-ArrayList<Node> traverseBreadthFirst() {
-    ArrayList<Node> result = new ArrayList<>();
+ArrayList<XNode> traverseBreadthFirst() {
+    ArrayList<XNode> result = new ArrayList<>();
 
-    ArrayDeque<Node> queue = new ArrayDeque<>();
+    ArrayDeque<XNode> queue = new ArrayDeque<>();
     queue.add(root);
     while (queue.size() != 0) {
-        Node curr = queue.remove();
+        XNode curr = queue.remove();
         result.add(curr);
-        for (Node child : curr.children) {
+        for (XNode child : curr.children) {
             queue.add(child);
         }
     }
@@ -84,15 +84,15 @@ ArrayList<Node> traverseBreadthFirst() {
 <details><summary>👀 Solution</summary>
 
 ```java
-ArrayList<Node> traversePreOrderDepthFirst() {
-    ArrayList<Node> result = new ArrayList<>();
+ArrayList<XNode> traversePreOrderDepthFirst() {
+    ArrayList<XNode> result = new ArrayList<>();
     _traversePreOrderDepthFirstHelper(root, result);
     return result;
 }
 
-void _traversePreOrderDepthFirstHelper(Node curr, ArrayList<Node> result) {
+void _traversePreOrderDepthFirstHelper(XNode curr, ArrayList<XNode> result) {
     result.add(curr);
-    for (Node child : curr.children) {
+    for (XNode child : curr.children) {
         _traversePreOrderDepthFirstHelper(child, result);
     }
 }
@@ -105,12 +105,12 @@ void _traversePreOrderDepthFirstHelper(Node curr, ArrayList<Node> result) {
 import java.util.*;
 class Tut09 extends Cow {
 
-	static class Tree {
-		Node root;
+	static class XTree {
+		XNode root;
 
 		// HINT: A queue (ArrayDeque from Docs) will be helpful.
-		ArrayList<Node> traverseBreadthFirst() {
-			ArrayList<Node> result = new ArrayList<>();
+		ArrayList<XNode> traverseBreadthFirst() {
+			ArrayList<XNode> result = new ArrayList<>();
 			// TODO
 
 			return result;
@@ -118,23 +118,23 @@ class Tut09 extends Cow {
 
 
 		// HINT: Recursion will be helpful.
-		ArrayList<Node> traversePreOrderDepthFirst() {
-			ArrayList<Node> result = new ArrayList<>();
+		ArrayList<XNode> traversePreOrderDepthFirst() {
+			ArrayList<XNode> result = new ArrayList<>();
 			_traversePreOrderDepthFirstHelper(root, result);
 			return result;
 		}
 
-		void _traversePreOrderDepthFirstHelper(Node curr, ArrayList<Node> result) {
+		void _traversePreOrderDepthFirstHelper(XNode curr, ArrayList<XNode> result) {
 			// TODO
 
 		}
 	}
 
-	static class Node {
+	static class XNode {
 		int value;
-		ArrayList<Node> children;
+		ArrayList<XNode> children;
 
-		Node(int value) {
+		XNode(int value) {
 			this.value = value;
 			this.children = new ArrayList<>();
 		}
@@ -154,8 +154,8 @@ class Tut09 extends Cow {
 		//       |        
 		//       6        
 
-		Tree tree = new Tree();
-		tree.root = new Node(0);
+		XTree tree = new XTree();
+		tree.root = new XNode(0);
 		// TODO: Set up tree to match the picture above.
 		// NOTE: root.children should be [1, 2, 3] (same order left-to-right)
 
