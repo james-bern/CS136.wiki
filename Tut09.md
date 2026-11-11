@@ -158,7 +158,8 @@ class Tut09 extends Cow {
         //       6        
         
         XTree tree = new XTree();
-        tree.root = new XNode(0);
+        XNode n0 = new XNode(0);
+        tree.root = n0;
         // TODO: Set up tree to match the picture above.
         // NOTE: root.children should be [1, 2, 3] (same order left-to-right)
         
