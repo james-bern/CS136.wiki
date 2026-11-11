@@ -86,7 +86,7 @@ ArrayList<XNode> traverseBreadthFirst() {
 ```java
 ArrayList<XNode> traversePreOrderDepthFirst() {
     ArrayList<XNode> result = new ArrayList<>();
-    _traversePreOrderDepthFirstHelper(root, result);
+    _traversePreOrderDepthFirstHelper(this.root, result);
     return result;
 }
 
