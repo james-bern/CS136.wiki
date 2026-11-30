@@ -7,6 +7,7 @@
     - We will start exactly on time 🙂👍
     - **NOTE:** Stacks and Queues may be tested on the midterm, but the PostScript lab will not (it may be tested on the final)
 - HW05 (PostScript) is due Mon, Oct26 (one week later than usual)-->
+- The **final project** is due **Tuesday, December 15 at 5:00 PM**.
 - The **final exam** has been scheduled on **Sunday, December 20 at 1:30 PM**, and will cover HW05 - HW11.
 - The **alternate final exam time-slot** is **Monday, December 14 at 9:00 AM**.
   - 🚨 Please email me before Friday, December 04 if you would like to take the exam during the alternate slot.
