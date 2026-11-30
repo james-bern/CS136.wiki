@@ -38,7 +38,7 @@
 |**09**|[Trie                           ](HW09)|[trees](https://drive.google.com/file/d/1C7MG2QLFazU9Bjf6Bc7xU-QrouybY0Cf/view?usp=share_link)                             |Nov09|Nov11|Nov13 |[XTree         ](Tut09)|
 |**10**|[Search & Sort                  ](HW10)|[search & sort](https://drive.google.com/file/d/1-O875l9rHjFs2P9GfcMbA3REGvFBlWV5/view?usp=share_link)                     |Nov16|Nov18|Nov20 |[             ](Tut10)|
 |**11**|[Recursion & Dynamic Programming](HW11)|[recursion & dynamic programming](https://drive.google.com/file/d/1JZyJ8vnm3yMOhHcAaw6NKnRNKJVgPymM/view?usp=share_link)   |Nov23|🦃   |🦃    |[             ](Tut11)|
-|**12**|[                               ](HW12)|                                  |Nov30|Dec02|Dec04 |[             ](Tut12)|
+|**12**|[Final Project                               ](HW12)|                                  |Nov30|Dec02|Dec04 |[             ](Tut12)|
 |**13**|[                               ](HW13)|                                  |Dec07|Dec09|Dec11 |[             ](Tut13)|
 
 ## Syllabus (What to Expect)
