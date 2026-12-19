@@ -9,8 +9,8 @@
 - HW05 (PostScript) is due Mon, Oct26 (one week later than usual)-->
 - The **final project** is due **Tuesday, December 15 at 5:00 PM**.
   - Your final project check-in's will be in lab on Wednesday, December 2. Please have [these questions](https://github.com/james-bern/CS136/wiki/HW12#you-may-do-your-final-project-on-whatever-you-like-provided-you-can-answer-the-following-questions) answered by then!
-- The 2.5 hour **final exam** has been scheduled on **Sunday, December 20 at 1:30 PM**, and will cover HW05 - HW11.
-- The **alternate final exam time-slot** is **Monday, December 14 at 9:00 AM** in Schow 030B (our regular room).
+- The 2.5 hour **final exam** is **Sunday, December 20 at 1:30 PM in Wachenheim 113**, and will cover HW05 - HW11.
+<!—- - The **alternate final exam time-slot** is **Monday, December 14 at 9:00 AM** in Schow 030B (our regular room). —->
 
 
 
